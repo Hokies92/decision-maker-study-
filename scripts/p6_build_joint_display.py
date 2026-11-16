@@ -33,7 +33,7 @@ Judgement per linked item (the item's own reading against the code's written cla
                                    uncommon + dissatisfier or critical = agree; uncommon + satisfier = expand;
                                    anything else = expand
   received, no direction        -> expand    (lexicon codes, and links that come only through a lexicon entry)
-  opposite polarity             -> a received reading is flipped (the pitch common = putting my needs first uncommon);
+  opposite polarity             -> a received reading is flipped (no link uses this since Scott's P6.S12 decision 3);
                                    a valued reading of the other pole is expand
 Concept judgement: silent when one side is absent — no survey link (silent: survey), or fewer than MIN_WRITTEN answers
 carry the code (silent: written); otherwise disagree if any item disagrees, agree if agreeing items are at least as many
@@ -264,7 +264,7 @@ def write_md(J, links):
          "- **Per item.** Valued and most → agree; valued and a minority → expand. Received, where the code and the item share "
          "a pole: common + satisfier → agree; common + dissatisfier → disagree; uncommon + dissatisfier or critical → agree; "
          "uncommon + satisfier → expand; otherwise expand. A received item linked to a lexicon code, or only through a lexicon "
-         "entry, → expand (no direction to compare); a valued item is read the same way for every code. An item that measures the other pole (the pitch, for *puts my needs first*) has its reading flipped.",
+         "entry, → expand (no direction to compare); a valued item is read the same way for every code. Every link reads its item on the code's own pole: Scott ruled the pitch the same pole as *puts my needs first* (P6.S12).",
          "- **Per concept.** Disagree if any item disagrees; agree if agreeing items are at least as many as expanding ones; "
          "else expand. Silent when one side is absent. An option set of one question (e.g. Q14 options 3 + 4 + 5) counts "
          f"once; a share within 5 points of the {MAJORITY:.0%} line is flagged in the judgement, because its reading could tip either way.", ""]

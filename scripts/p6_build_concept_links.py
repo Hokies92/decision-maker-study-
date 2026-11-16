@@ -36,11 +36,10 @@ import pandas as pd
 OUT = Path("06_visualization/inventory/concept_links.csv")
 CONCEPT_LAYERS = ("behaviour", "lexicon")
 WRITTEN_ORDER = ["Q21", "Q22", "Q23", "Q24", "Q25"]
-# Survey items that measure the other pole of a two-sided behaviour code (INFERRED; Scott reviews in S12).
-OPPOSITE = {
-    ("B-CUSTOMER-FIRST", "Q11_6"): "the item values a compelling presentation — the pitch, the other pole of putting my needs first (pair P05)",
-    ("B-CUSTOMER-FIRST", "Q14:opt1+2"): "the options describe the pitch — the other pole of putting my needs first (pair P05)",
-}
+# Survey items that measure the other pole of a two-sided behaviour code. Empty: Scott ruled the pitch the same pole as
+# "puts my needs first" (P6.S12 decision 3, 2026-11-16: "Same pole"); the S11 entries for B-CUSTOMER-FIRST x Q11_6 and
+# Q14:opt1+2 (pair P05) are withdrawn. Every link is now `same`.
+OPPOSITE = {}
 
 
 def rd(p):
