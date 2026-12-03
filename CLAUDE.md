@@ -15,7 +15,7 @@ You are working in a gated, stepwise reconstruction project. **`GOVERNANCE.md` i
 1. `git fetch && git status && git log --oneline -10`
 2. Read `GOVERNANCE.md`, then this file, then `STATE.md`.
 3. Confirm the tree is clean and `STATE.md` agrees with `git log`. If either fails → stop (GOVERNANCE §8, S5).
-4. Post the orientation block (GOVERNANCE §6.1) and wait for Scott's go-ahead if the step is new.
+4. Post the orientation block (GOVERNANCE §6.1). If the step is new and needs Scott, wait for his go-ahead; a no-input step starts under standing approval (GOVERNANCE §3.5).
 
 ## While working
 
@@ -45,6 +45,7 @@ Run the verification checklist (GOVERNANCE §6.3), update `STATE.md`, commit, pu
 | `05_open_ended/` | 5 | Coding frame, coded output |
 | `06_visualization/` | 6 | Concept sheet, view build scripts' outputs, `catalog.md` |
 | `scripts/` | any | Generators and checks (name: `p<N>_<verb>_<object>.py`) |
+| `lab/` | — | Perception lab (GOVERNANCE §14): `runs/`, `scripts/`, `ledger.csv`. Outside the phases; never feeds a page directly |
 
 ## Standard commands
 

@@ -2,7 +2,7 @@
 
 **Status:** Binding. Applies to every Claude session (claude.ai, Claude Code, any agent) that reads or writes this repository.
 **Owner:** Scott Santucci. Only Scott may amend this file (see §12).
-**Version:** 1.3.0 — 2026-10-29 (Phase 6 — visualization, §5) · *proposed on `gov/phase-6-visualization`; in force only when Scott merges*
+**Version:** 1.4.0 — 2026-12-03 (standing approval §3.5; delegated rulings §7.1; perception lab §14; scheduled operator §15) · *proposed on `gov/v1.4.0-operator-and-lab`; in force only when Scott merges*
 
 ---
 
@@ -49,6 +49,7 @@ Claude MUST NOT create, modify, rename, or delete these without Scott's explicit
 | `00_source/MANIFEST.sha256` | Integrity record. |
 | Any git tag | Tags mark approved gates. |
 | `.github/**`, `.gitattributes`, `.gitignore` | Repository behavior. |
+| `lab/ledger.csv` → column `scott_verdict` | Only Scott's verdicts fill it (§14). |
 
 `STATE.md` is **not** protected but is **append-governed**: Claude updates the *Current* block and appends to logs; Claude never deletes or rewrites prior log entries.
 
@@ -65,6 +66,7 @@ Claude MUST NOT create, modify, rename, or delete these without Scott's explicit
 | `phase-<N>/steps-<NN>-<MM>-<slug>` | A batch of consecutive steps (§3.4). | Claude. | Scott. |
 | `gov/<slug>` | Proposed governance change. | Claude, on request. | Scott. |
 | `fix/<phase>-<slug>` | Correction to already-merged work. | Claude. | Scott. |
+| `lab/run-<YYYY-MM-DD>` | One perception-lab run (§14). Never merged into a phase. | Claude (lab agent). | Scott, if he keeps the run. |
 
 Examples: `phase-1/step-03-skip-logic`, `gov/add-lfs-rule`, `fix/p2-missing-rate-calc`.
 
@@ -87,6 +89,17 @@ Consecutive steps may share one branch and one PR when **all** of these hold:
 - **BT4.** Any stop condition (§8) in any step stops the whole batch at that point. Finished steps stay committed; the batch PR is opened with the steps completed so far, and the stopped step is reported as `STOPPED`.
 - **BT5.** The PR body contains one step report (§11) per step, in order.
 - **BT6.** Scott may merge the batch or ask for any step to be split out; a split is done by a new branch, never by rewriting history.
+
+### 3.5 Standing approval for no-input steps
+
+A step may start without a go-ahead in chat when **all** of these hold:
+
+- **SA1.** The step needs nothing from Scott (BT2): no designer review, no decision, no gate.
+- **SA2.** The phase's step plan is on `main`, and every earlier step of the phase is merged.
+- **SA3.** No stop condition (§8) is open, and `STATE.md`, `git log` and the remote agree (§6.1).
+- **SA4.** One step per session, unless Scott has approved a batch by name (§3.4).
+
+Everything else in §6 still applies: own branch, verification, step report, stop. A step that needs Scott never starts under standing approval; Claude prepares a decision packet for it instead (§15).
 
 ### 3.3 Recommended GitHub settings (Scott applies)
 
@@ -234,7 +247,7 @@ A phase closes only when **every** criterion passes, the gate review is recorded
 1. Update `STATE.md` *Current* block; append to *Decisions log*, *Parking lot*, *Open questions* as needed.
 2. Commit with `[P<N>.S<NN>] state: ...`.
 3. Push the branch (or produce patch per B6).
-4. Post the **step report** (§11) and stop. Do not begin the next step in the same session unless Scott says so, or the next step is part of an approved batch (§3.4).
+4. Post the **step report** (§11) and stop. Do not begin the next step in the same session unless Scott says so, or the next step is part of an approved batch (§3.4). Standing approval (§3.5) lets the *next* session start it.
 
 ---
 
@@ -254,6 +267,14 @@ Every reconstructed fact carries exactly one tag:
 `INFERRED` items are listed in `STATE.md` → *Open questions* until Scott confirms or rejects them.
 
 **Wording rule.** Source wording is preserved exactly under `VERBATIM`, including terms the project otherwise avoids. Project-authored text uses the project vocabulary in `CLAUDE.md`.
+
+### 7.1 Delegated rulings
+
+Claude may rule on an `INFERRED` item without waiting, when the ruling is **low-stakes**: it does not change a number on a published page, a headline claim, a convergence judgement, a gate assignment, a rule in `rules.csv`, the schema, or anything in `00_source/`, and it is not a fact only Scott can supply (`RECALL_DESIGNER`).
+
+- **DR1.** The item keeps its tag `INFERRED` (the six tags are fixed by the schema). The ruling is a decisions-log entry: `D-<NNN> (delegated, Claude)`, the question, the ruling, the evidence, and *overturn by* (three days later).
+- **DR2.** Every delegated ruling appears in the next decision packet (§15). Scott overturns with "overturn D-<NNN>: <ruling>"; Claude applies it on a `fix/` branch. After three days the ruling stands; Scott may still supersede it at any time (F5).
+- **DR3.** When in doubt whether a ruling is low-stakes, it is not: it goes to Scott.
 
 ---
 
@@ -403,3 +424,26 @@ If Claude discovers it has violated a rule — in this session or a prior one �
 ## Governance incidents
 <!-- append-only -->
 ```
+
+## 14. Perception lab
+
+**Purpose (Scott, 2026-12-03).** Each person in a vendor holds a one-dimensional, static, inside-out, product-centric view of customers, biased by their role and by the answer they want. The lab's job is to find frames — representations of this study's data, and examples from outside sales, marketing and customers — that help a vendor consider that it may have an observer problem: that it knows for sure something that just isn't so.
+
+**The loop (variation → selection → retention).**
+
+- **L1. Variation.** One run per day. Each run makes **five trials**: two *exploit* (a variant of the highest-rated trials in the ledger) and three *explore* (a tactic family not tried in the last five runs). Each trial is one file in `lab/runs/<YYYY-MM-DD>/`, stating: the belief it targets (in a vendor's words), the frame, the tactic family, the data paths it reads, every number with its source, a non-sales analogue where the tactic uses one, and what would show the frame failed.
+- **L2. Data discipline.** Trials read only committed outputs on `main` (Phases 1–6) and `lab/`. Every number is produced by a committed script in `lab/scripts/` and equals its source. Every analysis must be a valid combination under `06_visualization/inventory/rules.csv`; no subtraction or ratio across questions or answer formats (R01); joins by concept, never by respondent (R04); n = 25; no role level or stakeholder type on any respondent.
+- **L3. Selection.** Three filters, in order: (a) automated checks (L2) — a trial that fails is recorded as failed and never shown; (b) a blind critic — a separate agent, not a fork, that has not seen the trial's reasoning, reads it in the role of a named vendor function and scores whether it moved its view (scores are synthetic, labelled `critic`, never presented as evidence about real people); (c) **Scott's verdict** — useful / misleading / wrong — the only fitness that counts.
+- **L4. Retention.** `lab/ledger.csv`, one row per trial: run, trial, belief, tactic family, data paths, check result, critic score, `scott_verdict`, notes. Only Scott fills `scott_verdict`. Each run reads the whole ledger before it starts.
+- **L5. Boundaries.** `lab/` is not a phase folder, so F1 does not apply to it; the scope lock (§4.3) applies to the lab as "the file is under `lab/runs/<today>/`, `lab/scripts/` or `lab/ledger.csv`". The lab writes only under `lab/`, on its own `lab/run-<date>` branch, one PR per run. It never writes into a phase folder, never changes a published page, and never names a finding as a study result. A trial Scott marks useful enters the study only through a normal step in `STATE.md`. Names for the phenomenon proposed by the lab stay `INFERRED` until Scott picks one.
+- **L6. Load on Scott.** The lab never asks Scott about single trials. The operator (§15) brings him the three best trials of the week, by critic score among those that pass L2, once a week.
+
+## 15. Scheduled operator
+
+A scheduled session that steers the project between Scott's visits. Each run:
+
+1. Runs session open (§6.1) and stops on any discrepancy (S5).
+2. Does exactly one of: (a) works the next step under standing approval (§3.5) or an approved batch, and opens its PR; (b) if the next step needs Scott, posts one **decision packet** — each decision with its facts, two or three options, and Claude's recommendation — plus any delegated rulings still open for overturn (§7.1); (c) if a PR is waiting for Scott, posts one line naming it and what merging it unblocks.
+3. Once a week, adds the lab's three best trials (§14, L6).
+
+The operator never merges, tags, edits a protected path, or changes a schedule. It writes to Scott only in the session or channel he named.
