@@ -60,7 +60,7 @@ Claude MUST NOT create, modify, rename, or delete these without Scott's explicit
 
 | Branch | Purpose | Who writes | Who merges |
 |--------|---------|-----------|-----------|
-| `main` | Approved, verified state only. | Nobody commits directly. | Scott only, via PR. |
+| `main` | Approved, verified state only. | Nobody commits directly. | Scott, or Claude when checks pass (B1), via PR. |
 | `phase-<N>/step-<NN>-<slug>` | One step's work. | Claude. | Scott. |
 | `phase-<N>/steps-<NN>-<MM>-<slug>` | A batch of consecutive steps (§3.4). | Claude. | Scott. |
 | `gov/<slug>` | Proposed governance change. | Claude, on request. | Scott. |
