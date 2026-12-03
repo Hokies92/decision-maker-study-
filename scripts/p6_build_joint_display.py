@@ -209,6 +209,11 @@ def main() -> int:
             basis = f"items: {na} agree, {ne} expand, {nd} disagree"
             if near:
                 basis += f"; near the {MAJORITY:.0%} line: {', '.join(near)}"
+        # headline rule (Scott, P6.S12 decision 6): a judgement resting only on weak (lexicon-only) links never heads a page
+        weak_only = len(L) > 0 and (L.route_strength == "weak").all()
+        headline = "no: rests only on weak links (lexicon entry only)" if weak_only else ("yes" if len(L) else "no: no survey link")
+        if weak_only:
+            basis += "; weak route only"
 
         # ---- pillar statement ----------------------------------------------------------------------------------------
         if f.layer == "behaviour" and cls not in ("not coded",):
@@ -231,7 +236,7 @@ def main() -> int:
         rows.append({"concept_id": code, "concept": label, "layer": f.layer, "gates": "; ".join(sorted(set(gates))),
                      "survey_links": len(L), "survey_result": " | ".join(items), "written_answers": n_written,
                      "written_by_question": by_question, "best_present": best, "worst_missing": worst, "written_class": cls,
-                     "quote_id": qid, "quote": quote, "convergence": conv, "basis": basis, "pillar_statement": pillar,
+                     "quote_id": qid, "quote": quote, "convergence": conv, "basis": basis, "headline": headline, "pillar_statement": pillar,
                      "sources": " | ".join(sources), "provenance": "INFERRED"})
     J = pd.DataFrame(rows)
     J["o"] = J.convergence.map(ORDER)
@@ -264,7 +269,9 @@ def write_md(J, links):
          "- **Per item.** Valued and most → agree; valued and a minority → expand. Received, where the code and the item share "
          "a pole: common + satisfier → agree; common + dissatisfier → disagree; uncommon + dissatisfier or critical → agree; "
          "uncommon + satisfier → expand; otherwise expand. A received item linked to a lexicon code, or only through a lexicon "
-         "entry, → expand (no direction to compare); a valued item is read the same way for every code. Every link reads its item on the code's own pole: Scott ruled the pitch the same pole as *puts my needs first* (P6.S12).",
+         "entry, → expand (no direction to compare); a valued item is read the same way for every code. Every link reads its item on the code's own pole, except the pitch, which Scott ruled the other pole of *puts my needs first* (P6.S12 decision 5).",
+         "- **Weak route.** A link that reaches the survey only through a lexicon entry is weak; it is kept and shown, but a "
+         "concept that rests only on weak links is never a headline claim (Scott, P6.S12 decision 6).",
          "- **Per concept.** Disagree if any item disagrees; agree if agreeing items are at least as many as expanding ones; "
          "else expand. Silent when one side is absent. An option set of one question (e.g. Q14 options 3 + 4 + 5) counts "
          f"once; a share within 5 points of the {MAJORITY:.0%} line is flagged in the judgement, because its reading could tip either way.", ""]
@@ -278,7 +285,8 @@ def write_md(J, links):
         q = r.quote.replace("|", "/") if r.quote else ""
         q = (q[:220] + "…") if len(q) > 220 else q
         quote = f"“{q}” ({r.quote_id})" if q else "—"
-        M.append(f"| **{r.concept}** `{r.concept_id}` | {sv} | {wr} | {quote} | **{r.convergence}** — {r.basis} |")
+        M.append(f"| **{r.concept}** `{r.concept_id}` | {sv} | {wr} | {quote} | **{r.convergence}** — {r.basis}"
+                 f"{'' if r.headline in ('yes', 'no: no survey link') else ' — *not a headline: weak links only*'} |")
     M += ["", "## Following the threads", "",
           "Each line starts from a survey item and follows it through the code into the written questions that raise it "
           "(answers per question). Q21 = what differentiates a vendor; Q22 / Q24 = best team / relationship; Q23 / Q25 = "

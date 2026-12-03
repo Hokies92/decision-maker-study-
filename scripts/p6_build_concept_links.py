@@ -36,10 +36,16 @@ import pandas as pd
 OUT = Path("06_visualization/inventory/concept_links.csv")
 CONCEPT_LAYERS = ("behaviour", "lexicon")
 WRITTEN_ORDER = ["Q21", "Q22", "Q23", "Q24", "Q25"]
-# Survey items that measure the other pole of a two-sided behaviour code. Empty: Scott ruled the pitch the same pole as
-# "puts my needs first" (P6.S12 decision 3, 2026-11-16: "Same pole"); the S11 entries for B-CUSTOMER-FIRST x Q11_6 and
-# Q14:opt1+2 (pair P05) are withdrawn. Every link is now `same`.
-OPPOSITE = {}
+# Survey items that measure the other pole of a two-sided behaviour code. Scott, P6.S12 decision 5 (2026-12-03, "1. B"):
+# the pitch counts as the opposite of "puts my needs first"; supersedes decision 3 ("Same pole", 2026-11-16), which made
+# B-CUSTOMER-FIRST read as the only disagreement although both sources say the trait is missing.
+OPPOSITE = {
+    ("B-CUSTOMER-FIRST", "Q11_6"): "the item values a compelling presentation — the pitch, the other pole of putting my needs first (pair P05; Scott, P6.S12 decision 5)",
+    ("B-CUSTOMER-FIRST", "Q14:opt1+2"): "the options describe the pitch — the other pole of putting my needs first (pair P05; Scott, P6.S12 decision 5)",
+}
+# Route strength. A link that reaches the survey only through a lexicon entry (via_lexicon alone) is the weakest route:
+# kept, flagged weak on every page, and never the sole basis of a headline claim (Scott, P6.S12 decision 6, 2026-12-03, "2. A").
+WEAK_ROUTES = {"via_lexicon"}
 
 
 def rd(p):
@@ -170,7 +176,8 @@ def main() -> int:
         pol = "opposite" if (r.code, r.survey_ref) in OPPOSITE else "same"
         base = {"code": r.code, "concept": labels[r.code], "layer": "behaviour" if r.code.startswith("B-") else "lexicon",
                 "survey_ref": r.survey_ref, "survey_item": survey_item, "survey_text": item_text(r.survey_ref), "gate": gate(survey_item),
-                "polarity": pol, "polarity_reason": OPPOSITE.get((r.code, r.survey_ref), ""), "route": r.route, "evidence": r.evidence}
+                "polarity": pol, "polarity_reason": OPPOSITE.get((r.code, r.survey_ref), ""), "route": r.route,
+                "route_strength": "weak" if set(r.route.split(";")) <= WEAK_ROUTES else "direct", "evidence": r.evidence}
         w = cw[cw.code == r.code].sort_values(["o", "item"])
         if len(w) == 0:
             rows.append({**base, "written_question": "none", "written_answers": 0})
