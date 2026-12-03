@@ -15,7 +15,7 @@ You are working in a gated, stepwise reconstruction project. **`GOVERNANCE.md` i
 1. `git fetch && git status && git log --oneline -10`
 2. Read `GOVERNANCE.md`, then this file, then `STATE.md`.
 3. Confirm the tree is clean and `STATE.md` agrees with `git log`. If either fails → stop (GOVERNANCE §8, S5).
-4. Post the orientation block (GOVERNANCE §6.1) and wait for Scott's go-ahead if the step is new.
+4. Post the orientation block (GOVERNANCE §6.1). If the step is new and needs Scott, wait for his go-ahead; a no-input step starts under standing approval (GOVERNANCE §3.5).
 
 ## While working
 
