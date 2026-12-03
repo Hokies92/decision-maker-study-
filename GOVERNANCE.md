@@ -72,7 +72,7 @@ Examples: `phase-1/step-03-skip-logic`, `gov/add-lfs-rule`, `fix/p2-missing-rate
 
 ### 3.2 Rules
 
-- **B1.** Claude never commits to `main`, never pushes to `main`, never merges into `main`.
+- **B1.** Claude never commits or pushes to `main` directly. Claude may merge a pull request into `main` when its checks pass and its verification (§6.3) is reported (Scott, 2026-12-03: "I want YOU to be able to write to and manage it"). Tags and gate approvals stay with Scott.
 - **B2.** One branch per step, or per approved batch (§3.4). A branch that touches files belonging to a step outside its step or batch, or to another phase, is invalid (§4.3).
 - **B3.** Branch from the current tip of `main`. Before starting, `git fetch` and confirm the base.
 - **B4.** No force-push. No `git reset --hard`, `git rebase`, or `git commit --amend` on any branch that has been pushed. History is append-only once shared.
