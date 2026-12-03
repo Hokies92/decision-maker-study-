@@ -2,7 +2,7 @@
 
 **Status:** Binding. Applies to every Claude session (claude.ai, Claude Code, any agent) that reads or writes this repository.
 **Owner:** Scott Santucci. Only Scott may amend this file (see §12).
-**Version:** 1.4.0 — 2026-11-10 (exploration lane, §14) · *proposed on `gov/exploration-lane`; in force only when Scott merges*
+**Version:** 1.5.0 — 2026-12-03 (standing approval §3.5; delegated rulings §7.1; §14 widened to the daily perception lab; scheduled operator §15) · *proposed on `gov/v1.5.0-operator-and-lab`, stacked on 1.4.0 (`gov/exploration-lane`, PR #62); in force only when Scott merges both*
 
 ---
 
@@ -60,7 +60,7 @@ Claude MUST NOT create, modify, rename, or delete these without Scott's explicit
 
 | Branch | Purpose | Who writes | Who merges |
 |--------|---------|-----------|-----------|
-| `main` | Approved, verified state only. | Nobody commits directly. | Scott only, via PR. |
+| `main` | Approved, verified state only. | Nobody commits directly. | Scott, or Claude when checks pass (B1), via PR. |
 | `phase-<N>/step-<NN>-<slug>` | One step's work. | Claude. | Scott. |
 | `phase-<N>/steps-<NN>-<MM>-<slug>` | A batch of consecutive steps (§3.4). | Claude. | Scott. |
 | `gov/<slug>` | Proposed governance change. | Claude, on request. | Scott. |
@@ -72,7 +72,7 @@ Examples: `phase-1/step-03-skip-logic`, `gov/add-lfs-rule`, `fix/p2-missing-rate
 
 ### 3.2 Rules
 
-- **B1.** Claude never commits to `main`, never pushes to `main`, never merges into `main`.
+- **B1.** Claude never commits or pushes to `main` directly. Claude may merge a pull request into `main` when its checks pass and its verification (§6.3) is reported (Scott, 2026-12-03: "I want YOU to be able to write to and manage it"). Tags and gate approvals stay with Scott.
 - **B2.** One branch per step, or per approved batch (§3.4). A branch that touches files belonging to a step outside its step or batch, or to another phase, is invalid (§4.3).
 - **B3.** Branch from the current tip of `main`. Before starting, `git fetch` and confirm the base.
 - **B4.** No force-push. No `git reset --hard`, `git rebase`, or `git commit --amend` on any branch that has been pushed. History is append-only once shared.
@@ -89,6 +89,17 @@ Consecutive steps may share one branch and one PR when **all** of these hold:
 - **BT4.** Any stop condition (§8) in any step stops the whole batch at that point. Finished steps stay committed; the batch PR is opened with the steps completed so far, and the stopped step is reported as `STOPPED`.
 - **BT5.** The PR body contains one step report (§11) per step, in order.
 - **BT6.** Scott may merge the batch or ask for any step to be split out; a split is done by a new branch, never by rewriting history.
+
+### 3.5 Standing approval for no-input steps
+
+A step may start without a go-ahead in chat when **all** of these hold:
+
+- **SA1.** The step needs nothing from Scott (BT2): no designer review, no decision, no gate.
+- **SA2.** The phase's step plan is on `main`, and every earlier step of the phase is merged.
+- **SA3.** No stop condition (§8) is open, and `STATE.md`, `git log` and the remote agree (§6.1).
+- **SA4.** One step per session, unless Scott has approved a batch by name (§3.4).
+
+Everything else in §6 still applies: own branch, verification, step report, stop. A step that needs Scott never starts under standing approval; Claude prepares a decision packet for it instead (§15).
 
 ### 3.3 Recommended GitHub settings (Scott applies)
 
@@ -236,7 +247,7 @@ A phase closes only when **every** criterion passes, the gate review is recorded
 1. Update `STATE.md` *Current* block; append to *Decisions log*, *Parking lot*, *Open questions* as needed.
 2. Commit with `[P<N>.S<NN>] state: ...`.
 3. Push the branch (or produce patch per B6).
-4. Post the **step report** (§11) and stop. Do not begin the next step in the same session unless Scott says so, or the next step is part of an approved batch (§3.4).
+4. Post the **step report** (§11) and stop. Do not begin the next step in the same session unless Scott says so, or the next step is part of an approved batch (§3.4). Standing approval (§3.5) lets the *next* session start it.
 
 ---
 
@@ -256,6 +267,14 @@ Every reconstructed fact carries exactly one tag:
 `INFERRED` items are listed in `STATE.md` → *Open questions* until Scott confirms or rejects them.
 
 **Wording rule.** Source wording is preserved exactly under `VERBATIM`, including terms the project otherwise avoids. Project-authored text uses the project vocabulary in `CLAUDE.md`.
+
+### 7.1 Delegated rulings
+
+Claude may rule on an `INFERRED` item without waiting, when the ruling is **low-stakes**: it does not change a number on a published page, a headline claim, a convergence judgement, a gate assignment, a rule in `rules.csv`, the schema, or anything in `00_source/`, and it is not a fact only Scott can supply (`RECALL_DESIGNER`).
+
+- **DR1.** The item keeps its tag `INFERRED` (the six tags are fixed by the schema). The ruling is a decisions-log entry: `D-<NNN> (delegated, Claude)`, the question, the ruling, the evidence, and *overturn by* (three days later).
+- **DR2.** Every delegated ruling appears in the next decision packet (§15). Scott overturns with "overturn D-<NNN>: <ruling>"; Claude applies it on a `fix/` branch. After three days the ruling stands; Scott may still supersede it at any time (F5).
+- **DR3.** When in doubt whether a ruling is low-stakes, it is not: it goes to Scott.
 
 ---
 
@@ -382,6 +401,8 @@ The lane splits the work along one line. **Freedom covers which slices to look a
 
 The lane's aim (Scott, 2026-11-10): data slices that move vendors off seeing their customers through the narrow lens of "buyers", toward what decision-makers experience at each gate, by role level and stakeholder type.
 
+**Widened (Scott, 2026-12-03).** The lane is also the **perception lab**. Each person in a vendor holds a one-dimensional, static, inside-out, product-centric view of customers, biased by their role and by the answer they want. The lane looks for representations of this study's data, and examples from outside sales, marketing and customers, that help a vendor consider that it may have an observer problem: that it knows for sure something that just isn't so. It also proposes names for the phenomenon; a name stays INFERRED until Scott picks one. The loop is trial and error against an admitted set of rules: hypothesis and variation (§14.3), binary validation (§14.5), retention of passes and failures (`exploration/trials.csv`), emergence across runs.
+
 ### 14.2 One run, one branch, one PR
 
 - **E1.** Each run is one branch, `explore/run-<YYYY-MM-DD>`, cut from the tip of `main`, with one PR titled `Slice recommendations — <YYYY-MM-DD>`. A second run on the same day appends `-b`, `-c`.
@@ -412,10 +433,11 @@ The lane's aim (Scott, 2026-11-10): data slices that move vendors off seeing the
   | `rule_check` | The engine's result, with the rule ID if it rejected the slice |
   | `output` | Path to its result files |
 
-  A slice missing any part of the five-part frame is not proposed.
+  A slice missing any part of the five-part frame is not proposed. Every slice also states `belief_targeted` (the vendor belief it tests, in a vendor's words), `representation` (the form it takes: table, chart, side-by-side wording, reversal, analogy) and `fails_if` (what would show the frame failed).
+- **E5a.** An **analogue** is a trial with no study data: an example from outside sales, marketing and customers of an observer whose position fixed what they could see. It states the analogue, its source (cited), the slice or finding it pairs with, and `fails_if`. Analogues count against the cap in E8 and carry no numbers from the study.
 - **E6.** Role level and stakeholder type enter only through breakout groups. No slice assigns either to a respondent (§5 P5, P6). The n = 25 rule (R05) and the ecological condition (R07) apply as in Phase 6.
 - **E7.** A **new** slice, one not in `valid.csv`, is checked by the same rules before it runs. A slice the engine cannot express is listed as `proposal_only`, naming the gap. That is how the lane finds rules the engine lacks, without going around them.
-- **E8.** At most 5 slices are run per run, and at most 5 more are listed as `proposal_only`. Slices are ranked by `why_now`. At least one run slice in each run uses a cohort dimension (level, stakeholder type or another breakout) that has no *useful* verdict yet.
+- **E8.** Each run makes exactly 5 trials (slices or analogues): 2 *exploit* (variants of the best-rated earlier trials) and 3 *explore* (a representation or tactic not tried in the last five runs); at most 5 more are listed as `proposal_only`. Trials are ranked by `why_now`. At least one run slice in each run uses a cohort dimension (level, stakeholder type or another breakout) that has no *useful* verdict yet.
 
 ### 14.4 How a run works
 
@@ -424,7 +446,10 @@ The lane's aim (Scott, 2026-11-10): data slices that move vendors off seeing the
 - **E11.** Stop conditions S1–S8 (§8) apply. A run that stops opens its PR with what was finished and a stop report. A run never takes an irreversible action.
 - **E12.** Scheduled runs are unattended. Claude takes the most reasonable reading of an ambiguity, states it at the top of `report.md`, and carries on, except where §8 says stop.
 
-### 14.5 Verdicts
+### 14.5 Selection and verdicts
+
+- **E12a. Selection is binary validation against the admitted set** (Scott, 2026-12-03: an emergent, synthetic-holistic loop, like Edison's filament trials). The admitted set is `exploration/lab_rules.csv`: the validity rules (`rules.csv`) plus the frame rules Scott admits. Each trial states its hypothesis, takes in its inputs, publishes its output, and is then checked pass / fail against every admitted rule by a committed script, or, where a rule needs reading, by a separate agent (not a fork) that sees only the rule and the output. Passing trials and failing trials are both retained in `exploration/trials.csv` with the rules each passed or failed: a failure is information, and the next run's hypotheses are drawn from both.
+- **E12b. Scott sets the reference; the loop does the selecting.** Scott is not asked about single trials. He admits, changes or retires rules, and gives verdicts on emergent candidates: patterns that hold across retained trials over several runs, published by the run as INFERRED. The scheduled operator (§15) brings him, once a week, the emergent candidates and any rule the trials suggest adding or retiring. His verdicts (E13) on those change the admitted set; they do not re-score old trials.
 
 - **E13.** Scott gives verdicts as comments on the run PR (general or on a line), one per line:
 
@@ -446,7 +471,7 @@ The lane's aim (Scott, 2026-11-10): data slices that move vendors off seeing the
 ### 14.7 Setup, schedule, cost
 
 - **E18.** The lane's tooling — the contract builder, the slice checker, the run script, the verdict harvester and the PR template — is built on `explore/setup`, after this amendment and P6.S10 (PR #60) are merged. Scott merges it.
-- **E19.** The first run is started by hand. The weekly schedule is switched on only after Scott has reviewed the first run's PR (Scott, 2026-11-10). One scheduled run per week; Scott may start more by hand.
+- **E19.** The first run is started by hand. The schedule is switched on only after Scott has reviewed the first run's PR (Scott, 2026-11-10). Cadence: **one scheduled run per day** (Scott, 2026-12-03, superseding weekly); Scott may start more by hand.
 - **E20.** Each run draws on Scott's plan usage limits. A run that would exceed the slice caps (E8) splits the excess into `proposal_only`; it does not grow.
 
 ---
@@ -482,3 +507,13 @@ The lane's aim (Scott, 2026-11-10): data slices that move vendors off seeing the
 ## Governance incidents
 <!-- append-only -->
 ```
+
+## 15. Scheduled operator
+
+A scheduled session that steers the project between Scott's visits. Each run:
+
+1. Runs session open (§6.1) and stops on any discrepancy (S5).
+2. Does exactly one of: (a) works the next step under standing approval (§3.5) or an approved batch, and opens its PR; (b) if the next step needs Scott, posts one **decision packet** — each decision with its facts, two or three options, and Claude's recommendation — plus any delegated rulings still open for overturn (§7.1); (c) if a PR is waiting for Scott, posts one line naming it and what merging it unblocks.
+3. Once a week, adds the lane's emergent candidates and proposed rule changes (§14, E12b).
+
+The operator never merges, tags, edits a protected path, or changes a schedule. It writes to Scott only in the session or channel he named.
