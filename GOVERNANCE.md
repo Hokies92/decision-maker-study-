@@ -401,7 +401,7 @@ The lane splits the work along one line. **Freedom covers which slices to look a
 
 The lane's aim (Scott, 2026-11-10): data slices that move vendors off seeing their customers through the narrow lens of "buyers", toward what decision-makers experience at each gate, by role level and stakeholder type.
 
-**Widened (Scott, 2026-12-03).** The lane is also the **perception lab**. Each person in a vendor holds a one-dimensional, static, inside-out, product-centric view of customers, biased by their role and by the answer they want. The lane looks for representations of this study's data, and examples from outside sales, marketing and customers, that help a vendor consider that it may have an observer problem: that it knows for sure something that just isn't so. It also proposes names for the phenomenon; a name stays INFERRED until Scott picks one. The loop is trial and error: variation (§14.3), selection (§14.5), retention (`exploration/verdicts.csv`).
+**Widened (Scott, 2026-12-03).** The lane is also the **perception lab**. Each person in a vendor holds a one-dimensional, static, inside-out, product-centric view of customers, biased by their role and by the answer they want. The lane looks for representations of this study's data, and examples from outside sales, marketing and customers, that help a vendor consider that it may have an observer problem: that it knows for sure something that just isn't so. It also proposes names for the phenomenon; a name stays INFERRED until Scott picks one. The loop is trial and error against an admitted set of rules: hypothesis and variation (§14.3), binary validation (§14.5), retention of passes and failures (`exploration/trials.csv`), emergence across runs.
 
 ### 14.2 One run, one branch, one PR
 
@@ -448,8 +448,8 @@ The lane's aim (Scott, 2026-11-10): data slices that move vendors off seeing the
 
 ### 14.5 Selection and verdicts
 
-- **E12a.** Before Scott, two filters: (a) the automated checks (E7, E9) — a trial that fails is recorded as failed and not shown; (b) a blind critic — a separate agent, not a fork, that has not seen the run's reasoning, reads each trial in the role of a named vendor function and scores whether it moved its view. Critic scores are synthetic, labelled `critic`, and never presented as evidence about real people. Scott's verdict is the only fitness that counts.
-- **E12b.** Scott is not asked about every trial. The scheduled operator (§15) brings him the week's three best trials by critic score, with their PR links; he gives verdicts on those (E13) and may give them on any other.
+- **E12a. Selection is binary validation against the admitted set** (Scott, 2026-12-03: an emergent, synthetic-holistic loop, like Edison's filament trials). The admitted set is `exploration/lab_rules.csv`: the validity rules (`rules.csv`) plus the frame rules Scott admits. Each trial states its hypothesis, takes in its inputs, publishes its output, and is then checked pass / fail against every admitted rule by a committed script, or, where a rule needs reading, by a separate agent (not a fork) that sees only the rule and the output. Passing trials and failing trials are both retained in `exploration/trials.csv` with the rules each passed or failed: a failure is information, and the next run's hypotheses are drawn from both.
+- **E12b. Scott sets the reference; the loop does the selecting.** Scott is not asked about single trials. He admits, changes or retires rules, and gives verdicts on emergent candidates: patterns that hold across retained trials over several runs, published by the run as INFERRED. The scheduled operator (§15) brings him, once a week, the emergent candidates and any rule the trials suggest adding or retiring. His verdicts (E13) on those change the admitted set; they do not re-score old trials.
 
 - **E13.** Scott gives verdicts as comments on the run PR (general or on a line), one per line:
 
@@ -514,6 +514,6 @@ A scheduled session that steers the project between Scott's visits. Each run:
 
 1. Runs session open (§6.1) and stops on any discrepancy (S5).
 2. Does exactly one of: (a) works the next step under standing approval (§3.5) or an approved batch, and opens its PR; (b) if the next step needs Scott, posts one **decision packet** — each decision with its facts, two or three options, and Claude's recommendation — plus any delegated rulings still open for overturn (§7.1); (c) if a PR is waiting for Scott, posts one line naming it and what merging it unblocks.
-3. Once a week, adds the lane's three best trials (§14, E12b).
+3. Once a week, adds the lane's emergent candidates and proposed rule changes (§14, E12b).
 
 The operator never merges, tags, edits a protected path, or changes a schedule. It writes to Scott only in the session or channel he named.
