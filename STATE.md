@@ -511,6 +511,18 @@ First draft (P5.S10): NOT YET — criterion 1 failed (28 codes without an exampl
 - (resolved — see decisions log) D2 (P1.S00): Adopt provenance tag `RECALL_DESIGNER` for facts Scott supplies from memory as the study's designer (distinct from Claude's `INFERRED`)? Amends GOVERNANCE §7 — needs Scott's approval; `gov/` branch.
 - Q-S11a (P6.S12, INFERRED; items (1)–(4) ruled — decisions 1, 2, 5, 6; scope narrowed to the 19 decisive judgements by decision 7; open until Scott reviews the 19): review the 454 concept links (`inventory/concept_links.csv`), the 58 convergence judgements and pillar statements (`joint/joint_display.md`): keep / change / drop. Within it: (1) the 50% line and the 10-answer floor; (2) the two opposite-pole links (the pitch against *puts my needs first*); (3) links that come only through a lexicon entry, the weakest route (e.g. B-PRICE to Q17/Q18 through L20); (4) QL04 counted as the fourth S11 method.
 
+### Open items — 2026-12-03 audit (instructions, files, GitHub against Scott's goal)
+Goal (Scott): help vendors see they look at customers from the wrong side, and that small changes would set them far apart. The study is the evidence; GitHub makes it defensible; the daily lab finds the vantages.
+- OI-1 (Scott, GitHub setting): `main` is not protected (API: "Branch not protected"). Two scheduled agents now hold push access; B1 rests on their instructions alone. Apply GOVERNANCE §3.3: require a PR, block force-push and deletion.
+- OI-2 (Scott, paste): claude.ai Project instructions are linear only ("do only that next action", "one step at a time") and state no goal; they do not mention the daily lab or the operator. Claude drafts a new `PROJECT_INSTRUCTIONS.md` on a gov/ branch; Scott pastes it into the Project.
+- OI-3 (Scott, decide): the Project holds three docs from 2026-10-27 (GOVERNANCE.md, CLAUDE.md, a P0 patch) that predate every later version; Project search can surface stale rules. Options: delete them, or replace with one pointer doc. Claude recommends delete.
+- OI-4 (Claude, gov/ branch): README *Objective*, CLAUDE.md *What this project is* and the Project instructions describe the rebuild (schema, library), not the goal. Propose a goal section (README phases table untouched).
+- OI-5 (Claude, PR #66): §14 describes 5 trials, `exploration/lab_rules.csv`, `trials.csv`; the running lab does 10 analyses a day in `exploration/lab/` on `explore/lab-<date>` branches; PR #62 uses `exploration/runs/` and `explore/run-<date>`. Rewrite §14 to match what runs, after the first run shows what works.
+- OI-6 (Claude, watch): each lab run branches from `main`, but its cumulative files (verdicts, accepted, patterns) build across runs; unmerged run PRs will conflict with each other. Options: Scott merges each lab PR after his verdicts (lane E4), or runs stack on the previous lab branch. Decide after the first run.
+- OI-7 (Scott, decide): S13–S16 (analyst tools V2, V6, V7, cross-check) paused or run — Claude recommends pause while the lab runs.
+- OI-8 (Scott, answer): the 19 joint-display rows — Claude proposes closing S12 with the joint display as one lens and no agree / disagree claims, not row verdicts.
+- OI-9 (fixed 2026-12-03): the operator read STATE.md on `main` only, which lags while a step PR is open, and would have stopped on S5 every run; its instructions now read the open step branch's copy.
+
 ## Parking lot
 <!-- out-of-scope ideas, one line each, with the step they were noticed in -->
 - (P0.S01) GOVERNANCE §4.2 assumes the plan is step `00`; consider amending to allow the plan to be `S01` when `S00` is already used. Proposal only — `gov/` branch on request.
