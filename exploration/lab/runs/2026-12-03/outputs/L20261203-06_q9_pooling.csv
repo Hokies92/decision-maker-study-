@@ -1,0 +1,36 @@
+dimension,cohort,group,n,x_reconstructed,raw_share,dimension_mean,tau,Q,groups_in_dimension,shrinkage_B,pooled_share,all_respondents_share
+Level — IT decision-makers,C-LEVEL-IT-C-LEVEL,C-level,34,7,0.2059,0.1622,0.0759,5.988,3,0.4094,0.188,0.163
+Level — IT decision-makers,C-LEVEL-IT-DIRECTOR,Director,70,6,0.0857,0.1622,0.0759,5.988,3,0.2519,0.105,0.163
+Level — IT decision-makers,C-LEVEL-IT-MANAGER,Manager,44,11,0.25,0.1622,0.0759,5.988,3,0.3488,0.2194,0.163
+Level — business decision-makers,C-LEVEL-BUS-DIRECTOR,Director,81,13,0.1605,0.1702,0.0432,3.077,3,0.4835,0.1652,0.163
+Level — business decision-makers,C-LEVEL-BUS-MANAGER,Manager,30,8,0.2667,0.1702,0.0432,3.077,3,0.7165,0.1976,0.163
+Level — business decision-makers,C-LEVEL-BUS-VICE-PRESIDENT,Vice president,30,3,0.1,0.1702,0.0432,3.077,3,0.7165,0.1503,0.163
+Level — combined,C-LEVEL-C-LEVEL,C-level,52,10,0.1923,0.163,0.0564,8.038,4,0.4523,0.1791,0.163
+Level — combined,C-LEVEL-DIRECTOR,Director,151,19,0.1258,0.163,0.0564,8.038,4,0.2214,0.1341,0.163
+Level — combined,C-LEVEL-MANAGER,Manager,74,19,0.2568,0.163,0.0564,8.038,4,0.3672,0.2223,0.163
+Level — combined,C-LEVEL-VICE-PRESIDENT,Vice president,42,4,0.0952,0.163,0.0564,8.038,4,0.5056,0.1295,0.163
+Company revenue,C-REVENUE-1-BILLION-TO-4-9-BILLION,$1 billion to $4.9 billion,79,11,0.1392,0.1629,0.0,1.076,4,1.0,0.1629,0.163
+Company revenue,C-REVENUE-10-BILLION-OR-GREATER,$10 billion or greater,117,22,0.188,0.1629,0.0,1.076,4,1.0,0.1629,0.163
+Company revenue,C-REVENUE-5-BILLION-TO-9-9-BILLION,$5 billion to $9.9 billion,37,5,0.1351,0.1629,0.0,1.076,4,1.0,0.1629,0.163
+Company revenue,C-REVENUE-750-MILLION-TO-999-9-MILLION,$750 million to $999.9 million,31,5,0.1613,0.1629,0.0,1.076,4,1.0,0.1629,0.163
+Company employees,C-EMPLOYEES-1-0000-TO-4-999-EMPLOYEES,"1,0000 to 4,999 employees",96,18,0.1875,0.163,0.0,0.664,3,1.0,0.163,0.163
+Company employees,C-EMPLOYEES-20-000-EMPLOYEES,"20,000+ employees",129,19,0.1473,0.163,0.0,0.664,3,1.0,0.163,0.163
+Company employees,C-EMPLOYEES-5-000-TO-19-999-EMPLOYEES,"5,000 to 19,999 employees",94,15,0.1596,0.163,0.0,0.664,3,1.0,0.163,0.163
+Headquarters country,C-COUNTRY-FRANCE,France,54,19,0.3519,0.1667,0.1079,20.768,4,0.1809,0.3184,0.163
+Headquarters country,C-COUNTRY-GERMANY,Germany,54,10,0.1852,0.1667,0.1079,20.768,4,0.1809,0.1818,0.163
+Headquarters country,C-COUNTRY-UNITED-KINGDOM,United Kingdom,54,2,0.037,0.1667,0.1079,20.768,4,0.1809,0.0605,0.163
+Headquarters country,C-COUNTRY-UNITED-STATES,United States,150,21,0.14,0.1667,0.1079,20.768,4,0.0736,0.142,0.163
+Frequency of contact with salespeople,C-CONTACTFREQ-BETWEEN-ONCE-A-MONTH-AND-ONC,Between once a month and once a week,115,18,0.1565,0.163,0.0,1.338,3,1.0,0.163,0.163
+Frequency of contact with salespeople,C-CONTACTFREQ-BETWEEN-ONCE-A-QUARTER-OR-ON,Between once a quarter or once a month,148,22,0.1486,0.163,0.0,1.338,3,1.0,0.163,0.163
+Frequency of contact with salespeople,C-CONTACTFREQ-ONCE-A-WEEK-OR-MORE-OFTEN,Once a week or more often,56,12,0.2143,0.163,0.0,1.338,3,1.0,0.163,0.163
+Company's own customers (B2B/B2C),C-SELLSTO-CONSUMERS-AND-BUSINESSES-ROU,Consumers and businesses roughly equally,112,21,0.1875,0.163,0.0282,5.411,5,0.6055,0.1727,0.163
+Company's own customers (B2B/B2C),C-SELLSTO-EXCLUSIVELY-BUSINESSES,Exclusively businesses,44,11,0.25,0.163,0.0282,5.411,5,0.7962,0.1807,0.163
+Company's own customers (B2B/B2C),C-SELLSTO-EXCLUSIVELY-CONSUMERS,Exclusively consumers,28,4,0.1429,0.163,0.0282,5.411,5,0.8599,0.1602,0.163
+Company's own customers (B2B/B2C),C-SELLSTO-MOSTLY-BUSINESSES,Mostly businesses,64,9,0.1406,0.163,0.0282,5.411,5,0.7287,0.1569,0.163
+Company's own customers (B2B/B2C),C-SELLSTO-MOSTLY-CONSUMERS-BUT-SOME-BU,"Mostly consumers, but some businesses",71,7,0.0986,0.163,0.0282,5.411,5,0.7077,0.1442,0.163
+Industry — 7 groups,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance,60,9,0.15,0.1672,0.0,1.121,6,1.0,0.1672,0.163
+Industry — 7 groups,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech,97,15,0.1546,0.1672,0.0,1.121,6,1.0,0.1672,0.163
+Industry — 7 groups,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector,26,4,0.1538,0.1672,0.0,1.121,6,1.0,0.1672,0.163
+Industry — 7 groups,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade,33,5,0.1515,0.1672,0.0,1.121,6,1.0,0.1672,0.163
+Industry — 7 groups,C-INDUSTRY7-SERVICES,Services,60,12,0.2,0.1672,0.0,1.121,6,1.0,0.1672,0.163
+Industry — 7 groups,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications,29,6,0.2069,0.1672,0.0,1.121,6,1.0,0.1672,0.163

@@ -1,0 +1,7 @@
+row,cohort,group,n,x_reconstructed,share,wilson_low,wilson_high,z,p_two_sided,diff_pts,newcombe_low_pts,newcombe_high_pts,min_expected
+group,C-L-ALL-RESPONDENTS,All respondents,319,76,0.2382,0.1948,0.2879,,,,,,
+group,C-LEVEL-C-LEVEL,C-level (Level — combined),52,11,0.2115,0.1224,0.3403,,,,,,
+group,C-LEVEL-VICE-PRESIDENT,Vice president (Level — combined),42,2,0.0476,0.0132,0.1579,,,,,,
+group,C-LEVEL-DIRECTOR,Director (Level — combined),151,42,0.2781,0.2129,0.3544,,,,,,
+group,C-LEVEL-MANAGER,Manager (Level — combined),74,21,0.2838,0.1937,0.3952,,,,,,
+test,C-LEVEL-C-LEVEL vs C-LEVEL-MANAGER,C-level vs Manager (Level — combined),126,32,,,,-0.917,0.359,-7.2,-21.5,8.5,13.21

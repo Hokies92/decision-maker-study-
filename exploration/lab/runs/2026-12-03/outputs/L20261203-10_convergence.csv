@@ -1,0 +1,27 @@
+pattern_id,output_id,operation,line_of_demarcation,signal,rule_INFERRED,code
+PT01,S10 DS07:Q8_1+Q8_3,identity,"received: own products vs my business (Q8, Agree)",+38 pts; higher in 39/39 groups,AGREE if own-products share is higher in every usable group,AGREE
+PT01,S10 IN01:Q14,identity,"typical agenda (Q14, Vision)",pitch share 60%,AGREE if the two pitch answers hold at least half of all answers,AGREE
+PT01,L20261203-01,inversion,"salesperson action vs decision-maker state (Q7, Access)",'compelling conversation' rank 7 of 7 (19%),AGREE if the salesperson's own conversation is the last-ranked reason to take a meeting,AGREE
+PT01,L20261203-03,identity,"valued: the demo (Q11, Agree) — function and region",all 16%; highest group upper bound 26%,AGREE if no group's 95% upper bound for 'the demo makes a meeting valuable' reaches 30%,AGREE
+PT01,L20261203-07,mirror,best vs worst written accounts,centre of worst network: B-CUSTOMER-FIRST; of best: B-KNOWS-BUSINESS,AGREE if the most connected code in worst accounts is B-CUSTOMER-FIRST (puts my needs before their sale),AGREE
+PT01,L20261203-09,rotation,structured vs written (concept 'the pitch'),P05 valued 16%; written worst 52 vs best 9 answers,"AGREE if the pitch concept is named more in worst than in best accounts (direction only, R08)",AGREE
+PT02,S10 IS04:Q18,rotation,"every non-overlapping dimension (Q18, Case)",0 of 11 dimensions differ after adjustment,AGREE if none differs,AGREE
+PT02,L20261203-05,rotation,"every non-overlapping dimension (Q17, Vision)",11/39 groups above the sampling reference; ≈42% expected by chance,AGREE if the share of groups above the reference is no more than chance,AGREE
+PT02,L20261203-06,identity,"every dimension with ≥ 3 usable groups (Q9, Agree)",tau = 0 in 4 of 9 dimensions; largest tau Headquarters country 0.108,AGREE if tau = 0 in at least two thirds of dimensions; PARTIAL if in at least one third,PARTIAL
+PT02,L20261203-08,translation,"every multi-item question, gates Target→Case",median W 0.87 outside Q19; Q19 median 0.59 (items within 9 pts),AGREE if median W outside the flat-item question Q19 is at least 0.7,AGREE
+PT02,L20261203-04,translation,"role level (Q15, Vision)",C-level vs Manager p = 0.36,AGREE if the pre-specified level test is not significant at 5%,AGREE
+PT02,L20261203-03,identity,"function and region (Q11, Agree)",P = 0.91; P = 0.81,AGREE if no pair reaches P(A > B) of 0.95,AGREE
+PT02,L20261203-02,mirror,"every non-overlapping dimension (Q12, Vision)",agree 'useless' 47%–80% across groups,"SILENT: the mirror output measures within-group overlap, not between-group difference",SILENT
+PT03,L20261203-02,mirror,"positive vs negative wording of one item set (Q12, Vision)",at least 16% of all agree it is both useless and relevant; above the line in 38/39 groups,AGREE if the both-faces bound is above zero for all respondents and in at least 90% of groups,AGREE
+PT03,S10 EC03:Q18,identity,"materials and the business case (Q18, Case)",59% needed significant customization or did most or all of it themselves,AGREE if a majority could not build the case from vendor material alone,AGREE
+PT03,L20261203-09,rotation,valued vs received vs written (concept 'equipped to make the case'),"P07 valued 86%; did most or all of the case themselves 29%; written best 5, worst 2","PARTIAL: the two survey shares sit side by side (no arithmetic, R01); the written side is nearly silent on the case",PARTIAL
+PT03,L20261203-08,translation,received material ranking (Q12) among all questions,Q12 median W 0.71 vs all-question median 0.84,PARTIAL if groups agree less on the order of material statements than on the median question,PARTIAL
+PT04,L20261203-04,translation,"role level (Q15, Vision)",'struggled to get others on board' 24% of all; not the top reason,"PARTIAL: present in every level, but another vendor (Q15_1) is the most-cited reason",PARTIAL
+PT04,S10 EC03:Q18,identity,"materials and the business case (Q18, Case)",59% carried significant case work themselves,AGREE if a majority carry the case work inside their own company,AGREE
+PT04,L20261203-09,rotation,written accounts (concept 'equipped to make the case'),"best 5, worst 2 answers",SILENT if fewer than 10 written answers name it on either side,SILENT
+PT05,L20261203-01,inversion,"salesperson action vs decision-maker state (Q7, Access)","top reason Q7_1 (63%, decision-maker's state)",AGREE if the top-ranked reason is a decision-maker's-state reason,AGREE
+PT05,L20261203-01,rotation,"function and level groups (Q7, Access)",'already looking' ranked first in 7/7 groups,AGREE if 'already looking' is first in every group shown; PARTIAL if in at least half,AGREE
+PT06,L20261203-07,mirror,best vs worst written accounts,codes per answer best 2.11 vs worst 1.75; density 0.45 vs 0.30,AGREE if best accounts carry more codes per answer and a denser network than worst accounts,AGREE
+PT07,L20261203-06,identity,"headquarters country (Q9, Agree)","country tau 0.108, the largest of 9 dimensions",AGREE if country has the largest between-group spread of all dimensions,AGREE
+PT07,S10 IS04:Q18,rotation,"headquarters country (Q18, Case)","country p = 0.006 (smallest of 11), adjusted 0.058",AGREE if country differs after adjustment; PARTIAL if it has the smallest unadjusted p but does not survive,PARTIAL
+PT07,L20261203-05,rotation,"headquarters country (Q17, Vision)",0/4 country groups above the sampling reference,AGREE if most country groups sit above the reference; DISSONANT if none does,DISSONANT
