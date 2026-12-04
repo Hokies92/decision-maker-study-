@@ -8,21 +8,21 @@ Prepared for Scott Santucci · Status: exploratory. These results have not been 
 
 ## Executive summary
 
-We analysed the survey answers of 319 IT and business decision-makers, plus their written accounts of their best and worst vendor relationships. The aim was to set what decision-makers report beside what vendors typically assume. Five findings are strong enough to act on, one is new and needs confirming, and several first-pass claims did not survive review and are withdrawn (Section 4).
+We analysed the survey answers of 319 IT and business decision-makers, plus their written accounts of their best and worst vendor relationships. The aim was to describe, from the decision-maker's side, what they look for from vendors and what they report receiving. Each finding leads with what decision-makers want. Five findings are strong enough to act on, one is new and needs confirming, and several first-pass claims did not survive review and are withdrawn (Section 4).
 
-1. **Salespeople arrive prepared on their own products, not on the customer's business.** 62% of decision-makers say salespeople are *frequently* knowledgeable about their own company and products. Only 24% say the same about "my specific business", and 22% about "my issues and where they can help." The gap appears in every one of the 39 subgroups large enough to examine. *Confidence: high.*
+1. **Decision-makers want salespeople who come prepared on their business.** It is among the preparation they report least often. 24% say salespeople are *frequently* knowledgeable about "my specific business", and 22% that they frequently understand "my issues and where they can help". By contrast, 62% say salespeople frequently know their own company and products. The gap appears in every one of the 39 subgroups large enough to examine. *Confidence: high.*
 
-2. **The demo is the least-valued part of a sales meeting.** Asked what makes a meeting valuable, 16% choose "the presentation or demo was compelling," the lowest of six options. 61% choose "clearly shows they understand my business issues." *Confidence: high.*
+2. **A valuable meeting is one that is about the decision-maker's business.** Asked what makes a meeting with a salesperson valuable, decision-makers most often choose a salesperson who "clearly shows they understand my business issues and can clearly articulate to me how to solve them" (61%), and a meeting that "helps me think about how to solve a business problem" (54%). Next come insights they had not considered (49%) and a clear picture of a future they want to achieve (40%). What sets a meeting apart is that it is "well structured and to the point" (72% call this a differentiator) and that it "addresses not only their product, but my business problems" (63%). These two stand clearly above every other quality. *Confidence: high.*
 
-3. **Most meetings do not meet decision-makers' expectations.** Only 16% say meetings with salespeople are *frequently* valuable and live up to expectations. 60% describe the typical meeting as product-led: the salesperson either "only wants to tell me about their products" (21%) or "listens for a key word or two so they can launch into their pitch" (39%). *Confidence: high.*
+3. **Decision-makers want meetings built around their challenges; few report getting them.** Only 16% say meetings with salespeople are *frequently* valuable and live up to expectations. 15% describe the typical meeting as one where the salesperson tries to understand their challenges or is genuinely interested in partnering. 60% describe it as product-led. *Confidence: high.*
 
-4. **Vendor material creates work for the customer.** 75% say vendors give them too much material, and 75% say it is more style than substance. 62% say much of it is useless, yet 55% also call it relevant and useful, so at least one decision-maker in six holds both views. When it comes to building the business case, 59% must customise heavily or do most or all of the work themselves. *Confidence: high.*
+4. **Decision-makers want less material, matched to their moment, that helps them build the case.** Today, 75% say vendors give them too much material, and 75% say it is more style than substance. 62% say much of it is useless, yet 55% also call it relevant and useful, so at least one decision-maker in six holds both views. When it comes to building the business case, 59% must customise heavily or do most or all of the work themselves. *Confidence: high.*
 
-5. **Interested decision-makers walk away when they cannot see how the value will be delivered.** After choosing another vendor (47%), the most-cited reason for abandoning a purchase they were interested in is "I could not envision how the value would be delivered" (42%). Internal obstacles follow: risk (27%), losing momentum as others get involved (26%), and failing to get others on board (24%). *Confidence: high (descriptive).*
+5. **To stay with a purchase, decision-makers need to see how the value will be delivered and to win support inside their company.** After choosing another vendor (47%), the most-cited reason for abandoning a purchase they were interested in is "I could not envision how the value would be delivered" (42%). Internal obstacles follow: risk (27%), losing momentum as others get involved (26%), and failing to get others on board (24%). *Confidence: high (descriptive).*
 
 6. **New, needs confirming: headquarters country is the only grouping that changes how often meetings are valuable.** The share saying meetings are frequently valuable ranges from 4% (UK) to 35% (France). This is the only difference that survives correction for multiple testing across nine groupings. Company size, revenue, industry, function, region and contact frequency show no difference. *Confidence: medium. One test, to be replicated.*
 
-**Implication.** On the measures in this brief, the decision-maker's experience is shaped less by who they are than by what vendors consistently do. The changes the data point to are modest in cost: prepare on the customer's business, organise the meeting around the customer's problem, send less and better material, and help the decision-maker make the case for value. *(Interpretation.)*
+**Implication.** On the measures in this brief, the decision-maker's experience is shaped less by who they are than by what vendors consistently do. The changes the data point to are modest in cost: prepare on the customer's business, run a meeting that is focused and about the customer's problem, send less and better-timed material, and help the decision-maker make the case for value inside their own company. *(Interpretation.)*
 
 ---
 
@@ -44,7 +44,7 @@ We analysed the survey answers of 319 IT and business decision-makers, plus thei
 
 ## 2. Findings
 
-### Finding 1 — Salespeople are prepared on themselves, not on the customer
+### Finding 1 — Decision-makers want salespeople prepared on their business
 
 <!-- chart:q8 -->
 
@@ -56,27 +56,43 @@ The comparison between "their company and products" and "my specific business" i
 
 *Confidence: high. Source: Q8, share answering "Frequently". Earlier analysis of the same comparison: P6.S10, confirmed useful by Scott.*
 
-### Finding 2 — Decision-makers value understanding; they do not value the demo
+### Finding 2 — A valuable meeting is about the decision-maker's business
 
 <!-- chart:q11 -->
 
-Of six qualities that could make a meeting valuable, the demo is chosen least (16%). The next-lowest, understanding "my role and my problems", is chosen by 34%. The 18-point difference is well beyond the conservative error bound. The qualities chosen most are about the decision-maker's business: understanding their business issues (61%), helping them think through a business problem (54%), and sharing insight they had not considered (49%). The result holds for IT and business decision-makers, and for North America and Europe.
+Decision-makers define a valuable meeting by what it does for their business. Two qualities are chosen most often:
 
-**Why it matters.** Vendors build the first meeting around the presentation. Decision-makers say that is the part they value least. Reordering the meeting costs little.
+- a salesperson who "clearly shows they understand my business issues and can clearly articulate to me how to solve them" (61%)
+- a meeting that "helps me think about how to solve a business problem" (54%)
 
-*Confidence: high. Source: Q11 (several answers allowed).*
+The 7-point difference between them is within the conservative error bound, so they are best read as a leading pair. Next come a salesperson who "shares insights with me that I did not consider before" (49%), and a meeting that "paints a clear picture for a future vision I'd like to achieve" (40%). A compelling presentation or demo is chosen least often (16%). Few decision-makers define a valuable meeting by the vendor's presentation; most define it by what the meeting does for their own problem. This held for IT and business decision-makers, and for North America and Europe.
 
-### Finding 3 — Most meetings fall short, and most are product-led
+<!-- chart:q13 -->
+
+A second question asked how important each meeting quality is, and whether it sets a vendor apart. Almost every quality is rated important, by 89% to 100%, so importance alone does not separate them. Two qualities stand clearly above the rest as differentiators:
+
+- a meeting that "is well structured and to the point" (72%)
+- one that "addresses not only their product, but my business problems" (63%)
+
+They are followed by "the information is what I was looking for at that point in time" (49%) and a meeting that "teaches me a new way of approaching my problems" (48%). The gap between the second and third quality (14 points) is robust; the order within the leading pair is not.
+
+One nuance is worth noting. "Structured as a conversation, not a PowerPoint presentation" is rated important by 91% but called a differentiator by only 30%. One reading is that decision-makers treat a conversation as the minimum they expect, not as something that sets a vendor apart. *(Interpretation.)*
+
+**Why it matters.** Decision-makers describe a good meeting precisely: focused, about their business problem, and leaving them with insight they did not have. These are things a salesperson controls, at little cost.
+
+*Confidence: high. Sources: Q11 (several answers allowed); Q13 (share answering "Important, and a differentiator"). Rankings within each leading pair are not established.*
+
+### Finding 3 — Decision-makers want meetings built around their challenges; few report getting them
 
 <!-- chart:q14 -->
 
-Only 16% of decision-makers say meetings are frequently valuable and live up to expectations. 61% say "occasionally" and 23% say "rarely" or "never". Asked to characterise the typical meeting, 60% choose one of the two product-led descriptions. Only 15% say salespeople try to understand their challenges or are genuinely interested in partnering.
+Only 16% of decision-makers say meetings are frequently valuable and live up to expectations. 61% say "occasionally" and 23% say "rarely" or "never". Asked to characterise the typical meeting, 15% say salespeople try to understand their challenges or are genuinely interested in partnering, and a further 26% say they are legitimately interested in trying to help. 60% choose one of the two product-led descriptions.
 
-**Why it matters.** This is the outcome of Findings 1 and 2. A meeting prepared on the vendor's products and organised around a pitch rarely meets the decision-maker's expectations.
+**Why it matters.** Set against Finding 2, this shows how far the typical meeting is from the one decision-makers describe as valuable. *(Interpretation.)*
 
 *Confidence: high. Sources: Q9; Q14.*
 
-### Finding 4 — Vendor material adds to the decision-maker's workload
+### Finding 4 — Decision-makers want less material, matched to their moment, that helps them build the case
 
 <!-- chart:q12 -->
 
@@ -88,7 +104,7 @@ The same pattern carries into the business case. Only 10% describe building a bu
 
 *Confidence: high. Sources: Q12 (agree or strongly agree), Q17, Q18. "At least 16%" is a mathematical minimum; the true overlap cannot be measured from group-level data.*
 
-### Finding 5 — Interested decision-makers walk away when they cannot see the value
+### Finding 5 — To stay with a purchase, decision-makers need to see how the value will be delivered
 
 <!-- chart:q15 -->
 
@@ -130,7 +146,7 @@ These follow from the findings above. They are hypotheses for vendors to test, n
 | Finding | What vendors typically assume | What decision-makers report | Low-cost change the data point to |
 |---|---|---|---|
 | 1 | Our people know the account | Prepared on the product, rarely on the customer's business | Make knowledge of the customer's business the entry requirement for a first meeting |
-| 2, 3 | The demo is the heart of the meeting | Least-valued element; most meetings product-led | Open with the customer's problem; demo on request |
+| 2, 3 | The presentation or demo is the heart of the meeting | Value a focused meeting about their business problem that leaves them with insight; 60% report product-led meetings | Structure the meeting around the customer's problem; keep it to the point; present the product when it serves that problem |
 | 4 | More content helps the customer | Too much, style over substance, sorted and discarded | Send less; build material that helps the decision-maker make the case internally |
 | 5 | We lose deals to competitors | Many decisions fail where the value path is unclear, or inside the customer's own company | Make the path to value concrete; support the decision-maker's internal case |
 | 6 | Segment by size and industry | Neither changes meeting value; country may | Test country as a lens before investing in firmographic segmentation |
@@ -163,11 +179,11 @@ reject F6 — <reason>
 
 | Finding | Underlying lab analyses | Questions |
 |---|---|---|
-| F1 Prepared on themselves | P6.S10 DS07 (earlier run); L20261203-09 (context) | Q8 |
-| F2 The demo | L20261203-03; review check C2 | Q11 |
-| F3 Meetings fall short | L20261203-06; P6.S10 IN01 | Q9, Q14 |
+| F1 Prepared on the decision-maker's business | P6.S10 DS07 (earlier run); L20261203-09 (context) | Q8 |
+| F2 What makes a meeting valuable | L20261203-03; review checks C2–C2d | Q11, Q13 |
+| F3 Meetings built around their challenges | L20261203-06; P6.S10 IN01 | Q9, Q14 |
 | F4 Material and the business case | L20261203-02; P6.S10 EC03 | Q12, Q17, Q18 |
-| F5 Walking away | L20261203-04 | Q15 |
+| F5 Seeing how value is delivered | L20261203-04 | Q15 |
 | F6 Country (to confirm) | L20261203-06; review check C4 | Q9 |
 | Written colour | L20261203-07 | Q22–Q25 |
 

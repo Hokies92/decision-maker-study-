@@ -95,6 +95,20 @@ def main():
     R.append({"check": "C2", "claim": f"'Demo compelling' (Q11_6) is the least-chosen meeting quality, below the next-lowest ({nxt[1]})",
               "test": "same bound", "statistic": f"difference {d*100:.1f} pts; worst-case SE {se*100:.1f} pts", "result": "robust" if ok else "not established", "verdict": "keep" if ok else "withdraw"})
 
+    d, se, ok = bound_check(q11["Q11_3"], q11["Q11_1"], 319)
+    R.append({"check": "C2b", "claim": "'Understands my business issues' (Q11_3) is chosen more often than 'helps me think through a business problem' (Q11_1)",
+              "test": "same bound", "statistic": f"difference {d*100:.1f} pts; worst-case SE {se*100:.1f} pts", "result": "robust" if ok else "not established",
+              "verdict": "keep" if ok else "report the two as the leading pair, not ranked"})
+    diff13 = {f"Q13_{i}": float(a[(a["item"] == f"Q13_{i}") & (a.o == 3.0)].share_f.sum()) for i in range(1, 10)}
+    top13 = sorted(diff13.items(), key=lambda kv: -kv[1])
+    d, se, ok = bound_check(top13[0][1], top13[1][1], 319)
+    R.append({"check": "C2c", "claim": f"'{top13[0][0]}' is called a differentiator more often than '{top13[1][0]}' (Q13, 'Important, and a differentiator')",
+              "test": "same bound", "statistic": f"difference {d*100:.1f} pts; worst-case SE {se*100:.1f} pts", "result": "robust" if ok else "not established",
+              "verdict": "keep" if ok else "report the two as the leading pair, not ranked"})
+    d, se, ok = bound_check(top13[1][1], top13[2][1], 319)
+    R.append({"check": "C2d", "claim": f"The leading pair in Q13 ('{top13[0][0]}', '{top13[1][0]}') stands above the third item ('{top13[2][0]}')",
+              "test": "same bound, second against third", "statistic": f"difference {d*100:.1f} pts; worst-case SE {se*100:.1f} pts", "result": "robust" if ok else "not established",
+              "verdict": "keep" if ok else "do not separate the pair from the rest"})
     t17 = group_tests(gp, coh, dims, "Q17", [[1.0], [2.0], [3.0, 4.0, 5.0]], "very easy / sometimes / always or harder (Don't know dropped)")
     t9 = group_tests(gp, coh, dims, "Q9", [[4.0], [1.0, 2.0, 3.0]], "Frequently / not")
     T = pd.concat([t17, t9], ignore_index=True)

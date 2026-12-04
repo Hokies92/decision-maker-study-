@@ -20,22 +20,26 @@ CHARTS = {
     "q8": dict(title="Salespeople are frequently prepared on their own products, rarely on the customer's business",
                question="Q8", items=[f"Q8_{i}" for i in range(1, 8)], opts=[4.0], measure="share answering 'Frequently'",
                hi={"Q8_1": "own", "Q8_3": "cust", "Q8_5": "cust", "Q8_4": "cust"}),
-    "q11": dict(title="A compelling demo is the least-chosen quality of a valuable meeting",
+    "q11": dict(title="What makes a meeting with a salesperson valuable",
                 question="Q11", items=[f"Q11_{i}" for i in range(1, 7)], opts=None, measure="share choosing each (several answers allowed)",
-                hi={"Q11_6": "own", "Q11_3": "cust"}),
-    "q14": dict(title="Six in ten describe the typical meeting as product-led",
+                hi={"Q11_3": "cust", "Q11_1": "cust"}),
+    "q13": dict(title="What sets a meeting apart",
+                question="Q13", items=[f"Q13_{i}" for i in range(1, 10)], opts=[3.0], measure="share answering 'Important, and a differentiator'",
+                hi={"Q13_2": "cust", "Q13_3": "cust"}),
+    "q14": dict(title="How decision-makers describe the typical meeting with a salesperson",
                 question="Q14", item="Q14", measure="share choosing each description (one answer)", hi_opts={1.0: "own", 2.0: "own", 4.0: "cust", 5.0: "cust"}),
     "q12": dict(title="Vendor material: too much, style over substance — and still useful to half",
                 question="Q12", items=[f"Q12_{i}" for i in range(1, 10)], opts=[3.0, 4.0], measure="share who agree or strongly agree",
                 hi={"Q12_2": "own", "Q12_4": "own", "Q12_1": "own", "Q12_8": "own", "Q12_5": "cust"}),
-    "q15": dict(title="After another vendor, the top reason for walking away is not seeing how the value would be delivered",
+    "q15": dict(title="Why decision-makers who were interested did not go ahead",
                 question="Q15", items=[f"Q15_{i}" for i in range(1, 7)], opts=None, measure="share choosing each reason (several answers allowed)",
                 hi={"Q15_2": "own", "Q15_4": "cust", "Q15_5": "cust", "Q15_3": "cust"}),
     "q9country": dict(title="Meetings rated 'frequently valuable', by headquarters country",
                       question="Q9", item="Q9", opts=[4.0], groups=[lc.ALL, "C-COUNTRY-FRANCE", "C-COUNTRY-GERMANY", "C-COUNTRY-UNITED-STATES", "C-COUNTRY-UNITED-KINGDOM"],
                       measure="share answering 'Frequently' (groups of n ≥ 25 only; Canada, n = 7, not shown)"),
 }
-LEGEND = {"q8": ("about the vendor", "about the decision-maker"), "q11": ("the vendor's pitch", "understanding the decision-maker"),
+LEGEND = {"q8": ("about the vendor", "about the decision-maker"), "q11": (None, "leading pair (order within the pair not established)"),
+          "q13": (None, "leading pair, clearly above the rest (order within the pair not established)"),
           "q14": ("product-led", "customer-led"), "q12": ("burden or waste", "useful"), "q15": ("value not visible", "inside the decision-maker's company")}
 
 
@@ -62,7 +66,8 @@ def chart(name, gp, qm, coh):
                    f'<div class="val">{v:.0%}</div></div>' for l, v, k in rows)
     leg = ""
     if name in LEGEND:
-        leg = (f'<div class="leg"><span class="li"><span class="sw own"></span>{E(LEGEND[name][0])}</span>'
+        own_item = f'<span class="li"><span class="sw own"></span>{E(LEGEND[name][0])}</span>' if LEGEND[name][0] else ""
+        leg = (f'<div class="leg">{own_item}'
                f'<span class="li"><span class="sw cust"></span>{E(LEGEND[name][1])}</span><span class="li"><span class="sw"></span>other</span></div>')
     return (f'<figure class="chart"><figcaption><b>{E(s["title"])}</b><span>{E(s["question"])}: “{E(stem)}” — {E(s["measure"])}</span></figcaption>'
             f'{leg}{body}<div class="src">Source: decision-maker survey, all 319 respondents unless shown; group-level shares. '
