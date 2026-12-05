@@ -1,0 +1,9 @@
+output_id,metric,value,note
+L20261204-05,tests,18,6 reasons × 3 lines
+L20261204-05,tests_testable,18,R15
+L20261204-05,tests_differ_after_bh,0,
+L20261204-05,smallest_p_bh,0.5262,Q15_1 by Function (IT vs business)
+L20261204-05,detectable_w_range,0.16–0.17,effect size w (= Cramér's V here) found 80% of the time at alpha 0.05 before correction
+L20261204-05,Q15_1_all,0.4734,pursued with a different vendor
+L20261204-05,Q15_2_all,0.4232,could not envision how the value would be delivered
+L20261204-05,inside_reasons_range_all,0.119–0.273,Q15_3–Q15_6

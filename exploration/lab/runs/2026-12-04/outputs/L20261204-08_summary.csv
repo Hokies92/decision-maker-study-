@@ -1,0 +1,12 @@
+output_id,metric,value,note
+L20261204-08,tests,550,50 items × up to 11 lines
+L20261204-08,testable,550,R15 after merging
+L20261204-08,differ_after_bh,37,6.7% of testable
+L20261204-08,p05_unadjusted,112,expected by chance alone about 28
+L20261204-08,lines_with_any_difference,8,Headquarters country 10; Headquarters region 8; Level — combined 5; Level — IT decision-makers 5; Frequency of contact with salespeople 3; Company revenue 3; Company employees 2; Company's own customers (B2B/B2C) 1
+L20261204-08,items_with_any_difference,16,Q12_6; Q13_3; Q16; Q18; Q19_1; Q2; Q3_1; Q3_4; Q3_5; Q3_6; Q4_4; Q5; Q6; Q8_1; Q8_3; Q9
+L20261204-08,strongest,Q3_6 by Headquarters region,"V 0.417, p(BH) 0.0"
+L20261204-08,access_share_differ,0.2045,27 of 132 Access tests
+L20261204-08,other_gates_share_differ,0.0239,"10 of 418 tests at Baseline, Agree, Vision, Case"
+L20261204-08,access_vs_other_fisher_p,0,"indicative only: tests share items and respondents, so they are not independent"
+L20261204-08,median_detectable_w,0.203,effect a typical test finds 80% of the time

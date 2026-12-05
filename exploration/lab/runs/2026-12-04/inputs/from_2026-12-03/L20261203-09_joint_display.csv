@@ -1,0 +1,8 @@
+concept_id,concept,gate,vendor_term_VERBATIM,lexicon_entry,valued_measure,valued_share_all,received_measure,received_share_all,linked_codes,written_best_answers,written_worst_answers,written_q21_answers,link_provenance
+P01,Understands my business issues,AGREE,account research; call prep,L11,Q11_3,0.6144,Q8_5__topbox,0.2226,B-KNOWS-BUSINESS;B-LISTENS,74,39,84,INFERRED (pairs.csv; t04_concept_links.csv)
+P02,Understands my role,AGREE,account research; call prep,L11,Q11_5,0.3417,Q8_4__topbox,0.232,B-KNOWS-BUSINESS;B-PERSONAL,76,38,82,INFERRED (pairs.csv; t04_concept_links.csv)
+P03,Knows my business,AGREE,account research; call prep,L11,Q13_3__differentiator,0.6301,Q8_3__topbox,0.2445,B-KNOWS-BUSINESS,70,31,71,INFERRED (pairs.csv; t04_concept_links.csv)
+P04,Helps me solve the problem,AGREE,consultative selling; partnership,L14,Q11_1,0.5423,,,B-SOLVES-PROBLEMS;L14,32,3,46,INFERRED (pairs.csv; t04_concept_links.csv)
+P05,The pitch,AGREE,pitch; demo; presentation,L12,Q11_6,0.1599,,,B-CUSTOMER-FIRST;L12,9,52,26,INFERRED (pairs.csv; t04_concept_links.csv)
+P06,The right information at the right time,VISION,collateral; content; enablement assets,L16,Q13_7__differentiator,0.4922,Q12_7__top2,0.5078,B-INSIGHT;B-COMMUNICATES;L16,29,20,34,INFERRED (pairs.csv; t04_concept_links.csv)
+P07,Equipped to make the case,CASE,business case; ROI calculator; value engineering,L20,Q19_6__top2,0.862,Q18__self_built,0.2853,B-QUANTIFIES-VALUE;B-HELPS-SELL-INTERNALLY;L20;L17,5,2,13,INFERRED (pairs.csv; t04_concept_links.csv)

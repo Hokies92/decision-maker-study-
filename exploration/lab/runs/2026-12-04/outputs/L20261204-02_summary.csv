@@ -1,0 +1,12 @@
+output_id,metric,value,note
+L20261204-02,topbox_Q8_1,0.6238,Frequently: knowledgeable about their company and products
+L20261204-02,topbox_Q8_3,0.2445,Frequently: knowledgeable about my specific business
+L20261204-02,top2_Q8_1,0.9373,Occasionally or frequently
+L20261204-02,top2_Q8_3,0.7962,Occasionally or frequently
+L20261204-02,gap_topbox_pts,37.9,robust
+L20261204-02,gap_top2_pts,14.1,robust
+L20261204-02,bottom2_Q8_3,0.2037,Never or rarely knowledgeable about my specific business
+L20261204-02,groups,39,usable groups of non-overlapping dimensions
+L20261204-02,groups_gap_positive_both_thresholds,38,
+L20261204-02,min_items_top2,0.7837,lowest top-two share of the seven
+L20261204-02,rank_changes,4,items whose rank differs between thresholds

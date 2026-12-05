@@ -1,0 +1,23 @@
+item,measure,dimension,groups,n,chi2,df,p,min_expected,expected_ok,cramers_v,p_bh,differs_at_5pct_after_bh
+Q17,very easy / sometimes / always or harder (Don't know dropped),Function (IT vs business),2,315,0.17,2,0.9185,15.95,True,0.023,0.9185,False
+Q17,very easy / sometimes / always or harder (Don't know dropped),Level — IT decision-makers,3,146,8.295,4,0.0813,3.26,False,0.169,,False
+Q17,very easy / sometimes / always or harder (Don't know dropped),Level — business decision-makers,3,140,2.44,4,0.6554,2.9,False,0.093,,False
+Q17,very easy / sometimes / always or harder (Don't know dropped),Level — combined,4,315,6.724,6,0.3471,4.06,False,0.103,,False
+Q17,very easy / sometimes / always or harder (Don't know dropped),Company revenue,4,260,4.424,6,0.6195,3.01,False,0.092,,False
+Q17,very easy / sometimes / always or harder (Don't know dropped),Company employees,3,315,5.946,4,0.2032,9.45,True,0.097,0.5081,False
+Q17,very easy / sometimes / always or harder (Don't know dropped),Headquarters country,4,308,5.66,6,0.4623,5.51,True,0.096,0.5779,False
+Q17,very easy / sometimes / always or harder (Don't know dropped),Headquarters region,2,315,1.976,2,0.3723,15.85,True,0.079,0.5779,False
+Q17,very easy / sometimes / always or harder (Don't know dropped),Frequency of contact with salespeople,3,315,8.075,4,0.0889,5.69,True,0.113,0.4443,False
+Q17,very easy / sometimes / always or harder (Don't know dropped),Company's own customers (B2B/B2C),5,315,10.32,8,0.2433,2.84,False,0.128,,False
+Q17,very easy / sometimes / always or harder (Don't know dropped),Industry — 7 groups,6,301,5.295,10,0.8706,2.76,False,0.094,,False
+Q9,Frequently / not,Function (IT vs business),2,319,0.031,1,0.8601,25.92,True,0.01,0.8601,False
+Q9,Frequently / not,Level — IT decision-makers,3,148,5.988,2,0.0501,5.51,True,0.201,0.1503,False
+Q9,Frequently / not,Level — business decision-makers,3,141,3.077,2,0.2147,5.11,True,0.148,0.3864,False
+Q9,Frequently / not,Level — combined,4,319,8.038,3,0.0452,6.85,True,0.159,0.1503,False
+Q9,Frequently / not,Company revenue,4,264,1.076,3,0.7828,5.05,True,0.064,0.8601,False
+Q9,Frequently / not,Company employees,3,319,0.664,2,0.7175,15.32,True,0.046,0.8601,False
+Q9,Frequently / not,Headquarters country,4,312,20.768,3,0.0001,9.0,True,0.258,0.0011,True
+Q9,Frequently / not,Headquarters region,2,319,1.54,1,0.2147,25.59,True,0.069,0.3864,False
+Q9,Frequently / not,Frequency of contact with salespeople,3,319,1.338,2,0.5121,9.13,True,0.065,0.7682,False
+Q9,Frequently / not,Company's own customers (B2B/B2C),5,319,5.411,4,0.2477,4.56,False,0.13,,False
+Q9,Frequently / not,Industry — 7 groups,6,305,1.121,5,0.9523,4.35,False,0.061,,False

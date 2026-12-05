@@ -1,0 +1,48 @@
+cohort,group,dimension,n,usable,kl_bits,sampling_reference_bits,share_always_or_extremely_challenging,share_very_easy,above_sampling_reference
+C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications (Industry — 7 groups),Industry — 7 groups,29,True,0.2323,0.1244,0.3103,0.069,True
+C-SELLSTO-EXCLUSIVELY-BUSINESSES,Exclusively businesses (Company's own customers (B2B/B2C)),Company's own customers (B2B/B2C),44,True,0.1868,0.082,0.4772,0.0,True
+C-INDUSTRY7-PUBLIC-SECTOR,Public Sector (Industry — 7 groups),Industry — 7 groups,26,True,0.1414,0.1387,0.3461,0.0769,True
+C-REVENUE-750-MILLION-TO-999-9-MILLION,$750 million to $999.9 million (Company revenue),Company revenue,31,True,0.1342,0.1163,0.3549,0.129,True
+C-CONTACTFREQ-ONCE-A-WEEK-OR-MORE-OFTEN,Once a week or more often (Frequency of contact with salespeople),Frequency of contact with salespeople,56,True,0.1309,0.0644,0.3571,0.1786,True
+C-LEVEL-IT-C-LEVEL,C-level (Level — IT decision-makers),Level — IT decision-makers,34,True,0.1246,0.1061,0.2353,0.1471,True
+C-SELLSTO-EXCLUSIVELY-CONSUMERS,Exclusively consumers (Company's own customers (B2B/B2C)),Company's own customers (B2B/B2C),28,True,0.1141,0.1288,0.2857,0.1429,False
+C-LEVEL-BUS-MANAGER,Manager (Level — business decision-makers),Level — business decision-makers,30,True,0.1029,0.1202,0.4,0.0333,False
+C-LEVEL-C-LEVEL,C-level (Level — combined),Level — combined,52,True,0.0937,0.0694,0.2308,0.1346,True
+C-LEVEL-IT-MANAGER,Manager (Level — IT decision-makers),Level — IT decision-makers,44,True,0.0917,0.082,0.5001,0.1136,True
+C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade (Industry — 7 groups),Industry — 7 groups,33,True,0.0837,0.1093,0.3333,0.0909,False
+C-LEVEL-VICE-PRESIDENT,Vice president (Level — combined),Level — combined,42,True,0.0827,0.0859,0.3809,0.119,False
+C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance (Industry — 7 groups),Industry — 7 groups,60,True,0.0711,0.0601,0.3333,0.1,True
+C-COUNTRY-GERMANY,Germany (Headquarters country),Headquarters country,54,True,0.0614,0.0668,0.2407,0.1111,False
+C-LEVEL-BUS-VICE-PRESIDENT,Vice president (Level — business decision-makers),Level — business decision-makers,30,True,0.06,0.1202,0.4334,0.1,False
+C-EMPLOYEES-1-0000-TO-4-999-EMPLOYEES,"1,0000 to 4,999 employees (Company employees)",Company employees,96,True,0.0561,0.0376,0.3437,0.0521,True
+C-SELLSTO-MOSTLY-BUSINESSES,Mostly businesses (Company's own customers (B2B/B2C)),Company's own customers (B2B/B2C),64,True,0.0524,0.0564,0.3125,0.1094,False
+C-LEVEL-MANAGER,Manager (Level — combined),Level — combined,74,True,0.0507,0.0487,0.4595,0.0811,True
+C-LEVEL-IT-DIRECTOR,Director (Level — IT decision-makers),Level — IT decision-makers,70,True,0.0497,0.0515,0.4,0.0571,False
+C-SELLSTO-MOSTLY-CONSUMERS-BUT-SOME-BU,"Mostly consumers, but some businesses (Company's own customers (B2B/B2C))",Company's own customers (B2B/B2C),71,True,0.0474,0.0508,0.338,0.0986,False
+C-REVENUE-1-BILLION-TO-4-9-BILLION,$1 billion to $4.9 billion (Company revenue),Company revenue,79,True,0.0452,0.0457,0.3291,0.0633,False
+C-COUNTRY-FRANCE,France (Headquarters country),Headquarters country,54,True,0.0376,0.0668,0.3148,0.1296,False
+C-REVENUE-5-BILLION-TO-9-9-BILLION,$5 billion to $9.9 billion (Company revenue),Company revenue,37,True,0.0376,0.0975,0.4324,0.0811,False
+C-LEVEL-BUS-DIRECTOR,Director (Level — business decision-makers),Level — business decision-makers,81,True,0.0269,0.0445,0.358,0.1235,False
+C-CONTACTFREQ-BETWEEN-ONCE-A-MONTH-AND-ONC,Between once a month and once a week (Frequency of contact with salespeople),Frequency of contact with salespeople,115,True,0.0263,0.0314,0.4348,0.0609,False
+C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech (Industry — 7 groups),Industry — 7 groups,97,True,0.0207,0.0372,0.3918,0.134,False
+C-EMPLOYEES-20-000-EMPLOYEES,"20,000+ employees (Company employees)",Company employees,129,True,0.0179,0.028,0.3721,0.1163,False
+C-SELLSTO-CONSUMERS-AND-BUSINESSES-ROU,Consumers and businesses roughly equally (Company's own customers (B2B/B2C)),Company's own customers (B2B/B2C),112,True,0.0151,0.0322,0.4107,0.125,False
+C-COUNTRY-UNITED-KINGDOM,United Kingdom (Headquarters country),Headquarters country,54,True,0.0147,0.0668,0.426,0.0741,False
+C-CONTACTFREQ-BETWEEN-ONCE-A-QUARTER-OR-ON,Between once a quarter or once a month (Frequency of contact with salespeople),Frequency of contact with salespeople,148,True,0.014,0.0244,0.3311,0.1014,False
+C-EMPLOYEES-5-000-TO-19-999-EMPLOYEES,"5,000 to 19,999 employees (Company employees)",Company employees,94,True,0.0138,0.0384,0.4043,0.1277,False
+C-INDUSTRY7-SERVICES,Services (Industry — 7 groups),Industry — 7 groups,60,True,0.0136,0.0601,0.4333,0.1,False
+C-REGION-NORTH-AMERICA,North America (Headquarters region),Headquarters region,157,True,0.0102,0.023,0.4203,0.0955,False
+C-LEVEL-DIRECTOR,Director (Level — combined),Level — combined,151,True,0.0099,0.0239,0.3775,0.0927,False
+C-REGION-EUROPE,Europe (Headquarters region),Headquarters region,162,True,0.0089,0.0223,0.3272,0.1049,False
+C-REVENUE-10-BILLION-OR-GREATER,$10 billion or greater (Company revenue),Company revenue,117,True,0.0072,0.0308,0.359,0.1282,False
+C-COUNTRY-UNITED-STATES,United States (Headquarters country),Headquarters country,150,True,0.0054,0.024,0.4,0.1,False
+C-FUNCTION-BDM,BDM (Function (IT vs business)),Function (IT vs business),159,True,0.0047,0.0227,0.3648,0.1006,False
+C-FUNCTION-ITDM,ITDM (Function (IT vs business)),Function (IT vs business),160,True,0.0039,0.0225,0.3812,0.1,False
+C-COUNTRY-CANADA,Canada (Headquarters country),Headquarters country,7,False,1.038,0.5152,0.8571,0.0,True
+C-REVENUE-LESS-THAN-50-MILLION,Less than $50 million (Company revenue),Company revenue,8,False,0.3896,0.4508,0.25,0.0,False
+C-REVENUE-100-MILLION-TO-499-9-MILLION,$100 million to $499.9 million (Company revenue),Company revenue,15,False,0.3034,0.2404,0.5333,0.0,True
+C-LEVEL-IT-VICE-PRESIDENT,Vice president (Level — IT decision-makers),Level — IT decision-makers,12,False,0.29,0.3006,0.25,0.1667,False
+C-INDUSTRY7-MEDIA-ENTERTAINMENT-AND-LEIS,"Media, Entertainment, and Leisure (Industry — 7 groups)",Industry — 7 groups,14,False,0.2315,0.2576,0.4285,0.0,False
+C-REVENUE-500-MILLION-TO-749-9-MILLION,$500 million to $749.9 million (Company revenue),Company revenue,24,False,0.215,0.1503,0.4167,0.1667,True
+C-LEVEL-BUS-C-LEVEL,C-level (Level — business decision-makers),Level — business decision-makers,18,False,0.1254,0.2004,0.2223,0.1111,False
+C-REVENUE-50-MILLION-TO-99-9-MILLION,$50 million to $99.9 million (Company revenue),Company revenue,8,False,0.1074,0.4508,0.5,0.125,False

@@ -1,0 +1,202 @@
+comparison,word,count_stated_Q21,count_other,per_1000_stated,per_1000_other,g2,log_ratio,leans,key,tier
+stated_Q21 vs best_Q22_Q24,ability,29,3,26.73,2.09,32.384,3.678,stated_Q21,True,key (p<0.0001)
+stated_Q21 vs best_Q22_Q24,price,21,3,19.35,2.09,20.716,3.213,stated_Q21,True,key (p<0.0001)
+stated_Q21 vs best_Q22_Q24,knowledge,32,12,29.49,8.35,15.918,1.82,stated_Q21,True,key (p<0.0001)
+stated_Q21 vs best_Q22_Q24,understanding,26,9,23.96,6.26,14.082,1.936,stated_Q21,False,indicative (p<0.01)
+stated_Q21 vs best_Q22_Q24,director,0,12,0.0,8.35,13.5,-4.18,best_Q22_Q24,False,indicative (p<0.01)
+stated_Q21 vs best_Q22_Q24,willingness,8,0,7.37,0.0,13.496,4.405,stated_Q21,False,indicative (p<0.01)
+stated_Q21 vs best_Q22_Q24,representative,0,11,0.0,7.65,12.375,-4.054,best_Q22_Q24,False,indicative (p<0.01)
+stated_Q21 vs best_Q22_Q24,good,5,28,4.61,19.49,11.863,-2.08,best_Q22_Q24,False,indicative (p<0.01)
+stated_Q21 vs best_Q22_Q24,presentation,7,0,6.45,0.0,11.809,4.213,stated_Q21,False,indicative (p<0.01)
+stated_Q21 vs best_Q22_Q24,responsive,1,15,0.92,10.44,11.08,-3.502,best_Q22_Q24,False,indicative (p<0.01)
+stated_Q21 vs best_Q22_Q24,commitment,6,0,5.53,0.0,10.122,3.99,stated_Q21,False,indicative (p<0.01)
+stated_Q21 vs best_Q22_Q24,responsiveness,6,0,5.53,0.0,10.122,3.99,stated_Q21,False,indicative (p<0.01)
+stated_Q21 vs best_Q22_Q24,product,28,14,25.81,9.74,9.517,1.405,stated_Q21,False,indicative (p<0.01)
+stated_Q21 vs best_Q22_Q24,competency,5,0,4.61,0.0,8.435,3.727,stated_Q21,False,indicative (p<0.01)
+stated_Q21 vs best_Q22_Q24,professional,0,7,0.0,4.87,7.875,-3.402,best_Q22_Q24,False,indicative (p<0.01)
+stated_Q21 vs best_Q22_Q24,problem,9,2,8.29,1.39,7.001,2.575,stated_Q21,False,indicative (p<0.01)
+stated_Q21 vs best_Q22_Q24,solution,7,1,6.45,0.7,6.905,3.213,stated_Q21,False,indicative (p<0.01)
+stated_Q21 vs best_Q22_Q24,listen,12,4,11.06,2.78,6.749,1.99,stated_Q21,False,indicative (p<0.01)
+stated_Q21 vs best_Q22_Q24,knows,4,18,3.69,12.53,6.135,-1.765,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,quality,14,6,12.9,4.18,5.933,1.628,stated_Q21,False,
+stated_Q21 vs best_Q22_Q24,know,3,15,2.76,10.44,5.715,-1.917,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,business,47,37,43.32,25.75,5.656,0.751,stated_Q21,False,
+stated_Q21 vs best_Q22_Q24,great,0,5,0.0,3.48,5.625,-2.917,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,regional,0,5,0.0,3.48,5.625,-2.917,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,usually,0,5,0.0,3.48,5.625,-2.917,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,technical,3,14,2.76,9.74,4.967,-1.817,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,value,14,7,12.9,4.87,4.759,1.405,stated_Q21,False,
+stated_Q21 vs best_Q22_Q24,reliable,1,8,0.92,5.57,4.408,-2.595,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,team,1,8,0.92,5.57,4.408,-2.595,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,doing,5,1,4.61,0.7,4.153,2.727,stated_Q21,False,
+stated_Q21 vs best_Q22_Q24,meeting,5,1,4.61,0.7,4.153,2.727,stated_Q21,False,
+stated_Q21 vs best_Q22_Q24,trust,5,1,4.61,0.7,4.153,2.727,stated_Q21,False,
+stated_Q21 vs best_Q22_Q24,products,7,20,6.45,13.92,3.405,-1.109,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,help,2,9,1.84,6.26,3.068,-1.765,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,availability,4,1,3.69,0.7,2.869,2.405,stated_Q21,False,
+stated_Q21 vs best_Q22_Q24,offering,4,1,3.69,0.7,2.869,2.405,stated_Q21,False,
+stated_Q21 vs best_Q22_Q24,success,4,1,3.69,0.7,2.869,2.405,stated_Q21,False,
+stated_Q21 vs best_Q22_Q24,need,8,4,7.37,2.78,2.719,1.405,stated_Q21,False,
+stated_Q21 vs best_Q22_Q24,expertise,2,8,1.84,5.57,2.366,-1.595,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,offer,5,2,4.61,1.39,2.309,1.727,stated_Q21,False,
+stated_Q21 vs best_Q22_Q24,reliability,5,2,4.61,1.39,2.309,1.727,stated_Q21,False,
+stated_Q21 vs best_Q22_Q24,new,1,5,0.92,3.48,1.905,-1.917,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,support,1,5,0.92,3.48,1.905,-1.917,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,issues,5,13,4.61,9.05,1.789,-0.973,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,industry,12,9,11.06,6.26,1.686,0.82,stated_Q21,False,
+stated_Q21 vs best_Q22_Q24,challenges,4,2,3.69,1.39,1.36,1.405,stated_Q21,False,
+stated_Q21 vs best_Q22_Q24,environment,4,2,3.69,1.39,1.36,1.405,stated_Q21,False,
+stated_Q21 vs best_Q22_Q24,services,4,10,3.69,6.96,1.246,-0.917,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,day,1,4,0.92,2.78,1.183,-1.595,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,efficient,1,4,0.92,2.78,1.183,-1.595,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,group,1,4,0.92,2.78,1.183,-1.595,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,management,1,4,0.92,2.78,1.183,-1.595,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,requirements,1,4,0.92,2.78,1.183,-1.595,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,cost,6,4,5.53,2.78,1.161,0.99,stated_Q21,False,
+stated_Q21 vs best_Q22_Q24,deliver,6,4,5.53,2.78,1.161,0.99,stated_Q21,False,
+stated_Q21 vs best_Q22_Q24,experience,7,5,6.45,3.48,1.133,0.891,stated_Q21,False,
+stated_Q21 vs best_Q22_Q24,solve,7,5,6.45,3.48,1.133,0.891,stated_Q21,False,
+stated_Q21 vs best_Q22_Q24,knowledgeable,2,6,1.84,4.18,1.126,-1.18,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,use,2,6,1.84,4.18,1.126,-1.18,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,understands,4,9,3.69,6.26,0.824,-0.765,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,needs,20,20,18.43,13.92,0.787,0.405,stated_Q21,False,
+stated_Q21 vs best_Q22_Q24,customer,11,10,10.14,6.96,0.742,0.543,stated_Q21,False,
+stated_Q21 vs best_Q22_Q24,relationship,9,8,8.29,5.57,0.674,0.575,stated_Q21,False,
+stated_Q21 vs best_Q22_Q24,years,2,5,1.84,3.48,0.623,-0.917,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,long,3,2,2.76,1.39,0.581,0.99,stated_Q21,False,
+stated_Q21 vs best_Q22_Q24,solving,4,3,3.69,2.09,0.562,0.82,stated_Q21,False,
+stated_Q21 vs best_Q22_Q24,vision,4,3,3.69,2.09,0.562,0.82,stated_Q21,False,
+stated_Q21 vs best_Q22_Q24,service,7,13,6.45,9.05,0.536,-0.488,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,prepared,8,8,7.37,5.57,0.315,0.405,stated_Q21,False,
+stated_Q21 vs best_Q22_Q24,time,5,9,4.61,6.26,0.31,-0.443,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,understand,9,15,8.29,10.44,0.302,-0.332,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,able,2,4,1.84,2.78,0.236,-0.595,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,flexible,2,4,1.84,2.78,0.236,-0.595,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,innovative,2,4,1.84,2.78,0.236,-0.595,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,like,2,4,1.84,2.78,0.236,-0.595,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,make,2,4,1.84,2.78,0.236,-0.595,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,market,2,4,1.84,2.78,0.236,-0.595,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,people,2,4,1.84,2.78,0.236,-0.595,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,person,2,4,1.84,2.78,0.236,-0.595,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,size,2,4,1.84,2.78,0.236,-0.595,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,strategic,2,4,1.84,2.78,0.236,-0.595,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,strong,2,4,1.84,2.78,0.236,-0.595,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,company,8,13,7.37,9.05,0.21,-0.295,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,approach,4,4,3.69,2.78,0.157,0.405,stated_Q21,False,
+stated_Q21 vs best_Q22_Q24,sell,4,4,3.69,2.78,0.157,0.405,stated_Q21,False,
+stated_Q21 vs best_Q22_Q24,works,4,4,3.69,2.78,0.157,0.405,stated_Q21,False,
+stated_Q21 vs best_Q22_Q24,partnership,3,3,2.76,2.09,0.118,0.405,stated_Q21,False,
+stated_Q21 vs best_Q22_Q24,provide,3,3,2.76,2.09,0.118,0.405,stated_Q21,False,
+stated_Q21 vs best_Q22_Q24,questions,3,3,2.76,2.09,0.118,0.405,stated_Q21,False,
+stated_Q21 vs best_Q22_Q24,willing,3,5,2.76,3.48,0.101,-0.332,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,quickly,4,6,3.69,4.18,0.037,-0.18,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,bring,2,3,1.84,2.09,0.019,-0.18,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,case,2,3,1.84,2.09,0.019,-0.18,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,learn,2,3,1.84,2.09,0.019,-0.18,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,pricing,2,3,1.84,2.09,0.019,-0.18,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,processes,2,3,1.84,2.09,0.019,-0.18,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,provider,2,3,1.84,2.09,0.019,-0.18,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,relevant,2,3,1.84,2.09,0.019,-0.18,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,resources,2,3,1.84,2.09,0.019,-0.18,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,staff,2,3,1.84,2.09,0.019,-0.18,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,problems,10,14,9.22,9.74,0.018,-0.08,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,solutions,10,14,9.22,9.74,0.018,-0.08,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,partner,5,7,4.61,4.87,0.009,-0.08,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,work,7,9,6.45,6.26,0.003,0.043,stated_Q21,False,
+stated_Q21 vs best_Q22_Q24,clear,3,4,2.76,2.78,0.0,-0.01,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,personal,3,4,2.76,2.78,0.0,-0.01,best_Q22_Q24,False,
+stated_Q21 vs best_Q22_Q24,specific,3,4,2.76,2.78,0.0,-0.01,best_Q22_Q24,False,
+stated_Q21 vs worst_Q23_Q25,ability,29,0,26.73,0.0,39.827,5.839,stated_Q21,True,key (p<0.0001)
+stated_Q21 vs worst_Q23_Q25,knowledge,32,2,29.49,1.87,31.533,3.981,stated_Q21,True,key (p<0.0001)
+stated_Q21 vs worst_Q23_Q25,understanding,26,1,23.96,0.93,28.552,4.682,stated_Q21,True,key (p<0.0001)
+stated_Q21 vs worst_Q23_Q25,representative,0,16,0.0,14.94,22.389,-5.019,worst_Q23_Q25,True,key (p<0.0001)
+stated_Q21 vs worst_Q23_Q25,business,47,16,43.32,14.94,15.538,1.536,stated_Q21,True,key (p<0.0001)
+stated_Q21 vs worst_Q23_Q25,poor,0,9,0.0,8.4,12.594,-4.189,worst_Q23_Q25,False,indicative (p<0.01)
+stated_Q21 vs worst_Q23_Q25,price,21,4,19.35,3.73,12.454,2.374,stated_Q21,False,indicative (p<0.01)
+stated_Q21 vs worst_Q23_Q25,does,0,8,0.0,7.47,11.195,-4.019,worst_Q23_Q25,False,indicative (p<0.01)
+stated_Q21 vs worst_Q23_Q25,expensive,0,8,0.0,7.47,11.195,-4.019,worst_Q23_Q25,False,indicative (p<0.01)
+stated_Q21 vs worst_Q23_Q25,need,8,0,7.37,0.0,10.987,3.981,stated_Q21,False,indicative (p<0.01)
+stated_Q21 vs worst_Q23_Q25,willingness,8,0,7.37,0.0,10.987,3.981,stated_Q21,False,indicative (p<0.01)
+stated_Q21 vs worst_Q23_Q25,slow,0,7,0.0,6.54,9.795,-3.826,worst_Q23_Q25,False,indicative (p<0.01)
+stated_Q21 vs worst_Q23_Q25,sale,1,10,0.92,9.34,8.665,-3.341,worst_Q23_Q25,False,indicative (p<0.01)
+stated_Q21 vs worst_Q23_Q25,hard,0,6,0.0,5.6,8.396,-3.604,worst_Q23_Q25,False,indicative (p<0.01)
+stated_Q21 vs worst_Q23_Q25,level,0,6,0.0,5.6,8.396,-3.604,worst_Q23_Q25,False,indicative (p<0.01)
+stated_Q21 vs worst_Q23_Q25,rep,0,6,0.0,5.6,8.396,-3.604,worst_Q23_Q25,False,indicative (p<0.01)
+stated_Q21 vs worst_Q23_Q25,cost,6,0,5.53,0.0,8.24,3.566,stated_Q21,False,indicative (p<0.01)
+stated_Q21 vs worst_Q23_Q25,industry,12,2,11.06,1.87,7.796,2.566,stated_Q21,False,indicative (p<0.01)
+stated_Q21 vs worst_Q23_Q25,value,14,3,12.9,2.8,7.581,2.204,stated_Q21,False,indicative (p<0.01)
+stated_Q21 vs worst_Q23_Q25,focused,1,9,0.92,8.4,7.466,-3.189,worst_Q23_Q25,False,indicative (p<0.01)
+stated_Q21 vs worst_Q23_Q25,acct,0,5,0.0,4.67,6.997,-3.341,worst_Q23_Q25,False,indicative (p<0.01)
+stated_Q21 vs worst_Q23_Q25,lack,0,5,0.0,4.67,6.997,-3.341,worst_Q23_Q25,False,indicative (p<0.01)
+stated_Q21 vs worst_Q23_Q25,mgr,0,5,0.0,4.67,6.997,-3.341,worst_Q23_Q25,False,indicative (p<0.01)
+stated_Q21 vs worst_Q23_Q25,reps,0,5,0.0,4.67,6.997,-3.341,worst_Q23_Q25,False,indicative (p<0.01)
+stated_Q21 vs worst_Q23_Q25,know,3,13,2.76,12.14,6.869,-2.134,worst_Q23_Q25,False,indicative (p<0.01)
+stated_Q21 vs worst_Q23_Q25,competency,5,0,4.61,0.0,6.867,3.303,stated_Q21,False,indicative (p<0.01)
+stated_Q21 vs worst_Q23_Q25,meeting,5,0,4.61,0.0,6.867,3.303,stated_Q21,False,indicative (p<0.01)
+stated_Q21 vs worst_Q23_Q25,trust,5,0,4.61,0.0,6.867,3.303,stated_Q21,False,indicative (p<0.01)
+stated_Q21 vs worst_Q23_Q25,needs,20,7,18.43,6.54,6.359,1.496,stated_Q21,False,
+stated_Q21 vs worst_Q23_Q25,pushy,1,7,0.92,6.54,5.14,-2.826,worst_Q23_Q25,False,
+stated_Q21 vs worst_Q23_Q25,presentation,7,1,6.45,0.93,4.984,2.789,stated_Q21,False,
+stated_Q21 vs worst_Q23_Q25,solution,7,1,6.45,0.93,4.984,2.789,stated_Q21,False,
+stated_Q21 vs worst_Q23_Q25,people,2,9,1.84,8.4,4.91,-2.189,worst_Q23_Q25,False,
+stated_Q21 vs worst_Q23_Q25,quality,14,5,12.9,4.67,4.323,1.467,stated_Q21,False,
+stated_Q21 vs worst_Q23_Q25,response,1,6,0.92,5.6,4.028,-2.604,worst_Q23_Q25,False,
+stated_Q21 vs worst_Q23_Q25,person,2,8,1.84,7.47,3.933,-2.019,worst_Q23_Q25,False,
+stated_Q21 vs worst_Q23_Q25,commitment,6,1,5.53,0.93,3.898,2.566,stated_Q21,False,
+stated_Q21 vs worst_Q23_Q25,responsiveness,6,1,5.53,0.93,3.898,2.566,stated_Q21,False,
+stated_Q21 vs worst_Q23_Q25,prepared,8,2,7.37,1.87,3.777,1.981,stated_Q21,False,
+stated_Q21 vs worst_Q23_Q25,problem,9,3,8.29,2.8,3.062,1.566,stated_Q21,False,
+stated_Q21 vs worst_Q23_Q25,relationship,9,3,8.29,2.8,3.062,1.566,stated_Q21,False,
+stated_Q21 vs worst_Q23_Q25,answer,1,5,0.92,4.67,2.963,-2.341,worst_Q23_Q25,False,
+stated_Q21 vs worst_Q23_Q25,support,1,5,0.92,4.67,2.963,-2.341,worst_Q23_Q25,False,
+stated_Q21 vs worst_Q23_Q25,team,1,5,0.92,4.67,2.963,-2.341,worst_Q23_Q25,False,
+stated_Q21 vs worst_Q23_Q25,experience,7,2,6.45,1.87,2.877,1.789,stated_Q21,False,
+stated_Q21 vs worst_Q23_Q25,good,5,1,4.61,0.93,2.859,2.303,stated_Q21,False,
+stated_Q21 vs worst_Q23_Q25,partner,5,1,4.61,0.93,2.859,2.303,stated_Q21,False,
+stated_Q21 vs worst_Q23_Q25,reliability,5,1,4.61,0.93,2.859,2.303,stated_Q21,False,
+stated_Q21 vs worst_Q23_Q25,like,2,6,1.84,5.6,2.145,-1.604,worst_Q23_Q25,False,
+stated_Q21 vs worst_Q23_Q25,deliver,6,2,5.53,1.87,2.041,1.566,stated_Q21,False,
+stated_Q21 vs worst_Q23_Q25,previous,1,4,0.92,3.73,1.967,-2.019,worst_Q23_Q25,False,
+stated_Q21 vs worst_Q23_Q25,question,1,4,0.92,3.73,1.967,-2.019,worst_Q23_Q25,False,
+stated_Q21 vs worst_Q23_Q25,quickly,4,1,3.69,0.93,1.889,1.981,stated_Q21,False,
+stated_Q21 vs worst_Q23_Q25,solving,4,1,3.69,0.93,1.889,1.981,stated_Q21,False,
+stated_Q21 vs worst_Q23_Q25,solutions,10,5,9.22,4.67,1.635,0.981,stated_Q21,False,
+stated_Q21 vs worst_Q23_Q25,solve,7,3,6.45,2.8,1.594,1.204,stated_Q21,False,
+stated_Q21 vs worst_Q23_Q25,sell,4,8,3.69,7.47,1.412,-1.019,worst_Q23_Q25,False,
+stated_Q21 vs worst_Q23_Q25,service,7,12,6.45,11.2,1.397,-0.796,worst_Q23_Q25,False,
+stated_Q21 vs worst_Q23_Q25,use,2,5,1.84,4.67,1.368,-1.341,worst_Q23_Q25,False,
+stated_Q21 vs worst_Q23_Q25,doing,5,2,4.61,1.87,1.29,1.303,stated_Q21,False,
+stated_Q21 vs worst_Q23_Q25,offer,5,2,4.61,1.87,1.29,1.303,stated_Q21,False,
+stated_Q21 vs worst_Q23_Q25,problems,10,6,9.22,5.6,0.959,0.718,stated_Q21,False,
+stated_Q21 vs worst_Q23_Q25,products,7,4,6.45,3.73,0.79,0.789,stated_Q21,False,
+stated_Q21 vs worst_Q23_Q25,respond,2,4,1.84,3.73,0.706,-1.019,worst_Q23_Q25,False,
+stated_Q21 vs worst_Q23_Q25,approach,4,2,3.69,1.87,0.654,0.981,stated_Q21,False,
+stated_Q21 vs worst_Q23_Q25,environment,4,2,3.69,1.87,0.654,0.981,stated_Q21,False,
+stated_Q21 vs worst_Q23_Q25,trying,4,2,3.69,1.87,0.654,0.981,stated_Q21,False,
+stated_Q21 vs worst_Q23_Q25,works,4,2,3.69,1.87,0.654,0.981,stated_Q21,False,
+stated_Q21 vs worst_Q23_Q25,product,28,22,25.81,20.54,0.646,0.329,stated_Q21,False,
+stated_Q21 vs worst_Q23_Q25,long,3,5,2.76,4.67,0.532,-0.756,worst_Q23_Q25,False,
+stated_Q21 vs worst_Q23_Q25,listen,12,9,11.06,8.4,0.392,0.396,stated_Q21,False,
+stated_Q21 vs worst_Q23_Q25,make,2,3,1.84,2.8,0.215,-0.604,worst_Q23_Q25,False,
+stated_Q21 vs worst_Q23_Q25,provider,2,3,1.84,2.8,0.215,-0.604,worst_Q23_Q25,False,
+stated_Q21 vs worst_Q23_Q25,resources,2,3,1.84,2.8,0.215,-0.604,worst_Q23_Q25,False,
+stated_Q21 vs worst_Q23_Q25,provide,3,2,2.76,1.87,0.189,0.566,stated_Q21,False,
+stated_Q21 vs worst_Q23_Q25,questions,3,2,2.76,1.87,0.189,0.566,stated_Q21,False,
+stated_Q21 vs worst_Q23_Q25,salesman,3,4,2.76,3.73,0.157,-0.434,worst_Q23_Q25,False,
+stated_Q21 vs worst_Q23_Q25,want,3,4,2.76,3.73,0.157,-0.434,worst_Q23_Q25,False,
+stated_Q21 vs worst_Q23_Q25,challenges,4,3,3.69,2.8,0.131,0.396,stated_Q21,False,
+stated_Q21 vs worst_Q23_Q25,services,4,5,3.69,4.67,0.125,-0.341,worst_Q23_Q25,False,
+stated_Q21 vs worst_Q23_Q25,issues,5,6,4.61,5.6,0.104,-0.282,worst_Q23_Q25,False,
+stated_Q21 vs worst_Q23_Q25,time,5,6,4.61,5.6,0.104,-0.282,worst_Q23_Q25,False,
+stated_Q21 vs worst_Q23_Q25,work,7,8,6.45,7.47,0.08,-0.211,worst_Q23_Q25,False,
+stated_Q21 vs worst_Q23_Q25,customer,11,12,10.14,11.2,0.057,-0.144,worst_Q23_Q25,False,
+stated_Q21 vs worst_Q23_Q25,understand,9,8,8.29,7.47,0.047,0.151,stated_Q21,False,
+stated_Q21 vs worst_Q23_Q25,company,8,8,7.37,7.47,0.001,-0.019,worst_Q23_Q25,False,
+stated_Q21 vs worst_Q23_Q25,focus,3,3,2.76,2.8,0.0,-0.019,worst_Q23_Q25,False,
+stated_Q21 vs worst_Q23_Q25,knows,4,4,3.69,3.73,0.0,-0.019,worst_Q23_Q25,False,
+stated_Q21 vs worst_Q23_Q25,money,3,3,2.76,2.8,0.0,-0.019,worst_Q23_Q25,False,
+stated_Q21 vs worst_Q23_Q25,personal,3,3,2.76,2.8,0.0,-0.019,worst_Q23_Q25,False,
+stated_Q21 vs worst_Q23_Q25,selling,3,3,2.76,2.8,0.0,-0.019,worst_Q23_Q25,False,
+stated_Q21 vs worst_Q23_Q25,specific,3,3,2.76,2.8,0.0,-0.019,worst_Q23_Q25,False,
+stated_Q21 vs worst_Q23_Q25,technical,3,3,2.76,2.8,0.0,-0.019,worst_Q23_Q25,False,
+stated_Q21 vs worst_Q23_Q25,think,3,3,2.76,2.8,0.0,-0.019,worst_Q23_Q25,False,

@@ -1,0 +1,5 @@
+output_id,metric,value,note
+L20261204-09,Q3_beyond_noise,True,silhouette 0.517 vs null 95th pct 0.491 (p 0.0299); k 2; sizes 1:3; 2:36
+L20261204-09,Q8_beyond_noise,False,silhouette 0.321 vs null 95th pct 0.447 (p 0.6611); k 2; sizes 1:5; 2:34
+L20261204-09,Q13_beyond_noise,False,silhouette 0.435 vs null 95th pct 0.444 (p 0.0565); k 2; sizes 1:2; 2:37
+L20261204-09,null_draws,300,seed 20261204
