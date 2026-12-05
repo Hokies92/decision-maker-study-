@@ -24,7 +24,7 @@ URL = (RUN / "artifact_url.txt").read_text().strip() if (RUN / "artifact_url.txt
 
 
 def S(oid):
-    s = pd.read_csv(lc.OUT / f"{oid}_summary.csv", keep_default_na=False)
+    s = pd.read_csv(lc.OUT / f"{oid}_summary.csv", keep_default_na=False, dtype=str)
     return {r.metric: (r.value, r.note) for r in s.itertuples()}
 
 

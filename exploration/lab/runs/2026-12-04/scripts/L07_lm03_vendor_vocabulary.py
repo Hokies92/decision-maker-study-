@@ -155,7 +155,7 @@ def main():
     bx.set_xlim(0, 22)
     bx.set_xlabel("vendor terms in the lexicon group: dotted = all terms, filled = terms decision-makers ever used (uses after each term)", fontsize=8)
     bx.set_title("Which of the vendor's words ever appear, by gate", loc="left", fontsize=10)
-    s = {m: v for m, v, _ in [(r.metric, r.value, r.note) for r in pd.read_csv(lc.OUT / f"{OID}_summary.csv").itertuples()]}
+    s = {m: v for m, v, _ in [(r.metric, r.value, r.note) for r in pd.read_csv(lc.OUT / f"{OID}_summary.csv", keep_default_na=False, dtype=str).itertuples()]}
     fig.suptitle(f"Decision-makers rarely speak the vendor's language: {s['lexicon_terms_ever_used']} of {s['dictionary_terms']} vendor terms ever appear in "
                  f"{int(F.answers.sum()):,} written answers", x=0.01, ha="left", fontsize=10.5)
     lc.footer(fig, f"{OID} · LM03 dictionary-based content analysis (Stone et al. 1966; Pennebaker et al. 2015) — method candidate · dictionary: "

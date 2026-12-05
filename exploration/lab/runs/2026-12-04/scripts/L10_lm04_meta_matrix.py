@@ -44,7 +44,7 @@ def rd(p):
 
 
 def summ(oid):
-    s = rd(f"{TD}{oid}_summary.csv")
+    s = pd.read_csv(lc.ROOT / f"{TD}{oid}_summary.csv", keep_default_na=False, dtype=str)
     return {r.metric: (r.value, r.note) for r in s.itertuples()}
 
 
