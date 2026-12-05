@@ -1,0 +1,19 @@
+item,line,groups,chi2,df,p,min_expected,expected_ok,cramers_v,n,detectable_w_80pct_power,p_bh,differs_after_bh
+Q15_1,Frequency of contact with salespeople,3,2.0915,2,0.3514,26.5078,True,0.081,319,0.174,0.9122,False
+Q15_1,Company employees,3,0.8347,2,0.6588,44.4953,True,0.0512,319,0.174,0.9122,False
+Q15_1,Function (IT vs business),2,3.0108,1,0.0827,75.2633,True,0.0972,319,0.157,0.5262,False
+Q15_2,Frequency of contact with salespeople,3,0.4975,2,0.7798,23.6991,True,0.0395,319,0.174,0.9249,False
+Q15_2,Company employees,3,1.5326,2,0.4647,39.7806,True,0.0693,319,0.174,0.9122,False
+Q15_2,Function (IT vs business),2,1.6758,1,0.1955,67.2884,True,0.0725,319,0.157,0.8798,False
+Q15_3,Frequency of contact with salespeople,3,0.1774,2,0.9151,15.2727,True,0.0236,319,0.174,0.9249,False
+Q15_3,Company employees,3,0.1561,2,0.9249,25.6364,True,0.0221,319,0.174,0.9249,False
+Q15_3,Function (IT vs business),2,3.4279,1,0.0641,43.3636,True,0.1037,319,0.157,0.5262,False
+Q15_4,Frequency of contact with salespeople,3,1.3074,2,0.5201,14.395,True,0.064,319,0.174,0.9122,False
+Q15_4,Company employees,3,0.2211,2,0.8953,24.163,True,0.0263,319,0.174,0.9249,False
+Q15_4,Function (IT vs business),2,0.0499,1,0.8233,40.8715,True,0.0125,319,0.157,0.9249,False
+Q15_5,Frequency of contact with salespeople,3,2.3564,2,0.3078,13.3417,True,0.0859,319,0.174,0.9122,False
+Q15_5,Company employees,3,0.8741,2,0.6459,22.395,True,0.0523,319,0.174,0.9122,False
+Q15_5,Function (IT vs business),2,0.2444,1,0.621,37.8809,True,0.0277,319,0.157,0.9122,False
+Q15_6,Frequency of contact with salespeople,3,0.9394,2,0.6252,6.6708,True,0.0543,319,0.174,0.9122,False
+Q15_6,Company employees,3,1.1052,2,0.5755,11.1975,True,0.0589,319,0.174,0.9122,False
+Q15_6,Function (IT vs business),2,2.9167,1,0.0877,18.9404,True,0.0956,319,0.157,0.5262,False

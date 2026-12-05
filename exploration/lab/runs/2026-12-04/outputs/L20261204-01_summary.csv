@@ -1,0 +1,7 @@
+output_id,metric,value,note
+L20261204-01,family_tests,9,"Q10, Q14, Q8_1–Q8_7; fixed before looking"
+L20261204-01,family_testable_after_R15,9,expected counts >= 5 (with fallback banding where needed)
+L20261204-01,family_significant_after_bh,3,"Benjamini–Hochberg within the family, alpha 0.05"
+L20261204-01,family_items_where_france_highest,3,top band share
+L20261204-01,reference_Q9_p,0.00035,"re-run of the 2026-12-03 result, 3 bands"
+L20261204-01,control_items_where_france_highest,0,of 4 negatively worded Q12 items

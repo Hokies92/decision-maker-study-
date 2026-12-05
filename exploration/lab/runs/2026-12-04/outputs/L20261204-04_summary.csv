@@ -1,0 +1,9 @@
+output_id,metric,value,note
+L20261204-04,q13_items,9,
+L20261204-04,q13_differentiator_class,2,Q13_2; Q13_3
+L20261204-04,q13_table_stakes_class,2,Q13_1; Q13_8
+L20261204-04,q13_split_class,5,Q13_4; Q13_5; Q13_6; Q13_7; Q13_9
+L20261204-04,q13_important_any_min,0.8934,lowest share calling an item important at all
+L20261204-04,q13_spearman_importance_vs_differentiator,0.837,p 0.005; 9 items of one question
+L20261204-04,q19_top_item,Q19_6,very important 39.2%
+L20261204-04,q19_top_separated,False,not established gap to item above (2.5 pts; worst-case SE 5.4)
