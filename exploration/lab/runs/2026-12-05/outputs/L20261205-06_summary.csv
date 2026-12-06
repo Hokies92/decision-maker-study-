@@ -1,0 +1,18 @@
+output_id,metric,value,note
+L20261205-06,dictionary_forms,47,fixed before counting; 4 categories
+L20261205-06,answers_best,573,4096 words
+L20261205-06,answers_worst,523,3233 words
+L20261205-06,vendor_side_per_1000_best,24.66,
+L20261205-06,vendor_side_per_1000_worst,34.02,
+L20261205-06,vendor_side_leans_to,worst,p_bh 0.038925
+L20261205-06,self_per_1000_best,19.53,
+L20261205-06,self_per_1000_worst,16.08,
+L20261205-06,self_leans_to,neither (BH),p_bh 0.330419
+L20261205-06,own_side_per_1000_best,21.73,
+L20261205-06,own_side_per_1000_worst,10.83,
+L20261205-06,own_side_leans_to,best,p_bh 0.001075
+L20261205-06,vendor_side_per_1000_stated,37.81,Q21
+L20261205-06,share_best_answers_naming_vendor_side,0.1152,
+L20261205-06,share_worst_answers_naming_vendor_side,0.1205,
+L20261205-06,share_best_answers_naming_self_or_own,0.2059,
+L20261205-06,share_worst_answers_naming_self_or_own,0.1224,

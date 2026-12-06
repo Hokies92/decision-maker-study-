@@ -1,0 +1,15 @@
+output_id,metric,value,note
+L20261205-01,options_ranked,10,"Q1_1–Q1_10; Q1_11 'Other' kept in file, not ranked"
+L20261205-01,top_option,Q1_3,"Understand our business, culture, and how to help us execute"
+L20261205-01,top_share,0.4953,all respondents
+L20261205-01,second_option,Q1_2,Focus on helping us realize an end result
+L20261205-01,second_share,0.4514,
+L20261205-01,top_vs_second,not separated,worst-case bound for two answers of the same people
+L20261205-01,bottom_option,Q1_9,Strong ability to communicate in our language
+L20261205-01,bottom_share,0.0502,
+L20261205-01,not_separated_from_top,Q1_2,options within the worst-case bound of the top option
+L20261205-01,separated_steps,2,of 9 neighbouring pairs
+L20261205-01,function_differs_bh,0,none
+L20261205-01,largest_function_gap_item,Q1_4,8.3 pts
+L20261205-01,kendall_tau_itdm_bdm,0.733,order agreement of the ten shares (p 0.00221)
+L20261205-01,other_share,0.0031,Q1_11

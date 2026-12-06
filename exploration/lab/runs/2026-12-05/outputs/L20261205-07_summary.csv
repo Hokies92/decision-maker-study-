@@ -1,0 +1,15 @@
+output_id,metric,value,note
+L20261205-07,groups,39,usable groups of 11 non-overlapping dimensions
+L20261205-07,columns,24,6 channels × 4 answers
+L20261205-07,total_inertia,0.05301,mean of the six channel tables' inertias
+L20261205-07,axis1_share,0.4805,
+L20261205-07,axis2_share,0.126,
+L20261205-07,axis1_positive_answers,Twitter: Occasionally; Twitter: Frequently; LinkedIn: Frequently,largest contributions
+L20261205-07,axis1_negative_answers,Letter/mail: Rarely; LinkedIn: Rarely; Phone: Rarely,
+L20261205-07,axis1_positive_groups,C-level (Level — combined); C-level (Level — IT decision-makers); Europe (Headquarters region),
+L20261205-07,axis1_negative_groups,North America (Headquarters region); United States (Headquarters country); $10 billion or greater (Company revenue),
+L20261205-07,axis2_positive_answers,Voicemail: Never; LinkedIn: Never; Letter/mail: Frequently,
+L20261205-07,axis2_negative_answers,LinkedIn: Occasionally; Twitter: Rarely; Letter/mail: Rarely,
+L20261205-07,axis2_positive_groups,Director (Level — business decision-makers); Exclusively businesses (Company's own customers (B2B/B2C)); Germany (Headquarters country),
+L20261205-07,axis2_negative_groups,Consumers and businesses roughly equally (Company's own customers (B2B/B2C)); United States (Headquarters country); North America (Headquarters region),
+L20261205-07,clevel_groups_axis1,C-level (Level — IT decision-makers) +0.505; C-level (Level — combined) +0.428,

@@ -1,0 +1,13 @@
+frame,frame_label,category,answers,words,count,per_1000_words,lo,hi,answers_using,share_answers_using,share_lo,share_hi,G2_best_vs_worst,p,p_bh,log2_ratio_best_over_worst,best_vs_worst_leans_to
+differentiator,Q21 stated (in general),"self (I, me, my)",307,2063,71,34.42,26.88,43.41,57,0.1857,0.1462,0.233,1.203,0.272726,0.330419,0.275,neither (BH)
+differentiator,Q21 stated (in general),"own side (we, us, our)",307,2063,53,25.69,19.24,33.6,37,0.1205,0.0887,0.1617,13.277,0.000269,0.001075,0.993,best
+differentiator,Q21 stated (in general),"vendor side (they, he, she)",307,2063,78,37.81,29.89,47.19,58,0.1889,0.1491,0.2365,5.459,0.019462,0.038925,-0.464,worst
+differentiator,Q21 stated (in general),"you, your",307,2063,2,0.97,0.12,3.5,2,0.0065,0.0018,0.0234,0.947,0.330419,0.330419,-0.682,neither (BH)
+best,"best (Q22, Q24)","self (I, me, my)",573,4096,80,19.53,15.49,24.31,62,0.1082,0.0853,0.1363,1.203,0.272726,0.330419,0.275,neither (BH)
+best,"best (Q22, Q24)","own side (we, us, our)",573,4096,89,21.73,17.45,26.74,63,0.1099,0.0869,0.1382,13.277,0.000269,0.001075,0.993,best
+best,"best (Q22, Q24)","vendor side (they, he, she)",573,4096,101,24.66,20.08,29.96,66,0.1152,0.0916,0.1439,5.459,0.019462,0.038925,-0.464,worst
+best,"best (Q22, Q24)","you, your",573,4096,7,1.71,0.69,3.52,7,0.0122,0.0059,0.025,0.947,0.330419,0.330419,-0.682,neither (BH)
+worst,"worst (Q23, Q25)","self (I, me, my)",523,3233,52,16.08,12.01,21.09,41,0.0784,0.0583,0.1046,1.203,0.272726,0.330419,0.275,neither (BH)
+worst,"worst (Q23, Q25)","own side (we, us, our)",523,3233,35,10.83,7.54,15.06,28,0.0535,0.0373,0.0763,13.277,0.000269,0.001075,0.993,best
+worst,"worst (Q23, Q25)","vendor side (they, he, she)",523,3233,110,34.02,27.96,41.01,63,0.1205,0.0953,0.1512,5.459,0.019462,0.038925,-0.464,worst
+worst,"worst (Q23, Q25)","you, your",523,3233,9,2.78,1.27,5.28,8,0.0153,0.0078,0.0299,0.947,0.330419,0.330419,-0.682,neither (BH)

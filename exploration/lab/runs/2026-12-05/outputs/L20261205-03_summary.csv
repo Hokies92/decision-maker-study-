@@ -1,0 +1,13 @@
+output_id,metric,value,note
+L20261205-03,all_q5_over_40pct,0.4703,Wilson 0.4162–0.5251
+L20261205-03,all_q5_up_to_20pct,0.2947,
+L20261205-03,all_q5_median_band,21%-40%,
+L20261205-03,all_q6_none,0.0909,
+L20261205-03,all_q6_three_or_more,0.3259,Wilson 0.2768–0.3791
+L20261205-03,all_q6_median_band,2,appointments a week
+L20261205-03,clevel_q5_over_40pct,0.6346,Wilson 0.4987–0.752; n 52
+L20261205-03,clevel_q6_three_or_more,0.5576,Wilson 0.4233–0.684
+L20261205-03,manager_q5_over_40pct,0.4054,
+L20261205-03,clevel_vs_manager_q5_intervals_overlap,True,interval overlap only; no test here
+L20261205-03,itdm_q5_over_40pct,0.4561,
+L20261205-03,bdm_q5_over_40pct,0.4843,
