@@ -2,6 +2,8 @@
 
 Daily analysis lab, third run. Exploration only: nothing here is canon, and nothing here is a finding until Scott accepts it.
 
+**Published page (private until shared):** https://claude.ai/artifact/XCZSk5tB7pLKyj2r4YcVY8
+
 ## Reading taken (unattended run)
 
 - **Authority.** Scott's order of 2026-12-03 (stored lab prompt). `GOVERNANCE.md` on `main` is 1.3.0; the lane rules proposed in PR #62 and PR #66 (§14) are followed where they apply: validity engine, content as data, verdicts only from @Hokies92, nothing made canon. The lab's shape (10 analyses, `exploration/lab/`, branch `explore/lab-<date>`) follows Scott's order.
