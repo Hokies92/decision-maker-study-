@@ -1,0 +1,847 @@
+item,gate,dimension_id,line,source_flag,lab_result,p,p_bh,cramers_v,groups,small_groups_in_line,sheet,cell
+Q3_1,ACCESS,D-CONTACTFREQ,Frequency of contact with salespeople,significant,no difference found,0.199317,0.507519,0.097,3,0,Sales Engagement,D226
+Q3_1,ACCESS,D-COUNTRY,Headquarters country,significant,differs (BH),0.000529,0.013857,0.196,4,1,Main Page,V226
+Q3_1,ACCESS,D-EMPLOYEES,Company employees,significant,differs (BH),3.8e-05,0.002334,0.217,3,0,Company Size & Revenue,D226
+Q3_1,ACCESS,D-FUNCTION,Function (IT vs business),not_significant,no difference found,0.846054,0.92608,0.051,2,0,Main Page,D226
+Q3_1,ACCESS,D-INDUSTRY7,Industry — 7 groups,not_significant,no difference found,0.733387,0.900598,0.106,6,1,Industry 7,D226
+Q3_1,ACCESS,D-LEVEL,Level — combined,not_significant,no difference found,0.096047,0.35833,0.13,4,0,Main Page,Q226
+Q3_1,ACCESS,D-LEVEL-BUS,Level — business decision-makers,not_significant,no difference found,0.598959,0.843737,0.099,3,1,Main Page,L226
+Q3_1,ACCESS,D-LEVEL-IT,Level — IT decision-makers,significant,differs (BH),0.001206,0.024873,0.247,3,1,Main Page,G226
+Q3_1,ACCESS,D-REGION,Headquarters region,significant,p<0.05 before correction only,0.031777,0.203228,0.166,2,0,Main Page,AB226
+Q3_1,ACCESS,D-REVENUE,Company revenue,not_significant,no difference found,0.151684,0.455171,0.134,4,4,Company Size & Revenue,H226
+Q3_1,ACCESS,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,no difference found,0.717968,0.897215,0.092,5,0,Sales Engagement,H226
+Q3_2,ACCESS,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,no difference found,0.390386,0.703975,0.099,3,0,Sales Engagement,D232
+Q3_2,ACCESS,D-COUNTRY,Headquarters country,not_significant,no difference found,0.292733,0.614193,0.107,4,1,Main Page,V232
+Q3_2,ACCESS,D-EMPLOYEES,Company employees,not_significant,no difference found,0.20031,0.507698,0.116,3,0,Company Size & Revenue,D232
+Q3_2,ACCESS,D-FUNCTION,Function (IT vs business),not_significant,no difference found,0.58845,0.839651,0.078,2,0,Main Page,D232
+Q3_2,ACCESS,D-INDUSTRY7,Industry — 7 groups,not_significant,no difference found,0.902287,0.955347,0.072,6,1,Industry 7,D232
+Q3_2,ACCESS,D-LEVEL,Level — combined,not_significant,no difference found,0.26686,0.576421,0.108,4,0,Main Page,Q232
+Q3_2,ACCESS,D-LEVEL-BUS,Level — business decision-makers,not_significant,no difference found,0.748818,0.905165,0.064,3,1,Main Page,L232
+Q3_2,ACCESS,D-LEVEL-IT,Level — IT decision-makers,not_significant,no difference found,0.20866,0.516951,0.141,3,1,Main Page,G232
+Q3_2,ACCESS,D-REGION,Headquarters region,not_significant,no difference found,0.425362,0.737914,0.093,2,0,Main Page,AB232
+Q3_2,ACCESS,D-REVENUE,Company revenue,not_significant,no difference found,0.684213,0.875457,0.086,4,4,Company Size & Revenue,H232
+Q3_2,ACCESS,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,no difference found,0.944789,0.975758,0.067,5,0,Sales Engagement,H232
+Q3_3,ACCESS,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,no difference found,0.909094,0.956026,0.04,3,0,Sales Engagement,D238
+Q3_3,ACCESS,D-COUNTRY,Headquarters country,not_significant,no difference found,0.467775,0.763431,0.095,4,1,Main Page,V238
+Q3_3,ACCESS,D-EMPLOYEES,Company employees,not_significant,no difference found,0.061224,0.273768,0.119,3,0,Company Size & Revenue,D238
+Q3_3,ACCESS,D-FUNCTION,Function (IT vs business),not_significant,no difference found,0.206141,0.513839,0.1,2,0,Main Page,D238
+Q3_3,ACCESS,D-INDUSTRY7,Industry — 7 groups,not_significant,no difference found,0.249655,0.558173,0.147,6,1,Industry 7,D238
+Q3_3,ACCESS,D-LEVEL,Level — combined,not_significant,no difference found,0.225328,0.5393,0.113,4,0,Main Page,Q238
+Q3_3,ACCESS,D-LEVEL-BUS,Level — business decision-makers,not_significant,no difference found,0.421343,0.737914,0.117,3,1,Main Page,L238
+Q3_3,ACCESS,D-LEVEL-IT,Level — IT decision-makers,not_significant,no difference found,0.68604,0.875457,0.071,3,1,Main Page,G238
+Q3_3,ACCESS,D-REGION,Headquarters region,not_significant,no difference found,0.109045,0.38329,0.118,2,0,Main Page,AB238
+Q3_3,ACCESS,D-REVENUE,Company revenue,not_significant,no difference found,0.458692,0.761253,0.099,4,4,Company Size & Revenue,H238
+Q3_3,ACCESS,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,no difference found,0.977222,0.990715,0.038,5,0,Sales Engagement,H238
+Q3_4,ACCESS,D-CONTACTFREQ,Frequency of contact with salespeople,significant,differs (BH),0.000832,0.019075,0.172,3,0,Sales Engagement,D244
+Q3_4,ACCESS,D-COUNTRY,Headquarters country,significant,p<0.05 before correction only,0.028856,0.191367,0.15,4,1,Main Page,V244
+Q3_4,ACCESS,D-EMPLOYEES,Company employees,not_significant,no difference found,0.563184,0.822224,0.087,3,0,Company Size & Revenue,D244
+Q3_4,ACCESS,D-FUNCTION,Function (IT vs business),not_significant,no difference found,0.206295,0.513839,0.12,2,0,Main Page,D244
+Q3_4,ACCESS,D-INDUSTRY7,Industry — 7 groups,significant,no difference found,0.050342,0.24503,0.173,6,1,Industry 7,D244
+Q3_4,ACCESS,D-LEVEL,Level — combined,significant,differs (BH),0.001833,0.032524,0.181,4,0,Main Page,Q244
+Q3_4,ACCESS,D-LEVEL-BUS,Level — business decision-makers,not_significant,no difference found,0.842432,0.92608,0.071,3,1,Main Page,L244
+Q3_4,ACCESS,D-LEVEL-IT,Level — IT decision-makers,significant,differs (BH),0.000321,0.011756,0.266,3,1,Main Page,G244
+Q3_4,ACCESS,D-REGION,Headquarters region,significant,differs (BH),0.002457,0.037882,0.212,2,0,Main Page,AB244
+Q3_4,ACCESS,D-REVENUE,Company revenue,significant,no difference found,0.3813,0.692129,0.11,4,4,Company Size & Revenue,H244
+Q3_4,ACCESS,D-SELLSTO,Company's own customers (B2B/B2C),significant,p<0.05 before correction only,0.007787,0.095169,0.18,5,0,Sales Engagement,H244
+Q3_5,ACCESS,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,no difference found,0.076857,0.320239,0.115,3,0,Sales Engagement,D250
+Q3_5,ACCESS,D-COUNTRY,Headquarters country,significant,differs (BH),0.0018,0.032524,0.184,4,1,Main Page,V250
+Q3_5,ACCESS,D-EMPLOYEES,Company employees,not_significant,no difference found,0.125332,0.408281,0.106,3,0,Company Size & Revenue,D250
+Q3_5,ACCESS,D-FUNCTION,Function (IT vs business),significant,p<0.05 before correction only,0.004664,0.063523,0.183,2,0,Main Page,D250
+Q3_5,ACCESS,D-INDUSTRY7,Industry — 7 groups,significant,p<0.05 before correction only,0.039342,0.218569,0.196,6,1,Industry 7,D250
+Q3_5,ACCESS,D-LEVEL,Level — combined,significant,differs (BH),7e-06,0.000686,0.23,4,0,Main Page,Q250
+Q3_5,ACCESS,D-LEVEL-BUS,Level — business decision-makers,significant,no difference found,0.365398,0.674767,0.12,3,1,Main Page,L250
+Q3_5,ACCESS,D-LEVEL-IT,Level — IT decision-makers,significant,differs (BH),0.001603,0.030404,0.243,3,1,Main Page,G250
+Q3_5,ACCESS,D-REGION,Headquarters region,significant,differs (BH),6.8e-05,0.003414,0.245,2,0,Main Page,AB250
+Q3_5,ACCESS,D-REVENUE,Company revenue,significant,differs (BH),0.00243,0.037882,0.233,4,4,Company Size & Revenue,H250
+Q3_5,ACCESS,D-SELLSTO,Company's own customers (B2B/B2C),significant,differs (BH),1.4e-05,0.001074,0.295,5,0,Sales Engagement,H250
+Q3_6,ACCESS,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,no difference found,0.350675,0.673351,0.102,3,0,Sales Engagement,D256
+Q3_6,ACCESS,D-COUNTRY,Headquarters country,significant,differs (BH),0.0,1e-06,0.25,4,1,Main Page,V256
+Q3_6,ACCESS,D-EMPLOYEES,Company employees,not_significant,no difference found,0.142867,0.441444,0.123,3,0,Company Size & Revenue,D256
+Q3_6,ACCESS,D-FUNCTION,Function (IT vs business),not_significant,no difference found,0.854307,0.92608,0.049,2,0,Main Page,D256
+Q3_6,ACCESS,D-INDUSTRY7,Industry — 7 groups,not_significant,no difference found,0.946051,0.975758,0.081,6,1,Industry 7,D256
+Q3_6,ACCESS,D-LEVEL,Level — combined,not_significant,p<0.05 before correction only,0.013801,0.130876,0.158,4,0,Main Page,Q256
+Q3_6,ACCESS,D-LEVEL-BUS,Level — business decision-makers,not_significant,no difference found,0.402122,0.720415,0.12,3,1,Main Page,L256
+Q3_6,ACCESS,D-LEVEL-IT,Level — IT decision-makers,not_significant,no difference found,0.146244,0.446857,0.152,3,1,Main Page,G256
+Q3_6,ACCESS,D-REGION,Headquarters region,significant,differs (BH),0.0,0.0,0.417,2,0,Main Page,AB256
+Q3_6,ACCESS,D-REVENUE,Company revenue,not_significant,p<0.05 before correction only,0.024822,0.181444,0.166,4,4,Company Size & Revenue,H256
+Q3_6,ACCESS,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,no difference found,0.438526,0.745746,0.112,5,0,Sales Engagement,H256
+Q4_1,ACCESS,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,no difference found,0.599366,0.843737,0.066,3,0,Sales Engagement,D262
+Q4_1,ACCESS,D-COUNTRY,Headquarters country,not_significant,p<0.05 before correction only,0.008247,0.098604,0.166,4,1,Main Page,V262
+Q4_1,ACCESS,D-EMPLOYEES,Company employees,not_significant,no difference found,0.789591,0.919247,0.052,3,0,Company Size & Revenue,D262
+Q4_1,ACCESS,D-FUNCTION,Function (IT vs business),not_significant,no difference found,0.15274,0.455171,0.109,2,0,Main Page,D262
+Q4_1,ACCESS,D-INDUSTRY7,Industry — 7 groups,not_significant,no difference found,0.532116,0.801819,0.116,6,1,Industry 7,D262
+Q4_1,ACCESS,D-LEVEL,Level — combined,not_significant,no difference found,0.288085,0.611764,0.107,4,0,Main Page,Q262
+Q4_1,ACCESS,D-LEVEL-BUS,Level — business decision-makers,not_significant,no difference found,0.204906,0.513839,0.15,3,1,Main Page,L262
+Q4_1,ACCESS,D-LEVEL-IT,Level — IT decision-makers,not_significant,no difference found,0.494803,0.779775,0.107,3,1,Main Page,G262
+Q4_1,ACCESS,D-REGION,Headquarters region,significant,p<0.05 before correction only,0.02032,0.162942,0.156,2,0,Main Page,AB262
+Q4_1,ACCESS,D-REVENUE,Company revenue,not_significant,no difference found,0.567363,0.823351,0.088,4,4,Company Size & Revenue,H262
+Q4_1,ACCESS,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,no difference found,0.738491,0.900598,0.079,5,0,Sales Engagement,H262
+Q4_2,ACCESS,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,no difference found,0.759483,0.905732,0.054,3,0,Sales Engagement,D268
+Q4_2,ACCESS,D-COUNTRY,Headquarters country,not_significant,no difference found,0.837292,0.92608,0.067,4,1,Main Page,V268
+Q4_2,ACCESS,D-EMPLOYEES,Company employees,not_significant,p<0.05 before correction only,0.043914,0.230672,0.124,3,0,Company Size & Revenue,D268
+Q4_2,ACCESS,D-FUNCTION,Function (IT vs business),not_significant,no difference found,0.216131,0.52832,0.098,2,0,Main Page,D268
+Q4_2,ACCESS,D-INDUSTRY7,Industry — 7 groups,not_significant,p<0.05 before correction only,0.047482,0.237408,0.192,6,1,Industry 7,D268
+Q4_2,ACCESS,D-LEVEL,Level — combined,not_significant,p<0.05 before correction only,0.037257,0.218569,0.145,4,0,Main Page,Q268
+Q4_2,ACCESS,D-LEVEL-BUS,Level — business decision-makers,significant,no difference found,0.056272,0.262287,0.202,3,1,Main Page,L268
+Q4_2,ACCESS,D-LEVEL-IT,Level — IT decision-makers,not_significant,no difference found,0.668156,0.875457,0.074,3,1,Main Page,G268
+Q4_2,ACCESS,D-REGION,Headquarters region,not_significant,no difference found,0.84529,0.92608,0.032,2,0,Main Page,AB268
+Q4_2,ACCESS,D-REVENUE,Company revenue,not_significant,no difference found,0.253447,0.561776,0.124,4,4,Company Size & Revenue,H268
+Q4_2,ACCESS,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,no difference found,0.223791,0.5393,0.134,5,0,Sales Engagement,H268
+Q4_3,ACCESS,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,no difference found,0.161172,0.470055,0.101,3,0,Sales Engagement,D274
+Q4_3,ACCESS,D-COUNTRY,Headquarters country,not_significant,no difference found,0.098215,0.35833,0.131,4,1,Main Page,V274
+Q4_3,ACCESS,D-EMPLOYEES,Company employees,not_significant,no difference found,0.392538,0.705543,0.08,3,0,Company Size & Revenue,D274
+Q4_3,ACCESS,D-FUNCTION,Function (IT vs business),not_significant,no difference found,0.764286,0.905732,0.041,2,0,Main Page,D274
+Q4_3,ACCESS,D-INDUSTRY7,Industry — 7 groups,not_significant,no difference found,0.952242,0.975758,0.061,6,1,Industry 7,D274
+Q4_3,ACCESS,D-LEVEL,Level — combined,not_significant,no difference found,0.308471,0.637815,0.106,4,0,Main Page,Q274
+Q4_3,ACCESS,D-LEVEL-BUS,Level — business decision-makers,not_significant,no difference found,0.503173,0.788232,0.109,3,1,Main Page,L274
+Q4_3,ACCESS,D-LEVEL-IT,Level — IT decision-makers,not_significant,p<0.05 before correction only,0.045605,0.234416,0.181,3,1,Main Page,G274
+Q4_3,ACCESS,D-REGION,Headquarters region,not_significant,no difference found,0.523937,0.801819,0.064,2,0,Main Page,AB274
+Q4_3,ACCESS,D-REVENUE,Company revenue,not_significant,no difference found,0.991893,0.993699,0.039,4,4,Company Size & Revenue,H274
+Q4_3,ACCESS,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,no difference found,0.247212,0.555997,0.127,5,0,Sales Engagement,H274
+Q4_4,ACCESS,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,no difference found,0.239483,0.553583,0.095,3,0,Sales Engagement,D280
+Q4_4,ACCESS,D-COUNTRY,Headquarters country,significant,differs (BH),0.000692,0.016555,0.234,4,1,Main Page,V280
+Q4_4,ACCESS,D-EMPLOYEES,Company employees,not_significant,no difference found,0.947533,0.975758,0.034,3,0,Company Size & Revenue,D280
+Q4_4,ACCESS,D-FUNCTION,Function (IT vs business),not_significant,no difference found,0.174783,0.480203,0.105,2,0,Main Page,D280
+Q4_4,ACCESS,D-INDUSTRY7,Industry — 7 groups,not_significant,no difference found,0.659667,0.873213,0.103,6,1,Industry 7,D280
+Q4_4,ACCESS,D-LEVEL,Level — combined,not_significant,no difference found,0.243377,0.555997,0.114,4,0,Main Page,Q280
+Q4_4,ACCESS,D-LEVEL-BUS,Level — business decision-makers,not_significant,no difference found,0.412504,0.731862,0.112,3,1,Main Page,L280
+Q4_4,ACCESS,D-LEVEL-IT,Level — IT decision-makers,not_significant,no difference found,0.52393,0.801819,0.093,3,1,Main Page,G280
+Q4_4,ACCESS,D-REGION,Headquarters region,significant,differs (BH),0.000626,0.015655,0.215,2,0,Main Page,AB280
+Q4_4,ACCESS,D-REVENUE,Company revenue,not_significant,no difference found,0.335989,0.667127,0.113,4,4,Company Size & Revenue,H280
+Q4_4,ACCESS,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,no difference found,0.051449,0.248217,0.172,5,0,Sales Engagement,H280
+Q5,ACCESS,D-CONTACTFREQ,Frequency of contact with salespeople,significant,p<0.05 before correction only,0.031105,0.201266,0.147,3,0,Sales Engagement,D286
+Q5,ACCESS,D-COUNTRY,Headquarters country,significant,differs (BH),0.000493,0.013555,0.178,4,1,Main Page,V286
+Q5,ACCESS,D-EMPLOYEES,Company employees,significant,differs (BH),0.00044,0.013436,0.196,3,0,Company Size & Revenue,D286
+Q5,ACCESS,D-FUNCTION,Function (IT vs business),not_significant,no difference found,0.072529,0.306854,0.164,2,0,Main Page,D286
+Q5,ACCESS,D-INDUSTRY7,Industry — 7 groups,not_significant,no difference found,0.239551,0.553583,0.144,6,1,Industry 7,D286
+Q5,ACCESS,D-LEVEL,Level — combined,significant,differs (BH),0.000111,0.004708,0.187,4,0,Main Page,Q286
+Q5,ACCESS,D-LEVEL-BUS,Level — business decision-makers,not_significant,no difference found,0.093332,0.356475,0.196,3,1,Main Page,L286
+Q5,ACCESS,D-LEVEL-IT,Level — IT decision-makers,significant,p<0.05 before correction only,0.004827,0.063523,0.225,3,1,Main Page,G286
+Q5,ACCESS,D-REGION,Headquarters region,significant,differs (BH),0.000144,0.005647,0.267,2,0,Main Page,AB286
+Q5,ACCESS,D-REVENUE,Company revenue,significant,differs (BH),0.00248,0.037882,0.179,4,4,Company Size & Revenue,H286
+Q5,ACCESS,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,no difference found,0.301067,0.62577,0.122,5,0,Sales Engagement,H286
+Q6,ACCESS,D-CONTACTFREQ,Frequency of contact with salespeople,significant,differs (BH),1.6e-05,0.00111,0.238,3,0,Sales Engagement,D293
+Q6,ACCESS,D-COUNTRY,Headquarters country,significant,differs (BH),0.0,9e-06,0.246,4,1,Main Page,V293
+Q6,ACCESS,D-EMPLOYEES,Company employees,not_significant,no difference found,0.126196,0.408281,0.166,3,0,Company Size & Revenue,D293
+Q6,ACCESS,D-FUNCTION,Function (IT vs business),not_significant,no difference found,0.96347,0.983133,0.067,2,0,Main Page,D293
+Q6,ACCESS,D-INDUSTRY7,Industry — 7 groups,not_significant,p<0.05 before correction only,0.018045,0.157533,0.188,6,1,Industry 7,D293
+Q6,ACCESS,D-LEVEL,Level — combined,significant,differs (BH),5.4e-05,0.002983,0.214,4,0,Main Page,Q293
+Q6,ACCESS,D-LEVEL-BUS,Level — business decision-makers,significant,p<0.05 before correction only,0.009731,0.104937,0.256,3,1,Main Page,L293
+Q6,ACCESS,D-LEVEL-IT,Level — IT decision-makers,not_significant,differs (BH),0.000432,0.013436,0.262,3,1,Main Page,G293
+Q6,ACCESS,D-REGION,Headquarters region,significant,differs (BH),0.0,5e-06,0.377,2,0,Main Page,AB293
+Q6,ACCESS,D-REVENUE,Company revenue,significant,no difference found,0.18856,0.498597,0.129,4,4,Company Size & Revenue,H293
+Q6,ACCESS,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,no difference found,0.331938,0.661471,0.12,5,0,Sales Engagement,H293
+Q6_bucketed,ACCESS,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,not in the corrected map,,,,,0,Sales Engagement,D309
+Q6_bucketed,ACCESS,D-COUNTRY,Headquarters country,significant,not in the corrected map,,,,,1,Main Page,V309
+Q6_bucketed,ACCESS,D-EMPLOYEES,Company employees,not_significant,not in the corrected map,,,,,0,Company Size & Revenue,D309
+Q6_bucketed,ACCESS,D-FUNCTION,Function (IT vs business),not_significant,not in the corrected map,,,,,0,Main Page,D309
+Q6_bucketed,ACCESS,D-INDUSTRY7,Industry — 7 groups,significant,not in the corrected map,,,,,1,Industry 7,D309
+Q6_bucketed,ACCESS,D-LEVEL,Level — combined,significant,not in the corrected map,,,,,0,Main Page,Q309
+Q6_bucketed,ACCESS,D-LEVEL-BUS,Level — business decision-makers,not_significant,not in the corrected map,,,,,1,Main Page,L309
+Q6_bucketed,ACCESS,D-LEVEL-IT,Level — IT decision-makers,significant,not in the corrected map,,,,,1,Main Page,G309
+Q6_bucketed,ACCESS,D-REGION,Headquarters region,significant,not in the corrected map,,,,,0,Main Page,AB309
+Q6_bucketed,ACCESS,D-REVENUE,Company revenue,significant,not in the corrected map,,,,,4,Company Size & Revenue,H309
+Q6_bucketed,ACCESS,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,not in the corrected map,,,,,0,Sales Engagement,H309
+Q7_1,ACCESS,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,not in the corrected map,,,,,0,Sales Engagement,D316
+Q7_1,ACCESS,D-COUNTRY,Headquarters country,significant,not in the corrected map,,,,,1,Main Page,V316
+Q7_1,ACCESS,D-EMPLOYEES,Company employees,not_significant,not in the corrected map,,,,,0,Company Size & Revenue,D316
+Q7_1,ACCESS,D-FUNCTION,Function (IT vs business),not_significant,not in the corrected map,,,,,0,Main Page,D316
+Q7_1,ACCESS,D-INDUSTRY7,Industry — 7 groups,not_significant,not in the corrected map,,,,,1,Industry 7,D316
+Q7_1,ACCESS,D-LEVEL,Level — combined,not_significant,not in the corrected map,,,,,0,Main Page,Q316
+Q7_1,ACCESS,D-LEVEL-BUS,Level — business decision-makers,not_significant,not in the corrected map,,,,,1,Main Page,L316
+Q7_1,ACCESS,D-LEVEL-IT,Level — IT decision-makers,not_significant,not in the corrected map,,,,,1,Main Page,G316
+Q7_1,ACCESS,D-REGION,Headquarters region,significant,not in the corrected map,,,,,0,Main Page,AB316
+Q7_1,ACCESS,D-REVENUE,Company revenue,not_significant,not in the corrected map,,,,,4,Company Size & Revenue,H316
+Q7_1,ACCESS,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,not in the corrected map,,,,,0,Sales Engagement,H316
+Q7_2,ACCESS,D-CONTACTFREQ,Frequency of contact with salespeople,significant,not in the corrected map,,,,,0,Sales Engagement,D319
+Q7_2,ACCESS,D-COUNTRY,Headquarters country,not_significant,not in the corrected map,,,,,1,Main Page,V319
+Q7_2,ACCESS,D-EMPLOYEES,Company employees,not_significant,not in the corrected map,,,,,0,Company Size & Revenue,D319
+Q7_2,ACCESS,D-FUNCTION,Function (IT vs business),not_significant,not in the corrected map,,,,,0,Main Page,D319
+Q7_2,ACCESS,D-INDUSTRY7,Industry — 7 groups,not_significant,not in the corrected map,,,,,1,Industry 7,D319
+Q7_2,ACCESS,D-LEVEL,Level — combined,not_significant,not in the corrected map,,,,,0,Main Page,Q319
+Q7_2,ACCESS,D-LEVEL-BUS,Level — business decision-makers,not_significant,not in the corrected map,,,,,1,Main Page,L319
+Q7_2,ACCESS,D-LEVEL-IT,Level — IT decision-makers,not_significant,not in the corrected map,,,,,1,Main Page,G319
+Q7_2,ACCESS,D-REGION,Headquarters region,not_significant,not in the corrected map,,,,,0,Main Page,AB319
+Q7_2,ACCESS,D-REVENUE,Company revenue,not_significant,not in the corrected map,,,,,4,Company Size & Revenue,H319
+Q7_2,ACCESS,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,not in the corrected map,,,,,0,Sales Engagement,H319
+Q7_3,ACCESS,D-CONTACTFREQ,Frequency of contact with salespeople,significant,not in the corrected map,,,,,0,Sales Engagement,D322
+Q7_3,ACCESS,D-COUNTRY,Headquarters country,not_significant,not in the corrected map,,,,,1,Main Page,V322
+Q7_3,ACCESS,D-EMPLOYEES,Company employees,not_significant,not in the corrected map,,,,,0,Company Size & Revenue,D322
+Q7_3,ACCESS,D-FUNCTION,Function (IT vs business),significant,not in the corrected map,,,,,0,Main Page,D322
+Q7_3,ACCESS,D-INDUSTRY7,Industry — 7 groups,not_significant,not in the corrected map,,,,,1,Industry 7,D322
+Q7_3,ACCESS,D-LEVEL,Level — combined,significant,not in the corrected map,,,,,0,Main Page,Q322
+Q7_3,ACCESS,D-LEVEL-BUS,Level — business decision-makers,not_significant,not in the corrected map,,,,,1,Main Page,L322
+Q7_3,ACCESS,D-LEVEL-IT,Level — IT decision-makers,not_significant,not in the corrected map,,,,,1,Main Page,G322
+Q7_3,ACCESS,D-REGION,Headquarters region,significant,not in the corrected map,,,,,0,Main Page,AB322
+Q7_3,ACCESS,D-REVENUE,Company revenue,not_significant,not in the corrected map,,,,,4,Company Size & Revenue,H322
+Q7_3,ACCESS,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,not in the corrected map,,,,,0,Sales Engagement,H322
+Q7_4,ACCESS,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,not in the corrected map,,,,,0,Sales Engagement,D325
+Q7_4,ACCESS,D-COUNTRY,Headquarters country,significant,not in the corrected map,,,,,1,Main Page,V325
+Q7_4,ACCESS,D-EMPLOYEES,Company employees,not_significant,not in the corrected map,,,,,0,Company Size & Revenue,D325
+Q7_4,ACCESS,D-FUNCTION,Function (IT vs business),significant,not in the corrected map,,,,,0,Main Page,D325
+Q7_4,ACCESS,D-INDUSTRY7,Industry — 7 groups,not_significant,not in the corrected map,,,,,1,Industry 7,D325
+Q7_4,ACCESS,D-LEVEL,Level — combined,not_significant,not in the corrected map,,,,,0,Main Page,Q325
+Q7_4,ACCESS,D-LEVEL-BUS,Level — business decision-makers,not_significant,not in the corrected map,,,,,1,Main Page,L325
+Q7_4,ACCESS,D-LEVEL-IT,Level — IT decision-makers,not_significant,not in the corrected map,,,,,1,Main Page,G325
+Q7_4,ACCESS,D-REGION,Headquarters region,not_significant,not in the corrected map,,,,,0,Main Page,AB325
+Q7_4,ACCESS,D-REVENUE,Company revenue,not_significant,not in the corrected map,,,,,4,Company Size & Revenue,H325
+Q7_4,ACCESS,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,not in the corrected map,,,,,0,Sales Engagement,H325
+Q7_5,ACCESS,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,not in the corrected map,,,,,0,Sales Engagement,D328
+Q7_5,ACCESS,D-COUNTRY,Headquarters country,significant,not in the corrected map,,,,,1,Main Page,V328
+Q7_5,ACCESS,D-EMPLOYEES,Company employees,not_significant,not in the corrected map,,,,,0,Company Size & Revenue,D328
+Q7_5,ACCESS,D-FUNCTION,Function (IT vs business),not_significant,not in the corrected map,,,,,0,Main Page,D328
+Q7_5,ACCESS,D-INDUSTRY7,Industry — 7 groups,not_significant,not in the corrected map,,,,,1,Industry 7,D328
+Q7_5,ACCESS,D-LEVEL,Level — combined,not_significant,not in the corrected map,,,,,0,Main Page,Q328
+Q7_5,ACCESS,D-LEVEL-BUS,Level — business decision-makers,not_significant,not in the corrected map,,,,,1,Main Page,L328
+Q7_5,ACCESS,D-LEVEL-IT,Level — IT decision-makers,not_significant,not in the corrected map,,,,,1,Main Page,G328
+Q7_5,ACCESS,D-REGION,Headquarters region,significant,not in the corrected map,,,,,0,Main Page,AB328
+Q7_5,ACCESS,D-REVENUE,Company revenue,not_significant,not in the corrected map,,,,,4,Company Size & Revenue,H328
+Q7_5,ACCESS,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,not in the corrected map,,,,,0,Sales Engagement,H328
+Q7_6,ACCESS,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,not in the corrected map,,,,,0,Sales Engagement,D331
+Q7_6,ACCESS,D-COUNTRY,Headquarters country,not_significant,not in the corrected map,,,,,1,Main Page,V331
+Q7_6,ACCESS,D-EMPLOYEES,Company employees,not_significant,not in the corrected map,,,,,0,Company Size & Revenue,D331
+Q7_6,ACCESS,D-FUNCTION,Function (IT vs business),not_significant,not in the corrected map,,,,,0,Main Page,D331
+Q7_6,ACCESS,D-INDUSTRY7,Industry — 7 groups,not_significant,not in the corrected map,,,,,1,Industry 7,D331
+Q7_6,ACCESS,D-LEVEL,Level — combined,not_significant,not in the corrected map,,,,,0,Main Page,Q331
+Q7_6,ACCESS,D-LEVEL-BUS,Level — business decision-makers,not_significant,not in the corrected map,,,,,1,Main Page,L331
+Q7_6,ACCESS,D-LEVEL-IT,Level — IT decision-makers,not_significant,not in the corrected map,,,,,1,Main Page,G331
+Q7_6,ACCESS,D-REGION,Headquarters region,significant,not in the corrected map,,,,,0,Main Page,AB331
+Q7_6,ACCESS,D-REVENUE,Company revenue,not_significant,not in the corrected map,,,,,4,Company Size & Revenue,H331
+Q7_6,ACCESS,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,not in the corrected map,,,,,0,Sales Engagement,H331
+Q7_7,ACCESS,D-CONTACTFREQ,Frequency of contact with salespeople,significant,not in the corrected map,,,,,0,Sales Engagement,D334
+Q7_7,ACCESS,D-COUNTRY,Headquarters country,not_significant,not in the corrected map,,,,,1,Main Page,V334
+Q7_7,ACCESS,D-EMPLOYEES,Company employees,not_significant,not in the corrected map,,,,,0,Company Size & Revenue,D334
+Q7_7,ACCESS,D-FUNCTION,Function (IT vs business),not_significant,not in the corrected map,,,,,0,Main Page,D334
+Q7_7,ACCESS,D-INDUSTRY7,Industry — 7 groups,not_significant,not in the corrected map,,,,,1,Industry 7,D334
+Q7_7,ACCESS,D-LEVEL,Level — combined,not_significant,not in the corrected map,,,,,0,Main Page,Q334
+Q7_7,ACCESS,D-LEVEL-BUS,Level — business decision-makers,not_significant,not in the corrected map,,,,,1,Main Page,L334
+Q7_7,ACCESS,D-LEVEL-IT,Level — IT decision-makers,not_significant,not in the corrected map,,,,,1,Main Page,G334
+Q7_7,ACCESS,D-REGION,Headquarters region,not_significant,not in the corrected map,,,,,0,Main Page,AB334
+Q7_7,ACCESS,D-REVENUE,Company revenue,not_significant,not in the corrected map,,,,,4,Company Size & Revenue,H334
+Q7_7,ACCESS,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,not in the corrected map,,,,,0,Sales Engagement,H334
+Q7_8,ACCESS,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,not in the corrected map,,,,,0,Sales Engagement,D337
+Q7_8,ACCESS,D-COUNTRY,Headquarters country,not_significant,not in the corrected map,,,,,1,Main Page,V337
+Q7_8,ACCESS,D-EMPLOYEES,Company employees,not_significant,not in the corrected map,,,,,0,Company Size & Revenue,D337
+Q7_8,ACCESS,D-FUNCTION,Function (IT vs business),not_significant,not in the corrected map,,,,,0,Main Page,D337
+Q7_8,ACCESS,D-INDUSTRY7,Industry — 7 groups,not_significant,not in the corrected map,,,,,1,Industry 7,D337
+Q7_8,ACCESS,D-LEVEL,Level — combined,not_significant,not in the corrected map,,,,,0,Main Page,Q337
+Q7_8,ACCESS,D-LEVEL-BUS,Level — business decision-makers,not_significant,not in the corrected map,,,,,1,Main Page,L337
+Q7_8,ACCESS,D-LEVEL-IT,Level — IT decision-makers,not_significant,not in the corrected map,,,,,1,Main Page,G337
+Q7_8,ACCESS,D-REGION,Headquarters region,not_significant,not in the corrected map,,,,,0,Main Page,AB337
+Q7_8,ACCESS,D-REVENUE,Company revenue,not_significant,not in the corrected map,,,,,4,Company Size & Revenue,H337
+Q7_8,ACCESS,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,not in the corrected map,,,,,0,Sales Engagement,H337
+Q10,AGREE,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,p<0.05 before correction only,0.044158,0.230672,0.124,3,0,Sales Engagement,D394
+Q10,AGREE,D-COUNTRY,Headquarters country,not_significant,p<0.05 before correction only,0.008469,0.099103,0.166,4,1,Main Page,V394
+Q10,AGREE,D-EMPLOYEES,Company employees,not_significant,no difference found,0.116222,0.402024,0.108,3,0,Company Size & Revenue,D394
+Q10,AGREE,D-FUNCTION,Function (IT vs business),not_significant,no difference found,0.833208,0.925787,0.034,2,0,Main Page,D394
+Q10,AGREE,D-INDUSTRY7,Industry — 7 groups,not_significant,no difference found,0.649033,0.872782,0.105,6,1,Industry 7,D394
+Q10,AGREE,D-LEVEL,Level — combined,not_significant,no difference found,0.590688,0.839651,0.077,4,0,Main Page,Q394
+Q10,AGREE,D-LEVEL-BUS,Level — business decision-makers,not_significant,no difference found,0.611066,0.851298,0.084,3,1,Main Page,L394
+Q10,AGREE,D-LEVEL-IT,Level — IT decision-makers,significant,no difference found,0.079796,0.328128,0.185,3,1,Main Page,G394
+Q10,AGREE,D-REGION,Headquarters region,not_significant,p<0.05 before correction only,0.028879,0.191367,0.149,2,0,Main Page,AB394
+Q10,AGREE,D-REVENUE,Company revenue,not_significant,no difference found,0.991006,0.993699,0.02,4,4,Company Size & Revenue,H394
+Q10,AGREE,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,no difference found,0.464668,0.762888,0.106,5,0,Sales Engagement,H394
+Q11_1,AGREE,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,not in the corrected map,,,,,0,Sales Engagement,D400
+Q11_1,AGREE,D-COUNTRY,Headquarters country,not_significant,not in the corrected map,,,,,1,Main Page,V400
+Q11_1,AGREE,D-EMPLOYEES,Company employees,not_significant,not in the corrected map,,,,,0,Company Size & Revenue,D400
+Q11_1,AGREE,D-FUNCTION,Function (IT vs business),not_significant,not in the corrected map,,,,,0,Main Page,D400
+Q11_1,AGREE,D-INDUSTRY7,Industry — 7 groups,not_significant,not in the corrected map,,,,,1,Industry 7,D400
+Q11_1,AGREE,D-LEVEL,Level — combined,not_significant,not in the corrected map,,,,,0,Main Page,Q400
+Q11_1,AGREE,D-LEVEL-BUS,Level — business decision-makers,not_significant,not in the corrected map,,,,,1,Main Page,L400
+Q11_1,AGREE,D-LEVEL-IT,Level — IT decision-makers,not_significant,not in the corrected map,,,,,1,Main Page,G400
+Q11_1,AGREE,D-REGION,Headquarters region,significant,not in the corrected map,,,,,0,Main Page,AB400
+Q11_1,AGREE,D-REVENUE,Company revenue,not_significant,not in the corrected map,,,,,4,Company Size & Revenue,H400
+Q11_1,AGREE,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,not in the corrected map,,,,,0,Sales Engagement,H400
+Q11_2,AGREE,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,not in the corrected map,,,,,0,Sales Engagement,D403
+Q11_2,AGREE,D-EMPLOYEES,Company employees,not_significant,not in the corrected map,,,,,0,Company Size & Revenue,D403
+Q11_2,AGREE,D-INDUSTRY7,Industry — 7 groups,not_significant,not in the corrected map,,,,,1,Industry 7,D403
+Q11_2,AGREE,D-REVENUE,Company revenue,not_significant,not in the corrected map,,,,,4,Company Size & Revenue,H403
+Q11_2,AGREE,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,not in the corrected map,,,,,0,Sales Engagement,H403
+Q11_3,AGREE,D-CONTACTFREQ,Frequency of contact with salespeople,significant,not in the corrected map,,,,,0,Sales Engagement,D406
+Q11_3,AGREE,D-EMPLOYEES,Company employees,not_significant,not in the corrected map,,,,,0,Company Size & Revenue,D406
+Q11_3,AGREE,D-INDUSTRY7,Industry — 7 groups,not_significant,not in the corrected map,,,,,1,Industry 7,D406
+Q11_3,AGREE,D-REVENUE,Company revenue,not_significant,not in the corrected map,,,,,4,Company Size & Revenue,H406
+Q11_3,AGREE,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,not in the corrected map,,,,,0,Sales Engagement,H406
+Q11_4,AGREE,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,not in the corrected map,,,,,0,Sales Engagement,D409
+Q11_4,AGREE,D-EMPLOYEES,Company employees,not_significant,not in the corrected map,,,,,0,Company Size & Revenue,D409
+Q11_4,AGREE,D-INDUSTRY7,Industry — 7 groups,not_significant,not in the corrected map,,,,,1,Industry 7,D409
+Q11_4,AGREE,D-REVENUE,Company revenue,not_significant,not in the corrected map,,,,,4,Company Size & Revenue,H409
+Q11_4,AGREE,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,not in the corrected map,,,,,0,Sales Engagement,H409
+Q11_5,AGREE,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,not in the corrected map,,,,,0,Sales Engagement,D412
+Q11_5,AGREE,D-EMPLOYEES,Company employees,not_significant,not in the corrected map,,,,,0,Company Size & Revenue,D412
+Q11_5,AGREE,D-INDUSTRY7,Industry — 7 groups,not_significant,not in the corrected map,,,,,1,Industry 7,D412
+Q11_5,AGREE,D-REVENUE,Company revenue,not_significant,not in the corrected map,,,,,4,Company Size & Revenue,H412
+Q11_5,AGREE,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,not in the corrected map,,,,,0,Sales Engagement,H412
+Q11_6,AGREE,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,not in the corrected map,,,,,0,Sales Engagement,D415
+Q11_6,AGREE,D-EMPLOYEES,Company employees,not_significant,not in the corrected map,,,,,0,Company Size & Revenue,D415
+Q11_6,AGREE,D-INDUSTRY7,Industry — 7 groups,not_significant,not in the corrected map,,,,,1,Industry 7,D415
+Q11_6,AGREE,D-REVENUE,Company revenue,not_significant,not in the corrected map,,,,,4,Company Size & Revenue,H415
+Q11_6,AGREE,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,not in the corrected map,,,,,0,Sales Engagement,H415
+Q11_7,AGREE,D-CONTACTFREQ,Frequency of contact with salespeople,not_tested,not in the corrected map,,,,,0,Sales Engagement,D418
+Q11_7,AGREE,D-EMPLOYEES,Company employees,not_tested,not in the corrected map,,,,,0,Company Size & Revenue,D418
+Q11_7,AGREE,D-INDUSTRY7,Industry — 7 groups,not_tested,not in the corrected map,,,,,1,Industry 7,D418
+Q11_7,AGREE,D-REVENUE,Company revenue,not_tested,not in the corrected map,,,,,4,Company Size & Revenue,H418
+Q11_7,AGREE,D-SELLSTO,Company's own customers (B2B/B2C),not_tested,not in the corrected map,,,,,0,Sales Engagement,H418
+Q8_1,AGREE,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,no difference found,0.278118,0.59752,0.09,3,0,Sales Engagement,D340
+Q8_1,AGREE,D-COUNTRY,Headquarters country,significant,differs (BH),0.001895,0.032567,0.219,4,1,Main Page,V340
+Q8_1,AGREE,D-EMPLOYEES,Company employees,significant,p<0.05 before correction only,0.006498,0.081229,0.15,3,0,Company Size & Revenue,D340
+Q8_1,AGREE,D-FUNCTION,Function (IT vs business),significant,p<0.05 before correction only,0.021331,0.162942,0.155,2,0,Main Page,D340
+Q8_1,AGREE,D-INDUSTRY7,Industry — 7 groups,not_significant,no difference found,0.316937,0.64323,0.139,6,1,Industry 7,D340
+Q8_1,AGREE,D-LEVEL,Level — combined,not_significant,no difference found,0.098378,0.35833,0.14,4,0,Main Page,Q340
+Q8_1,AGREE,D-LEVEL-BUS,Level — business decision-makers,not_significant,no difference found,0.487562,0.775578,0.101,3,1,Main Page,L340
+Q8_1,AGREE,D-LEVEL-IT,Level — IT decision-makers,not_significant,no difference found,0.215714,0.52832,0.144,3,1,Main Page,G340
+Q8_1,AGREE,D-REGION,Headquarters region,significant,p<0.05 before correction only,0.020449,0.162942,0.156,2,0,Main Page,AB340
+Q8_1,AGREE,D-REVENUE,Company revenue,not_significant,p<0.05 before correction only,0.005226,0.066847,0.22,4,4,Company Size & Revenue,H340
+Q8_1,AGREE,D-SELLSTO,Company's own customers (B2B/B2C),significant,no difference found,0.198989,0.507519,0.137,5,0,Sales Engagement,H340
+Q8_2,AGREE,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,no difference found,0.478228,0.773624,0.074,3,0,Sales Engagement,D346
+Q8_2,AGREE,D-COUNTRY,Headquarters country,not_significant,p<0.05 before correction only,0.027554,0.191367,0.151,4,1,Main Page,V346
+Q8_2,AGREE,D-EMPLOYEES,Company employees,not_significant,no difference found,0.648517,0.872782,0.062,3,0,Company Size & Revenue,D346
+Q8_2,AGREE,D-FUNCTION,Function (IT vs business),not_significant,no difference found,0.873733,0.937346,0.029,2,0,Main Page,D346
+Q8_2,AGREE,D-INDUSTRY7,Industry — 7 groups,not_significant,no difference found,0.125697,0.408281,0.168,6,1,Industry 7,D346
+Q8_2,AGREE,D-LEVEL,Level — combined,not_significant,no difference found,0.496729,0.780575,0.086,4,0,Main Page,Q346
+Q8_2,AGREE,D-LEVEL-BUS,Level — business decision-makers,not_significant,no difference found,0.230213,0.541018,0.144,3,1,Main Page,L346
+Q8_2,AGREE,D-LEVEL-IT,Level — IT decision-makers,not_significant,no difference found,0.732141,0.900598,0.065,3,1,Main Page,G346
+Q8_2,AGREE,D-REGION,Headquarters region,significant,p<0.05 before correction only,0.020233,0.162942,0.156,2,0,Main Page,AB346
+Q8_2,AGREE,D-REVENUE,Company revenue,not_significant,no difference found,0.244441,0.555997,0.126,4,4,Company Size & Revenue,H346
+Q8_2,AGREE,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,no difference found,0.141986,0.441444,0.147,5,0,Sales Engagement,H346
+Q8_3,AGREE,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,no difference found,0.088288,0.341033,0.113,3,0,Sales Engagement,D352
+Q8_3,AGREE,D-COUNTRY,Headquarters country,not_significant,no difference found,0.164941,0.470235,0.121,4,1,Main Page,V352
+Q8_3,AGREE,D-EMPLOYEES,Company employees,not_significant,no difference found,0.125547,0.408281,0.106,3,0,Company Size & Revenue,D352
+Q8_3,AGREE,D-FUNCTION,Function (IT vs business),not_significant,no difference found,0.26229,0.570195,0.092,2,0,Main Page,D352
+Q8_3,AGREE,D-INDUSTRY7,Industry — 7 groups,not_significant,p<0.05 before correction only,0.028257,0.191367,0.182,6,1,Industry 7,D352
+Q8_3,AGREE,D-LEVEL,Level — combined,not_significant,no difference found,0.227487,0.5393,0.113,4,0,Main Page,Q352
+Q8_3,AGREE,D-LEVEL-BUS,Level — business decision-makers,not_significant,no difference found,0.828034,0.925787,0.073,3,1,Main Page,L352
+Q8_3,AGREE,D-LEVEL-IT,Level — IT decision-makers,significant,differs (BH),0.001448,0.028436,0.244,3,1,Main Page,G352
+Q8_3,AGREE,D-REGION,Headquarters region,not_significant,no difference found,0.074059,0.310936,0.128,2,0,Main Page,AB352
+Q8_3,AGREE,D-REVENUE,Company revenue,not_significant,no difference found,0.793234,0.919247,0.077,4,4,Company Size & Revenue,H352
+Q8_3,AGREE,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,no difference found,0.071914,0.306854,0.15,5,0,Sales Engagement,H352
+Q8_4,AGREE,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,no difference found,0.662054,0.873213,0.061,3,0,Sales Engagement,D358
+Q8_4,AGREE,D-COUNTRY,Headquarters country,significant,p<0.05 before correction only,0.008807,0.10091,0.166,4,1,Main Page,V358
+Q8_4,AGREE,D-EMPLOYEES,Company employees,significant,no difference found,0.065803,0.289533,0.118,3,0,Company Size & Revenue,D358
+Q8_4,AGREE,D-FUNCTION,Function (IT vs business),not_significant,no difference found,0.852789,0.92608,0.032,2,0,Main Page,D358
+Q8_4,AGREE,D-INDUSTRY7,Industry — 7 groups,not_significant,no difference found,0.309775,0.638112,0.138,6,1,Industry 7,D358
+Q8_4,AGREE,D-LEVEL,Level — combined,not_significant,p<0.05 before correction only,0.034395,0.211367,0.146,4,0,Main Page,Q358
+Q8_4,AGREE,D-LEVEL-BUS,Level — business decision-makers,not_significant,p<0.05 before correction only,0.047302,0.237408,0.185,3,1,Main Page,L358
+Q8_4,AGREE,D-LEVEL-IT,Level — IT decision-makers,not_significant,no difference found,0.42799,0.737914,0.114,3,1,Main Page,G358
+Q8_4,AGREE,D-REGION,Headquarters region,not_significant,no difference found,0.198697,0.507519,0.101,2,0,Main Page,AB358
+Q8_4,AGREE,D-REVENUE,Company revenue,not_significant,no difference found,0.483526,0.775578,0.102,4,4,Company Size & Revenue,H358
+Q8_4,AGREE,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,no difference found,0.996835,0.996835,0.043,5,0,Sales Engagement,H358
+Q8_5,AGREE,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,no difference found,0.415956,0.733979,0.078,3,0,Sales Engagement,D364
+Q8_5,AGREE,D-COUNTRY,Headquarters country,not_significant,no difference found,0.08377,0.334274,0.134,4,1,Main Page,V364
+Q8_5,AGREE,D-EMPLOYEES,Company employees,not_significant,no difference found,0.683422,0.875457,0.06,3,0,Company Size & Revenue,D364
+Q8_5,AGREE,D-FUNCTION,Function (IT vs business),not_significant,no difference found,0.146003,0.446857,0.11,2,0,Main Page,D364
+Q8_5,AGREE,D-INDUSTRY7,Industry — 7 groups,not_significant,no difference found,0.803854,0.919247,0.087,6,1,Industry 7,D364
+Q8_5,AGREE,D-LEVEL,Level — combined,not_significant,p<0.05 before correction only,0.032758,0.206529,0.147,4,0,Main Page,Q364
+Q8_5,AGREE,D-LEVEL-BUS,Level — business decision-makers,not_significant,p<0.05 before correction only,0.016469,0.149976,0.207,3,1,Main Page,L364
+Q8_5,AGREE,D-LEVEL-IT,Level — IT decision-makers,not_significant,no difference found,0.590809,0.839651,0.084,3,1,Main Page,G364
+Q8_5,AGREE,D-REGION,Headquarters region,not_significant,no difference found,0.123749,0.408281,0.114,2,0,Main Page,AB364
+Q8_5,AGREE,D-REVENUE,Company revenue,not_significant,no difference found,0.452715,0.759126,0.1,4,4,Company Size & Revenue,H364
+Q8_5,AGREE,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,no difference found,0.365601,0.674767,0.116,5,0,Sales Engagement,H364
+Q8_6,AGREE,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,no difference found,0.521443,0.801819,0.071,3,0,Sales Engagement,D370
+Q8_6,AGREE,D-COUNTRY,Headquarters country,not_significant,no difference found,0.180652,0.484675,0.119,4,1,Main Page,V370
+Q8_6,AGREE,D-EMPLOYEES,Company employees,not_significant,no difference found,0.439312,0.745746,0.077,3,0,Company Size & Revenue,D370
+Q8_6,AGREE,D-FUNCTION,Function (IT vs business),not_significant,no difference found,0.174228,0.480203,0.105,2,0,Main Page,D370
+Q8_6,AGREE,D-INDUSTRY7,Industry — 7 groups,not_significant,no difference found,0.808963,0.92118,0.086,6,1,Industry 7,D370
+Q8_6,AGREE,D-LEVEL,Level — combined,not_significant,no difference found,0.104305,0.372517,0.128,4,0,Main Page,Q370
+Q8_6,AGREE,D-LEVEL-BUS,Level — business decision-makers,not_significant,no difference found,0.358707,0.674767,0.121,3,1,Main Page,L370
+Q8_6,AGREE,D-LEVEL-IT,Level — IT decision-makers,not_significant,no difference found,0.121376,0.408281,0.169,3,1,Main Page,G370
+Q8_6,AGREE,D-REGION,Headquarters region,not_significant,p<0.05 before correction only,0.04025,0.221374,0.142,2,0,Main Page,AB370
+Q8_6,AGREE,D-REVENUE,Company revenue,not_significant,no difference found,0.179674,0.484415,0.136,4,4,Company Size & Revenue,H370
+Q8_6,AGREE,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,no difference found,0.634077,0.863194,0.09,5,0,Sales Engagement,H370
+Q8_7,AGREE,D-CONTACTFREQ,Frequency of contact with salespeople,significant,p<0.05 before correction only,0.004851,0.063523,0.153,3,0,Sales Engagement,D376
+Q8_7,AGREE,D-COUNTRY,Headquarters country,significant,no difference found,0.088669,0.341033,0.133,4,1,Main Page,V376
+Q8_7,AGREE,D-EMPLOYEES,Company employees,not_significant,no difference found,0.759249,0.905732,0.054,3,0,Company Size & Revenue,D376
+Q8_7,AGREE,D-FUNCTION,Function (IT vs business),not_significant,no difference found,0.564412,0.822224,0.06,2,0,Main Page,D376
+Q8_7,AGREE,D-INDUSTRY7,Industry — 7 groups,not_significant,no difference found,0.526657,0.801819,0.122,6,1,Industry 7,D376
+Q8_7,AGREE,D-LEVEL,Level — combined,not_significant,no difference found,0.094518,0.357738,0.13,4,0,Main Page,Q376
+Q8_7,AGREE,D-LEVEL-BUS,Level — business decision-makers,not_significant,no difference found,0.486224,0.775578,0.111,3,1,Main Page,L376
+Q8_7,AGREE,D-LEVEL-IT,Level — IT decision-makers,significant,no difference found,0.082261,0.33339,0.167,3,1,Main Page,G376
+Q8_7,AGREE,D-REGION,Headquarters region,significant,p<0.05 before correction only,0.025402,0.181444,0.152,2,0,Main Page,AB376
+Q8_7,AGREE,D-REVENUE,Company revenue,not_significant,no difference found,0.416366,0.733979,0.107,4,4,Company Size & Revenue,H376
+Q8_7,AGREE,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,no difference found,0.141335,0.441444,0.138,5,0,Sales Engagement,H376
+Q9,AGREE,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,no difference found,0.611387,0.851298,0.065,3,0,Sales Engagement,D388
+Q9,AGREE,D-COUNTRY,Headquarters country,significant,differs (BH),0.000349,0.012008,0.2,4,1,Main Page,V388
+Q9,AGREE,D-EMPLOYEES,Company employees,not_significant,no difference found,0.362528,0.674767,0.082,3,0,Company Size & Revenue,D388
+Q9,AGREE,D-FUNCTION,Function (IT vs business),not_significant,no difference found,0.60982,0.851298,0.056,2,0,Main Page,D388
+Q9,AGREE,D-INDUSTRY7,Industry — 7 groups,not_significant,no difference found,0.652496,0.872865,0.104,6,1,Industry 7,D388
+Q9,AGREE,D-LEVEL,Level — combined,significant,p<0.05 before correction only,0.013282,0.128155,0.159,4,0,Main Page,Q388
+Q9,AGREE,D-LEVEL-BUS,Level — business decision-makers,not_significant,p<0.05 before correction only,0.023951,0.178016,0.2,3,1,Main Page,L388
+Q9,AGREE,D-LEVEL-IT,Level — IT decision-makers,not_significant,p<0.05 before correction only,0.044457,0.230672,0.182,3,1,Main Page,G388
+Q9,AGREE,D-REGION,Headquarters region,not_significant,no difference found,0.186129,0.496947,0.103,2,0,Main Page,AB388
+Q9,AGREE,D-REVENUE,Company revenue,not_significant,no difference found,0.928873,0.965747,0.06,4,4,Company Size & Revenue,H388
+Q9,AGREE,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,no difference found,0.190576,0.500238,0.138,5,0,Sales Engagement,H388
+Q18,CASE,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,p<0.05 before correction only,0.038209,0.218569,0.146,3,0,Sales Engagement,D576
+Q18,CASE,D-COUNTRY,Headquarters country,not_significant,differs (BH),0.002582,0.038379,0.166,4,1,Main Page,V551
+Q18,CASE,D-EMPLOYEES,Company employees,not_significant,no difference found,0.561155,0.822224,0.088,3,0,Company Size & Revenue,D576
+Q18,CASE,D-FUNCTION,Function (IT vs business),not_significant,no difference found,0.372319,0.682584,0.117,2,0,Main Page,D551
+Q18,CASE,D-INDUSTRY7,Industry — 7 groups,not_significant,no difference found,0.490177,0.776938,0.126,6,1,Industry 7,D576
+Q18,CASE,D-LEVEL,Level — combined,significant,p<0.05 before correction only,0.038763,0.218569,0.146,4,0,Main Page,Q551
+Q18,CASE,D-LEVEL-BUS,Level — business decision-makers,not_significant,no difference found,0.741328,0.902058,0.084,3,1,Main Page,L551
+Q18,CASE,D-LEVEL-IT,Level — IT decision-makers,significant,p<0.05 before correction only,0.010448,0.110505,0.213,3,1,Main Page,G551
+Q18,CASE,D-REGION,Headquarters region,not_significant,p<0.05 before correction only,0.028164,0.191367,0.186,2,0,Main Page,AB551
+Q18,CASE,D-REVENUE,Company revenue,not_significant,no difference found,0.971244,0.98923,0.05,4,4,Company Size & Revenue,H576
+Q18,CASE,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,no difference found,0.570274,0.825397,0.103,5,0,Sales Engagement,H576
+Q19_1,CASE,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,no difference found,0.903904,0.955347,0.04,3,0,Sales Engagement,D585
+Q19_1,CASE,D-COUNTRY,Headquarters country,significant,p<0.05 before correction only,0.003754,0.053747,0.176,4,1,Main Page,V560
+Q19_1,CASE,D-EMPLOYEES,Company employees,not_significant,no difference found,0.635625,0.863194,0.063,3,0,Company Size & Revenue,D585
+Q19_1,CASE,D-FUNCTION,Function (IT vs business),not_significant,no difference found,0.291051,0.613327,0.088,2,0,Main Page,D560
+Q19_1,CASE,D-INDUSTRY7,Industry — 7 groups,not_significant,no difference found,0.166847,0.473021,0.16,6,1,Industry 7,D585
+Q19_1,CASE,D-LEVEL,Level — combined,not_significant,no difference found,0.626779,0.861377,0.074,4,0,Main Page,Q560
+Q19_1,CASE,D-LEVEL-BUS,Level — business decision-makers,not_significant,no difference found,0.572503,0.826448,0.089,3,1,Main Page,L560
+Q19_1,CASE,D-LEVEL-IT,Level — IT decision-makers,not_significant,no difference found,0.831395,0.925787,0.05,3,1,Main Page,G560
+Q19_1,CASE,D-REGION,Headquarters region,significant,differs (BH),0.000106,0.004708,0.24,2,0,Main Page,AB560
+Q19_1,CASE,D-REVENUE,Company revenue,not_significant,no difference found,0.083872,0.334274,0.159,4,4,Company Size & Revenue,H585
+Q19_1,CASE,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,no difference found,0.191,0.500238,0.138,5,0,Sales Engagement,H585
+Q19_2,CASE,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,no difference found,0.821227,0.925787,0.049,3,0,Sales Engagement,D591
+Q19_2,CASE,D-COUNTRY,Headquarters country,not_significant,no difference found,0.082438,0.33339,0.134,4,1,Main Page,V566
+Q19_2,CASE,D-EMPLOYEES,Company employees,not_significant,no difference found,0.363202,0.674767,0.082,3,0,Company Size & Revenue,D591
+Q19_2,CASE,D-FUNCTION,Function (IT vs business),not_significant,no difference found,0.805292,0.919247,0.037,2,0,Main Page,D566
+Q19_2,CASE,D-INDUSTRY7,Industry — 7 groups,not_significant,no difference found,0.170624,0.476363,0.159,6,1,Industry 7,D591
+Q19_2,CASE,D-LEVEL,Level — combined,not_significant,no difference found,0.646208,0.872782,0.081,4,0,Main Page,Q566
+Q19_2,CASE,D-LEVEL-BUS,Level — business decision-makers,not_significant,no difference found,0.364872,0.674767,0.12,3,1,Main Page,L566
+Q19_2,CASE,D-LEVEL-IT,Level — IT decision-makers,not_significant,no difference found,0.924211,0.964546,0.033,3,1,Main Page,G566
+Q19_2,CASE,D-REGION,Headquarters region,not_significant,no difference found,0.246368,0.555997,0.094,2,0,Main Page,AB566
+Q19_2,CASE,D-REVENUE,Company revenue,not_significant,no difference found,0.898748,0.955347,0.047,4,4,Company Size & Revenue,H591
+Q19_2,CASE,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,no difference found,0.5549,0.819393,0.097,5,0,Sales Engagement,H591
+Q19_3,CASE,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,no difference found,0.15375,0.455171,0.102,3,0,Sales Engagement,D597
+Q19_3,CASE,D-COUNTRY,Headquarters country,not_significant,no difference found,0.16501,0.470235,0.121,4,1,Main Page,V572
+Q19_3,CASE,D-EMPLOYEES,Company employees,not_significant,no difference found,0.431182,0.741095,0.077,3,0,Company Size & Revenue,D597
+Q19_3,CASE,D-FUNCTION,Function (IT vs business),significant,p<0.05 before correction only,0.018502,0.158923,0.158,2,0,Main Page,D572
+Q19_3,CASE,D-INDUSTRY7,Industry — 7 groups,not_significant,no difference found,0.347644,0.673351,0.135,6,1,Industry 7,D597
+Q19_3,CASE,D-LEVEL,Level — combined,not_significant,no difference found,0.353701,0.673351,0.102,4,0,Main Page,Q572
+Q19_3,CASE,D-LEVEL-BUS,Level — business decision-makers,not_significant,no difference found,0.506296,0.788846,0.108,3,1,Main Page,L572
+Q19_3,CASE,D-LEVEL-IT,Level — IT decision-makers,not_significant,no difference found,0.482707,0.775578,0.099,3,1,Main Page,G572
+Q19_3,CASE,D-REGION,Headquarters region,not_significant,no difference found,0.240878,0.554322,0.094,2,0,Main Page,AB572
+Q19_3,CASE,D-REVENUE,Company revenue,not_significant,no difference found,0.20647,0.513839,0.127,4,4,Company Size & Revenue,H597
+Q19_3,CASE,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,no difference found,0.449447,0.75595,0.108,5,0,Sales Engagement,H597
+Q19_5,CASE,D-CONTACTFREQ,Frequency of contact with salespeople,significant,p<0.05 before correction only,0.020379,0.162942,0.135,3,0,Sales Engagement,D609
+Q19_5,CASE,D-COUNTRY,Headquarters country,not_significant,no difference found,0.227293,0.5393,0.114,4,1,Main Page,V584
+Q19_5,CASE,D-EMPLOYEES,Company employees,not_significant,no difference found,0.904648,0.955347,0.04,3,0,Company Size & Revenue,D609
+Q19_5,CASE,D-FUNCTION,Function (IT vs business),not_significant,p<0.05 before correction only,0.034587,0.211367,0.145,2,0,Main Page,D584
+Q19_5,CASE,D-INDUSTRY7,Industry — 7 groups,not_significant,no difference found,0.35504,0.673351,0.134,6,1,Industry 7,D609
+Q19_5,CASE,D-LEVEL,Level — combined,not_significant,no difference found,0.102913,0.36995,0.129,4,0,Main Page,Q584
+Q19_5,CASE,D-LEVEL-BUS,Level — business decision-makers,not_significant,no difference found,0.619631,0.858121,0.097,3,1,Main Page,L584
+Q19_5,CASE,D-LEVEL-IT,Level — IT decision-makers,significant,no difference found,0.057516,0.264137,0.196,3,1,Main Page,G584
+Q19_5,CASE,D-REGION,Headquarters region,not_significant,no difference found,0.117241,0.403014,0.116,2,0,Main Page,AB584
+Q19_5,CASE,D-REVENUE,Company revenue,not_significant,no difference found,0.91658,0.960227,0.062,4,4,Company Size & Revenue,H609
+Q19_5,CASE,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,no difference found,0.985284,0.990975,0.054,5,0,Sales Engagement,H609
+Q19_6,CASE,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,no difference found,0.064286,0.285139,0.118,3,0,Sales Engagement,D615
+Q19_6,CASE,D-COUNTRY,Headquarters country,not_significant,no difference found,0.520894,0.801819,0.091,4,1,Main Page,V590
+Q19_6,CASE,D-EMPLOYEES,Company employees,not_significant,no difference found,0.31377,0.639162,0.086,3,0,Company Size & Revenue,D615
+Q19_6,CASE,D-FUNCTION,Function (IT vs business),not_significant,no difference found,0.665132,0.875174,0.051,2,0,Main Page,D590
+Q19_6,CASE,D-INDUSTRY7,Industry — 7 groups,not_significant,no difference found,0.759882,0.905732,0.093,6,1,Industry 7,D615
+Q19_6,CASE,D-LEVEL,Level — combined,significant,no difference found,0.289499,0.612401,0.107,4,0,Main Page,Q590
+Q19_6,CASE,D-LEVEL-BUS,Level — business decision-makers,not_significant,no difference found,0.734272,0.900598,0.066,3,1,Main Page,L590
+Q19_6,CASE,D-LEVEL-IT,Level — IT decision-makers,not_significant,no difference found,0.735016,0.900598,0.065,3,1,Main Page,G590
+Q19_6,CASE,D-REGION,Headquarters region,not_significant,no difference found,0.44465,0.752484,0.071,2,0,Main Page,AB590
+Q19_6,CASE,D-REVENUE,Company revenue,not_significant,no difference found,0.283084,0.605822,0.12,4,4,Company Size & Revenue,H615
+Q19_6,CASE,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,no difference found,0.230748,0.541018,0.133,5,0,Sales Engagement,H615
+Q12_1,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,no difference found,0.551946,0.819393,0.061,3,0,Sales Engagement,D421
+Q12_1,VISION,D-COUNTRY,Headquarters country,significant,p<0.05 before correction only,0.003811,0.053747,0.207,4,1,Main Page,V408
+Q12_1,VISION,D-EMPLOYEES,Company employees,not_significant,no difference found,0.952694,0.975758,0.033,3,0,Company Size & Revenue,D421
+Q12_1,VISION,D-FUNCTION,Function (IT vs business),not_significant,no difference found,0.531437,0.801819,0.083,2,0,Main Page,D408
+Q12_1,VISION,D-INDUSTRY7,Industry — 7 groups,not_significant,no difference found,0.874288,0.937346,0.077,6,1,Industry 7,D421
+Q12_1,VISION,D-LEVEL,Level — combined,not_significant,no difference found,0.119472,0.408133,0.135,4,0,Main Page,Q408
+Q12_1,VISION,D-LEVEL-BUS,Level — business decision-makers,not_significant,no difference found,0.153434,0.455171,0.163,3,1,Main Page,L408
+Q12_1,VISION,D-LEVEL-IT,Level — IT decision-makers,not_significant,no difference found,0.427299,0.737914,0.107,3,1,Main Page,G408
+Q12_1,VISION,D-REGION,Headquarters region,not_significant,no difference found,0.709269,0.890634,0.066,2,0,Main Page,AB408
+Q12_1,VISION,D-REVENUE,Company revenue,not_significant,no difference found,0.754266,0.905732,0.067,4,4,Company Size & Revenue,H421
+Q12_1,VISION,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,no difference found,0.788009,0.919247,0.073,5,0,Sales Engagement,H421
+Q12_2,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,no difference found,0.055886,0.262287,0.12,3,0,Sales Engagement,D427
+Q12_2,VISION,D-COUNTRY,Headquarters country,not_significant,no difference found,0.354039,0.673351,0.103,4,1,Main Page,V414
+Q12_2,VISION,D-EMPLOYEES,Company employees,not_significant,no difference found,0.84166,0.92608,0.047,3,0,Company Size & Revenue,D427
+Q12_2,VISION,D-FUNCTION,Function (IT vs business),not_significant,no difference found,0.231162,0.541018,0.096,2,0,Main Page,D414
+Q12_2,VISION,D-INDUSTRY7,Industry — 7 groups,not_significant,no difference found,0.825373,0.925787,0.084,6,1,Industry 7,D427
+Q12_2,VISION,D-LEVEL,Level — combined,not_significant,no difference found,0.493931,0.779775,0.092,4,0,Main Page,Q414
+Q12_2,VISION,D-LEVEL-BUS,Level — business decision-makers,not_significant,no difference found,0.95979,0.981198,0.024,3,1,Main Page,L414
+Q12_2,VISION,D-LEVEL-IT,Level — IT decision-makers,significant,no difference found,0.795126,0.919247,0.056,3,1,Main Page,G414
+Q12_2,VISION,D-REGION,Headquarters region,not_significant,no difference found,0.721035,0.897215,0.045,2,0,Main Page,AB414
+Q12_2,VISION,D-REVENUE,Company revenue,not_significant,no difference found,0.870436,0.937346,0.052,4,4,Company Size & Revenue,H427
+Q12_2,VISION,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,no difference found,0.628022,0.861377,0.09,5,0,Sales Engagement,H427
+Q12_3,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,no difference found,0.16886,0.473991,0.1,3,0,Sales Engagement,D433
+Q12_3,VISION,D-COUNTRY,Headquarters country,not_significant,no difference found,0.353827,0.673351,0.103,4,1,Main Page,V420
+Q12_3,VISION,D-EMPLOYEES,Company employees,not_significant,no difference found,0.717446,0.897215,0.057,3,0,Company Size & Revenue,D433
+Q12_3,VISION,D-FUNCTION,Function (IT vs business),not_significant,no difference found,0.581079,0.832274,0.058,2,0,Main Page,D420
+Q12_3,VISION,D-INDUSTRY7,Industry — 7 groups,not_significant,no difference found,0.908329,0.956026,0.071,6,1,Industry 7,D433
+Q12_3,VISION,D-LEVEL,Level — combined,not_significant,no difference found,0.634223,0.863194,0.073,4,0,Main Page,Q420
+Q12_3,VISION,D-LEVEL-BUS,Level — business decision-makers,not_significant,no difference found,0.576969,0.828952,0.088,3,1,Main Page,L420
+Q12_3,VISION,D-LEVEL-IT,Level — IT decision-makers,not_significant,no difference found,0.832728,0.925787,0.05,3,1,Main Page,G420
+Q12_3,VISION,D-REGION,Headquarters region,not_significant,no difference found,0.176365,0.480203,0.104,2,0,Main Page,AB420
+Q12_3,VISION,D-REVENUE,Company revenue,not_significant,no difference found,0.70558,0.890067,0.073,4,4,Company Size & Revenue,H433
+Q12_3,VISION,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,no difference found,0.59982,0.843737,0.093,5,0,Sales Engagement,H433
+Q12_4,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,no difference found,0.407578,0.725463,0.079,3,0,Sales Engagement,D439
+Q12_4,VISION,D-COUNTRY,Headquarters country,not_significant,no difference found,0.675153,0.875457,0.08,4,1,Main Page,V426
+Q12_4,VISION,D-EMPLOYEES,Company employees,not_significant,no difference found,0.55884,0.821824,0.069,3,0,Company Size & Revenue,D439
+Q12_4,VISION,D-FUNCTION,Function (IT vs business),not_significant,no difference found,0.82334,0.925787,0.035,2,0,Main Page,D426
+Q12_4,VISION,D-INDUSTRY7,Industry — 7 groups,not_significant,no difference found,0.058497,0.265896,0.171,6,1,Industry 7,D439
+Q12_4,VISION,D-LEVEL,Level — combined,not_significant,no difference found,0.369737,0.680118,0.101,4,0,Main Page,Q426
+Q12_4,VISION,D-LEVEL-BUS,Level — business decision-makers,not_significant,no difference found,0.979907,0.990715,0.039,3,1,Main Page,L426
+Q12_4,VISION,D-LEVEL-IT,Level — IT decision-makers,significant,no difference found,0.125463,0.408281,0.156,3,1,Main Page,G426
+Q12_4,VISION,D-REGION,Headquarters region,not_significant,no difference found,0.554332,0.819393,0.061,2,0,Main Page,AB426
+Q12_4,VISION,D-REVENUE,Company revenue,significant,p<0.05 before correction only,0.02848,0.191367,0.163,4,4,Company Size & Revenue,H439
+Q12_4,VISION,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,no difference found,0.347158,0.673351,0.118,5,0,Sales Engagement,H439
+Q12_5,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,no difference found,0.765755,0.905732,0.041,3,0,Sales Engagement,D445
+Q12_5,VISION,D-COUNTRY,Headquarters country,not_significant,no difference found,0.387005,0.700174,0.099,4,1,Main Page,V432
+Q12_5,VISION,D-EMPLOYEES,Company employees,not_significant,no difference found,0.178139,0.482643,0.099,3,0,Company Size & Revenue,D445
+Q12_5,VISION,D-FUNCTION,Function (IT vs business),not_significant,no difference found,0.68528,0.875457,0.049,2,0,Main Page,D432
+Q12_5,VISION,D-INDUSTRY7,Industry — 7 groups,not_significant,no difference found,0.322823,0.652767,0.138,6,1,Industry 7,D445
+Q12_5,VISION,D-LEVEL,Level — combined,not_significant,no difference found,0.072424,0.306854,0.148,4,0,Main Page,Q432
+Q12_5,VISION,D-LEVEL-BUS,Level — business decision-makers,not_significant,no difference found,0.094963,0.357738,0.183,3,1,Main Page,L432
+Q12_5,VISION,D-LEVEL-IT,Level — IT decision-makers,not_significant,no difference found,0.17588,0.480203,0.153,3,1,Main Page,G432
+Q12_5,VISION,D-REGION,Headquarters region,not_significant,p<0.05 before correction only,0.048433,0.237841,0.138,2,0,Main Page,AB432
+Q12_5,VISION,D-REVENUE,Company revenue,not_significant,no difference found,0.286142,0.609993,0.12,4,4,Company Size & Revenue,H445
+Q12_5,VISION,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,p<0.05 before correction only,0.044284,0.230672,0.175,5,0,Sales Engagement,H445
+Q12_6,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,significant,p<0.05 before correction only,0.025084,0.181444,0.152,3,0,Sales Engagement,D451
+Q12_6,VISION,D-COUNTRY,Headquarters country,significant,p<0.05 before correction only,0.01146,0.114596,0.188,4,1,Main Page,V438
+Q12_6,VISION,D-EMPLOYEES,Company employees,significant,p<0.05 before correction only,0.029354,0.192202,0.13,3,0,Company Size & Revenue,D451
+Q12_6,VISION,D-FUNCTION,Function (IT vs business),not_significant,p<0.05 before correction only,0.038389,0.218569,0.143,2,0,Main Page,D438
+Q12_6,VISION,D-INDUSTRY7,Industry — 7 groups,not_significant,no difference found,0.326103,0.654586,0.138,6,1,Industry 7,D451
+Q12_6,VISION,D-LEVEL,Level — combined,significant,differs (BH),0.002455,0.037882,0.212,4,0,Main Page,Q438
+Q12_6,VISION,D-LEVEL-BUS,Level — business decision-makers,significant,p<0.05 before correction only,0.011153,0.11359,0.253,3,1,Main Page,L438
+Q12_6,VISION,D-LEVEL-IT,Level — IT decision-makers,not_significant,no difference found,0.17588,0.480203,0.153,3,1,Main Page,G438
+Q12_6,VISION,D-REGION,Headquarters region,significant,differs (BH),0.000481,0.013555,0.219,2,0,Main Page,AB438
+Q12_6,VISION,D-REVENUE,Company revenue,not_significant,no difference found,0.779642,0.916246,0.064,4,4,Company Size & Revenue,H451
+Q12_6,VISION,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,no difference found,0.565092,0.822224,0.096,5,0,Sales Engagement,H451
+Q12_7,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,significant,no difference found,0.424278,0.737914,0.073,3,0,Sales Engagement,D457
+Q12_7,VISION,D-COUNTRY,Headquarters country,not_significant,no difference found,0.131421,0.420242,0.134,4,1,Main Page,V444
+Q12_7,VISION,D-EMPLOYEES,Company employees,not_significant,no difference found,0.254331,0.561776,0.091,3,0,Company Size & Revenue,D457
+Q12_7,VISION,D-FUNCTION,Function (IT vs business),not_significant,no difference found,0.50822,0.789607,0.065,2,0,Main Page,D444
+Q12_7,VISION,D-INDUSTRY7,Industry — 7 groups,not_significant,no difference found,0.673253,0.875457,0.102,6,1,Industry 7,D457
+Q12_7,VISION,D-LEVEL,Level — combined,significant,p<0.05 before correction only,0.00902,0.101248,0.19,4,0,Main Page,Q444
+Q12_7,VISION,D-LEVEL-BUS,Level — business decision-makers,not_significant,no difference found,0.188364,0.498597,0.154,3,1,Main Page,L444
+Q12_7,VISION,D-LEVEL-IT,Level — IT decision-makers,significant,no difference found,0.068729,0.297646,0.19,3,1,Main Page,G444
+Q12_7,VISION,D-REGION,Headquarters region,not_significant,p<0.05 before correction only,0.033045,0.206529,0.146,2,0,Main Page,AB444
+Q12_7,VISION,D-REVENUE,Company revenue,significant,no difference found,0.622528,0.858121,0.082,4,4,Company Size & Revenue,H457
+Q12_7,VISION,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,p<0.05 before correction only,0.044112,0.230672,0.175,5,0,Sales Engagement,H457
+Q12_8,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,no difference found,0.342814,0.673351,0.084,3,0,Sales Engagement,D463
+Q12_8,VISION,D-COUNTRY,Headquarters country,not_significant,no difference found,0.835498,0.92608,0.067,4,1,Main Page,V450
+Q12_8,VISION,D-EMPLOYEES,Company employees,not_significant,no difference found,0.805172,0.919247,0.069,3,0,Company Size & Revenue,D463
+Q12_8,VISION,D-FUNCTION,Function (IT vs business),not_significant,no difference found,0.529702,0.801819,0.083,2,0,Main Page,D450
+Q12_8,VISION,D-INDUSTRY7,Industry — 7 groups,not_significant,p<0.05 before correction only,0.016634,0.149976,0.213,6,1,Industry 7,D463
+Q12_8,VISION,D-LEVEL,Level — combined,not_significant,no difference found,0.540797,0.811672,0.089,4,0,Main Page,Q450
+Q12_8,VISION,D-LEVEL-BUS,Level — business decision-makers,not_significant,no difference found,0.551754,0.819393,0.092,3,1,Main Page,L450
+Q12_8,VISION,D-LEVEL-IT,Level — IT decision-makers,not_significant,no difference found,0.924211,0.964546,0.033,3,1,Main Page,G450
+Q12_8,VISION,D-REGION,Headquarters region,significant,p<0.05 before correction only,0.016084,0.149936,0.18,2,0,Main Page,AB450
+Q12_8,VISION,D-REVENUE,Company revenue,not_significant,no difference found,0.351974,0.673351,0.111,4,4,Company Size & Revenue,H463
+Q12_8,VISION,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,no difference found,0.978487,0.990715,0.037,5,0,Sales Engagement,H463
+Q12_9,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,no difference found,0.805595,0.919247,0.037,3,0,Sales Engagement,D469
+Q12_9,VISION,D-COUNTRY,Headquarters country,not_significant,no difference found,0.219189,0.531075,0.119,4,1,Main Page,V456
+Q12_9,VISION,D-EMPLOYEES,Company employees,not_significant,no difference found,0.455671,0.761253,0.076,3,0,Company Size & Revenue,D469
+Q12_9,VISION,D-FUNCTION,Function (IT vs business),not_significant,no difference found,0.345326,0.673351,0.102,2,0,Main Page,D456
+Q12_9,VISION,D-INDUSTRY7,Industry — 7 groups,not_significant,no difference found,0.98557,0.990975,0.046,6,1,Industry 7,D469
+Q12_9,VISION,D-LEVEL,Level — combined,not_significant,no difference found,0.528774,0.801819,0.083,4,0,Main Page,Q456
+Q12_9,VISION,D-LEVEL-BUS,Level — business decision-makers,not_significant,no difference found,0.720915,0.897215,0.068,3,1,Main Page,L456
+Q12_9,VISION,D-LEVEL-IT,Level — IT decision-makers,not_significant,no difference found,0.899973,0.955347,0.038,3,1,Main Page,G456
+Q12_9,VISION,D-REGION,Headquarters region,not_significant,no difference found,0.362614,0.674767,0.1,2,0,Main Page,AB456
+Q12_9,VISION,D-REVENUE,Company revenue,not_significant,no difference found,0.555698,0.819393,0.089,4,4,Company Size & Revenue,H469
+Q12_9,VISION,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,no difference found,0.683942,0.875457,0.085,5,0,Sales Engagement,H469
+Q13_1,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,no difference found,0.293696,0.614193,0.088,3,0,Sales Engagement,D481
+Q13_1,VISION,D-COUNTRY,Headquarters country,not_significant,no difference found,0.354934,0.673351,0.102,4,1,Main Page,V468
+Q13_1,VISION,D-EMPLOYEES,Company employees,not_significant,no difference found,0.156269,0.459616,0.102,3,0,Company Size & Revenue,D481
+Q13_1,VISION,D-FUNCTION,Function (IT vs business),not_significant,no difference found,0.052734,0.250031,0.136,2,0,Main Page,D468
+Q13_1,VISION,D-INDUSTRY7,Industry — 7 groups,not_significant,no difference found,0.153931,0.455171,0.162,6,1,Industry 7,D481
+Q13_1,VISION,D-LEVEL,Level — combined,not_significant,no difference found,0.685457,0.875457,0.068,4,0,Main Page,Q468
+Q13_1,VISION,D-LEVEL-BUS,Level — business decision-makers,not_significant,no difference found,0.797513,0.919247,0.057,3,1,Main Page,L468
+Q13_1,VISION,D-LEVEL-IT,Level — IT decision-makers,not_significant,no difference found,0.6216,0.858121,0.08,3,1,Main Page,G468
+Q13_1,VISION,D-REGION,Headquarters region,not_significant,no difference found,0.246878,0.555997,0.094,2,0,Main Page,AB468
+Q13_1,VISION,D-REVENUE,Company revenue,not_significant,no difference found,0.106512,0.377947,0.152,4,4,Company Size & Revenue,H481
+Q13_1,VISION,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,no difference found,0.100397,0.363278,0.156,5,0,Sales Engagement,H481
+Q13_2,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,no difference found,0.685393,0.875457,0.049,3,0,Sales Engagement,D486
+Q13_2,VISION,D-COUNTRY,Headquarters country,not_significant,no difference found,0.079944,0.328128,0.147,4,1,Main Page,V473
+Q13_2,VISION,D-EMPLOYEES,Company employees,not_significant,no difference found,0.140011,0.441444,0.111,3,0,Company Size & Revenue,D486
+Q13_2,VISION,D-FUNCTION,Function (IT vs business),not_significant,no difference found,0.085572,0.336679,0.096,2,0,Main Page,D473
+Q13_2,VISION,D-INDUSTRY7,Industry — 7 groups,not_significant,no difference found,0.847715,0.92608,0.081,6,1,Industry 7,D486
+Q13_2,VISION,D-LEVEL,Level — combined,significant,p<0.05 before correction only,0.036302,0.217022,0.163,4,0,Main Page,Q473
+Q13_2,VISION,D-LEVEL-BUS,Level — business decision-makers,not_significant,no difference found,0.168913,0.473991,0.159,3,1,Main Page,L473
+Q13_2,VISION,D-LEVEL-IT,Level — IT decision-makers,significant,no difference found,0.324202,0.653154,0.123,3,1,Main Page,G473
+Q13_2,VISION,D-REGION,Headquarters region,not_significant,no difference found,0.406834,0.725463,0.046,2,0,Main Page,AB473
+Q13_2,VISION,D-REVENUE,Company revenue,not_significant,p<0.05 before correction only,0.035615,0.215255,0.18,4,4,Company Size & Revenue,H486
+Q13_2,VISION,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,no difference found,0.122225,0.408281,0.151,5,0,Sales Engagement,H486
+Q13_3,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,significant,no difference found,0.12838,0.412918,0.113,3,0,Sales Engagement,D491
+Q13_3,VISION,D-COUNTRY,Headquarters country,not_significant,no difference found,0.125312,0.408281,0.136,4,1,Main Page,V478
+Q13_3,VISION,D-EMPLOYEES,Company employees,significant,p<0.05 before correction only,0.021316,0.162942,0.155,3,0,Company Size & Revenue,D491
+Q13_3,VISION,D-FUNCTION,Function (IT vs business),not_significant,p<0.05 before correction only,0.040892,0.22268,0.114,2,0,Main Page,D478
+Q13_3,VISION,D-INDUSTRY7,Industry — 7 groups,not_significant,no difference found,0.70025,0.885374,0.099,6,1,Industry 7,D491
+Q13_3,VISION,D-LEVEL,Level — combined,not_significant,p<0.05 before correction only,0.048406,0.237841,0.157,4,0,Main Page,Q478
+Q13_3,VISION,D-LEVEL-BUS,Level — business decision-makers,not_significant,no difference found,0.826436,0.925787,0.052,3,1,Main Page,L478
+Q13_3,VISION,D-LEVEL-IT,Level — IT decision-makers,not_significant,p<0.05 before correction only,0.009312,0.102432,0.251,3,1,Main Page,G478
+Q13_3,VISION,D-REGION,Headquarters region,not_significant,no difference found,0.239066,0.553583,0.066,2,0,Main Page,AB478
+Q13_3,VISION,D-REVENUE,Company revenue,significant,differs (BH),0.001221,0.024873,0.245,4,4,Company Size & Revenue,H491
+Q13_3,VISION,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,no difference found,0.69591,0.882175,0.083,5,0,Sales Engagement,H491
+Q13_4,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,no difference found,0.911491,0.956718,0.024,3,0,Sales Engagement,D496
+Q13_4,VISION,D-COUNTRY,Headquarters country,not_significant,no difference found,0.944686,0.975758,0.035,4,1,Main Page,V483
+Q13_4,VISION,D-EMPLOYEES,Company employees,not_significant,no difference found,0.551643,0.819393,0.069,3,0,Company Size & Revenue,D496
+Q13_4,VISION,D-FUNCTION,Function (IT vs business),not_significant,no difference found,0.755544,0.905732,0.042,2,0,Main Page,D483
+Q13_4,VISION,D-INDUSTRY7,Industry — 7 groups,not_significant,no difference found,0.653855,0.872865,0.104,6,1,Industry 7,D496
+Q13_4,VISION,D-LEVEL,Level — combined,not_significant,no difference found,0.376151,0.685044,0.099,4,0,Main Page,Q483
+Q13_4,VISION,D-LEVEL-BUS,Level — business decision-makers,not_significant,no difference found,0.696117,0.882175,0.072,3,1,Main Page,L483
+Q13_4,VISION,D-LEVEL-IT,Level — IT decision-makers,not_significant,no difference found,0.927344,0.965747,0.032,3,1,Main Page,G483
+Q13_4,VISION,D-REGION,Headquarters region,not_significant,no difference found,0.763113,0.905732,0.041,2,0,Main Page,AB483
+Q13_4,VISION,D-REVENUE,Company revenue,not_significant,no difference found,0.855362,0.92608,0.054,4,4,Company Size & Revenue,H496
+Q13_4,VISION,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,no difference found,0.504468,0.788232,0.102,5,0,Sales Engagement,H496
+Q13_5,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,no difference found,0.828226,0.925787,0.034,3,0,Sales Engagement,D501
+Q13_5,VISION,D-COUNTRY,Headquarters country,not_significant,no difference found,0.164319,0.470235,0.128,4,1,Main Page,V488
+Q13_5,VISION,D-EMPLOYEES,Company employees,not_significant,no difference found,0.312867,0.639162,0.086,3,0,Company Size & Revenue,D501
+Q13_5,VISION,D-FUNCTION,Function (IT vs business),not_significant,no difference found,0.685534,0.875457,0.049,2,0,Main Page,D488
+Q13_5,VISION,D-INDUSTRY7,Industry — 7 groups,not_significant,no difference found,0.660245,0.873213,0.103,6,1,Industry 7,D501
+Q13_5,VISION,D-LEVEL,Level — combined,not_significant,no difference found,0.193952,0.505563,0.122,4,0,Main Page,Q488
+Q13_5,VISION,D-LEVEL-BUS,Level — business decision-makers,not_significant,no difference found,0.797982,0.919247,0.057,3,1,Main Page,L488
+Q13_5,VISION,D-LEVEL-IT,Level — IT decision-makers,not_significant,no difference found,0.800839,0.919247,0.055,3,1,Main Page,G488
+Q13_5,VISION,D-REGION,Headquarters region,not_significant,no difference found,0.818628,0.925787,0.035,2,0,Main Page,AB488
+Q13_5,VISION,D-REVENUE,Company revenue,not_significant,no difference found,0.635586,0.863194,0.08,4,4,Company Size & Revenue,H501
+Q13_5,VISION,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,no difference found,0.656238,0.873213,0.087,5,0,Sales Engagement,H501
+Q13_6,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,no difference found,0.61714,0.857139,0.055,3,0,Sales Engagement,D506
+Q13_6,VISION,D-COUNTRY,Headquarters country,not_significant,no difference found,0.066536,0.290436,0.152,4,1,Main Page,V493
+Q13_6,VISION,D-EMPLOYEES,Company employees,not_significant,no difference found,0.47824,0.773624,0.068,3,0,Company Size & Revenue,D506
+Q13_6,VISION,D-FUNCTION,Function (IT vs business),not_significant,no difference found,0.46173,0.761253,0.041,2,0,Main Page,D493
+Q13_6,VISION,D-INDUSTRY7,Industry — 7 groups,not_significant,no difference found,0.225791,0.5393,0.151,6,1,Industry 7,D506
+Q13_6,VISION,D-LEVEL,Level — combined,not_significant,no difference found,0.945028,0.975758,0.034,4,0,Main Page,Q493
+Q13_6,VISION,D-LEVEL-BUS,Level — business decision-makers,not_significant,no difference found,0.531554,0.801819,0.095,3,1,Main Page,L493
+Q13_6,VISION,D-LEVEL-IT,Level — IT decision-makers,not_significant,no difference found,0.420448,0.737914,0.108,3,1,Main Page,G493
+Q13_6,VISION,D-REGION,Headquarters region,not_significant,no difference found,0.449328,0.75595,0.042,2,0,Main Page,AB493
+Q13_6,VISION,D-REVENUE,Company revenue,not_significant,no difference found,0.871145,0.937346,0.052,4,4,Company Size & Revenue,H506
+Q13_6,VISION,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,no difference found,0.142,0.441444,0.147,5,0,Sales Engagement,H506
+Q13_7,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,no difference found,0.577252,0.828952,0.059,3,0,Sales Engagement,D511
+Q13_7,VISION,D-COUNTRY,Headquarters country,not_significant,no difference found,0.34488,0.673351,0.103,4,1,Main Page,V498
+Q13_7,VISION,D-EMPLOYEES,Company employees,not_significant,no difference found,0.904974,0.955347,0.025,3,0,Company Size & Revenue,D511
+Q13_7,VISION,D-FUNCTION,Function (IT vs business),significant,p<0.05 before correction only,0.01104,0.11359,0.168,2,0,Main Page,D498
+Q13_7,VISION,D-INDUSTRY7,Industry — 7 groups,not_significant,no difference found,0.358521,0.674767,0.134,6,1,Industry 7,D511
+Q13_7,VISION,D-LEVEL,Level — combined,not_significant,no difference found,0.894592,0.955347,0.044,4,0,Main Page,Q498
+Q13_7,VISION,D-LEVEL-BUS,Level — business decision-makers,not_significant,no difference found,0.473994,0.771291,0.103,3,1,Main Page,L498
+Q13_7,VISION,D-LEVEL-IT,Level — IT decision-makers,not_significant,no difference found,0.820336,0.925787,0.052,3,1,Main Page,G498
+Q13_7,VISION,D-REGION,Headquarters region,not_significant,no difference found,0.33156,0.661471,0.083,2,0,Main Page,AB498
+Q13_7,VISION,D-REVENUE,Company revenue,not_significant,no difference found,0.426357,0.737914,0.103,4,4,Company Size & Revenue,H511
+Q13_7,VISION,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,no difference found,0.487909,0.775578,0.104,5,0,Sales Engagement,H511
+Q13_8,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,no difference found,0.487232,0.775578,0.073,3,0,Sales Engagement,D516
+Q13_8,VISION,D-COUNTRY,Headquarters country,significant,p<0.05 before correction only,0.018782,0.158923,0.156,4,1,Main Page,V503
+Q13_8,VISION,D-EMPLOYEES,Company employees,not_significant,no difference found,0.747158,0.905148,0.055,3,0,Company Size & Revenue,D516
+Q13_8,VISION,D-FUNCTION,Function (IT vs business),not_significant,no difference found,0.734376,0.900598,0.044,2,0,Main Page,D503
+Q13_8,VISION,D-INDUSTRY7,Industry — 7 groups,not_significant,no difference found,0.524846,0.801819,0.117,6,1,Industry 7,D516
+Q13_8,VISION,D-LEVEL,Level — combined,not_significant,no difference found,0.260789,0.569182,0.112,4,0,Main Page,Q503
+Q13_8,VISION,D-LEVEL-BUS,Level — business decision-makers,not_significant,no difference found,0.7656,0.905732,0.062,3,1,Main Page,L503
+Q13_8,VISION,D-LEVEL-IT,Level — IT decision-makers,not_significant,no difference found,0.260348,0.569182,0.135,3,1,Main Page,G503
+Q13_8,VISION,D-REGION,Headquarters region,not_significant,no difference found,0.052393,0.250031,0.136,2,0,Main Page,AB503
+Q13_8,VISION,D-REVENUE,Company revenue,not_significant,no difference found,0.851063,0.92608,0.055,4,4,Company Size & Revenue,H516
+Q13_8,VISION,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,no difference found,0.541607,0.811672,0.099,5,0,Sales Engagement,H516
+Q13_9,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,no difference found,0.086312,0.336679,0.124,3,0,Sales Engagement,D521
+Q13_9,VISION,D-COUNTRY,Headquarters country,not_significant,no difference found,0.67031,0.875457,0.071,4,1,Main Page,V508
+Q13_9,VISION,D-EMPLOYEES,Company employees,not_significant,no difference found,0.457003,0.761253,0.076,3,0,Company Size & Revenue,D521
+Q13_9,VISION,D-FUNCTION,Function (IT vs business),not_significant,no difference found,0.21915,0.531075,0.098,2,0,Main Page,D508
+Q13_9,VISION,D-INDUSTRY7,Industry — 7 groups,not_significant,no difference found,0.789042,0.919247,0.089,6,1,Industry 7,D521
+Q13_9,VISION,D-LEVEL,Level — combined,not_significant,no difference found,0.605264,0.849222,0.076,4,0,Main Page,Q508
+Q13_9,VISION,D-LEVEL-BUS,Level — business decision-makers,not_significant,no difference found,0.73655,0.900598,0.066,3,1,Main Page,L508
+Q13_9,VISION,D-LEVEL-IT,Level — IT decision-makers,not_significant,no difference found,0.661173,0.873213,0.075,3,1,Main Page,G508
+Q13_9,VISION,D-REGION,Headquarters region,not_significant,no difference found,0.744955,0.904471,0.043,2,0,Main Page,AB508
+Q13_9,VISION,D-REVENUE,Company revenue,not_significant,no difference found,0.708001,0.890634,0.073,4,4,Company Size & Revenue,H521
+Q13_9,VISION,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,no difference found,0.651062,0.872865,0.088,5,0,Sales Engagement,H521
+Q14,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,no difference found,0.259495,0.569182,0.11,3,0,Sales Engagement,D531
+Q14,VISION,D-COUNTRY,Headquarters country,not_significant,no difference found,0.768385,0.906892,0.078,4,1,Main Page,V518
+Q14,VISION,D-EMPLOYEES,Company employees,not_significant,no difference found,0.865469,0.935183,0.063,3,0,Company Size & Revenue,D531
+Q14,VISION,D-FUNCTION,Function (IT vs business),not_significant,no difference found,0.880971,0.942673,0.061,2,0,Main Page,D518
+Q14,VISION,D-INDUSTRY7,Industry — 7 groups,not_significant,no difference found,0.161528,0.470055,0.153,6,1,Industry 7,D531
+Q14,VISION,D-LEVEL,Level — combined,not_significant,no difference found,0.950625,0.975758,0.059,4,0,Main Page,Q518
+Q14,VISION,D-LEVEL-BUS,Level — business decision-makers,not_significant,no difference found,0.737863,0.900598,0.084,3,1,Main Page,L518
+Q14,VISION,D-LEVEL-IT,Level — IT decision-makers,not_significant,no difference found,0.640763,0.868028,0.092,3,1,Main Page,G518
+Q14,VISION,D-REGION,Headquarters region,not_significant,no difference found,0.301507,0.62577,0.123,2,0,Main Page,AB518
+Q14,VISION,D-REVENUE,Company revenue,not_significant,no difference found,0.693052,0.882175,0.086,4,4,Company Size & Revenue,H531
+Q14,VISION,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,no difference found,0.793967,0.919247,0.085,5,0,Sales Engagement,H531
+Q15_1,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,not in the corrected map,,,,,0,Sales Engagement,D538
+Q15_1,VISION,D-EMPLOYEES,Company employees,not_significant,not in the corrected map,,,,,0,Company Size & Revenue,D538
+Q15_1,VISION,D-INDUSTRY7,Industry — 7 groups,not_significant,not in the corrected map,,,,,1,Industry 7,D538
+Q15_1,VISION,D-REVENUE,Company revenue,not_significant,not in the corrected map,,,,,4,Company Size & Revenue,H538
+Q15_1,VISION,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,not in the corrected map,,,,,0,Sales Engagement,H538
+Q15_2,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,not in the corrected map,,,,,0,Sales Engagement,D541
+Q15_2,VISION,D-EMPLOYEES,Company employees,not_significant,not in the corrected map,,,,,0,Company Size & Revenue,D541
+Q15_2,VISION,D-INDUSTRY7,Industry — 7 groups,not_significant,not in the corrected map,,,,,1,Industry 7,D541
+Q15_2,VISION,D-REVENUE,Company revenue,not_significant,not in the corrected map,,,,,4,Company Size & Revenue,H541
+Q15_2,VISION,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,not in the corrected map,,,,,0,Sales Engagement,H541
+Q15_3,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,not in the corrected map,,,,,0,Sales Engagement,D544
+Q15_3,VISION,D-EMPLOYEES,Company employees,not_significant,not in the corrected map,,,,,0,Company Size & Revenue,D544
+Q15_3,VISION,D-INDUSTRY7,Industry — 7 groups,not_significant,not in the corrected map,,,,,1,Industry 7,D544
+Q15_3,VISION,D-REVENUE,Company revenue,not_significant,not in the corrected map,,,,,4,Company Size & Revenue,H544
+Q15_3,VISION,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,not in the corrected map,,,,,0,Sales Engagement,H544
+Q15_4,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,not in the corrected map,,,,,0,Sales Engagement,D547
+Q15_4,VISION,D-EMPLOYEES,Company employees,not_significant,not in the corrected map,,,,,0,Company Size & Revenue,D547
+Q15_4,VISION,D-INDUSTRY7,Industry — 7 groups,not_significant,not in the corrected map,,,,,1,Industry 7,D547
+Q15_4,VISION,D-REVENUE,Company revenue,not_significant,not in the corrected map,,,,,4,Company Size & Revenue,H547
+Q15_4,VISION,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,not in the corrected map,,,,,0,Sales Engagement,H547
+Q15_5,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,not in the corrected map,,,,,0,Sales Engagement,D550
+Q15_5,VISION,D-EMPLOYEES,Company employees,not_significant,not in the corrected map,,,,,0,Company Size & Revenue,D550
+Q15_5,VISION,D-INDUSTRY7,Industry — 7 groups,not_significant,not in the corrected map,,,,,1,Industry 7,D550
+Q15_5,VISION,D-REVENUE,Company revenue,not_significant,not in the corrected map,,,,,4,Company Size & Revenue,H550
+Q15_5,VISION,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,not in the corrected map,,,,,0,Sales Engagement,H550
+Q15_6,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,not in the corrected map,,,,,0,Sales Engagement,D553
+Q15_6,VISION,D-EMPLOYEES,Company employees,not_significant,not in the corrected map,,,,,0,Company Size & Revenue,D553
+Q15_6,VISION,D-INDUSTRY7,Industry — 7 groups,not_significant,not in the corrected map,,,,,1,Industry 7,D553
+Q15_6,VISION,D-REVENUE,Company revenue,not_significant,not in the corrected map,,,,,4,Company Size & Revenue,H553
+Q15_6,VISION,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,not in the corrected map,,,,,0,Sales Engagement,H553
+Q15_7,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,not in the corrected map,,,,,0,Sales Engagement,D556
+Q15_7,VISION,D-EMPLOYEES,Company employees,not_significant,not in the corrected map,,,,,0,Company Size & Revenue,D556
+Q15_7,VISION,D-INDUSTRY7,Industry — 7 groups,not_significant,not in the corrected map,,,,,1,Industry 7,D556
+Q15_7,VISION,D-REVENUE,Company revenue,not_significant,not in the corrected map,,,,,4,Company Size & Revenue,H556
+Q15_7,VISION,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,not in the corrected map,,,,,0,Sales Engagement,H556
+Q15_8,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,not in the corrected map,,,,,0,Sales Engagement,D559
+Q15_8,VISION,D-COUNTRY,Headquarters country,not_significant,not in the corrected map,,,,,1,Main Page,V534
+Q15_8,VISION,D-EMPLOYEES,Company employees,not_significant,not in the corrected map,,,,,0,Company Size & Revenue,D559
+Q15_8,VISION,D-FUNCTION,Function (IT vs business),not_significant,not in the corrected map,,,,,0,Main Page,D534
+Q15_8,VISION,D-INDUSTRY7,Industry — 7 groups,not_significant,not in the corrected map,,,,,1,Industry 7,D559
+Q15_8,VISION,D-LEVEL,Level — combined,not_significant,not in the corrected map,,,,,0,Main Page,Q534
+Q15_8,VISION,D-LEVEL-BUS,Level — business decision-makers,not_significant,not in the corrected map,,,,,1,Main Page,L534
+Q15_8,VISION,D-LEVEL-IT,Level — IT decision-makers,not_significant,not in the corrected map,,,,,1,Main Page,G534
+Q15_8,VISION,D-REGION,Headquarters region,not_significant,not in the corrected map,,,,,0,Main Page,AB534
+Q15_8,VISION,D-REVENUE,Company revenue,significant,not in the corrected map,,,,,4,Company Size & Revenue,H559
+Q15_8,VISION,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,not in the corrected map,,,,,0,Sales Engagement,H559
+Q16,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,no difference found,0.05763,0.264137,0.12,3,0,Sales Engagement,D562
+Q16,VISION,D-COUNTRY,Headquarters country,significant,differs (BH),0.0,3e-06,0.275,4,1,Main Page,V537
+Q16,VISION,D-EMPLOYEES,Company employees,not_significant,no difference found,0.84444,0.92608,0.047,3,0,Company Size & Revenue,D562
+Q16,VISION,D-FUNCTION,Function (IT vs business),not_significant,no difference found,0.683367,0.875457,0.049,2,0,Main Page,D537
+Q16,VISION,D-INDUSTRY7,Industry — 7 groups,not_significant,no difference found,0.979823,0.990715,0.05,6,1,Industry 7,D562
+Q16,VISION,D-LEVEL,Level — combined,significant,p<0.05 before correction only,0.046043,0.234477,0.142,4,0,Main Page,Q537
+Q16,VISION,D-LEVEL-BUS,Level — business decision-makers,not_significant,no difference found,0.142241,0.441444,0.156,3,1,Main Page,L537
+Q16,VISION,D-LEVEL-IT,Level — IT decision-makers,not_significant,no difference found,0.983078,0.990975,0.015,3,1,Main Page,G537
+Q16,VISION,D-REGION,Headquarters region,not_significant,no difference found,0.060731,0.273768,0.133,2,0,Main Page,AB537
+Q16,VISION,D-REVENUE,Company revenue,not_significant,no difference found,0.43398,0.743579,0.106,4,4,Company Size & Revenue,H562
+Q16,VISION,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,no difference found,0.26725,0.576421,0.128,5,0,Sales Engagement,H562
+Q17,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,p<0.05 before correction only,0.022142,0.166821,0.153,3,0,Sales Engagement,D568
+Q17,VISION,D-COUNTRY,Headquarters country,not_significant,no difference found,0.462288,0.761253,0.096,4,1,Main Page,V543
+Q17,VISION,D-EMPLOYEES,Company employees,not_significant,no difference found,0.086032,0.336679,0.133,3,0,Company Size & Revenue,D568
+Q17,VISION,D-FUNCTION,Function (IT vs business),not_significant,no difference found,0.853423,0.92608,0.05,2,0,Main Page,D543
+Q17,VISION,D-INDUSTRY7,Industry — 7 groups,not_significant,no difference found,0.731193,0.900598,0.096,6,1,Industry 7,D568
+Q17,VISION,D-LEVEL,Level — combined,not_significant,no difference found,0.097683,0.35833,0.141,4,0,Main Page,Q543
+Q17,VISION,D-LEVEL-BUS,Level — business decision-makers,not_significant,no difference found,0.825954,0.925787,0.052,3,1,Main Page,L543
+Q17,VISION,D-LEVEL-IT,Level — IT decision-makers,not_significant,p<0.05 before correction only,0.038909,0.218569,0.211,3,1,Main Page,G543
+Q17,VISION,D-REGION,Headquarters region,not_significant,no difference found,0.467653,0.763431,0.09,2,0,Main Page,AB543
+Q17,VISION,D-REVENUE,Company revenue,not_significant,no difference found,0.756557,0.905732,0.068,4,4,Company Size & Revenue,H568
+Q17,VISION,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,no difference found,0.311466,0.639162,0.123,5,0,Sales Engagement,H568
+Q1_1,baseline,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,not in the corrected map,,,,,0,Sales Engagement,D185
+Q1_1,baseline,D-COUNTRY,Headquarters country,significant,not in the corrected map,,,,,1,Main Page,V185
+Q1_1,baseline,D-EMPLOYEES,Company employees,not_significant,not in the corrected map,,,,,0,Company Size & Revenue,D185
+Q1_1,baseline,D-FUNCTION,Function (IT vs business),not_significant,not in the corrected map,,,,,0,Main Page,D185
+Q1_1,baseline,D-INDUSTRY7,Industry — 7 groups,not_significant,not in the corrected map,,,,,1,Industry 7,D185
+Q1_1,baseline,D-LEVEL,Level — combined,not_significant,not in the corrected map,,,,,0,Main Page,Q185
+Q1_1,baseline,D-LEVEL-BUS,Level — business decision-makers,not_significant,not in the corrected map,,,,,1,Main Page,L185
+Q1_1,baseline,D-LEVEL-IT,Level — IT decision-makers,not_significant,not in the corrected map,,,,,1,Main Page,G185
+Q1_1,baseline,D-REGION,Headquarters region,significant,not in the corrected map,,,,,0,Main Page,AB185
+Q1_1,baseline,D-REVENUE,Company revenue,not_significant,not in the corrected map,,,,,4,Company Size & Revenue,H185
+Q1_1,baseline,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,not in the corrected map,,,,,0,Sales Engagement,H185
+Q1_10,baseline,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,not in the corrected map,,,,,0,Sales Engagement,D212
+Q1_10,baseline,D-COUNTRY,Headquarters country,significant,not in the corrected map,,,,,1,Main Page,V212
+Q1_10,baseline,D-EMPLOYEES,Company employees,not_significant,not in the corrected map,,,,,0,Company Size & Revenue,D212
+Q1_10,baseline,D-FUNCTION,Function (IT vs business),not_significant,not in the corrected map,,,,,0,Main Page,D212
+Q1_10,baseline,D-INDUSTRY7,Industry — 7 groups,not_significant,not in the corrected map,,,,,1,Industry 7,D212
+Q1_10,baseline,D-LEVEL,Level — combined,not_significant,not in the corrected map,,,,,0,Main Page,Q212
+Q1_10,baseline,D-LEVEL-BUS,Level — business decision-makers,not_significant,not in the corrected map,,,,,1,Main Page,L212
+Q1_10,baseline,D-LEVEL-IT,Level — IT decision-makers,not_significant,not in the corrected map,,,,,1,Main Page,G212
+Q1_10,baseline,D-REGION,Headquarters region,significant,not in the corrected map,,,,,0,Main Page,AB212
+Q1_10,baseline,D-REVENUE,Company revenue,not_significant,not in the corrected map,,,,,4,Company Size & Revenue,H212
+Q1_10,baseline,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,not in the corrected map,,,,,0,Sales Engagement,H212
+Q1_11,baseline,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,not in the corrected map,,,,,0,Sales Engagement,D215
+Q1_11,baseline,D-COUNTRY,Headquarters country,not_significant,not in the corrected map,,,,,1,Main Page,V215
+Q1_11,baseline,D-EMPLOYEES,Company employees,not_significant,not in the corrected map,,,,,0,Company Size & Revenue,D215
+Q1_11,baseline,D-FUNCTION,Function (IT vs business),not_significant,not in the corrected map,,,,,0,Main Page,D215
+Q1_11,baseline,D-INDUSTRY7,Industry — 7 groups,not_significant,not in the corrected map,,,,,1,Industry 7,D215
+Q1_11,baseline,D-LEVEL,Level — combined,not_significant,not in the corrected map,,,,,0,Main Page,Q215
+Q1_11,baseline,D-LEVEL-BUS,Level — business decision-makers,not_tested,not in the corrected map,,,,,1,Main Page,L215
+Q1_11,baseline,D-LEVEL-IT,Level — IT decision-makers,not_significant,not in the corrected map,,,,,1,Main Page,G215
+Q1_11,baseline,D-REGION,Headquarters region,not_significant,not in the corrected map,,,,,0,Main Page,AB215
+Q1_11,baseline,D-REVENUE,Company revenue,not_significant,not in the corrected map,,,,,4,Company Size & Revenue,H215
+Q1_11,baseline,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,not in the corrected map,,,,,0,Sales Engagement,H215
+Q1_2,baseline,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,not in the corrected map,,,,,0,Sales Engagement,D188
+Q1_2,baseline,D-COUNTRY,Headquarters country,significant,not in the corrected map,,,,,1,Main Page,V188
+Q1_2,baseline,D-EMPLOYEES,Company employees,not_significant,not in the corrected map,,,,,0,Company Size & Revenue,D188
+Q1_2,baseline,D-FUNCTION,Function (IT vs business),not_significant,not in the corrected map,,,,,0,Main Page,D188
+Q1_2,baseline,D-INDUSTRY7,Industry — 7 groups,not_significant,not in the corrected map,,,,,1,Industry 7,D188
+Q1_2,baseline,D-LEVEL,Level — combined,not_significant,not in the corrected map,,,,,0,Main Page,Q188
+Q1_2,baseline,D-LEVEL-BUS,Level — business decision-makers,significant,not in the corrected map,,,,,1,Main Page,L188
+Q1_2,baseline,D-LEVEL-IT,Level — IT decision-makers,not_significant,not in the corrected map,,,,,1,Main Page,G188
+Q1_2,baseline,D-REGION,Headquarters region,significant,not in the corrected map,,,,,0,Main Page,AB188
+Q1_2,baseline,D-REVENUE,Company revenue,significant,not in the corrected map,,,,,4,Company Size & Revenue,H188
+Q1_2,baseline,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,not in the corrected map,,,,,0,Sales Engagement,H188
+Q1_3,baseline,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,not in the corrected map,,,,,0,Sales Engagement,D191
+Q1_3,baseline,D-COUNTRY,Headquarters country,not_significant,not in the corrected map,,,,,1,Main Page,V191
+Q1_3,baseline,D-EMPLOYEES,Company employees,not_significant,not in the corrected map,,,,,0,Company Size & Revenue,D191
+Q1_3,baseline,D-FUNCTION,Function (IT vs business),not_significant,not in the corrected map,,,,,0,Main Page,D191
+Q1_3,baseline,D-INDUSTRY7,Industry — 7 groups,not_significant,not in the corrected map,,,,,1,Industry 7,D191
+Q1_3,baseline,D-LEVEL,Level — combined,not_significant,not in the corrected map,,,,,0,Main Page,Q191
+Q1_3,baseline,D-LEVEL-BUS,Level — business decision-makers,not_significant,not in the corrected map,,,,,1,Main Page,L191
+Q1_3,baseline,D-LEVEL-IT,Level — IT decision-makers,not_significant,not in the corrected map,,,,,1,Main Page,G191
+Q1_3,baseline,D-REGION,Headquarters region,not_significant,not in the corrected map,,,,,0,Main Page,AB191
+Q1_3,baseline,D-REVENUE,Company revenue,not_significant,not in the corrected map,,,,,4,Company Size & Revenue,H191
+Q1_3,baseline,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,not in the corrected map,,,,,0,Sales Engagement,H191
+Q1_4,baseline,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,not in the corrected map,,,,,0,Sales Engagement,D194
+Q1_4,baseline,D-COUNTRY,Headquarters country,significant,not in the corrected map,,,,,1,Main Page,V194
+Q1_4,baseline,D-EMPLOYEES,Company employees,significant,not in the corrected map,,,,,0,Company Size & Revenue,D194
+Q1_4,baseline,D-FUNCTION,Function (IT vs business),not_significant,not in the corrected map,,,,,0,Main Page,D194
+Q1_4,baseline,D-INDUSTRY7,Industry — 7 groups,not_significant,not in the corrected map,,,,,1,Industry 7,D194
+Q1_4,baseline,D-LEVEL,Level — combined,not_significant,not in the corrected map,,,,,0,Main Page,Q194
+Q1_4,baseline,D-LEVEL-BUS,Level — business decision-makers,not_significant,not in the corrected map,,,,,1,Main Page,L194
+Q1_4,baseline,D-LEVEL-IT,Level — IT decision-makers,not_significant,not in the corrected map,,,,,1,Main Page,G194
+Q1_4,baseline,D-REGION,Headquarters region,not_significant,not in the corrected map,,,,,0,Main Page,AB194
+Q1_4,baseline,D-REVENUE,Company revenue,not_significant,not in the corrected map,,,,,4,Company Size & Revenue,H194
+Q1_4,baseline,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,not in the corrected map,,,,,0,Sales Engagement,H194
+Q1_5,baseline,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,not in the corrected map,,,,,0,Sales Engagement,D197
+Q1_5,baseline,D-COUNTRY,Headquarters country,not_significant,not in the corrected map,,,,,1,Main Page,V197
+Q1_5,baseline,D-EMPLOYEES,Company employees,not_significant,not in the corrected map,,,,,0,Company Size & Revenue,D197
+Q1_5,baseline,D-FUNCTION,Function (IT vs business),not_significant,not in the corrected map,,,,,0,Main Page,D197
+Q1_5,baseline,D-INDUSTRY7,Industry — 7 groups,not_significant,not in the corrected map,,,,,1,Industry 7,D197
+Q1_5,baseline,D-LEVEL,Level — combined,not_significant,not in the corrected map,,,,,0,Main Page,Q197
+Q1_5,baseline,D-LEVEL-BUS,Level — business decision-makers,not_significant,not in the corrected map,,,,,1,Main Page,L197
+Q1_5,baseline,D-LEVEL-IT,Level — IT decision-makers,not_significant,not in the corrected map,,,,,1,Main Page,G197
+Q1_5,baseline,D-REGION,Headquarters region,not_significant,not in the corrected map,,,,,0,Main Page,AB197
+Q1_5,baseline,D-REVENUE,Company revenue,not_significant,not in the corrected map,,,,,4,Company Size & Revenue,H197
+Q1_5,baseline,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,not in the corrected map,,,,,0,Sales Engagement,H197
+Q1_6,baseline,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,not in the corrected map,,,,,0,Sales Engagement,D200
+Q1_6,baseline,D-COUNTRY,Headquarters country,significant,not in the corrected map,,,,,1,Main Page,V200
+Q1_6,baseline,D-EMPLOYEES,Company employees,not_significant,not in the corrected map,,,,,0,Company Size & Revenue,D200
+Q1_6,baseline,D-FUNCTION,Function (IT vs business),not_significant,not in the corrected map,,,,,0,Main Page,D200
+Q1_6,baseline,D-INDUSTRY7,Industry — 7 groups,not_significant,not in the corrected map,,,,,1,Industry 7,D200
+Q1_6,baseline,D-LEVEL,Level — combined,not_significant,not in the corrected map,,,,,0,Main Page,Q200
+Q1_6,baseline,D-LEVEL-BUS,Level — business decision-makers,not_significant,not in the corrected map,,,,,1,Main Page,L200
+Q1_6,baseline,D-LEVEL-IT,Level — IT decision-makers,not_significant,not in the corrected map,,,,,1,Main Page,G200
+Q1_6,baseline,D-REGION,Headquarters region,not_significant,not in the corrected map,,,,,0,Main Page,AB200
+Q1_6,baseline,D-REVENUE,Company revenue,not_significant,not in the corrected map,,,,,4,Company Size & Revenue,H200
+Q1_6,baseline,D-SELLSTO,Company's own customers (B2B/B2C),significant,not in the corrected map,,,,,0,Sales Engagement,H200
+Q1_7,baseline,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,not in the corrected map,,,,,0,Sales Engagement,D203
+Q1_7,baseline,D-COUNTRY,Headquarters country,significant,not in the corrected map,,,,,1,Main Page,V203
+Q1_7,baseline,D-EMPLOYEES,Company employees,not_significant,not in the corrected map,,,,,0,Company Size & Revenue,D203
+Q1_7,baseline,D-FUNCTION,Function (IT vs business),not_significant,not in the corrected map,,,,,0,Main Page,D203
+Q1_7,baseline,D-INDUSTRY7,Industry — 7 groups,not_significant,not in the corrected map,,,,,1,Industry 7,D203
+Q1_7,baseline,D-LEVEL,Level — combined,not_significant,not in the corrected map,,,,,0,Main Page,Q203
+Q1_7,baseline,D-LEVEL-BUS,Level — business decision-makers,not_significant,not in the corrected map,,,,,1,Main Page,L203
+Q1_7,baseline,D-LEVEL-IT,Level — IT decision-makers,not_significant,not in the corrected map,,,,,1,Main Page,G203
+Q1_7,baseline,D-REGION,Headquarters region,not_significant,not in the corrected map,,,,,0,Main Page,AB203
+Q1_7,baseline,D-REVENUE,Company revenue,not_significant,not in the corrected map,,,,,4,Company Size & Revenue,H203
+Q1_7,baseline,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,not in the corrected map,,,,,0,Sales Engagement,H203
+Q1_8,baseline,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,not in the corrected map,,,,,0,Sales Engagement,D206
+Q1_8,baseline,D-COUNTRY,Headquarters country,not_significant,not in the corrected map,,,,,1,Main Page,V206
+Q1_8,baseline,D-EMPLOYEES,Company employees,not_significant,not in the corrected map,,,,,0,Company Size & Revenue,D206
+Q1_8,baseline,D-FUNCTION,Function (IT vs business),not_significant,not in the corrected map,,,,,0,Main Page,D206
+Q1_8,baseline,D-INDUSTRY7,Industry — 7 groups,not_significant,not in the corrected map,,,,,1,Industry 7,D206
+Q1_8,baseline,D-LEVEL,Level — combined,not_significant,not in the corrected map,,,,,0,Main Page,Q206
+Q1_8,baseline,D-LEVEL-BUS,Level — business decision-makers,not_significant,not in the corrected map,,,,,1,Main Page,L206
+Q1_8,baseline,D-LEVEL-IT,Level — IT decision-makers,not_significant,not in the corrected map,,,,,1,Main Page,G206
+Q1_8,baseline,D-REGION,Headquarters region,not_significant,not in the corrected map,,,,,0,Main Page,AB206
+Q1_8,baseline,D-REVENUE,Company revenue,not_significant,not in the corrected map,,,,,4,Company Size & Revenue,H206
+Q1_8,baseline,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,not in the corrected map,,,,,0,Sales Engagement,H206
+Q1_9,baseline,D-CONTACTFREQ,Frequency of contact with salespeople,not_significant,not in the corrected map,,,,,0,Sales Engagement,D209
+Q1_9,baseline,D-COUNTRY,Headquarters country,not_significant,not in the corrected map,,,,,1,Main Page,V209
+Q1_9,baseline,D-EMPLOYEES,Company employees,not_significant,not in the corrected map,,,,,0,Company Size & Revenue,D209
+Q1_9,baseline,D-FUNCTION,Function (IT vs business),not_significant,not in the corrected map,,,,,0,Main Page,D209
+Q1_9,baseline,D-INDUSTRY7,Industry — 7 groups,not_significant,not in the corrected map,,,,,1,Industry 7,D209
+Q1_9,baseline,D-LEVEL,Level — combined,not_significant,not in the corrected map,,,,,0,Main Page,Q209
+Q1_9,baseline,D-LEVEL-BUS,Level — business decision-makers,not_significant,not in the corrected map,,,,,1,Main Page,L209
+Q1_9,baseline,D-LEVEL-IT,Level — IT decision-makers,not_significant,not in the corrected map,,,,,1,Main Page,G209
+Q1_9,baseline,D-REGION,Headquarters region,not_significant,not in the corrected map,,,,,0,Main Page,AB209
+Q1_9,baseline,D-REVENUE,Company revenue,not_significant,not in the corrected map,,,,,4,Company Size & Revenue,H209
+Q1_9,baseline,D-SELLSTO,Company's own customers (B2B/B2C),not_significant,not in the corrected map,,,,,0,Sales Engagement,H209
+Q2,baseline,D-CONTACTFREQ,Frequency of contact with salespeople,significant,differs (BH),0.000874,0.019229,0.189,3,0,Sales Engagement,D218
+Q2,baseline,D-COUNTRY,Headquarters country,not_significant,no difference found,0.16248,0.470235,0.118,4,1,Main Page,V218
+Q2,baseline,D-EMPLOYEES,Company employees,not_significant,no difference found,0.210421,0.518977,0.115,3,0,Company Size & Revenue,D218
+Q2,baseline,D-FUNCTION,Function (IT vs business),not_significant,no difference found,0.113603,0.395454,0.153,2,0,Main Page,D218
+Q2,baseline,D-INDUSTRY7,Industry — 7 groups,not_significant,no difference found,0.098208,0.35833,0.156,6,1,Industry 7,D218
+Q2,baseline,D-LEVEL,Level — combined,not_significant,no difference found,0.197549,0.507519,0.113,4,0,Main Page,Q218
+Q2,baseline,D-LEVEL-BUS,Level — business decision-makers,not_significant,no difference found,0.781409,0.916365,0.107,3,1,Main Page,L218
+Q2,baseline,D-LEVEL-IT,Level — IT decision-makers,not_significant,no difference found,0.19488,0.505585,0.171,3,1,Main Page,G218
+Q2,baseline,D-REGION,Headquarters region,significant,p<0.05 before correction only,0.039253,0.218569,0.178,2,0,Main Page,AB218
+Q2,baseline,D-REVENUE,Company revenue,not_significant,no difference found,0.345956,0.673351,0.113,4,4,Company Size & Revenue,H218
+Q2,baseline,D-SELLSTO,Company's own customers (B2B/B2C),significant,no difference found,0.147595,0.448492,0.133,5,0,Sales Engagement,H218
