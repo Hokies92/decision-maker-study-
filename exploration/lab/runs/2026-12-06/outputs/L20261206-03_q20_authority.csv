@@ -1,0 +1,43 @@
+cohort,group,n,option,option_label_VERBATIM,share,count_reconstructed,cite
+C-L-ALL-RESPONDENTS,All respondents,319,1,No purchase limit,0.4545,145,Industry 7!B629
+C-L-ALL-RESPONDENTS,All respondents,319,2,"Yes, purchase  limit and Im willing to share",0.0721,23,Industry 7!B630
+C-L-ALL-RESPONDENTS,All respondents,319,3,"Yes, purchase  limit and Im not willing to share",0.4326,138,Industry 7!B631
+C-L-ALL-RESPONDENTS,All respondents,319,4,Dont know/Not applicable,0.0408,13,Industry 7!B632
+C-L-ALL-RESPONDENTS,All respondents,319,2+3,has a purchase limit (options 2 and 3),0.5047,161,derived within Q20
+C-L-ALL-RESPONDENTS,All respondents,319,3 of 2+3,of those with a limit: not willing to share it,0.8571,,"derived within Q20 (same question, same people)"
+C-LEVEL-C-LEVEL,C-level (Level — combined),52,1,No purchase limit,0.6346,33,Main Page!Q604
+C-LEVEL-C-LEVEL,C-level (Level — combined),52,2,"Yes, purchase  limit and Im willing to share",0.0769,4,Main Page!Q605
+C-LEVEL-C-LEVEL,C-level (Level — combined),52,3,"Yes, purchase  limit and Im not willing to share",0.25,13,Main Page!Q606
+C-LEVEL-C-LEVEL,C-level (Level — combined),52,4,Dont know/Not applicable,0.0385,2,Main Page!Q607
+C-LEVEL-C-LEVEL,C-level (Level — combined),52,2+3,has a purchase limit (options 2 and 3),0.3269,17,derived within Q20
+C-LEVEL-C-LEVEL,C-level (Level — combined),52,3 of 2+3,of those with a limit: not willing to share it,0.7648,,"derived within Q20 (same question, same people)"
+C-LEVEL-VICE-PRESIDENT,Vice president (Level — combined),42,1,No purchase limit,0.5476,23,Main Page!R604
+C-LEVEL-VICE-PRESIDENT,Vice president (Level — combined),42,2,"Yes, purchase  limit and Im willing to share",0.0,0,Main Page!R605
+C-LEVEL-VICE-PRESIDENT,Vice president (Level — combined),42,3,"Yes, purchase  limit and Im not willing to share",0.4048,17,Main Page!R606
+C-LEVEL-VICE-PRESIDENT,Vice president (Level — combined),42,4,Dont know/Not applicable,0.0476,2,Main Page!R607
+C-LEVEL-VICE-PRESIDENT,Vice president (Level — combined),42,2+3,has a purchase limit (options 2 and 3),0.4048,17,derived within Q20
+C-LEVEL-VICE-PRESIDENT,Vice president (Level — combined),42,3 of 2+3,of those with a limit: not willing to share it,1.0,,"derived within Q20 (same question, same people)"
+C-LEVEL-DIRECTOR,Director (Level — combined),151,1,No purchase limit,0.3974,60,Main Page!S604
+C-LEVEL-DIRECTOR,Director (Level — combined),151,2,"Yes, purchase  limit and Im willing to share",0.106,16,Main Page!S605
+C-LEVEL-DIRECTOR,Director (Level — combined),151,3,"Yes, purchase  limit and Im not willing to share",0.4702,71,Main Page!S606
+C-LEVEL-DIRECTOR,Director (Level — combined),151,4,Dont know/Not applicable,0.0265,4,Main Page!S607
+C-LEVEL-DIRECTOR,Director (Level — combined),151,2+3,has a purchase limit (options 2 and 3),0.5762,87,derived within Q20
+C-LEVEL-DIRECTOR,Director (Level — combined),151,3 of 2+3,of those with a limit: not willing to share it,0.816,,"derived within Q20 (same question, same people)"
+C-LEVEL-MANAGER,Manager (Level — combined),74,1,No purchase limit,0.3919,29,Main Page!T604
+C-LEVEL-MANAGER,Manager (Level — combined),74,2,"Yes, purchase  limit and Im willing to share",0.0405,3,Main Page!T605
+C-LEVEL-MANAGER,Manager (Level — combined),74,3,"Yes, purchase  limit and Im not willing to share",0.5,37,Main Page!T606
+C-LEVEL-MANAGER,Manager (Level — combined),74,4,Dont know/Not applicable,0.0676,5,Main Page!T607
+C-LEVEL-MANAGER,Manager (Level — combined),74,2+3,has a purchase limit (options 2 and 3),0.5405,40,derived within Q20
+C-LEVEL-MANAGER,Manager (Level — combined),74,3 of 2+3,of those with a limit: not willing to share it,0.9251,,"derived within Q20 (same question, same people)"
+C-FUNCTION-ITDM,ITDM (Function (IT vs business)),160,1,No purchase limit,0.4562,73,Main Page!D604
+C-FUNCTION-ITDM,ITDM (Function (IT vs business)),160,2,"Yes, purchase  limit and Im willing to share",0.05,8,Main Page!D605
+C-FUNCTION-ITDM,ITDM (Function (IT vs business)),160,3,"Yes, purchase  limit and Im not willing to share",0.4375,70,Main Page!D606
+C-FUNCTION-ITDM,ITDM (Function (IT vs business)),160,4,Dont know/Not applicable,0.0563,9,Main Page!D607
+C-FUNCTION-ITDM,ITDM (Function (IT vs business)),160,2+3,has a purchase limit (options 2 and 3),0.4875,78,derived within Q20
+C-FUNCTION-ITDM,ITDM (Function (IT vs business)),160,3 of 2+3,of those with a limit: not willing to share it,0.8974,,"derived within Q20 (same question, same people)"
+C-FUNCTION-BDM,BDM (Function (IT vs business)),159,1,No purchase limit,0.4528,72,Main Page!E604
+C-FUNCTION-BDM,BDM (Function (IT vs business)),159,2,"Yes, purchase  limit and Im willing to share",0.0943,15,Main Page!E605
+C-FUNCTION-BDM,BDM (Function (IT vs business)),159,3,"Yes, purchase  limit and Im not willing to share",0.4277,68,Main Page!E606
+C-FUNCTION-BDM,BDM (Function (IT vs business)),159,4,Dont know/Not applicable,0.0252,4,Main Page!E607
+C-FUNCTION-BDM,BDM (Function (IT vs business)),159,2+3,has a purchase limit (options 2 and 3),0.522,83,derived within Q20
+C-FUNCTION-BDM,BDM (Function (IT vs business)),159,3 of 2+3,of those with a limit: not willing to share it,0.8193,,"derived within Q20 (same question, same people)"

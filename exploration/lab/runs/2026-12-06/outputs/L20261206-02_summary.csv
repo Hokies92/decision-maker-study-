@@ -1,0 +1,12 @@
+output_id,metric,value,note
+L20261206-02,all_frequently_posterior_mean,0.2555,"95% CrI 0.2093–0.3045; observed 0.2539; prior Beta(1,1)"
+L20261206-02,all_never_or_rarely_posterior_mean,0.162,95% CrI 0.1238–0.2042
+L20261206-02,all_occasionally_observed,0.5862,
+L20261206-02,p_frequently_at_least_half,0,"Dirichlet(1,1,1,1) posterior, 200,000 draws, seed 20261206"
+L20261206-02,p_occasionally_at_least_half,0.9985,
+L20261206-02,p_frequently_exceeds_never_or_rarely,0.9941,"two shares of one question (same people): read from the joint posterior, not subtracted"
+L20261206-02,groups_shown,39,every usable group of 11 non-overlapping dimensions
+L20261206-02,lowest_group_frequently,0.1071,United Kingdom (Headquarters country); CrI 0.0411–0.1995
+L20261206-02,highest_group_frequently,0.6071,France (Headquarters country); CrI 0.4773–0.7298
+L20261206-02,groups_with_cri_upper_below_half,36,of 39: the credible 'Frequently' share stays below 50%
+L20261206-02,lines_differing_bh_from_L20261204-08,1,"Headquarters country (V 0.275, p_bh 3e-06)"

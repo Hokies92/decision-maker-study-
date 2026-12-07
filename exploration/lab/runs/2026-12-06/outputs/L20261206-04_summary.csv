@@ -1,0 +1,12 @@
+output_id,metric,value,note
+L20261206-04,all_spend_more_any,0.7869,"Q2 options 1–3 (significantly, moderately or somewhat more)"
+L20261206-04,all_spend_significantly_or_moderately_more,0.5706,Wilson 0.5158–0.6238 (IS01)
+L20261206-04,all_about_same,0.1724,
+L20261206-04,all_less,0.0407,
+L20261206-04,contactfreq_sig_or_mod_more,Between once a quarter or once a month 0.4864; Between once a month and once a week 0.5913; Once a week or more often 0.7500,shares; the line was tested in L20261204-08
+L20261206-04,test_contactfreq_from_L20261204-08,differs (BH),"chi2 22.779, df 6, p 0.000874, p_bh 0.019229, V 0.189"
+L20261206-04,lines_differing_bh_from_L20261204-08,1,Frequency of contact with salespeople
+L20261206-04,q1_top_quality,0.4953,"Q1_3 'Understand our business, culture, and how to help us execute' (costly to fake)"
+L20261206-04,q1_costly_to_fake_median_share,0.2602,5 qualities (class INFERRED)
+L20261206-04,q1_cheap_to_claim_median_share,0.2759,"5 qualities (class INFERRED); medians shown side by side, not tested"
+L20261206-04,q1_top3_classes,costly to fake; costly to fake; cheap to claim,the three most chosen qualities
