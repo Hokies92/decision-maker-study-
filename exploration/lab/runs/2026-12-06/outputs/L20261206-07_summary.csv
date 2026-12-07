@@ -1,0 +1,13 @@
+output_id,metric,value,note
+L20261206-07,fields,99,"binary measures, base 319, IS03 parent valid"
+L20261206-07,cells_tested,495,99 fields × 5 ordered lines
+L20261206-07,cells_reported,378,every expected count >= 5 (R15)
+L20261206-07,cells_with_trend_bh,7,"linear trend, BH < 0.05"
+L20261206-07,cells_departing_bh,2,"departure from trend, BH < 0.05"
+L20261206-07,by_line,"Level (manager → C-level): 2 trend, 2 depart of 77; Employees (small → large): 1 trend, 0 depart of 88; Revenue (low → high): 1 trend, 0 depart of 68; Contact with salespeople (rare → weekly): 3 trend, 0 depart of 81; Own customers (B2C → B2B): 0 trend, 0 depart of 64",
+L20261206-07,level_trend_fields,Q3_5__top2 rises + departs (0.1621; 0.0596; 0.1190; 0.3846); Q5__cut rises (0.4054; 0.3974; 0.6429; 0.6346); Q6__cut departs from trend (0.3919; 0.2581; 0.1666; 0.5576),manager; director; VP; C-level
+L20261206-07,contact_trend_fields,Q3_4__top2 rises; Q2__cut rises; Q6__cut rises,
+L20261206-07,vp_lowest_of_four_levels,47,of 99 level cells (descriptive; one level in four would be lowest by chance about 25 times; items within a question are not independent)
+L20261206-07,vp_highest_of_four_levels,17,"descriptive; VP is the smallest level group (n 42), so it is the likeliest to be extreme either way"
+L20261206-07,vp_lowest_by_gate,Baseline: 4 of 12; Access: 9 of 30; Agree: 14 of 23; Vision: 15 of 28; Case: 5 of 6,descriptive
+L20261206-07,gates_with_any_trend,Baseline: 1 of 49; Access: 6 of 124; Agree: 1 of 94; Vision: 0 of 89; Case: 0 of 22,"cells with any BH result, by gate"

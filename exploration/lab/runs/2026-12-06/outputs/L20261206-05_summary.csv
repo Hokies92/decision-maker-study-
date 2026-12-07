@@ -1,0 +1,15 @@
+output_id,metric,value,note
+L20261206-05,coded_answers,differentiator 289; best 227; worst 193,answers with a primary gate code
+L20261206-05,relationship_share,differentiator 0.1349; best 0.5639; worst 0.5440,cross-gate relationship code
+L20261206-05,agree_share,differentiator 0.2526; best 0.1586; worst 0.2124,
+L20261206-05,vision_share,differentiator 0.1730; best 0.0881; worst 0.0052,
+L20261206-05,case_share,differentiator 0.1557; best 0.0176; worst 0.0829,
+L20261206-05,target_access_share,differentiator 0.0070; best 0.0088; worst 0.0259,Target + Access
+L20261206-05,best_vs_worst_separated,Vision +8.3 pts; Case -6.5 pts,beyond 1.96 × worst-case SE
+L20261206-05,best_vs_worst_not_separated,Target; Access; Agree; Relationship (cross-gate); No gate,
+L20261206-05,effective_relationship,Knows my business (32); Continuity and long relationship (28); Responsive (19),"behaviours, best frame, +"
+L20261206-05,ineffective_relationship,lacking: Puts my needs before their sale (23); lacking: Committed to us (16); lacking: Competent people (16),"behaviours, worst frame, polarity − (the behaviour named as missing or reversed)"
+L20261206-05,effective_agree,Knows my business (25); Prepared (8); Brings insight and ideas (6),
+L20261206-05,ineffective_agree,lacking: Puts my needs before their sale (18); lacking: Knows my business (14); lacking: Communicates clearly (10),
+L20261206-05,effective_vision,Fits our environment (7); Brings insight and ideas (7); Knows my business (7),
+L20261206-05,ineffective_case,lacking: Price and value for money (10); lacking: Puts my needs before their sale (6); lacking: Treats me with respect (3),

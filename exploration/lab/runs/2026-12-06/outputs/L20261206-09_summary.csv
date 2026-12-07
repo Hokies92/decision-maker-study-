@@ -1,0 +1,10 @@
+output_id,metric,value,note
+L20261206-09,items,50,IN01 question combinations in valid.csv
+L20261206-09,q14_reproduces_s10,True,Q14 evenness 0.8788 vs P6.S10 0.8788
+L20261206-09,median_evenness_by_gate,Baseline 0.838 (1 item); Access 0.749 (12 items); Agree 0.710 (9 items); Vision 0.749 (21 items); Case 0.751 (7 items),
+L20261206-09,items_with_majority_answer,26,"modal option chosen by >= 50%: Q3_3 'Frequently' 0.53; Q3_5 'Never' 0.60; Q4_1 'Occasionally' 0.60; Q4_2 'Occasionally' 0.59; Q4_3 'Occasionally' 0.59; Q8_1 'Frequently' 0.62; Q8_3 'Occasionally' 0.55; Q8_4 'Occasionally' 0.55; Q8_5 'Occasionally' 0.63; Q8_6 'Occasionally' 0.56; Q8_7 'Occasionally' 0.57; Q9 'Occasionally' 0.61; Q10 'Occasionally' 0.65; Q12_1 'Agree' 0.54; Q12_2 'Agree' 0.59; Q12_3 'Agree' 0.55; Q12_4 'Agree' 0.55; Q13_1 'Important, but not a differentiator' 0.61; Q13_2 'Important, and a differentiator' 0.72; Q13_3 'Important, and a differentiator' 0.63; Q13_6 'Important, but not a differentiator' 0.51; Q13_8 'Important, but not a differentiator' 0.51; Q13_9 'Important, but not a differentiator' 0.50; Q16 'Occasionally' 0.59; Q19_1 'Somewhat important' 0.56; Q19_3 'Somewhat important' 0.56"
+L20261206-09,frequency_items_modal_occasionally,14,of 20 items on the Never–Frequently scale
+L20261206-09,frequency_items_modal_other,Q3_1 Frequently 0.39; Q3_3 Frequently 0.53; Q3_4 Never 0.36; Q3_5 Never 0.60; Q4_4 Frequently 0.47; Q8_1 Frequently 0.62,
+L20261206-09,least_even,0.5516,"Q13_2 'Important, and a differentiator'"
+L20261206-09,most_even,0.9434,Q3_6
+L20261206-09,items_evenness_above_0_8,11,of 50: answers spread with no clear typical answer

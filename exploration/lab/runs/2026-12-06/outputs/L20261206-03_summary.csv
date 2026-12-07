@@ -1,0 +1,13 @@
+output_id,metric,value,note
+L20261206-03,all_no_limit,0.4545,Q20 option 1
+L20261206-03,all_limit_share_it,0.0721,option 2
+L20261206-03,all_limit_not_share,0.4326,option 3
+L20261206-03,all_dont_know,0.0408,option 4
+L20261206-03,all_has_limit,0.5047,options 2 + 3
+L20261206-03,all_withhold_of_those_with_limit,0.8571,"option 3 / (2 + 3), same question"
+L20261206-03,level_no_limit,C-level 0.6346; Vice president 0.5476; Director 0.3974; Manager 0.3919,"shares, not compared here"
+L20261206-03,level_withhold_of_those_with_limit,C-level 0.7648; Vice president 1.0000; Director 0.8160; Manager 0.9251,
+L20261206-03,function_no_limit,ITDM 0.4562; BDM 0.4528,
+L20261206-03,test_level_from_L20261204-08,p<0.05 before correction only,"chi2 10.17, df 3, p 0.017179, p_bh 0.152391"
+L20261206-03,amounts_written_in,23,Q20_2: shown only (R05); currency MISSING
+L20261206-03,amounts_range_as_written,30000 to 10000000,no statistic computed (R05)

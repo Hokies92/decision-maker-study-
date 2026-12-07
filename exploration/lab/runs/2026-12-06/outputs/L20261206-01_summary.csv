@@ -1,0 +1,14 @@
+output_id,metric,value,note
+L20261206-01,all_q10_frequently,0.116,"Wilson 0.0853–0.1558 (IS01:Q10, valid)"
+L20261206-01,all_q10_occasionally,0.6489,
+L20261206-01,all_q10_never_or_rarely,0.2351,
+L20261206-01,all_q9_frequently,0.163,Q9 — meetings valuable; side by side only (R01)
+L20261206-01,all_q9_occasionally,0.6113,
+L20261206-01,all_q9_never_or_rarely,0.2257,
+L20261206-01,level_q10_frequently,C-level 0.1923; Vice president 0.0476; Director 0.0861; Manager 0.1622,"shares, not compared here"
+L20261206-01,level_q10_never_or_rarely,C-level 0.1730; Vice president 0.2857; Director 0.2318; Manager 0.2567,
+L20261206-01,vp_rank_frequently_low_to_high,1,1 = lowest of 4 levels
+L20261206-01,function_q10_frequently,ITDM 0.1250; BDM 0.1069,
+L20261206-01,test_level_from_L20261204-08,no difference found,"chi2 1.913, df 3, p 0.590688, p_bh 0.839651, V 0.077"
+L20261206-01,test_function_from_L20261204-08,no difference found,"p 0.833208, p_bh 0.925787"
+L20261206-01,lines_differing_bh_from_L20261204-08,0,none of 11 lines

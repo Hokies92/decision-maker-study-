@@ -1,0 +1,11 @@
+output_id,metric,value,note
+L20261206-10,patterns,18,
+L20261206-10,emerging,8,PT01; PT02; PT03; PT04; PT07; PT10; PT12; PT13
+L20261206-10,candidate,9,PT05; PT08; PT09; PT11; PT14; PT15; PT16; PT17; PT18
+L20261206-10,withdrawn,1,PT06
+L20261206-10,status_changes,5,PT13 candidate → emerging; PT15 new → candidate; PT16 new → candidate; PT17 new → candidate; PT18 new → candidate
+L20261206-10,emerging_direction_only,2,PT03; PT12
+L20261206-10,cells_total,75,SUPPORTS 36; ROBUSTNESS 24; CONTRASTS 8; MIRROR 3; COLOUR 3; WITHDRAWN 1
+L20261206-10,cells_today,22,ROBUSTNESS 10; SUPPORTS 8; CONTRASTS 3; COLOUR 1
+L20261206-10,patterns_touched_today,11,PT01; PT02; PT07; PT08; PT10; PT12; PT13; PT15; PT16; PT17; PT18
+L20261206-10,outputs,37,"across: 2026-12-03, 2026-12-04, 2026-12-05, 2026-12-06, P6.S10, Phase 5"

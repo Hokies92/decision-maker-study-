@@ -1,0 +1,22 @@
+frame,frame_label,items,gate_code,gate,answers,coded_answers,share,wilson_lo,wilson_hi,best_minus_worst_pts,worst_case_se_pts,separated
+differentiator,Q21 what differentiates (abstract),Q21,G-TARGET,Target,1,289,0.0035,0.0006,0.0193,-1.0,0.73,False
+differentiator,Q21 what differentiates (abstract),Q21,G-ACCESS,Access,1,289,0.0035,0.0006,0.0193,-0.7,1.51,False
+differentiator,Q21 what differentiates (abstract),Q21,G-AGREE,Agree,73,289,0.2526,0.206,0.3057,-5.4,5.37,False
+differentiator,Q21 what differentiates (abstract),Q21,G-VISION,Vision,50,289,0.173,0.1338,0.2208,8.3,2.4,True
+differentiator,Q21 what differentiates (abstract),Q21,G-CASE,Case,45,289,0.1557,0.1185,0.202,-6.5,2.86,True
+differentiator,Q21 what differentiates (abstract),Q21,G-RELATIONSHIP,Relationship (cross-gate),39,289,0.1349,0.1003,0.1792,2.0,6.88,False
+differentiator,Q21 what differentiates (abstract),Q21,G-NONE,No gate,80,289,0.2768,0.2284,0.3311,3.4,4.87,False
+best,Q22 + Q24 most effective / best,Q22; Q24,G-TARGET,Target,0,227,0.0,0.0,0.0166,-1.0,0.73,False
+best,Q22 + Q24 most effective / best,Q22; Q24,G-ACCESS,Access,2,227,0.0088,0.0024,0.0316,-0.7,1.51,False
+best,Q22 + Q24 most effective / best,Q22; Q24,G-AGREE,Agree,36,227,0.1586,0.1168,0.2117,-5.4,5.37,False
+best,Q22 + Q24 most effective / best,Q22; Q24,G-VISION,Vision,20,227,0.0881,0.0578,0.1322,8.3,2.4,True
+best,Q22 + Q24 most effective / best,Q22; Q24,G-CASE,Case,4,227,0.0176,0.0069,0.0444,-6.5,2.86,True
+best,Q22 + Q24 most effective / best,Q22; Q24,G-RELATIONSHIP,Relationship (cross-gate),128,227,0.5639,0.4988,0.6268,2.0,6.88,False
+best,Q22 + Q24 most effective / best,Q22; Q24,G-NONE,No gate,37,227,0.163,0.1206,0.2166,3.4,4.87,False
+worst,Q23 + Q25 least effective / worst,Q23; Q25,G-TARGET,Target,2,193,0.0104,0.0028,0.037,-1.0,0.73,False
+worst,Q23 + Q25 least effective / worst,Q23; Q25,G-ACCESS,Access,3,193,0.0155,0.0053,0.0447,-0.7,1.51,False
+worst,Q23 + Q25 least effective / worst,Q23; Q25,G-AGREE,Agree,41,193,0.2124,0.1606,0.2755,-5.4,5.37,False
+worst,Q23 + Q25 least effective / worst,Q23; Q25,G-VISION,Vision,1,193,0.0052,0.0009,0.0288,8.3,2.4,True
+worst,Q23 + Q25 least effective / worst,Q23; Q25,G-CASE,Case,16,193,0.0829,0.0517,0.1304,-6.5,2.86,True
+worst,Q23 + Q25 least effective / worst,Q23; Q25,G-RELATIONSHIP,Relationship (cross-gate),105,193,0.544,0.4736,0.6128,2.0,6.88,False
+worst,Q23 + Q25 least effective / worst,Q23; Q25,G-NONE,No gate,25,193,0.1295,0.0893,0.1842,3.4,4.87,False
