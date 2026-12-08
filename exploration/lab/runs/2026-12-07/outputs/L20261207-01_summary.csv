@@ -1,0 +1,15 @@
+output_id,metric,value,note
+L20261207-01,all_mean,2.8464,95% bootstrap interval 2.37–3.48; n 319 (reconstructed 319)
+L20261207-01,all_median,2,half accept this many or fewer
+L20261207-01,all_mode,1,share 0.3668
+L20261207-01,all_mean_without_largest,2.6038,largest single answer 80 appointments a week
+L20261207-01,all_share_0_or_1,0.4577,accept none or one a week
+L20261207-01,all_share_5_plus,0.163,accept five or more a week
+L20261207-01,groups_usable,39,"n >= 25, every non-overlapping tabulated dimension"
+L20261207-01,groups_median_1_or_2,31,of 39
+L20261207-01,groups_mean_above_median,39,of 39
+L20261207-01,groups_interval_note,,"a group's interval is set against the all-respondent mean it is part of: description, not a test"
+L20261207-01,highest_mean,4.4423,"C-level (Level — combined), interval 3.42–5.58, median 3"
+L20261207-01,lowest_mean,1.5667,"Vice president (Level — business decision-makers), interval 1.13–2.07, median 1"
+L20261207-01,level_means,Manager 3.85; Director 2.11; Vice president 1.74; C-level 4.44,Manager 2.34–6.28; Director 1.75–2.54; Vice president 1.33–2.19; C-level 3.42–5.58
+L20261207-01,groups_interval_excludes_all_mean,18,C-level (Level — IT decision-makers); Director (Level — IT decision-makers); Vice president (Level — business decision-makers); C-level (Level — combined); Vice president (Level — combined); Director (Level — combined); $750 million to $999.9 million (Company revenue); $1 billion to $4.9 billion (Company revenue); $10 billion or greater (Company revenue); Germany (Headquarters country); United States (Headquarters country); North America (Headquarters region); Europe (Headquarters region); Between once a month and once a week (Frequency of contact with salespeople); Once a week or more often (Frequency of contact with salespeople); Exclusively businesses (Company's own customers (B2B/B2C)); Public Sector (Industry — 7 groups); Manufacturing and HighTech (Industry — 7 groups)

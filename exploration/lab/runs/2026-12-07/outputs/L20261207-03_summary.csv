@@ -1,0 +1,10 @@
+output_id,metric,value,note
+L20261207-03,q12_cost_statements_majority,5,of 5: Q12_2 0.746; Q12_8 0.589; Q12_1 0.618; Q12_4 0.746; Q12_9 0.580
+L20261207-03,q12_cost_removed_statements_majority,4,of 4: Q12_5 0.545; Q12_6 0.502; Q12_7 0.508; Q12_3 0.652
+L20261207-03,q12_highest,0.7461,Q12_4 'The material is more focused on style than substance.'
+L20261207-03,q12_lowest,0.5016,Q12_6 'The content feels like it's written for people like me.'
+L20261207-03,q12_pairs_robust,16,of 36 pairs beyond the worst-case standard error
+L20261207-03,q12_trash_vs_useful,0.5894 vs 0.5455,not separated beyond the worst-case SE
+L20261207-03,q17_challenging,0.8871,Wilson 0.848–0.917; 'Very easy' 0.1003
+L20261207-03,q18_most_or_all_self,0.2853,Wilson 0.238–0.337; simple or limited customization 0.3950
+L20261207-03,function_tests,11,BH-significant: 0; smallest p_bh 0.3197 (Q12_6)

@@ -1,0 +1,12 @@
+output_id,metric,value,note
+L20261207-05,climb_differentiator,0.2145,62 of 289 answers; Wilson 0.171–0.265
+L20261207-05,climb_best,0.2863,65 of 227; Wilson 0.232–0.348
+L20261207-05,climb_worst,0.0881,17 of 193; Wilson 0.056–0.137
+L20261207-05,value_answers,15,differentiator 11; best 4; worst 0
+L20261207-05,best_vs_worst_separated,True,worst-case SE 0.0504
+L20261207-05,differentiator_vs_best_separated,False,worst-case SE 0.0541
+L20261207-05,differentiator_vs_worst_separated,True,worst-case SE 0.0445
+L20261207-05,climbing_behaviours_best,Solves my problem 23; Knows my business 21; Responsive 11,"answers that climb, by behaviour code"
+L20261207-05,climbing_behaviours_differentiator,Solves my problem 36; Knows my business 24; Partners with us 11,
+L20261207-05,climbing_behaviours_worst,Puts my needs before their sale 5; Honest and trustworthy 5; Keeps promises; delivers 3,
+L20261207-05,climbing_credit_salesperson,differentiator 31 of 62; best 40 of 65; worst 12 of 17,"primary attribution = the salesperson or sales team, among climbing answers"
