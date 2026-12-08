@@ -1,0 +1,15 @@
+output_id,metric,value,note
+L20261207-02,never_met_share,0.0909,accept no appointments in a typical week: absent from every vendor's meetings
+L20261207-02,low_0_1_share_of_decision_makers,0.4577,accept none or one a week
+L20261207-02,low_0_1_share_of_appointments,0.1289,without the largest answer: 0.1413
+L20261207-02,high_5plus_share_of_decision_makers,0.163,accept five or more a week
+L20261207-02,high_5plus_share_of_appointments,0.5253,without the largest answer: 0.4794
+L20261207-02,largest_answer_share_of_appointments,0.0881,one decision-maker answering 80 a week
+L20261207-02,top_share_for_half_of_appointments,0.1505,without the largest answer: 0.1761
+L20261207-02,mean_seen_by_population,2.8464,"E[X]: appointments a week, averaged over decision-makers"
+L20261207-02,mean_seen_from_meetings,12.3899,E[X²]/E[X]: averaged over meetings; without the largest answer 5.86
+L20261207-02,level_mix,Manager 0.232→0.314; Director 0.473→0.351; Vice president 0.132→0.080; C-level 0.163→0.254,share of decision-makers → share of appointments; intervals in group_mix.csv
+L20261207-02,region_mix,North America 0.492→0.276 (0.222–0.335); Europe 0.508→0.724 (0.665–0.778),
+L20261207-02,groups_over_represented,6,C-level (Level — IT decision-makers); C-level (Level — combined); $750 million to $999.9 million (Company revenue); Germany (Headquarters country); Europe (Headquarters region); Once a week or more often (Frequency of contact with salespeople)
+L20261207-02,groups_under_represented,10,Director (Level — IT decision-makers); Vice president (Level — business decision-makers); Vice president (Level — combined); Director (Level — combined); $1 billion to $4.9 billion (Company revenue); $10 billion or greater (Company revenue); United States (Headquarters country); North America (Headquarters region); Exclusively businesses (Company's own customers (B2B/B2C)); Manufacturing and HighTech (Industry — 7 groups)
+L20261207-02,groups_usable,39,n >= 25; interval excludes the group's share of decision-makers = over- or under-represented in meetings

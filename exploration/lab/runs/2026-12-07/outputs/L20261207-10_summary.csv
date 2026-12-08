@@ -1,0 +1,14 @@
+output_id,metric,value,note
+L20261207-10,objects,19,"patterns, not withdrawn"
+L20261207-10,attributes,20,op:identity; op:inversion; op:mirror; op:rotation; op:translation; form:structured; form:written; colour:written; gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; gate:written; line:cohort; line:best-worst; line:abstract-remembered; line:valued-received; line:vendor-vs-decision-maker; line:gates
+L20261207-10,concepts,95,"formal concepts, including top and bottom"
+L20261207-10,attribute_frequency,op:identity 9; op:inversion 12; op:mirror 10; op:rotation 9; op:translation 14; form:structured 14; form:written 5; colour:written 2; gate:Baseline 3; gate:Access 7; gate:Agree 7; gate:Vision 8; gate:Case 6; gate:written 5; line:cohort 11; line:best-worst 5; line:abstract-remembered 4; line:valued-received 1; line:vendor-vs-decision-maker 10; line:gates 12,patterns holding each attribute
+L20261207-10,largest_nontrivial_concepts,K06 [form:structured; line:cohort] → PT02; PT04; PT05; PT07; PT10; PT11; PT12; PT13; PT15; PT18; PT19; K07 [op:translation; line:gates] → PT01; PT02; PT03; PT07; PT08; PT10; PT12; PT13; PT15; PT17; PT18; K08 [form:structured; line:gates] → PT01; PT02; PT03; PT05; PT07; PT10; PT12; PT13; PT15; PT18; K09 [op:inversion; line:vendor-vs-decision-maker] → PT05; PT07; PT08; PT09; PT10; PT13; PT16; PT17; PT18; PT19; K10 [op:translation; form:structured] → PT01; PT02; PT03; PT04; PT07; PT10; PT12; PT13; PT15; PT18; K12 [op:rotation; form:structured; line:cohort] → PT02; PT04; PT05; PT07; PT10; PT11; PT12; PT13; PT19,>= 2 patterns sharing >= 2 attributes
+L20261207-10,patterns_written_only,5,PT08; PT09; PT14; PT17; PT20
+L20261207-10,patterns_structured_and_written,0,none — by design: written evidence never supports a structured pattern (R08; Scott 2026-12-03)
+L20261207-10,emerging_with_written_support,0,none
+L20261207-10,unseen_pairs,42,attribute pairs no pattern holds together
+L20261207-10,unseen_operation_gate_pairs,2,op:identity × gate:written; op:rotation × gate:written
+L20261207-10,unseen_line_gate_pairs,14,gate:Baseline × line:best-worst; gate:Baseline × line:abstract-remembered; gate:Baseline × line:valued-received; gate:Access × line:best-worst; gate:Access × line:abstract-remembered; gate:Access × line:valued-received; gate:Agree × line:best-worst; gate:Agree × line:abstract-remembered; gate:Agree × line:valued-received; gate:Vision × line:abstract-remembered; gate:Case × line:abstract-remembered; gate:Case × line:valued-received; gate:written × line:cohort; gate:written × line:valued-received
+L20261207-10,structured_with_written_colour,2,PT01; PT04 — written evidence sits beside these structured patterns as colour
+L20261207-10,emerging_intent_sizes,PT01 8; PT02 12; PT03 9; PT04 8; PT07 14; PT10 10; PT12 10; PT13 11,number of vantage attributes behind each emerging pattern

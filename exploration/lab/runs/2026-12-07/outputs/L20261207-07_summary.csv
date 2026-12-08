@@ -1,0 +1,12 @@
+output_id,metric,value,note
+L20261207-07,asked_fields,106,asked fields in the data register with an MT01 combination in valid.csv
+L20261207-07,not_classified,23,text fields (no MT01 combination in the engine) 18; below n = 25 (R05) 5: Q8_8; Q12_10; Q13_10; Q19_7; Q20_2
+L20261207-07,by_level,nominal 5; binary 47; ordinal 51; binned_numeric 2; numeric 1,
+L20261207-07,mean_permitted_fields,1,Q6
+L20261207-07,mean_usable_fields,1,Q6 (n >= 25)
+L20261207-07,ds05_valid_combinations,1,Q6
+L20261207-07,experience_fields,84,Baseline to Case (screener excluded)
+L20261207-07,experience_ordinal_or_lower,82,"permit counting and ordering, not averaging"
+L20261207-07,experience_mean_usable,1,Q6
+L20261207-07,ordinal_by_gate,Target (input) 4; Baseline 1; Access 10; Agree 9; Vision 21; Case 6,
+L20261207-07,binary_by_gate,Target (input) 13; Baseline 11; Access 8; Agree 7; Vision 8; Case 0,

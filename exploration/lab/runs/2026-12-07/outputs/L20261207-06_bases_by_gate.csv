@@ -1,0 +1,7 @@
+gate,asked_fields,asked_of_all_319,asked_of_a_subset,subset_fields,threads,base_min,base_max,median_groups_with_results,min_usable_groups,max_usable_groups
+Target (input),22,12,10,S2 (160); S3 (159); S4 (160); S6_1 (159); S6_2 (159); S6_3 (159); S6_4 (159); S6_5 (159); S6_6 (159); S6_7 (159),11,159,319,58.0,35,39
+Baseline,12,12,0,none,2,319,319,58.0,39,39
+Access,20,20,0,none,5,319,319,58.0,39,39
+Agree,16,16,0,none,4,319,319,58.0,39,39
+Vision,29,29,0,none,6,319,319,58.0,39,39
+Case,7,7,0,none,3,319,319,58.0,39,39

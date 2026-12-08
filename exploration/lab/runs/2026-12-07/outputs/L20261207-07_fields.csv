@@ -1,0 +1,107 @@
+field,gate,thread,answer_format,level,base_all,asked_of,valid_combos,mean_permitted,mean_usable,ds05_valid
+S1,Target (input),T-S01,one,nominal,319,all,9,False,False,False
+S2,Target (input),T-S02,one,ordinal,160,subset (160),20,False,False,False
+S3,Target (input),T-S03,one,ordinal,159,subset (159),20,False,False,False
+S4,Target (input),T-S04,one,nominal,160,subset (160),9,False,False,False
+S5_1,Target (input),T-S05,several,binary,319,all,21,False,False,False
+S5_2,Target (input),T-S05,several,binary,319,all,21,False,False,False
+S5_3,Target (input),T-S05,several,binary,319,all,21,False,False,False
+S5_4,Target (input),T-S05,several,binary,319,all,21,False,False,False
+S5_5,Target (input),T-S05,several,binary,319,all,21,False,False,False
+S5_6,Target (input),T-S05,several,binary,319,all,21,False,False,False
+S6_1,Target (input),T-S06,several,binary,159,subset (159),22,False,False,False
+S6_2,Target (input),T-S06,several,binary,159,subset (159),22,False,False,False
+S6_3,Target (input),T-S06,several,binary,159,subset (159),22,False,False,False
+S6_4,Target (input),T-S06,several,binary,159,subset (159),22,False,False,False
+S6_5,Target (input),T-S06,several,binary,159,subset (159),22,False,False,False
+S6_6,Target (input),T-S06,several,binary,159,subset (159),22,False,False,False
+S6_7,Target (input),T-S06,several,binary,159,subset (159),22,False,False,False
+S7_Revenue,Target (input),T-S07,one,binned_numeric,319,all,20,False,False,False
+S9_Country,Target (input),T-S09,one,nominal,319,all,9,False,False,False
+S10,Target (input),T-S10,one,ordinal,319,all,20,False,False,False
+S11,Target (input),T-S11,one,ordinal,319,all,20,False,False,False
+S12,Target (input),T-S12,one,nominal,319,all,9,False,False,False
+Q1_1,Baseline,T-Q01,several,binary,319,all,27,False,False,False
+Q1_2,Baseline,T-Q01,several,binary,319,all,27,False,False,False
+Q1_3,Baseline,T-Q01,several,binary,319,all,27,False,False,False
+Q1_4,Baseline,T-Q01,several,binary,319,all,27,False,False,False
+Q1_5,Baseline,T-Q01,several,binary,319,all,27,False,False,False
+Q1_6,Baseline,T-Q01,several,binary,319,all,27,False,False,False
+Q1_7,Baseline,T-Q01,several,binary,319,all,27,False,False,False
+Q1_8,Baseline,T-Q01,several,binary,319,all,27,False,False,False
+Q1_9,Baseline,T-Q01,several,binary,319,all,27,False,False,False
+Q1_10,Baseline,T-Q01,several,binary,319,all,27,False,False,False
+Q1_11,Baseline,T-Q01,several,binary,319,all,27,False,False,False
+Q2,Baseline,T-Q02,one,ordinal,319,all,21,False,False,False
+Q3_1,Access,T-Q03,grid,ordinal,319,all,27,False,False,False
+Q3_2,Access,T-Q03,grid,ordinal,319,all,27,False,False,False
+Q3_3,Access,T-Q03,grid,ordinal,319,all,27,False,False,False
+Q3_4,Access,T-Q03,grid,ordinal,319,all,27,False,False,False
+Q3_5,Access,T-Q03,grid,ordinal,319,all,27,False,False,False
+Q3_6,Access,T-Q03,grid,ordinal,319,all,27,False,False,False
+Q4_1,Access,T-Q04,grid,ordinal,319,all,25,False,False,False
+Q4_2,Access,T-Q04,grid,ordinal,319,all,25,False,False,False
+Q4_3,Access,T-Q04,grid,ordinal,319,all,25,False,False,False
+Q4_4,Access,T-Q04,grid,ordinal,319,all,25,False,False,False
+Q5,Access,T-Q05,one,binned_numeric,319,all,21,False,False,False
+Q6,Access,T-Q06,one,numeric,319,all,22,True,True,True
+Q7_1,Access,T-Q07,several,binary,319,all,24,False,False,False
+Q7_2,Access,T-Q07,several,binary,319,all,24,False,False,False
+Q7_3,Access,T-Q07,several,binary,319,all,24,False,False,False
+Q7_4,Access,T-Q07,several,binary,319,all,24,False,False,False
+Q7_5,Access,T-Q07,several,binary,319,all,24,False,False,False
+Q7_6,Access,T-Q07,several,binary,319,all,24,False,False,False
+Q7_7,Access,T-Q07,several,binary,319,all,24,False,False,False
+Q7_8,Access,T-Q07,several,binary,319,all,24,False,False,False
+Q8_1,Agree,T-Q08,grid,ordinal,319,all,29,False,False,False
+Q8_2,Agree,T-Q08,grid,ordinal,319,all,29,False,False,False
+Q8_3,Agree,T-Q08,grid,ordinal,319,all,29,False,False,False
+Q8_4,Agree,T-Q08,grid,ordinal,319,all,29,False,False,False
+Q8_5,Agree,T-Q08,grid,ordinal,319,all,29,False,False,False
+Q8_6,Agree,T-Q08,grid,ordinal,319,all,29,False,False,False
+Q8_7,Agree,T-Q08,grid,ordinal,319,all,29,False,False,False
+Q9,Agree,T-Q09,one,ordinal,319,all,22,False,False,False
+Q10,Agree,T-Q10,one,ordinal,319,all,22,False,False,False
+Q11_1,Agree,T-Q11,several,binary,319,all,25,False,False,False
+Q11_2,Agree,T-Q11,several,binary,319,all,23,False,False,False
+Q11_3,Agree,T-Q11,several,binary,319,all,25,False,False,False
+Q11_4,Agree,T-Q11,several,binary,319,all,23,False,False,False
+Q11_5,Agree,T-Q11,several,binary,319,all,25,False,False,False
+Q11_6,Agree,T-Q11,several,binary,319,all,25,False,False,False
+Q11_7,Agree,T-Q11,several,binary,319,all,23,False,False,False
+Q12_1,Vision,T-Q12,grid,ordinal,319,all,32,False,False,False
+Q12_2,Vision,T-Q12,grid,ordinal,319,all,32,False,False,False
+Q12_3,Vision,T-Q12,grid,ordinal,319,all,32,False,False,False
+Q12_4,Vision,T-Q12,grid,ordinal,319,all,32,False,False,False
+Q12_5,Vision,T-Q12,grid,ordinal,319,all,32,False,False,False
+Q12_6,Vision,T-Q12,grid,ordinal,319,all,32,False,False,False
+Q12_7,Vision,T-Q12,grid,ordinal,319,all,32,False,False,False
+Q12_8,Vision,T-Q12,grid,ordinal,319,all,32,False,False,False
+Q12_9,Vision,T-Q12,grid,ordinal,319,all,32,False,False,False
+Q13_1,Vision,T-Q13,grid,ordinal,319,all,33,False,False,False
+Q13_2,Vision,T-Q13,grid,ordinal,319,all,33,False,False,False
+Q13_3,Vision,T-Q13,grid,ordinal,319,all,33,False,False,False
+Q13_4,Vision,T-Q13,grid,ordinal,319,all,33,False,False,False
+Q13_5,Vision,T-Q13,grid,ordinal,319,all,33,False,False,False
+Q13_6,Vision,T-Q13,grid,ordinal,319,all,33,False,False,False
+Q13_7,Vision,T-Q13,grid,ordinal,319,all,33,False,False,False
+Q13_8,Vision,T-Q13,grid,ordinal,319,all,33,False,False,False
+Q13_9,Vision,T-Q13,grid,ordinal,319,all,33,False,False,False
+Q14,Vision,T-Q14,one,ordinal,319,all,25,False,False,False
+Q15_1,Vision,T-Q15,several,binary,319,all,25,False,False,False
+Q15_2,Vision,T-Q15,several,binary,319,all,25,False,False,False
+Q15_3,Vision,T-Q15,several,binary,319,all,25,False,False,False
+Q15_4,Vision,T-Q15,several,binary,319,all,25,False,False,False
+Q15_5,Vision,T-Q15,several,binary,319,all,25,False,False,False
+Q15_6,Vision,T-Q15,several,binary,319,all,25,False,False,False
+Q15_7,Vision,T-Q15,several,binary,319,all,25,False,False,False
+Q15_8,Vision,T-Q15,several,binary,319,all,25,False,False,False
+Q16,Vision,T-Q16,one,ordinal,319,all,23,False,False,False
+Q17,Vision,T-Q17,one,ordinal,319,all,23,False,False,False
+Q18,Case,T-Q18,one,ordinal,319,all,23,False,False,False
+Q19_1,Case,T-Q19,grid,ordinal,319,all,28,False,False,False
+Q19_2,Case,T-Q19,grid,ordinal,319,all,28,False,False,False
+Q19_3,Case,T-Q19,grid,ordinal,319,all,28,False,False,False
+Q19_5,Case,T-Q19,grid,ordinal,319,all,28,False,False,False
+Q19_6,Case,T-Q19,grid,ordinal,319,all,28,False,False,False
+Q20_PurchaseLimit,Case,T-Q20,one,nominal,319,all,11,False,False,False

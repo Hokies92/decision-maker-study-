@@ -1,0 +1,14 @@
+question,item,statement_VERBATIM,step_INFERRED,cost_side_INFERRED,measure,share,wilson_lo,wilson_hi,n
+Q12,Q12_2,Vendors give me too much material to sort through.,1 receive and sort,cost to decision-maker,Agree or Strongly agree,0.746,0.6955,0.7906,319
+Q12,Q12_8,I usually scan the information then throw it in the trash.,1 receive and sort,cost to decision-maker,Agree or Strongly agree,0.5894,0.5347,0.642,319
+Q12,Q12_1,Much of the material is useless.,2 judge,cost to decision-maker,Agree or Strongly agree,0.6175,0.5631,0.6691,319
+Q12,Q12_4,The material is more focused on style than substance.,2 judge,cost to decision-maker,Agree or Strongly agree,0.7461,0.6956,0.7907,319
+Q12,Q12_5,The materials provided are relevant and useful to me.,2 judge,cost removed,Agree or Strongly agree,0.5455,0.4906,0.5993,319
+Q12,Q12_6,The content feels like it's written for people like me.,2 judge,cost removed,Agree or Strongly agree,0.5016,0.447,0.5561,319
+Q12,Q12_7,The information is what I was looking for at that point in time.,2 judge,cost removed,Agree or Strongly agree,0.5078,0.4532,0.5622,319
+Q12,Q12_3,I can easily share the material with others inside my company.,3 share inside the company,cost removed,Agree or Strongly agree,0.652,0.5982,0.7022,319
+Q12,Q12_9,"I get most of my information from other sources (analysts, trade rags, etc.,) so the material isn't needed.",4 replace with other sources,cost to decision-maker,Agree or Strongly agree,0.58,0.5252,0.6329,319
+Q17,Q17,Which of the following best describes the process of developing a business case to justify investment for you/your organization?,5 build the case,cost to decision-maker,"Sometimes, always or extremely challenging, or needs external help",0.8871,0.8477,0.9173,319
+Q17,Q17,Which of the following best describes the process of developing a business case to justify investment for you/your organization?,5 build the case,cost removed,"Very easy, we do it all the time",0.1003,0.0719,0.1382,319
+Q18,Q18,"Considering the materials that vendors typically provide you with, which of the following best describe how well those materials helps you develop convincing reasons to invest?",5 build the case,cost to decision-maker,Had to do most or all of the business justification ourselves,0.2853,0.2385,0.3372,319
+Q18,Q18,"Considering the materials that vendors typically provide you with, which of the following best describe how well those materials helps you develop convincing reasons to invest?",5 build the case,cost removed,"Simple task, or can quantify with limited customization",0.395,0.3429,0.4496,319

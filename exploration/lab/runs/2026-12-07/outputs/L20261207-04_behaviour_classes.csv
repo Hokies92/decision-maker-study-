@@ -1,0 +1,31 @@
+code,behaviour,respondents_best,respondents_worst,respondents_differentiator,share_best,share_worst,share_differentiator,worst_case_se,separated,class,n_best,n_worst,n_differentiator
+B-KNOWS-BUSINESS,Knows my business,60,29,71,0.375,0.2101,0.2457,0.073,True,satisfier,160,138,289
+B-RELATIONSHIP,Continuity and long relationship,32,6,16,0.2,0.0435,0.0554,0.049,True,satisfier,160,138,289
+B-SOLVES-PROBLEMS,Solves my problem,30,3,43,0.1875,0.0217,0.1488,0.0433,True,satisfier,160,138,289
+B-PRODUCT-EXPERTISE,Knows the product,27,7,17,0.1688,0.0507,0.0588,0.0483,True,satisfier,160,138,289
+B-ACCESS-TO-RESOURCES,Brings the vendor's organisation,19,5,2,0.1188,0.0362,0.0069,0.0415,True,satisfier,160,138,289
+B-PARTNERSHIP,Partners with us,18,4,15,0.1125,0.029,0.0519,0.0393,True,satisfier,160,138,289
+B-PRODUCT-QUALITY,Product quality,17,3,26,0.1062,0.0217,0.09,0.0368,True,satisfier,160,138,289
+B-PROFESSIONAL,Professional,7,0,4,0.0438,0.0,0.0138,0.0162,True,satisfier,160,138,289
+B-RESPONSIVE,Responsive,32,18,22,0.2,0.1304,0.0761,0.0603,False,both sides,160,138,289
+B-INSIGHT,Brings insight and ideas,23,9,18,0.1438,0.0652,0.0623,0.0488,False,both sides,160,138,289
+B-PRICE,Price and value for money,18,17,38,0.1125,0.1232,0.1315,0.053,False,both sides,160,138,289
+B-COMMITTED,Committed to us,17,24,14,0.1062,0.1739,0.0484,0.0566,False,both sides,160,138,289
+B-COMPETENT,Competent people,16,21,26,0.1,0.1522,0.09,0.0543,False,both sides,160,138,289
+B-FOLLOW-THROUGH,Keeps promises; delivers,16,12,21,0.1,0.087,0.0727,0.0477,False,both sides,160,138,289
+B-FIT,Fits our environment,15,11,14,0.0938,0.0797,0.0484,0.0461,False,both sides,160,138,289
+B-PERSONAL,Personal attention,11,7,15,0.0688,0.0507,0.0519,0.0387,False,both sides,160,138,289
+B-FLEXIBLE,Flexible,9,17,25,0.0562,0.1232,0.0865,0.0462,False,both sides,160,138,289
+B-SUPPORT,Support after the sale,9,7,10,0.0562,0.0507,0.0346,0.0369,False,both sides,160,138,289
+B-COMMUNICATES,Communicates clearly,8,11,15,0.05,0.0797,0.0519,0.0403,False,both sides,160,138,289
+B-CUSTOMER-FIRST,Puts my needs before their sale,10,44,18,0.0625,0.3188,0.0623,0.0588,True,dissatisfier,160,138,289
+B-RESPECT,Treats me with respect,2,17,3,0.0125,0.1232,0.0104,0.0368,True,dissatisfier,160,138,289
+B-EMPOWERED,Empowered to decide,12,4,0,0.075,0.029,0.0,0.0351,False,rare,160,138,289
+B-PREPARED,Prepared,10,5,9,0.0625,0.0362,0.0311,0.035,False,rare,160,138,289
+B-STABILITY,"A stable, established vendor",10,2,4,0.0625,0.0145,0.0138,0.0293,False,rare,160,138,289
+B-PROVEN,Proven track record,7,1,17,0.0438,0.0072,0.0588,0.0234,False,rare,160,138,289
+B-EASY,Easy to deal with,5,12,5,0.0312,0.087,0.0173,0.0377,False,rare,160,138,289
+B-HONEST,Honest and trustworthy,5,10,17,0.0312,0.0725,0.0588,0.0358,False,rare,160,138,289
+B-LISTENS,Listens,5,10,15,0.0312,0.0725,0.0519,0.0358,False,rare,160,138,289
+B-QUANTIFIES-VALUE,Quantifies the value,4,2,7,0.025,0.0145,0.0242,0.0225,False,rare,160,138,289
+B-HELPS-SELL-INTERNALLY,Helps me sell it internally,1,0,2,0.0062,0.0,0.0069,0.0062,False,rare,160,138,289

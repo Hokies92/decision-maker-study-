@@ -1,0 +1,9 @@
+output_id,metric,value,note
+L20261207-06,fields_audited,106,asked structured fields with an SM01 combination in valid.csv
+L20261207-06,experience_fields,84,Baseline to Case
+L20261207-06,experience_asked_of_all_319,84,of 84
+L20261207-06,experience_bases,319–319,every experience field's base
+L20261207-06,subset_fields,Target (input): S2 (160); S3 (159); S4 (160); S6_1 (159); S6_2 (159); S6_3 (159); S6_4 (159); S6_5 (159); S6_6 (159); S6_7 (159),screener splits by function
+L20261207-06,usable_groups_by_gate,Target (input) 35–39; Baseline 39–39; Access 39–39; Agree 39–39; Vision 39–39; Case 39–39,of 39 groups with n >= 25
+L20261207-06,groups_with_results_median_by_gate,Target (input) 58; Baseline 58; Access 58; Agree 58; Vision 58; Case 58,of 58 published groups
+L20261207-06,written_questions,not audited,no SM01 combination for Q21–Q25 in valid.csv: proposal P20261207-03
