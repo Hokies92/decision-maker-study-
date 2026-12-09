@@ -1,0 +1,478 @@
+frame,code_a,code_b,label_a,label_b,answers,type
+best,B-RESPONSIVE,B-SOLVES-PROBLEMS,Responsive,Solves my problem,8,treat-treat
+best,B-KNOWS-BUSINESS,B-PARTNERSHIP,Knows my business,Partners with us,7,treat-treat
+best,B-KNOWS-BUSINESS,B-RELATIONSHIP,Knows my business,Continuity and long relationship,7,treat-treat
+best,B-KNOWS-BUSINESS,B-RESPONSIVE,Knows my business,Responsive,7,treat-treat
+best,B-KNOWS-BUSINESS,B-SOLVES-PROBLEMS,Knows my business,Solves my problem,7,treat-treat
+best,B-PRICE,B-RESPONSIVE,Price and value for money,Responsive,7,across
+best,B-COMMITTED,B-KNOWS-BUSINESS,Committed to us,Knows my business,6,treat-treat
+best,B-FIT,B-KNOWS-BUSINESS,Fits our environment,Knows my business,6,across
+best,B-FOLLOW-THROUGH,B-PRICE,Keeps promises; delivers,Price and value for money,6,across
+best,B-KNOWS-BUSINESS,B-PRODUCT-EXPERTISE,Knows my business,Knows the product,6,across
+best,B-COMPETENT,B-INSIGHT,Competent people,Brings insight and ideas,5,across
+best,B-INSIGHT,B-KNOWS-BUSINESS,Brings insight and ideas,Knows my business,5,treat-treat
+best,B-INSIGHT,B-SOLVES-PROBLEMS,Brings insight and ideas,Solves my problem,5,treat-treat
+best,B-KNOWS-BUSINESS,B-PERSONAL,Knows my business,Personal attention,5,treat-treat
+best,B-KNOWS-BUSINESS,B-PREPARED,Knows my business,Prepared,5,treat-treat
+best,B-PARTNERSHIP,B-SOLVES-PROBLEMS,Partners with us,Solves my problem,5,treat-treat
+best,B-COMPETENT,B-KNOWS-BUSINESS,Competent people,Knows my business,4,across
+best,B-COMPETENT,B-PRICE,Competent people,Price and value for money,4,has-has
+best,B-COMPETENT,B-RESPONSIVE,Competent people,Responsive,4,across
+best,B-CUSTOMER-FIRST,B-KNOWS-BUSINESS,Puts my needs before their sale,Knows my business,4,treat-treat
+best,B-CUSTOMER-FIRST,B-SOLVES-PROBLEMS,Puts my needs before their sale,Solves my problem,4,treat-treat
+best,B-INSIGHT,B-PRICE,Brings insight and ideas,Price and value for money,4,across
+best,B-INSIGHT,B-PRODUCT-EXPERTISE,Brings insight and ideas,Knows the product,4,across
+best,B-KNOWS-BUSINESS,B-PRODUCT-QUALITY,Knows my business,Product quality,4,across
+best,B-PERSONAL,B-RELATIONSHIP,Personal attention,Continuity and long relationship,4,treat-treat
+best,B-PRODUCT-QUALITY,B-RESPONSIVE,Product quality,Responsive,4,across
+best,B-PRODUCT-QUALITY,B-STABILITY,Product quality,"A stable, established vendor",4,has-has
+best,B-ACCESS-TO-RESOURCES,B-RESPONSIVE,Brings the vendor's organisation,Responsive,3,across
+best,B-COMPETENT,B-FOLLOW-THROUGH,Competent people,Keeps promises; delivers,3,across
+best,B-COMPETENT,B-PRODUCT-QUALITY,Competent people,Product quality,3,has-has
+best,B-CUSTOMER-FIRST,B-PARTNERSHIP,Puts my needs before their sale,Partners with us,3,treat-treat
+best,B-EMPOWERED,B-SOLVES-PROBLEMS,Empowered to decide,Solves my problem,3,across
+best,B-FIT,B-SOLVES-PROBLEMS,Fits our environment,Solves my problem,3,across
+best,B-FLEXIBLE,B-RELATIONSHIP,Flexible,Continuity and long relationship,3,treat-treat
+best,B-FOLLOW-THROUGH,B-KNOWS-BUSINESS,Keeps promises; delivers,Knows my business,3,treat-treat
+best,B-HONEST,B-PRODUCT-EXPERTISE,Honest and trustworthy,Knows the product,3,across
+best,B-INSIGHT,B-PREPARED,Brings insight and ideas,Prepared,3,treat-treat
+best,B-INSIGHT,B-PRODUCT-QUALITY,Brings insight and ideas,Product quality,3,across
+best,B-INSIGHT,B-RESPONSIVE,Brings insight and ideas,Responsive,3,treat-treat
+best,B-KNOWS-BUSINESS,B-PRICE,Knows my business,Price and value for money,3,across
+best,B-KNOWS-BUSINESS,B-QUANTIFIES-VALUE,Knows my business,Quantifies the value,3,treat-treat
+best,B-LISTENS,B-SOLVES-PROBLEMS,Listens,Solves my problem,3,treat-treat
+best,B-PARTNERSHIP,B-RELATIONSHIP,Partners with us,Continuity and long relationship,3,treat-treat
+best,B-PRICE,B-PRODUCT-EXPERTISE,Price and value for money,Knows the product,3,has-has
+best,B-PRODUCT-EXPERTISE,B-RESPONSIVE,Knows the product,Responsive,3,across
+best,B-RELATIONSHIP,B-RESPONSIVE,Continuity and long relationship,Responsive,3,treat-treat
+best,B-ACCESS-TO-RESOURCES,B-EMPOWERED,Brings the vendor's organisation,Empowered to decide,2,has-has
+best,B-ACCESS-TO-RESOURCES,B-KNOWS-BUSINESS,Brings the vendor's organisation,Knows my business,2,across
+best,B-COMMITTED,B-FOLLOW-THROUGH,Committed to us,Keeps promises; delivers,2,treat-treat
+best,B-COMMITTED,B-PARTNERSHIP,Committed to us,Partners with us,2,treat-treat
+best,B-COMMITTED,B-RELATIONSHIP,Committed to us,Continuity and long relationship,2,treat-treat
+best,B-COMMITTED,B-RESPONSIVE,Committed to us,Responsive,2,treat-treat
+best,B-COMMUNICATES,B-KNOWS-BUSINESS,Communicates clearly,Knows my business,2,treat-treat
+best,B-COMMUNICATES,B-PRODUCT-EXPERTISE,Communicates clearly,Knows the product,2,across
+best,B-COMPETENT,B-PARTNERSHIP,Competent people,Partners with us,2,across
+best,B-COMPETENT,B-SOLVES-PROBLEMS,Competent people,Solves my problem,2,across
+best,B-CUSTOMER-FIRST,B-FIT,Puts my needs before their sale,Fits our environment,2,across
+best,B-CUSTOMER-FIRST,B-INSIGHT,Puts my needs before their sale,Brings insight and ideas,2,treat-treat
+best,B-EASY,B-RESPONSIVE,Easy to deal with,Responsive,2,treat-treat
+best,B-FIT,B-FLEXIBLE,Fits our environment,Flexible,2,across
+best,B-FIT,B-PARTNERSHIP,Fits our environment,Partners with us,2,across
+best,B-FIT,B-PRODUCT-EXPERTISE,Fits our environment,Knows the product,2,has-has
+best,B-FLEXIBLE,B-PRODUCT-QUALITY,Flexible,Product quality,2,across
+best,B-FOLLOW-THROUGH,B-PROFESSIONAL,Keeps promises; delivers,Professional,2,treat-treat
+best,B-FOLLOW-THROUGH,B-RELATIONSHIP,Keeps promises; delivers,Continuity and long relationship,2,treat-treat
+best,B-FOLLOW-THROUGH,B-SOLVES-PROBLEMS,Keeps promises; delivers,Solves my problem,2,treat-treat
+best,B-FOLLOW-THROUGH,B-STABILITY,Keeps promises; delivers,"A stable, established vendor",2,across
+best,B-HONEST,B-SOLVES-PROBLEMS,Honest and trustworthy,Solves my problem,2,treat-treat
+best,B-INSIGHT,B-PARTNERSHIP,Brings insight and ideas,Partners with us,2,treat-treat
+best,B-INSIGHT,B-RELATIONSHIP,Brings insight and ideas,Continuity and long relationship,2,treat-treat
+best,B-INSIGHT,B-SUPPORT,Brings insight and ideas,Support after the sale,2,across
+best,B-KNOWS-BUSINESS,B-LISTENS,Knows my business,Listens,2,treat-treat
+best,B-KNOWS-BUSINESS,B-PROFESSIONAL,Knows my business,Professional,2,treat-treat
+best,B-LISTENS,B-PREPARED,Listens,Prepared,2,treat-treat
+best,B-PARTNERSHIP,B-PRICE,Partners with us,Price and value for money,2,across
+best,B-PARTNERSHIP,B-PRODUCT-QUALITY,Partners with us,Product quality,2,across
+best,B-PARTNERSHIP,B-RESPONSIVE,Partners with us,Responsive,2,treat-treat
+best,B-PREPARED,B-SOLVES-PROBLEMS,Prepared,Solves my problem,2,treat-treat
+best,B-PRICE,B-SUPPORT,Price and value for money,Support after the sale,2,has-has
+best,B-PRODUCT-EXPERTISE,B-PRODUCT-QUALITY,Knows the product,Product quality,2,has-has
+best,B-PRODUCT-EXPERTISE,B-SOLVES-PROBLEMS,Knows the product,Solves my problem,2,across
+best,B-PRODUCT-QUALITY,B-SUPPORT,Product quality,Support after the sale,2,has-has
+best,B-PROVEN,B-RELATIONSHIP,Proven track record,Continuity and long relationship,2,across
+best,B-RESPONSIVE,B-SUPPORT,Responsive,Support after the sale,2,across
+best,B-STABILITY,B-SUPPORT,"A stable, established vendor",Support after the sale,2,has-has
+best,B-ACCESS-TO-RESOURCES,B-COMMITTED,Brings the vendor's organisation,Committed to us,1,across
+best,B-ACCESS-TO-RESOURCES,B-COMPETENT,Brings the vendor's organisation,Competent people,1,has-has
+best,B-ACCESS-TO-RESOURCES,B-INSIGHT,Brings the vendor's organisation,Brings insight and ideas,1,across
+best,B-ACCESS-TO-RESOURCES,B-LISTENS,Brings the vendor's organisation,Listens,1,across
+best,B-ACCESS-TO-RESOURCES,B-PRODUCT-EXPERTISE,Brings the vendor's organisation,Knows the product,1,has-has
+best,B-ACCESS-TO-RESOURCES,B-RELATIONSHIP,Brings the vendor's organisation,Continuity and long relationship,1,across
+best,B-ACCESS-TO-RESOURCES,B-STABILITY,Brings the vendor's organisation,"A stable, established vendor",1,has-has
+best,B-ACCESS-TO-RESOURCES,B-SUPPORT,Brings the vendor's organisation,Support after the sale,1,has-has
+best,B-COMMITTED,B-CUSTOMER-FIRST,Committed to us,Puts my needs before their sale,1,treat-treat
+best,B-COMMITTED,B-FIT,Committed to us,Fits our environment,1,across
+best,B-COMMITTED,B-FLEXIBLE,Committed to us,Flexible,1,treat-treat
+best,B-COMMITTED,B-PRODUCT-EXPERTISE,Committed to us,Knows the product,1,across
+best,B-COMMITTED,B-PROFESSIONAL,Committed to us,Professional,1,treat-treat
+best,B-COMMITTED,B-RESPECT,Committed to us,Treats me with respect,1,treat-treat
+best,B-COMMITTED,B-SUPPORT,Committed to us,Support after the sale,1,across
+best,B-COMMUNICATES,B-COMPETENT,Communicates clearly,Competent people,1,across
+best,B-COMMUNICATES,B-EASY,Communicates clearly,Easy to deal with,1,treat-treat
+best,B-COMMUNICATES,B-FIT,Communicates clearly,Fits our environment,1,across
+best,B-COMMUNICATES,B-FOLLOW-THROUGH,Communicates clearly,Keeps promises; delivers,1,treat-treat
+best,B-COMMUNICATES,B-INSIGHT,Communicates clearly,Brings insight and ideas,1,treat-treat
+best,B-COMMUNICATES,B-PRICE,Communicates clearly,Price and value for money,1,across
+best,B-COMMUNICATES,B-QUANTIFIES-VALUE,Communicates clearly,Quantifies the value,1,treat-treat
+best,B-COMMUNICATES,B-SOLVES-PROBLEMS,Communicates clearly,Solves my problem,1,treat-treat
+best,B-COMMUNICATES,B-SUPPORT,Communicates clearly,Support after the sale,1,across
+best,B-COMPETENT,B-EMPOWERED,Competent people,Empowered to decide,1,has-has
+best,B-COMPETENT,B-FIT,Competent people,Fits our environment,1,has-has
+best,B-COMPETENT,B-PERSONAL,Competent people,Personal attention,1,across
+best,B-COMPETENT,B-PREPARED,Competent people,Prepared,1,across
+best,B-COMPETENT,B-PRODUCT-EXPERTISE,Competent people,Knows the product,1,has-has
+best,B-COMPETENT,B-QUANTIFIES-VALUE,Competent people,Quantifies the value,1,across
+best,B-COMPETENT,B-RELATIONSHIP,Competent people,Continuity and long relationship,1,across
+best,B-CUSTOMER-FIRST,B-EASY,Puts my needs before their sale,Easy to deal with,1,treat-treat
+best,B-CUSTOMER-FIRST,B-FOLLOW-THROUGH,Puts my needs before their sale,Keeps promises; delivers,1,treat-treat
+best,B-CUSTOMER-FIRST,B-PREPARED,Puts my needs before their sale,Prepared,1,treat-treat
+best,B-CUSTOMER-FIRST,B-PRICE,Puts my needs before their sale,Price and value for money,1,across
+best,B-CUSTOMER-FIRST,B-RELATIONSHIP,Puts my needs before their sale,Continuity and long relationship,1,treat-treat
+best,B-CUSTOMER-FIRST,B-RESPONSIVE,Puts my needs before their sale,Responsive,1,treat-treat
+best,B-EASY,B-HONEST,Easy to deal with,Honest and trustworthy,1,treat-treat
+best,B-EASY,B-PRICE,Easy to deal with,Price and value for money,1,across
+best,B-EASY,B-SOLVES-PROBLEMS,Easy to deal with,Solves my problem,1,treat-treat
+best,B-EASY,B-SUPPORT,Easy to deal with,Support after the sale,1,across
+best,B-EMPOWERED,B-KNOWS-BUSINESS,Empowered to decide,Knows my business,1,across
+best,B-EMPOWERED,B-PARTNERSHIP,Empowered to decide,Partners with us,1,across
+best,B-EMPOWERED,B-PRODUCT-QUALITY,Empowered to decide,Product quality,1,has-has
+best,B-EMPOWERED,B-RESPONSIVE,Empowered to decide,Responsive,1,across
+best,B-FIT,B-FOLLOW-THROUGH,Fits our environment,Keeps promises; delivers,1,across
+best,B-FIT,B-INSIGHT,Fits our environment,Brings insight and ideas,1,across
+best,B-FIT,B-PRICE,Fits our environment,Price and value for money,1,has-has
+best,B-FIT,B-PRODUCT-QUALITY,Fits our environment,Product quality,1,has-has
+best,B-FIT,B-RELATIONSHIP,Fits our environment,Continuity and long relationship,1,across
+best,B-FLEXIBLE,B-FOLLOW-THROUGH,Flexible,Keeps promises; delivers,1,treat-treat
+best,B-FLEXIBLE,B-INSIGHT,Flexible,Brings insight and ideas,1,treat-treat
+best,B-FLEXIBLE,B-KNOWS-BUSINESS,Flexible,Knows my business,1,treat-treat
+best,B-FLEXIBLE,B-LISTENS,Flexible,Listens,1,treat-treat
+best,B-FLEXIBLE,B-PERSONAL,Flexible,Personal attention,1,treat-treat
+best,B-FLEXIBLE,B-PREPARED,Flexible,Prepared,1,treat-treat
+best,B-FLEXIBLE,B-PRICE,Flexible,Price and value for money,1,across
+best,B-FLEXIBLE,B-PROFESSIONAL,Flexible,Professional,1,treat-treat
+best,B-FLEXIBLE,B-QUANTIFIES-VALUE,Flexible,Quantifies the value,1,treat-treat
+best,B-FLEXIBLE,B-RESPONSIVE,Flexible,Responsive,1,treat-treat
+best,B-FOLLOW-THROUGH,B-HONEST,Keeps promises; delivers,Honest and trustworthy,1,treat-treat
+best,B-FOLLOW-THROUGH,B-INSIGHT,Keeps promises; delivers,Brings insight and ideas,1,treat-treat
+best,B-FOLLOW-THROUGH,B-PARTNERSHIP,Keeps promises; delivers,Partners with us,1,treat-treat
+best,B-FOLLOW-THROUGH,B-PREPARED,Keeps promises; delivers,Prepared,1,treat-treat
+best,B-FOLLOW-THROUGH,B-PRODUCT-EXPERTISE,Keeps promises; delivers,Knows the product,1,across
+best,B-FOLLOW-THROUGH,B-PRODUCT-QUALITY,Keeps promises; delivers,Product quality,1,across
+best,B-FOLLOW-THROUGH,B-RESPONSIVE,Keeps promises; delivers,Responsive,1,treat-treat
+best,B-FOLLOW-THROUGH,B-SUPPORT,Keeps promises; delivers,Support after the sale,1,across
+best,B-HELPS-SELL-INTERNALLY,B-KNOWS-BUSINESS,Helps me sell it internally,Knows my business,1,treat-treat
+best,B-HONEST,B-INSIGHT,Honest and trustworthy,Brings insight and ideas,1,treat-treat
+best,B-HONEST,B-PRICE,Honest and trustworthy,Price and value for money,1,across
+best,B-HONEST,B-PROVEN,Honest and trustworthy,Proven track record,1,across
+best,B-HONEST,B-RELATIONSHIP,Honest and trustworthy,Continuity and long relationship,1,treat-treat
+best,B-INSIGHT,B-STABILITY,Brings insight and ideas,"A stable, established vendor",1,across
+best,B-KNOWS-BUSINESS,B-PROVEN,Knows my business,Proven track record,1,across
+best,B-KNOWS-BUSINESS,B-RESPECT,Knows my business,Treats me with respect,1,treat-treat
+best,B-KNOWS-BUSINESS,B-STABILITY,Knows my business,"A stable, established vendor",1,across
+best,B-LISTENS,B-QUANTIFIES-VALUE,Listens,Quantifies the value,1,treat-treat
+best,B-PARTNERSHIP,B-PROFESSIONAL,Partners with us,Professional,1,treat-treat
+best,B-PARTNERSHIP,B-PROVEN,Partners with us,Proven track record,1,across
+best,B-PARTNERSHIP,B-QUANTIFIES-VALUE,Partners with us,Quantifies the value,1,treat-treat
+best,B-PARTNERSHIP,B-STABILITY,Partners with us,"A stable, established vendor",1,across
+best,B-PERSONAL,B-PREPARED,Personal attention,Prepared,1,treat-treat
+best,B-PERSONAL,B-PRICE,Personal attention,Price and value for money,1,across
+best,B-PERSONAL,B-PRODUCT-QUALITY,Personal attention,Product quality,1,across
+best,B-PERSONAL,B-PROFESSIONAL,Personal attention,Professional,1,treat-treat
+best,B-PERSONAL,B-RESPONSIVE,Personal attention,Responsive,1,treat-treat
+best,B-PREPARED,B-PROFESSIONAL,Prepared,Professional,1,treat-treat
+best,B-PREPARED,B-RELATIONSHIP,Prepared,Continuity and long relationship,1,treat-treat
+best,B-PREPARED,B-STABILITY,Prepared,"A stable, established vendor",1,across
+best,B-PRICE,B-PRODUCT-QUALITY,Price and value for money,Product quality,1,has-has
+best,B-PRICE,B-PROFESSIONAL,Price and value for money,Professional,1,across
+best,B-PRICE,B-RELATIONSHIP,Price and value for money,Continuity and long relationship,1,across
+best,B-PRICE,B-SOLVES-PROBLEMS,Price and value for money,Solves my problem,1,across
+best,B-PRODUCT-EXPERTISE,B-RELATIONSHIP,Knows the product,Continuity and long relationship,1,across
+best,B-PRODUCT-QUALITY,B-PROFESSIONAL,Product quality,Professional,1,across
+best,B-PRODUCT-QUALITY,B-QUANTIFIES-VALUE,Product quality,Quantifies the value,1,across
+best,B-PRODUCT-QUALITY,B-RELATIONSHIP,Product quality,Continuity and long relationship,1,across
+best,B-PRODUCT-QUALITY,B-SOLVES-PROBLEMS,Product quality,Solves my problem,1,across
+best,B-PROFESSIONAL,B-PROVEN,Professional,Proven track record,1,across
+best,B-PROFESSIONAL,B-RELATIONSHIP,Professional,Continuity and long relationship,1,treat-treat
+best,B-PROFESSIONAL,B-RESPECT,Professional,Treats me with respect,1,treat-treat
+best,B-PROFESSIONAL,B-RESPONSIVE,Professional,Responsive,1,treat-treat
+best,B-PROFESSIONAL,B-STABILITY,Professional,"A stable, established vendor",1,across
+best,B-PROFESSIONAL,B-SUPPORT,Professional,Support after the sale,1,across
+best,B-PROVEN,B-SOLVES-PROBLEMS,Proven track record,Solves my problem,1,across
+best,B-PROVEN,B-STABILITY,Proven track record,"A stable, established vendor",1,has-has
+best,B-RELATIONSHIP,B-SOLVES-PROBLEMS,Continuity and long relationship,Solves my problem,1,treat-treat
+best,B-RELATIONSHIP,B-STABILITY,Continuity and long relationship,"A stable, established vendor",1,across
+best,B-RESPONSIVE,B-STABILITY,Responsive,"A stable, established vendor",1,across
+best,B-SOLVES-PROBLEMS,B-SUPPORT,Solves my problem,Support after the sale,1,across
+differentiator,B-KNOWS-BUSINESS,B-SOLVES-PROBLEMS,Knows my business,Solves my problem,18,treat-treat
+differentiator,B-PRICE,B-PRODUCT-QUALITY,Price and value for money,Product quality,10,has-has
+differentiator,B-CUSTOMER-FIRST,B-KNOWS-BUSINESS,Puts my needs before their sale,Knows my business,6,treat-treat
+differentiator,B-FLEXIBLE,B-KNOWS-BUSINESS,Flexible,Knows my business,6,treat-treat
+differentiator,B-CUSTOMER-FIRST,B-LISTENS,Puts my needs before their sale,Listens,5,treat-treat
+differentiator,B-CUSTOMER-FIRST,B-SOLVES-PROBLEMS,Puts my needs before their sale,Solves my problem,5,treat-treat
+differentiator,B-FIT,B-PRICE,Fits our environment,Price and value for money,5,has-has
+differentiator,B-FLEXIBLE,B-LISTENS,Flexible,Listens,5,treat-treat
+differentiator,B-FOLLOW-THROUGH,B-PRICE,Keeps promises; delivers,Price and value for money,5,across
+differentiator,B-KNOWS-BUSINESS,B-PRODUCT-EXPERTISE,Knows my business,Knows the product,5,across
+differentiator,B-COMMUNICATES,B-KNOWS-BUSINESS,Communicates clearly,Knows my business,4,treat-treat
+differentiator,B-HONEST,B-RELATIONSHIP,Honest and trustworthy,Continuity and long relationship,4,treat-treat
+differentiator,B-INSIGHT,B-SOLVES-PROBLEMS,Brings insight and ideas,Solves my problem,4,treat-treat
+differentiator,B-KNOWS-BUSINESS,B-PARTNERSHIP,Knows my business,Partners with us,4,treat-treat
+differentiator,B-KNOWS-BUSINESS,B-PERSONAL,Knows my business,Personal attention,4,treat-treat
+differentiator,B-KNOWS-BUSINESS,B-PREPARED,Knows my business,Prepared,4,treat-treat
+differentiator,B-KNOWS-BUSINESS,B-RESPONSIVE,Knows my business,Responsive,4,treat-treat
+differentiator,B-PARTNERSHIP,B-RELATIONSHIP,Partners with us,Continuity and long relationship,4,treat-treat
+differentiator,B-PRODUCT-EXPERTISE,B-PRODUCT-QUALITY,Knows the product,Product quality,4,has-has
+differentiator,B-COMMITTED,B-FLEXIBLE,Committed to us,Flexible,3,treat-treat
+differentiator,B-COMMITTED,B-KNOWS-BUSINESS,Committed to us,Knows my business,3,treat-treat
+differentiator,B-COMMUNICATES,B-PREPARED,Communicates clearly,Prepared,3,treat-treat
+differentiator,B-CUSTOMER-FIRST,B-FLEXIBLE,Puts my needs before their sale,Flexible,3,treat-treat
+differentiator,B-FIT,B-FLEXIBLE,Fits our environment,Flexible,3,across
+differentiator,B-FLEXIBLE,B-PRICE,Flexible,Price and value for money,3,across
+differentiator,B-FOLLOW-THROUGH,B-RESPONSIVE,Keeps promises; delivers,Responsive,3,treat-treat
+differentiator,B-INSIGHT,B-KNOWS-BUSINESS,Brings insight and ideas,Knows my business,3,treat-treat
+differentiator,B-KNOWS-BUSINESS,B-PROVEN,Knows my business,Proven track record,3,across
+differentiator,B-KNOWS-BUSINESS,B-RELATIONSHIP,Knows my business,Continuity and long relationship,3,treat-treat
+differentiator,B-LISTENS,B-RESPONSIVE,Listens,Responsive,3,treat-treat
+differentiator,B-LISTENS,B-SOLVES-PROBLEMS,Listens,Solves my problem,3,treat-treat
+differentiator,B-PERSONAL,B-RELATIONSHIP,Personal attention,Continuity and long relationship,3,treat-treat
+differentiator,B-PRICE,B-PROVEN,Price and value for money,Proven track record,3,has-has
+differentiator,B-COMMITTED,B-PARTNERSHIP,Committed to us,Partners with us,2,treat-treat
+differentiator,B-COMMITTED,B-PERSONAL,Committed to us,Personal attention,2,treat-treat
+differentiator,B-COMMITTED,B-PRICE,Committed to us,Price and value for money,2,across
+differentiator,B-COMMUNICATES,B-CUSTOMER-FIRST,Communicates clearly,Puts my needs before their sale,2,treat-treat
+differentiator,B-COMMUNICATES,B-PROFESSIONAL,Communicates clearly,Professional,2,treat-treat
+differentiator,B-COMPETENT,B-PRICE,Competent people,Price and value for money,2,has-has
+differentiator,B-COMPETENT,B-PRODUCT-EXPERTISE,Competent people,Knows the product,2,has-has
+differentiator,B-COMPETENT,B-PRODUCT-QUALITY,Competent people,Product quality,2,has-has
+differentiator,B-COMPETENT,B-PROVEN,Competent people,Proven track record,2,has-has
+differentiator,B-FIT,B-PROVEN,Fits our environment,Proven track record,2,has-has
+differentiator,B-FLEXIBLE,B-INSIGHT,Flexible,Brings insight and ideas,2,treat-treat
+differentiator,B-FLEXIBLE,B-PARTNERSHIP,Flexible,Partners with us,2,treat-treat
+differentiator,B-FLEXIBLE,B-RESPONSIVE,Flexible,Responsive,2,treat-treat
+differentiator,B-FLEXIBLE,B-SOLVES-PROBLEMS,Flexible,Solves my problem,2,treat-treat
+differentiator,B-FOLLOW-THROUGH,B-PRODUCT-QUALITY,Keeps promises; delivers,Product quality,2,across
+differentiator,B-FOLLOW-THROUGH,B-RELATIONSHIP,Keeps promises; delivers,Continuity and long relationship,2,treat-treat
+differentiator,B-FOLLOW-THROUGH,B-SOLVES-PROBLEMS,Keeps promises; delivers,Solves my problem,2,treat-treat
+differentiator,B-HONEST,B-KNOWS-BUSINESS,Honest and trustworthy,Knows my business,2,treat-treat
+differentiator,B-HONEST,B-PARTNERSHIP,Honest and trustworthy,Partners with us,2,treat-treat
+differentiator,B-HONEST,B-SOLVES-PROBLEMS,Honest and trustworthy,Solves my problem,2,treat-treat
+differentiator,B-INSIGHT,B-PARTNERSHIP,Brings insight and ideas,Partners with us,2,treat-treat
+differentiator,B-KNOWS-BUSINESS,B-LISTENS,Knows my business,Listens,2,treat-treat
+differentiator,B-KNOWS-BUSINESS,B-PRICE,Knows my business,Price and value for money,2,across
+differentiator,B-LISTENS,B-PRICE,Listens,Price and value for money,2,across
+differentiator,B-PRICE,B-RESPONSIVE,Price and value for money,Responsive,2,across
+differentiator,B-PRICE,B-SOLVES-PROBLEMS,Price and value for money,Solves my problem,2,across
+differentiator,B-PRODUCT-QUALITY,B-RELATIONSHIP,Product quality,Continuity and long relationship,2,across
+differentiator,B-QUANTIFIES-VALUE,B-SOLVES-PROBLEMS,Quantifies the value,Solves my problem,2,treat-treat
+differentiator,B-RESPONSIVE,B-SOLVES-PROBLEMS,Responsive,Solves my problem,2,treat-treat
+differentiator,B-ACCESS-TO-RESOURCES,B-RESPONSIVE,Brings the vendor's organisation,Responsive,1,across
+differentiator,B-COMMITTED,B-COMPETENT,Committed to us,Competent people,1,across
+differentiator,B-COMMITTED,B-INSIGHT,Committed to us,Brings insight and ideas,1,treat-treat
+differentiator,B-COMMITTED,B-LISTENS,Committed to us,Listens,1,treat-treat
+differentiator,B-COMMITTED,B-PRODUCT-EXPERTISE,Committed to us,Knows the product,1,across
+differentiator,B-COMMITTED,B-PROFESSIONAL,Committed to us,Professional,1,treat-treat
+differentiator,B-COMMITTED,B-PROVEN,Committed to us,Proven track record,1,across
+differentiator,B-COMMITTED,B-RELATIONSHIP,Committed to us,Continuity and long relationship,1,treat-treat
+differentiator,B-COMMITTED,B-RESPONSIVE,Committed to us,Responsive,1,treat-treat
+differentiator,B-COMMUNICATES,B-COMPETENT,Communicates clearly,Competent people,1,across
+differentiator,B-COMMUNICATES,B-EASY,Communicates clearly,Easy to deal with,1,treat-treat
+differentiator,B-COMMUNICATES,B-PERSONAL,Communicates clearly,Personal attention,1,treat-treat
+differentiator,B-COMMUNICATES,B-RESPONSIVE,Communicates clearly,Responsive,1,treat-treat
+differentiator,B-COMMUNICATES,B-SOLVES-PROBLEMS,Communicates clearly,Solves my problem,1,treat-treat
+differentiator,B-COMMUNICATES,B-SUPPORT,Communicates clearly,Support after the sale,1,across
+differentiator,B-COMPETENT,B-FLEXIBLE,Competent people,Flexible,1,across
+differentiator,B-COMPETENT,B-FOLLOW-THROUGH,Competent people,Keeps promises; delivers,1,across
+differentiator,B-COMPETENT,B-KNOWS-BUSINESS,Competent people,Knows my business,1,across
+differentiator,B-COMPETENT,B-RESPECT,Competent people,Treats me with respect,1,across
+differentiator,B-COMPETENT,B-STABILITY,Competent people,"A stable, established vendor",1,has-has
+differentiator,B-CUSTOMER-FIRST,B-EASY,Puts my needs before their sale,Easy to deal with,1,treat-treat
+differentiator,B-CUSTOMER-FIRST,B-HONEST,Puts my needs before their sale,Honest and trustworthy,1,treat-treat
+differentiator,B-CUSTOMER-FIRST,B-PRODUCT-EXPERTISE,Puts my needs before their sale,Knows the product,1,across
+differentiator,B-CUSTOMER-FIRST,B-PROFESSIONAL,Puts my needs before their sale,Professional,1,treat-treat
+differentiator,B-CUSTOMER-FIRST,B-RELATIONSHIP,Puts my needs before their sale,Continuity and long relationship,1,treat-treat
+differentiator,B-EASY,B-FIT,Easy to deal with,Fits our environment,1,across
+differentiator,B-EASY,B-PRICE,Easy to deal with,Price and value for money,1,across
+differentiator,B-EASY,B-PRODUCT-QUALITY,Easy to deal with,Product quality,1,across
+differentiator,B-EASY,B-QUANTIFIES-VALUE,Easy to deal with,Quantifies the value,1,treat-treat
+differentiator,B-EASY,B-RESPONSIVE,Easy to deal with,Responsive,1,treat-treat
+differentiator,B-FIT,B-HONEST,Fits our environment,Honest and trustworthy,1,across
+differentiator,B-FIT,B-KNOWS-BUSINESS,Fits our environment,Knows my business,1,across
+differentiator,B-FIT,B-PRODUCT-EXPERTISE,Fits our environment,Knows the product,1,has-has
+differentiator,B-FIT,B-PRODUCT-QUALITY,Fits our environment,Product quality,1,has-has
+differentiator,B-FIT,B-QUANTIFIES-VALUE,Fits our environment,Quantifies the value,1,across
+differentiator,B-FIT,B-RELATIONSHIP,Fits our environment,Continuity and long relationship,1,across
+differentiator,B-FIT,B-SOLVES-PROBLEMS,Fits our environment,Solves my problem,1,across
+differentiator,B-FLEXIBLE,B-HONEST,Flexible,Honest and trustworthy,1,treat-treat
+differentiator,B-FLEXIBLE,B-PERSONAL,Flexible,Personal attention,1,treat-treat
+differentiator,B-FLEXIBLE,B-PRODUCT-EXPERTISE,Flexible,Knows the product,1,across
+differentiator,B-FLEXIBLE,B-PRODUCT-QUALITY,Flexible,Product quality,1,across
+differentiator,B-FLEXIBLE,B-PROVEN,Flexible,Proven track record,1,across
+differentiator,B-FLEXIBLE,B-RESPECT,Flexible,Treats me with respect,1,treat-treat
+differentiator,B-FLEXIBLE,B-SUPPORT,Flexible,Support after the sale,1,across
+differentiator,B-FOLLOW-THROUGH,B-HONEST,Keeps promises; delivers,Honest and trustworthy,1,treat-treat
+differentiator,B-FOLLOW-THROUGH,B-INSIGHT,Keeps promises; delivers,Brings insight and ideas,1,treat-treat
+differentiator,B-FOLLOW-THROUGH,B-KNOWS-BUSINESS,Keeps promises; delivers,Knows my business,1,treat-treat
+differentiator,B-FOLLOW-THROUGH,B-LISTENS,Keeps promises; delivers,Listens,1,treat-treat
+differentiator,B-FOLLOW-THROUGH,B-PARTNERSHIP,Keeps promises; delivers,Partners with us,1,treat-treat
+differentiator,B-FOLLOW-THROUGH,B-PRODUCT-EXPERTISE,Keeps promises; delivers,Knows the product,1,across
+differentiator,B-HELPS-SELL-INTERNALLY,B-KNOWS-BUSINESS,Helps me sell it internally,Knows my business,1,treat-treat
+differentiator,B-HELPS-SELL-INTERNALLY,B-PARTNERSHIP,Helps me sell it internally,Partners with us,1,treat-treat
+differentiator,B-HELPS-SELL-INTERNALLY,B-QUANTIFIES-VALUE,Helps me sell it internally,Quantifies the value,1,treat-treat
+differentiator,B-HONEST,B-INSIGHT,Honest and trustworthy,Brings insight and ideas,1,treat-treat
+differentiator,B-HONEST,B-PREPARED,Honest and trustworthy,Prepared,1,treat-treat
+differentiator,B-HONEST,B-PRODUCT-EXPERTISE,Honest and trustworthy,Knows the product,1,across
+differentiator,B-INSIGHT,B-LISTENS,Brings insight and ideas,Listens,1,treat-treat
+differentiator,B-INSIGHT,B-PRICE,Brings insight and ideas,Price and value for money,1,across
+differentiator,B-INSIGHT,B-PRODUCT-EXPERTISE,Brings insight and ideas,Knows the product,1,across
+differentiator,B-INSIGHT,B-PRODUCT-QUALITY,Brings insight and ideas,Product quality,1,across
+differentiator,B-INSIGHT,B-PROVEN,Brings insight and ideas,Proven track record,1,across
+differentiator,B-INSIGHT,B-RESPONSIVE,Brings insight and ideas,Responsive,1,treat-treat
+differentiator,B-INSIGHT,B-STABILITY,Brings insight and ideas,"A stable, established vendor",1,across
+differentiator,B-INSIGHT,B-SUPPORT,Brings insight and ideas,Support after the sale,1,across
+differentiator,B-KNOWS-BUSINESS,B-PRODUCT-QUALITY,Knows my business,Product quality,1,across
+differentiator,B-KNOWS-BUSINESS,B-QUANTIFIES-VALUE,Knows my business,Quantifies the value,1,treat-treat
+differentiator,B-KNOWS-BUSINESS,B-RESPECT,Knows my business,Treats me with respect,1,treat-treat
+differentiator,B-LISTENS,B-PARTNERSHIP,Listens,Partners with us,1,treat-treat
+differentiator,B-LISTENS,B-PRODUCT-QUALITY,Listens,Product quality,1,across
+differentiator,B-LISTENS,B-SUPPORT,Listens,Support after the sale,1,across
+differentiator,B-PARTNERSHIP,B-PRODUCT-EXPERTISE,Partners with us,Knows the product,1,across
+differentiator,B-PARTNERSHIP,B-PRODUCT-QUALITY,Partners with us,Product quality,1,across
+differentiator,B-PARTNERSHIP,B-QUANTIFIES-VALUE,Partners with us,Quantifies the value,1,treat-treat
+differentiator,B-PARTNERSHIP,B-RESPECT,Partners with us,Treats me with respect,1,treat-treat
+differentiator,B-PARTNERSHIP,B-RESPONSIVE,Partners with us,Responsive,1,treat-treat
+differentiator,B-PARTNERSHIP,B-SOLVES-PROBLEMS,Partners with us,Solves my problem,1,treat-treat
+differentiator,B-PARTNERSHIP,B-STABILITY,Partners with us,"A stable, established vendor",1,across
+differentiator,B-PARTNERSHIP,B-SUPPORT,Partners with us,Support after the sale,1,across
+differentiator,B-PERSONAL,B-PREPARED,Personal attention,Prepared,1,treat-treat
+differentiator,B-PERSONAL,B-PRODUCT-EXPERTISE,Personal attention,Knows the product,1,across
+differentiator,B-PERSONAL,B-PROFESSIONAL,Personal attention,Professional,1,treat-treat
+differentiator,B-PERSONAL,B-RESPECT,Personal attention,Treats me with respect,1,treat-treat
+differentiator,B-PERSONAL,B-SOLVES-PROBLEMS,Personal attention,Solves my problem,1,treat-treat
+differentiator,B-PREPARED,B-RESPONSIVE,Prepared,Responsive,1,treat-treat
+differentiator,B-PRICE,B-PRODUCT-EXPERTISE,Price and value for money,Knows the product,1,has-has
+differentiator,B-PRICE,B-QUANTIFIES-VALUE,Price and value for money,Quantifies the value,1,across
+differentiator,B-PRICE,B-RELATIONSHIP,Price and value for money,Continuity and long relationship,1,across
+differentiator,B-PRICE,B-STABILITY,Price and value for money,"A stable, established vendor",1,has-has
+differentiator,B-PRICE,B-SUPPORT,Price and value for money,Support after the sale,1,has-has
+differentiator,B-PRODUCT-EXPERTISE,B-RESPECT,Knows the product,Treats me with respect,1,across
+differentiator,B-PRODUCT-EXPERTISE,B-RESPONSIVE,Knows the product,Responsive,1,across
+differentiator,B-PRODUCT-QUALITY,B-PROFESSIONAL,Product quality,Professional,1,across
+differentiator,B-PRODUCT-QUALITY,B-PROVEN,Product quality,Proven track record,1,has-has
+differentiator,B-PRODUCT-QUALITY,B-QUANTIFIES-VALUE,Product quality,Quantifies the value,1,across
+differentiator,B-PROVEN,B-STABILITY,Proven track record,"A stable, established vendor",1,has-has
+differentiator,B-RELATIONSHIP,B-RESPONSIVE,Continuity and long relationship,Responsive,1,treat-treat
+differentiator,B-RELATIONSHIP,B-STABILITY,Continuity and long relationship,"A stable, established vendor",1,across
+differentiator,B-RESPONSIVE,B-SUPPORT,Responsive,Support after the sale,1,across
+differentiator,B-SOLVES-PROBLEMS,B-SUPPORT,Solves my problem,Support after the sale,1,across
+worst,B-CUSTOMER-FIRST,B-KNOWS-BUSINESS,Puts my needs before their sale,Knows my business,7,treat-treat
+worst,B-CUSTOMER-FIRST,B-FLEXIBLE,Puts my needs before their sale,Flexible,5,treat-treat
+worst,B-CUSTOMER-FIRST,B-HONEST,Puts my needs before their sale,Honest and trustworthy,5,treat-treat
+worst,B-COMMITTED,B-CUSTOMER-FIRST,Committed to us,Puts my needs before their sale,4,treat-treat
+worst,B-COMMUNICATES,B-KNOWS-BUSINESS,Communicates clearly,Knows my business,4,treat-treat
+worst,B-CUSTOMER-FIRST,B-RESPECT,Puts my needs before their sale,Treats me with respect,4,treat-treat
+worst,B-COMMITTED,B-COMMUNICATES,Committed to us,Communicates clearly,3,treat-treat
+worst,B-COMMITTED,B-KNOWS-BUSINESS,Committed to us,Knows my business,3,treat-treat
+worst,B-COMMITTED,B-RESPONSIVE,Committed to us,Responsive,3,treat-treat
+worst,B-COMPETENT,B-PRICE,Competent people,Price and value for money,3,has-has
+worst,B-CUSTOMER-FIRST,B-FIT,Puts my needs before their sale,Fits our environment,3,across
+worst,B-CUSTOMER-FIRST,B-FOLLOW-THROUGH,Puts my needs before their sale,Keeps promises; delivers,3,treat-treat
+worst,B-EASY,B-RESPONSIVE,Easy to deal with,Responsive,3,treat-treat
+worst,B-FLEXIBLE,B-PRICE,Flexible,Price and value for money,3,across
+worst,B-FOLLOW-THROUGH,B-HONEST,Keeps promises; delivers,Honest and trustworthy,3,treat-treat
+worst,B-FOLLOW-THROUGH,B-PRICE,Keeps promises; delivers,Price and value for money,3,across
+worst,B-KNOWS-BUSINESS,B-LISTENS,Knows my business,Listens,3,treat-treat
+worst,B-KNOWS-BUSINESS,B-PRODUCT-EXPERTISE,Knows my business,Knows the product,3,across
+worst,B-KNOWS-BUSINESS,B-RESPECT,Knows my business,Treats me with respect,3,treat-treat
+worst,B-COMMITTED,B-EASY,Committed to us,Easy to deal with,2,treat-treat
+worst,B-COMMITTED,B-FLEXIBLE,Committed to us,Flexible,2,treat-treat
+worst,B-COMMUNICATES,B-PREPARED,Communicates clearly,Prepared,2,treat-treat
+worst,B-COMPETENT,B-RESPECT,Competent people,Treats me with respect,2,across
+worst,B-CUSTOMER-FIRST,B-PRODUCT-EXPERTISE,Puts my needs before their sale,Knows the product,2,across
+worst,B-CUSTOMER-FIRST,B-QUANTIFIES-VALUE,Puts my needs before their sale,Quantifies the value,2,treat-treat
+worst,B-CUSTOMER-FIRST,B-SOLVES-PROBLEMS,Puts my needs before their sale,Solves my problem,2,treat-treat
+worst,B-CUSTOMER-FIRST,B-SUPPORT,Puts my needs before their sale,Support after the sale,2,across
+worst,B-EASY,B-FOLLOW-THROUGH,Easy to deal with,Keeps promises; delivers,2,treat-treat
+worst,B-EASY,B-PRICE,Easy to deal with,Price and value for money,2,across
+worst,B-FIT,B-FOLLOW-THROUGH,Fits our environment,Keeps promises; delivers,2,across
+worst,B-FIT,B-INSIGHT,Fits our environment,Brings insight and ideas,2,across
+worst,B-FIT,B-KNOWS-BUSINESS,Fits our environment,Knows my business,2,across
+worst,B-FIT,B-LISTENS,Fits our environment,Listens,2,across
+worst,B-FLEXIBLE,B-HONEST,Flexible,Honest and trustworthy,2,treat-treat
+worst,B-FLEXIBLE,B-INSIGHT,Flexible,Brings insight and ideas,2,treat-treat
+worst,B-FLEXIBLE,B-KNOWS-BUSINESS,Flexible,Knows my business,2,treat-treat
+worst,B-FLEXIBLE,B-LISTENS,Flexible,Listens,2,treat-treat
+worst,B-FLEXIBLE,B-RESPECT,Flexible,Treats me with respect,2,treat-treat
+worst,B-FLEXIBLE,B-RESPONSIVE,Flexible,Responsive,2,treat-treat
+worst,B-FOLLOW-THROUGH,B-RESPONSIVE,Keeps promises; delivers,Responsive,2,treat-treat
+worst,B-HONEST,B-PARTNERSHIP,Honest and trustworthy,Partners with us,2,treat-treat
+worst,B-HONEST,B-SUPPORT,Honest and trustworthy,Support after the sale,2,across
+worst,B-INSIGHT,B-KNOWS-BUSINESS,Brings insight and ideas,Knows my business,2,treat-treat
+worst,B-INSIGHT,B-PRICE,Brings insight and ideas,Price and value for money,2,across
+worst,B-KNOWS-BUSINESS,B-PREPARED,Knows my business,Prepared,2,treat-treat
+worst,B-PERSONAL,B-RELATIONSHIP,Personal attention,Continuity and long relationship,2,treat-treat
+worst,B-PERSONAL,B-RESPONSIVE,Personal attention,Responsive,2,treat-treat
+worst,B-PRICE,B-PRODUCT-QUALITY,Price and value for money,Product quality,2,has-has
+worst,B-PRICE,B-RESPECT,Price and value for money,Treats me with respect,2,across
+worst,B-PRICE,B-RESPONSIVE,Price and value for money,Responsive,2,across
+worst,B-RESPECT,B-RESPONSIVE,Treats me with respect,Responsive,2,treat-treat
+worst,B-ACCESS-TO-RESOURCES,B-COMMUNICATES,Brings the vendor's organisation,Communicates clearly,1,across
+worst,B-ACCESS-TO-RESOURCES,B-COMPETENT,Brings the vendor's organisation,Competent people,1,has-has
+worst,B-ACCESS-TO-RESOURCES,B-EASY,Brings the vendor's organisation,Easy to deal with,1,across
+worst,B-ACCESS-TO-RESOURCES,B-EMPOWERED,Brings the vendor's organisation,Empowered to decide,1,has-has
+worst,B-ACCESS-TO-RESOURCES,B-KNOWS-BUSINESS,Brings the vendor's organisation,Knows my business,1,across
+worst,B-ACCESS-TO-RESOURCES,B-PRICE,Brings the vendor's organisation,Price and value for money,1,has-has
+worst,B-ACCESS-TO-RESOURCES,B-PRODUCT-QUALITY,Brings the vendor's organisation,Product quality,1,has-has
+worst,B-ACCESS-TO-RESOURCES,B-SUPPORT,Brings the vendor's organisation,Support after the sale,1,has-has
+worst,B-COMMITTED,B-FOLLOW-THROUGH,Committed to us,Keeps promises; delivers,1,treat-treat
+worst,B-COMMITTED,B-PREPARED,Committed to us,Prepared,1,treat-treat
+worst,B-COMMITTED,B-RESPECT,Committed to us,Treats me with respect,1,treat-treat
+worst,B-COMMITTED,B-SOLVES-PROBLEMS,Committed to us,Solves my problem,1,treat-treat
+worst,B-COMMUNICATES,B-FLEXIBLE,Communicates clearly,Flexible,1,treat-treat
+worst,B-COMMUNICATES,B-LISTENS,Communicates clearly,Listens,1,treat-treat
+worst,B-COMMUNICATES,B-PERSONAL,Communicates clearly,Personal attention,1,treat-treat
+worst,B-COMPETENT,B-CUSTOMER-FIRST,Competent people,Puts my needs before their sale,1,across
+worst,B-COMPETENT,B-EASY,Competent people,Easy to deal with,1,across
+worst,B-COMPETENT,B-FOLLOW-THROUGH,Competent people,Keeps promises; delivers,1,across
+worst,B-COMPETENT,B-HONEST,Competent people,Honest and trustworthy,1,across
+worst,B-COMPETENT,B-INSIGHT,Competent people,Brings insight and ideas,1,across
+worst,B-COMPETENT,B-KNOWS-BUSINESS,Competent people,Knows my business,1,across
+worst,B-COMPETENT,B-LISTENS,Competent people,Listens,1,across
+worst,B-COMPETENT,B-PARTNERSHIP,Competent people,Partners with us,1,across
+worst,B-COMPETENT,B-PRODUCT-QUALITY,Competent people,Product quality,1,has-has
+worst,B-CUSTOMER-FIRST,B-LISTENS,Puts my needs before their sale,Listens,1,treat-treat
+worst,B-CUSTOMER-FIRST,B-PARTNERSHIP,Puts my needs before their sale,Partners with us,1,treat-treat
+worst,B-CUSTOMER-FIRST,B-PRICE,Puts my needs before their sale,Price and value for money,1,across
+worst,B-CUSTOMER-FIRST,B-PRODUCT-QUALITY,Puts my needs before their sale,Product quality,1,across
+worst,B-CUSTOMER-FIRST,B-RELATIONSHIP,Puts my needs before their sale,Continuity and long relationship,1,treat-treat
+worst,B-CUSTOMER-FIRST,B-RESPONSIVE,Puts my needs before their sale,Responsive,1,treat-treat
+worst,B-EASY,B-HONEST,Easy to deal with,Honest and trustworthy,1,treat-treat
+worst,B-EASY,B-INSIGHT,Easy to deal with,Brings insight and ideas,1,treat-treat
+worst,B-EASY,B-PERSONAL,Easy to deal with,Personal attention,1,treat-treat
+worst,B-EASY,B-PRODUCT-QUALITY,Easy to deal with,Product quality,1,across
+worst,B-FIT,B-FLEXIBLE,Fits our environment,Flexible,1,across
+worst,B-FIT,B-PRODUCT-EXPERTISE,Fits our environment,Knows the product,1,has-has
+worst,B-FIT,B-QUANTIFIES-VALUE,Fits our environment,Quantifies the value,1,across
+worst,B-FIT,B-RESPONSIVE,Fits our environment,Responsive,1,across
+worst,B-FLEXIBLE,B-PRODUCT-EXPERTISE,Flexible,Knows the product,1,across
+worst,B-FLEXIBLE,B-PROVEN,Flexible,Proven track record,1,across
+worst,B-FLEXIBLE,B-QUANTIFIES-VALUE,Flexible,Quantifies the value,1,treat-treat
+worst,B-FLEXIBLE,B-STABILITY,Flexible,"A stable, established vendor",1,across
+worst,B-FOLLOW-THROUGH,B-LISTENS,Keeps promises; delivers,Listens,1,treat-treat
+worst,B-FOLLOW-THROUGH,B-PRODUCT-QUALITY,Keeps promises; delivers,Product quality,1,across
+worst,B-FOLLOW-THROUGH,B-RESPECT,Keeps promises; delivers,Treats me with respect,1,treat-treat
+worst,B-FOLLOW-THROUGH,B-SUPPORT,Keeps promises; delivers,Support after the sale,1,across
+worst,B-HONEST,B-INSIGHT,Honest and trustworthy,Brings insight and ideas,1,treat-treat
+worst,B-HONEST,B-KNOWS-BUSINESS,Honest and trustworthy,Knows my business,1,treat-treat
+worst,B-HONEST,B-PRICE,Honest and trustworthy,Price and value for money,1,across
+worst,B-HONEST,B-PRODUCT-EXPERTISE,Honest and trustworthy,Knows the product,1,across
+worst,B-INSIGHT,B-LISTENS,Brings insight and ideas,Listens,1,treat-treat
+worst,B-INSIGHT,B-PARTNERSHIP,Brings insight and ideas,Partners with us,1,treat-treat
+worst,B-INSIGHT,B-RESPECT,Brings insight and ideas,Treats me with respect,1,treat-treat
+worst,B-KNOWS-BUSINESS,B-PERSONAL,Knows my business,Personal attention,1,treat-treat
+worst,B-KNOWS-BUSINESS,B-PRICE,Knows my business,Price and value for money,1,across
+worst,B-KNOWS-BUSINESS,B-RESPONSIVE,Knows my business,Responsive,1,treat-treat
+worst,B-KNOWS-BUSINESS,B-SOLVES-PROBLEMS,Knows my business,Solves my problem,1,treat-treat
+worst,B-LISTENS,B-PREPARED,Listens,Prepared,1,treat-treat
+worst,B-LISTENS,B-PRICE,Listens,Price and value for money,1,across
+worst,B-LISTENS,B-RESPECT,Listens,Treats me with respect,1,treat-treat
+worst,B-LISTENS,B-RESPONSIVE,Listens,Responsive,1,treat-treat
+worst,B-PARTNERSHIP,B-SUPPORT,Partners with us,Support after the sale,1,across
+worst,B-PERSONAL,B-RESPECT,Personal attention,Treats me with respect,1,treat-treat
+worst,B-PRICE,B-SUPPORT,Price and value for money,Support after the sale,1,has-has
+worst,B-PRODUCT-QUALITY,B-SUPPORT,Product quality,Support after the sale,1,has-has
+worst,B-RELATIONSHIP,B-SUPPORT,Continuity and long relationship,Support after the sale,1,across
+worst,B-RESPECT,B-STABILITY,Treats me with respect,"A stable, established vendor",1,across
+worst,B-RESPECT,B-SUPPORT,Treats me with respect,Support after the sale,1,across
+worst,B-RESPONSIVE,B-SUPPORT,Responsive,Support after the sale,1,across

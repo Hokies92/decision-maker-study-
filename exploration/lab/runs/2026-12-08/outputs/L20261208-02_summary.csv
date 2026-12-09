@@ -1,0 +1,11 @@
+output_id,metric,value,note
+L20261208-02,groups_usable,39,"n >= 25, non-overlapping dimensions (All respondents reported separately)"
+L20261208-02,all_shares,Q7_1 0.627; Q7_2 0.571; Q7_3 0.442; Q7_6 0.414; Q7_5 0.335; Q7_4 0.298; Q7_7 0.194,"All 319, highest first"
+L20261208-02,all_rank_q7_7,7,"rank of 'compelling conversation with the salesperson' of 7, all respondents"
+L20261208-02,groups_rank_q7_7,rank 5: 1; rank 6: 2; rank 7: 36,rank of Q7_7 across usable groups
+L20261208-02,groups_own_need_leads,35,of 39: Q7_1 or Q7_2 is the most chosen reason
+L20261208-02,groups_both_own_above_conversation,35,of 39: Q7_1 and Q7_2 each above Q7_7 beyond the worst-case SE
+L20261208-02,groups_either_own_above_conversation,38,of 39
+L20261208-02,groups_not_separated,Utilities and Telecommunications (Industry — 7 groups),neither own-need item separated from Q7_7
+L20261208-02,q7_1_vs_q7_2,"Q7_1 leads in 33, Q7_2 in 4",separated beyond the worst-case SE in 0 groups: none
+L20261208-02,q7_7_range,0.0909 to 0.3030,highest: Retail and Wholesale Trade (Industry — 7 groups) 0.303

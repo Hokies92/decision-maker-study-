@@ -1,0 +1,17 @@
+output_id,metric,value,note
+L20261208-04,base_differentiator,289,decision-makers with a codable Q21 answer
+L20261208-04,base_best,160,codable Q22 or Q24
+L20261208-04,base_worst,138,codable Q23 or Q25
+L20261208-04,differentiator_profile,The vendor organisation 0.429; The salesperson or sales team 0.526; The product or service 0.083; The decision-maker's own company 0.004; No attribution 0.000,share of decision-makers
+L20261208-04,best_profile,The vendor organisation 0.675; The salesperson or sales team 0.681; The product or service 0.075; The decision-maker's own company 0.000; No attribution 0.000,
+L20261208-04,worst_profile,The vendor organisation 0.573; The salesperson or sales team 0.681; The product or service 0.022; The decision-maker's own company 0.000; No attribution 0.000,
+L20261208-04,sep_differentiator_best,2,The vendor organisation (best); The salesperson or sales team (best)
+L20261208-04,sep_differentiator_worst,3,The vendor organisation (worst); The salesperson or sales team (worst); The product or service (differentiator)
+L20261208-04,sep_best_worst,0,none
+L20261208-04,sep_q22_q23,1,The product or service (Q22) — matched wording: sales teams
+L20261208-04,sep_q24_q25,0,none — matched wording: point of contact
+L20261208-04,salesperson_by_question,Q21 0.526; Q22 0.148; Q24 0.902; Q23 0.195; Q25 0.830,share of decision-makers answering the question
+L20261208-04,vendor_by_question,Q21 0.429; Q22 0.887; Q24 0.098; Q23 0.828; Q25 0.151,
+L20261208-04,product_by_question,Q21 0.083; Q22 0.104; Q24 0.000; Q23 0.011; Q25 0.019,
+L20261208-04,sep_q21_vs_each,Q22: 2; Q23: 3; Q24: 3; Q25: 3,attributions separated between Q21 and each remembered question (of 5)
+L20261208-04,own_company,differentiator 0.004; best 0.000; worst 0.000,decision-makers who credit or blame their own company

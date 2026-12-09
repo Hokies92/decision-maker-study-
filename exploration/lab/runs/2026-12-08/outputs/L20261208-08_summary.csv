@@ -1,0 +1,18 @@
+output_id,metric,value,note
+L20261208-08,frames,"differentiator: 289 answers, 152 with two or more behaviours, 161 edges; best: 226 answers, 154 with two or more behaviours, 196 edges; worst: 193 answers, 103 with two or more behaviours, 120 edges",
+L20261208-08,is_or_has_differentiator,0.4152,share of decision-makers naming any 'is or has' code; strength share 0.264; mentions share 0.303
+L20261208-08,is_or_has_best,0.6062,share of decision-makers naming any 'is or has' code; strength share 0.306; mentions share 0.319
+L20261208-08,is_or_has_worst,0.4565,share of decision-makers naming any 'is or has' code; strength share 0.236; mentions share 0.237
+L20261208-08,sep_differentiator_best,True,"'is or has' named: 0.415 vs 0.606, beyond the worst-case SE: True"
+L20261208-08,sep_differentiator_worst,False,"'is or has' named: 0.415 vs 0.457, beyond the worst-case SE: False"
+L20261208-08,sep_best_worst,False,"'is or has' named: 0.606 vs 0.457, beyond the worst-case SE: False"
+L20261208-08,edge_mix_differentiator,has-has 0.131; treat-treat 0.603; across 0.266,share of co-occurrence weight
+L20261208-08,edge_mix_best,has-has 0.098; treat-treat 0.486; across 0.416,share of co-occurrence weight
+L20261208-08,edge_mix_worst,has-has 0.070; treat-treat 0.597; across 0.333,share of co-occurrence weight
+L20261208-08,top_nodes_differentiator,Knows my business 80; Solves my problem 47; Price and value for money 45; Flexible 39,highest strength (answers shared with other codes)
+L20261208-08,top_nodes_best,Knows my business 96; Responsive 57; Solves my problem 55; Brings insight and ideas 47,highest strength (answers shared with other codes)
+L20261208-08,top_nodes_worst,Puts my needs before their sale 46; Knows my business 38; Flexible 28; Price and value for money 25,highest strength (answers shared with other codes)
+L20261208-08,top_edges_differentiator,Knows my business + Solves my problem (18); Price and value for money + Product quality (10); Puts my needs before their sale + Knows my business (6),
+L20261208-08,top_edges_best,Responsive + Solves my problem (8); Knows my business + Partners with us (7); Knows my business + Continuity and long relationship (7),
+L20261208-08,top_edges_worst,Puts my needs before their sale + Knows my business (7); Puts my needs before their sale + Flexible (5); Puts my needs before their sale + Honest and trustworthy (5),
+L20261208-08,communities,differentiator 4 (Q 0.2); best 4 (Q 0.1288); worst 4 (Q 0.165),greedy modularity

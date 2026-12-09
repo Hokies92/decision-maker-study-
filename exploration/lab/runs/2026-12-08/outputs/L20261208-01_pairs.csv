@@ -1,0 +1,21 @@
+item_a,item_b,cut,share_a,share_b,difference_abs,worst_case_se,robust_beyond_1_96_se
+Q19_6,Q19_2,very important,0.3918,0.3668,0.025,0.0543,False
+Q19_6,Q19_2,very or somewhat,0.862,0.8496,0.0124,0.0393,False
+Q19_6,Q19_1,very important,0.3918,0.3323,0.0595,0.0537,False
+Q19_6,Q19_1,very or somewhat,0.862,0.8966,0.0346,0.0364,False
+Q19_6,Q19_5,very important,0.3918,0.3229,0.0689,0.0535,False
+Q19_6,Q19_5,very or somewhat,0.862,0.8025,0.0595,0.0416,False
+Q19_6,Q19_3,very important,0.3918,0.2759,0.1159,0.0524,True
+Q19_6,Q19_3,very or somewhat,0.862,0.8402,0.0218,0.0398,False
+Q19_2,Q19_1,very important,0.3668,0.3323,0.0345,0.0534,False
+Q19_2,Q19_1,very or somewhat,0.8496,0.8966,0.047,0.0371,False
+Q19_2,Q19_5,very important,0.3668,0.3229,0.0439,0.0532,False
+Q19_2,Q19_5,very or somewhat,0.8496,0.8025,0.0471,0.0423,False
+Q19_2,Q19_3,very important,0.3668,0.2759,0.0909,0.052,False
+Q19_2,Q19_3,very or somewhat,0.8496,0.8402,0.0094,0.0405,False
+Q19_1,Q19_5,very important,0.3323,0.3229,0.0094,0.0526,False
+Q19_1,Q19_5,very or somewhat,0.8966,0.8025,0.0941,0.0393,True
+Q19_1,Q19_3,very important,0.3323,0.2759,0.0564,0.0514,False
+Q19_1,Q19_3,very or somewhat,0.8966,0.8402,0.0564,0.0376,False
+Q19_5,Q19_3,very important,0.3229,0.2759,0.047,0.0512,False
+Q19_5,Q19_3,very or somewhat,0.8025,0.8402,0.0377,0.0428,False

@@ -1,0 +1,10 @@
+output_id,metric,value,note
+L20261208-06,groups,39,usable groups of 11 non-overlapping dimensions
+L20261208-06,q18_self_built_range,0.2037 to 0.4643,"share building most or all of the case themselves, across groups"
+L20261208-06,fit_as_expected,3,of 4 fit items run negative with building alone
+L20261208-06,cost_as_expected,3,of 5 cost items run positive
+L20261208-06,fit_rho,Q12_3 +0.17; Q12_5 -0.44; Q12_6 -0.56; Q12_7 -0.55,"pooled, descriptive"
+L20261208-06,cost_rho,Q12_1 +0.34; Q12_2 -0.06; Q12_4 +0.38; Q12_8 +0.15; Q12_9 -0.35,"pooled, descriptive"
+L20261208-06,abs_rho_max,0.5598,Q12_6__top2 'The content feels like it's written for people like me.'
+L20261208-06,abs_rho_median,0.3524,median |rho| over nine items
+L20261208-06,within_dimension_as_expected,27 of 45,"line-by-line signs as expected, all items"

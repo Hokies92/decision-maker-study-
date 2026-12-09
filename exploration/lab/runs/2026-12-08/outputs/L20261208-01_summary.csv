@@ -1,0 +1,14 @@
+output_id,metric,value,note
+L20261208-01,n,319,all respondents
+L20261208-01,very_by_item,Q19_6 0.392; Q19_2 0.367; Q19_1 0.332; Q19_5 0.323; Q19_3 0.276,"share 'Very important', highest first"
+L20261208-01,top2_by_item,Q19_6 0.862; Q19_2 0.850; Q19_1 0.897; Q19_5 0.802; Q19_3 0.840,share 'Very' or 'Somewhat important'
+L20261208-01,max_very,0.3918,"Q19_6 'A clear way to make sure the initiative continuously adds value, with reporting and measurement programs factored in'"
+L20261208-01,min_very,0.2759,Q19_3 'A set of recommendations for the required skills needed to successfully execute the initiative'
+L20261208-01,min_top2,0.8025,every attribute is at least somewhat important to at least this share
+L20261208-01,very_share_of_important_range,0.3284 to 0.4545,"of those calling it important, the share calling it very important"
+L20261208-01,pairs_robust_very,1,"of 10 pairs, 'Very important' separated beyond the worst-case SE: Q19_6>Q19_3"
+L20261208-01,pairs_robust_top2,1,"of 10 pairs, 'Very or somewhat' separated beyond the worst-case SE"
+L20261208-01,rank_change,5,attributes whose rank differs between the two cut-points
+L20261208-01,groups_usable,39,"n >= 25, non-overlapping dimensions"
+L20261208-01,groups_lead,Q19_6 21; Q19_2 8; Q19_5 6; Q19_1 3; Q19_3 1,"attribute with the highest 'Very important' share, number of groups"
+L20261208-01,groups_max_very_below_half,34,groups in which no attribute is 'Very important' to half

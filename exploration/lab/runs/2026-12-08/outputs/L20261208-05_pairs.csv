@@ -1,0 +1,115 @@
+dimension,dimension_name,side,group_a,group_b,n_a,n_b,share_a,share_b,pr_a_greater,clear
+D-FUNCTION,Function (IT vs business),vendor_centred,ITDM,BDM,160,159,0.5875,0.6038,0.3845,False
+D-FUNCTION,Function (IT vs business),customer_centred,ITDM,BDM,160,159,0.1437,0.1509,0.4313,False
+D-LEVEL-IT,Level — IT decision-makers,vendor_centred,C-level,Director,34,70,0.5588,0.6286,0.2458,False
+D-LEVEL-IT,Level — IT decision-makers,customer_centred,C-level,Director,34,70,0.2353,0.1143,0.9454,False
+D-LEVEL-IT,Level — IT decision-makers,vendor_centred,C-level,Manager,34,44,0.5588,0.5227,0.6191,False
+D-LEVEL-IT,Level — IT decision-makers,customer_centred,C-level,Manager,34,44,0.2353,0.1136,0.9204,False
+D-LEVEL-IT,Level — IT decision-makers,vendor_centred,Director,Manager,70,44,0.6286,0.5227,0.8669,False
+D-LEVEL-IT,Level — IT decision-makers,customer_centred,Director,Manager,70,44,0.1143,0.1136,0.477,False
+D-LEVEL-BUS,Level — business decision-makers,vendor_centred,Vice president,Director,30,81,0.6,0.6049,0.471,False
+D-LEVEL-BUS,Level — business decision-makers,customer_centred,Vice president,Director,30,81,0.1667,0.1481,0.6357,False
+D-LEVEL-BUS,Level — business decision-makers,vendor_centred,Vice president,Manager,30,30,0.6,0.6,0.5011,False
+D-LEVEL-BUS,Level — business decision-makers,customer_centred,Vice president,Manager,30,30,0.1667,0.1667,0.499,False
+D-LEVEL-BUS,Level — business decision-makers,vendor_centred,Director,Manager,81,30,0.6049,0.6,0.5298,False
+D-LEVEL-BUS,Level — business decision-makers,customer_centred,Director,Manager,81,30,0.1481,0.1667,0.3631,False
+D-LEVEL,Level — combined,vendor_centred,C-level,Vice president,52,42,0.5769,0.619,0.343,False
+D-LEVEL,Level — combined,customer_centred,C-level,Vice president,52,42,0.1923,0.1667,0.6128,False
+D-LEVEL,Level — combined,vendor_centred,C-level,Director,52,151,0.5769,0.6159,0.3044,False
+D-LEVEL,Level — combined,customer_centred,C-level,Director,52,151,0.1923,0.1325,0.8648,False
+D-LEVEL,Level — combined,vendor_centred,C-level,Manager,52,74,0.5769,0.5541,0.5959,False
+D-LEVEL,Level — combined,customer_centred,C-level,Manager,52,74,0.1923,0.1351,0.8092,False
+D-LEVEL,Level — combined,vendor_centred,Vice president,Director,42,151,0.619,0.6159,0.5026,False
+D-LEVEL,Level — combined,customer_centred,Vice president,Director,42,151,0.1667,0.1325,0.7482,False
+D-LEVEL,Level — combined,vendor_centred,Vice president,Manager,42,74,0.619,0.5541,0.7463,False
+D-LEVEL,Level — combined,customer_centred,Vice president,Manager,42,74,0.1667,0.1351,0.6958,False
+D-LEVEL,Level — combined,vendor_centred,Director,Manager,151,74,0.6159,0.5541,0.8152,False
+D-LEVEL,Level — combined,customer_centred,Director,Manager,151,74,0.1325,0.1351,0.4509,False
+D-REVENUE,Company revenue,vendor_centred,$750 million to $999.9 million,$1 billion to $4.9 billion,31,79,0.5806,0.6456,0.2585,False
+D-REVENUE,Company revenue,customer_centred,$750 million to $999.9 million,$1 billion to $4.9 billion,31,79,0.1613,0.1392,0.6564,False
+D-REVENUE,Company revenue,vendor_centred,$750 million to $999.9 million,$5 billion to $9.9 billion,31,37,0.5806,0.5405,0.6262,False
+D-REVENUE,Company revenue,customer_centred,$750 million to $999.9 million,$5 billion to $9.9 billion,31,37,0.1613,0.2432,0.2138,False
+D-REVENUE,Company revenue,vendor_centred,$750 million to $999.9 million,$10 billion or greater,31,117,0.5806,0.5812,0.4868,False
+D-REVENUE,Company revenue,customer_centred,$750 million to $999.9 million,$10 billion or greater,31,117,0.1613,0.1282,0.7307,False
+D-REVENUE,Company revenue,vendor_centred,$1 billion to $4.9 billion,$5 billion to $9.9 billion,79,37,0.6456,0.5405,0.8615,False
+D-REVENUE,Company revenue,customer_centred,$1 billion to $4.9 billion,$5 billion to $9.9 billion,79,37,0.1392,0.2432,0.0812,False
+D-REVENUE,Company revenue,vendor_centred,$1 billion to $4.9 billion,$10 billion or greater,79,117,0.6456,0.5812,0.8141,False
+D-REVENUE,Company revenue,customer_centred,$1 billion to $4.9 billion,$10 billion or greater,79,117,0.1392,0.1282,0.6031,False
+D-REVENUE,Company revenue,vendor_centred,$5 billion to $9.9 billion,$10 billion or greater,37,117,0.5405,0.5812,0.3274,False
+D-REVENUE,Company revenue,customer_centred,$5 billion to $9.9 billion,$10 billion or greater,37,117,0.2432,0.1282,0.9538,False
+D-EMPLOYEES,Company employees,vendor_centred,"1,0000 to 4,999 employees","5,000 to 19,999 employees",96,94,0.5938,0.617,0.3704,False
+D-EMPLOYEES,Company employees,customer_centred,"1,0000 to 4,999 employees","5,000 to 19,999 employees",96,94,0.125,0.1383,0.3928,False
+D-EMPLOYEES,Company employees,vendor_centred,"1,0000 to 4,999 employees","20,000+ employees",96,129,0.5938,0.5814,0.5718,False
+D-EMPLOYEES,Company employees,customer_centred,"1,0000 to 4,999 employees","20,000+ employees",96,129,0.125,0.1705,0.1824,False
+D-EMPLOYEES,Company employees,vendor_centred,"5,000 to 19,999 employees","20,000+ employees",94,129,0.617,0.5814,0.7008,False
+D-EMPLOYEES,Company employees,customer_centred,"5,000 to 19,999 employees","20,000+ employees",94,129,0.1383,0.1705,0.2686,False
+D-COUNTRY,Headquarters country,vendor_centred,France,Germany,54,54,0.5926,0.5741,0.5758,False
+D-COUNTRY,Headquarters country,customer_centred,France,Germany,54,54,0.1667,0.1481,0.6017,False
+D-COUNTRY,Headquarters country,vendor_centred,France,United Kingdom,54,54,0.5926,0.4815,0.8744,False
+D-COUNTRY,Headquarters country,customer_centred,France,United Kingdom,54,54,0.1667,0.2222,0.2366,False
+D-COUNTRY,Headquarters country,vendor_centred,France,United States,54,150,0.5926,0.6467,0.2343,False
+D-COUNTRY,Headquarters country,customer_centred,France,United States,54,150,0.1667,0.12,0.8249,False
+D-COUNTRY,Headquarters country,vendor_centred,Germany,United Kingdom,54,54,0.5741,0.4815,0.8293,False
+D-COUNTRY,Headquarters country,customer_centred,Germany,United Kingdom,54,54,0.1481,0.2222,0.1675,False
+D-COUNTRY,Headquarters country,vendor_centred,Germany,United States,54,150,0.5741,0.6467,0.1693,False
+D-COUNTRY,Headquarters country,customer_centred,Germany,United States,54,150,0.1481,0.12,0.7322,False
+D-COUNTRY,Headquarters country,vendor_centred,United Kingdom,United States,54,150,0.4815,0.6467,0.0171,True
+D-COUNTRY,Headquarters country,customer_centred,United Kingdom,United States,54,150,0.2222,0.12,0.9658,False
+D-REGION,Headquarters region,vendor_centred,North America,Europe,157,162,0.6433,0.5494,0.9556,False
+D-REGION,Headquarters region,customer_centred,North America,Europe,157,162,0.1146,0.179,0.0546,False
+D-CONTACTFREQ,Frequency of contact with salespeople,vendor_centred,Between once a quarter or once a month,Between once a month and once a week,148,115,0.5541,0.5826,0.323,False
+D-CONTACTFREQ,Frequency of contact with salespeople,customer_centred,Between once a quarter or once a month,Between once a month and once a week,148,115,0.1351,0.1739,0.1908,False
+D-CONTACTFREQ,Frequency of contact with salespeople,vendor_centred,Between once a quarter or once a month,Once a week or more often,148,56,0.5541,0.7321,0.0103,True
+D-CONTACTFREQ,Frequency of contact with salespeople,customer_centred,Between once a quarter or once a month,Once a week or more often,148,56,0.1351,0.125,0.5343,False
+D-CONTACTFREQ,Frequency of contact with salespeople,vendor_centred,Between once a month and once a week,Once a week or more often,115,56,0.5826,0.7321,0.0288,False
+D-CONTACTFREQ,Frequency of contact with salespeople,customer_centred,Between once a month and once a week,Once a week or more often,115,56,0.1739,0.125,0.7738,False
+D-SELLSTO,Company's own customers (B2B/B2C),vendor_centred,Exclusively consumers,"Mostly consumers, but some businesses",28,71,0.5714,0.662,0.1945,False
+D-SELLSTO,Company's own customers (B2B/B2C),customer_centred,Exclusively consumers,"Mostly consumers, but some businesses",28,71,0.1429,0.1549,0.4896,False
+D-SELLSTO,Company's own customers (B2B/B2C),vendor_centred,Exclusively consumers,Consumers and businesses roughly equally,28,112,0.5714,0.5268,0.659,False
+D-SELLSTO,Company's own customers (B2B/B2C),customer_centred,Exclusively consumers,Consumers and businesses roughly equally,28,112,0.1429,0.1607,0.4723,False
+D-SELLSTO,Company's own customers (B2B/B2C),vendor_centred,Exclusively consumers,Mostly businesses,28,64,0.5714,0.6094,0.3588,False
+D-SELLSTO,Company's own customers (B2B/B2C),customer_centred,Exclusively consumers,Mostly businesses,28,64,0.1429,0.125,0.6334,False
+D-SELLSTO,Company's own customers (B2B/B2C),vendor_centred,Exclusively consumers,Exclusively businesses,28,44,0.5714,0.6591,0.2267,False
+D-SELLSTO,Company's own customers (B2B/B2C),customer_centred,Exclusively consumers,Exclusively businesses,28,44,0.1429,0.1364,0.5574,False
+D-SELLSTO,Company's own customers (B2B/B2C),vendor_centred,"Mostly consumers, but some businesses",Consumers and businesses roughly equally,71,112,0.662,0.5268,0.9643,False
+D-SELLSTO,Company's own customers (B2B/B2C),customer_centred,"Mostly consumers, but some businesses",Consumers and businesses roughly equally,71,112,0.1549,0.1607,0.4726,False
+D-SELLSTO,Company's own customers (B2B/B2C),vendor_centred,"Mostly consumers, but some businesses",Mostly businesses,71,64,0.662,0.6094,0.7369,False
+D-SELLSTO,Company's own customers (B2B/B2C),customer_centred,"Mostly consumers, but some businesses",Mostly businesses,71,64,0.1549,0.125,0.6829,False
+D-SELLSTO,Company's own customers (B2B/B2C),vendor_centred,"Mostly consumers, but some businesses",Exclusively businesses,71,44,0.662,0.6591,0.521,False
+D-SELLSTO,Company's own customers (B2B/B2C),customer_centred,"Mostly consumers, but some businesses",Exclusively businesses,71,44,0.1549,0.1364,0.5839,False
+D-SELLSTO,Company's own customers (B2B/B2C),vendor_centred,Consumers and businesses roughly equally,Mostly businesses,112,64,0.5268,0.6094,0.146,False
+D-SELLSTO,Company's own customers (B2B/B2C),customer_centred,Consumers and businesses roughly equally,Mostly businesses,112,64,0.1607,0.125,0.7198,False
+D-SELLSTO,Company's own customers (B2B/B2C),vendor_centred,Consumers and businesses roughly equally,Exclusively businesses,112,44,0.5268,0.6591,0.0694,False
+D-SELLSTO,Company's own customers (B2B/B2C),customer_centred,Consumers and businesses roughly equally,Exclusively businesses,112,44,0.1607,0.1364,0.6093,False
+D-SELLSTO,Company's own customers (B2B/B2C),vendor_centred,Mostly businesses,Exclusively businesses,64,44,0.6094,0.6591,0.3046,False
+D-SELLSTO,Company's own customers (B2B/B2C),customer_centred,Mostly businesses,Exclusively businesses,64,44,0.125,0.1364,0.4148,False
+D-INDUSTRY7,Industry — 7 groups,vendor_centred,Retail and Wholesale Trade,Services,33,60,0.5455,0.6667,0.1236,False
+D-INDUSTRY7,Industry — 7 groups,customer_centred,Retail and Wholesale Trade,Services,33,60,0.1818,0.1,0.8745,False
+D-INDUSTRY7,Industry — 7 groups,vendor_centred,Retail and Wholesale Trade,Utilities and Telecommunications,33,29,0.5455,0.6207,0.2794,False
+D-INDUSTRY7,Industry — 7 groups,customer_centred,Retail and Wholesale Trade,Utilities and Telecommunications,33,29,0.1818,0.1724,0.5316,False
+D-INDUSTRY7,Industry — 7 groups,vendor_centred,Retail and Wholesale Trade,Finance and Insurance,33,60,0.5455,0.4833,0.714,False
+D-INDUSTRY7,Industry — 7 groups,customer_centred,Retail and Wholesale Trade,Finance and Insurance,33,60,0.1818,0.1833,0.5201,False
+D-INDUSTRY7,Industry — 7 groups,vendor_centred,Retail and Wholesale Trade,Public Sector,33,26,0.5455,0.7308,0.0761,False
+D-INDUSTRY7,Industry — 7 groups,customer_centred,Retail and Wholesale Trade,Public Sector,33,26,0.1818,0.0385,0.9443,False
+D-INDUSTRY7,Industry — 7 groups,vendor_centred,Retail and Wholesale Trade,Manufacturing and HighTech,33,97,0.5455,0.5979,0.2917,False
+D-INDUSTRY7,Industry — 7 groups,customer_centred,Retail and Wholesale Trade,Manufacturing and HighTech,33,97,0.1818,0.1546,0.6799,False
+D-INDUSTRY7,Industry — 7 groups,vendor_centred,Services,Utilities and Telecommunications,60,29,0.6667,0.6207,0.6731,False
+D-INDUSTRY7,Industry — 7 groups,customer_centred,Services,Utilities and Telecommunications,60,29,0.1,0.1724,0.1538,False
+D-INDUSTRY7,Industry — 7 groups,vendor_centred,Services,Finance and Insurance,60,60,0.6667,0.4833,0.9784,True
+D-INDUSTRY7,Industry — 7 groups,customer_centred,Services,Finance and Insurance,60,60,0.1,0.1833,0.1005,False
+D-INDUSTRY7,Industry — 7 groups,vendor_centred,Services,Public Sector,60,26,0.6667,0.7308,0.2981,False
+D-INDUSTRY7,Industry — 7 groups,customer_centred,Services,Public Sector,60,26,0.1,0.0385,0.7712,False
+D-INDUSTRY7,Industry — 7 groups,vendor_centred,Services,Manufacturing and HighTech,60,97,0.6667,0.5979,0.801,False
+D-INDUSTRY7,Industry — 7 groups,customer_centred,Services,Manufacturing and HighTech,60,97,0.1,0.1546,0.1829,False
+D-INDUSTRY7,Industry — 7 groups,vendor_centred,Utilities and Telecommunications,Finance and Insurance,29,60,0.6207,0.4833,0.886,False
+D-INDUSTRY7,Industry — 7 groups,customer_centred,Utilities and Telecommunications,Finance and Insurance,29,60,0.1724,0.1833,0.4853,False
+D-INDUSTRY7,Industry — 7 groups,vendor_centred,Utilities and Telecommunications,Public Sector,29,26,0.6207,0.7308,0.1981,False
+D-INDUSTRY7,Industry — 7 groups,customer_centred,Utilities and Telecommunications,Public Sector,29,26,0.1724,0.0385,0.9323,False
+D-INDUSTRY7,Industry — 7 groups,vendor_centred,Utilities and Telecommunications,Manufacturing and HighTech,29,97,0.6207,0.5979,0.5734,False
+D-INDUSTRY7,Industry — 7 groups,customer_centred,Utilities and Telecommunications,Manufacturing and HighTech,29,97,0.1724,0.1546,0.6392,False
+D-INDUSTRY7,Industry — 7 groups,vendor_centred,Finance and Insurance,Public Sector,60,26,0.4833,0.7308,0.0179,True
+D-INDUSTRY7,Industry — 7 groups,customer_centred,Finance and Insurance,Public Sector,60,26,0.1833,0.0385,0.9552,False
+D-INDUSTRY7,Industry — 7 groups,vendor_centred,Finance and Insurance,Manufacturing and HighTech,60,97,0.4833,0.5979,0.0808,False
+D-INDUSTRY7,Industry — 7 groups,customer_centred,Finance and Insurance,Manufacturing and HighTech,60,97,0.1833,0.1546,0.6928,False
+D-INDUSTRY7,Industry — 7 groups,vendor_centred,Public Sector,Manufacturing and HighTech,26,97,0.7308,0.5979,0.8843,False
+D-INDUSTRY7,Industry — 7 groups,customer_centred,Public Sector,Manufacturing and HighTech,26,97,0.0385,0.1546,0.0751,False
