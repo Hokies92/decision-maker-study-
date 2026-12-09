@@ -1,0 +1,13 @@
+output_id,metric,value,note
+L20261208-09,decision_makers_naming,most effective 210; least effective 142,decision-makers naming at least one vendor in Q22 / Q23
+L20261208-09,edges,822,"decision-maker–vendor edges: most effective 533, least effective 289"
+L20261208-09,vendors,303,most effective side 218; least effective side 139
+L20261208-09,vendors_contested,54,named on both sides
+L20261208-09,contested_share_of_edges,0.6533,share of all edges that touch a vendor named on both sides
+L20261208-09,base_share_most_effective,0.6484,share of all edges that are 'most effective'
+L20261208-09,gini_most_effective,0.5548,95% bootstrap 0.551–0.624; top 5 vendors hold 0.371 of edges; 218 vendors
+L20261208-09,gini_least_effective,0.4602,95% bootstrap 0.444–0.531; top 5 vendors hold 0.287 of edges; 139 vendors
+L20261208-09,vendors_10_plus,11,named by >= 10 decision-makers; all contested: True
+L20261208-09,vendors_10_plus_vs_all,overlaps 8; below 2; above 1,best share's Wilson interval vs the share across all vendors
+L20261208-09,vendors_10_plus_detail,IBM 85+/17− (above); HP 33+/24− (overlaps); Oracle 30+/11− (overlaps); Cisco 27+/14− (overlaps); Microsoft 23+/12− (overlaps); SAP 22+/6− (overlaps); Dell 9+/16− (below); Accenture 13+/9− (overlaps); Salesforce 10+/3− (overlaps); Xerox 10+/3− (overlaps); AT&T 4+/7− (below),
+L20261208-09,dm_same_vendor_both_sides,8,decision-maker–vendor pairs named both most and least effective by the same person

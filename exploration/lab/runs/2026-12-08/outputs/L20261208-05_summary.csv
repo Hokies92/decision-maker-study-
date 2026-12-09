@@ -1,0 +1,10 @@
+output_id,metric,value,note
+L20261208-05,all_vendor_centred,0.5956,"options 1–2, all 319; 95% posterior 0.541–0.648"
+L20261208-05,all_customer_centred,0.1473,options 4–5; 95% posterior 0.113–0.191
+L20261208-05,groups_usable,39,
+L20261208-05,groups_vendor_above_customer,39,of 39: vendor-centred share above customer-centred share
+L20261208-05,vendor_centred_range,0.4815 to 0.7321,lowest United Kingdom (Headquarters country); highest Once a week or more often (Frequency of contact with salespeople)
+L20261208-05,pairs,57,"pairs of usable groups within a dimension, per side"
+L20261208-05,pairs_clear_vendor_centred,4,United States > United Kingdom (Headquarters country; 0.983); Once a week or more often > Between once a quarter or once a month (Frequency of contact with salespeople; 0.990); Services > Finance and Insurance (Industry — 7 groups; 0.978); Public Sector > Finance and Insurance (Industry — 7 groups; 0.982)
+L20261208-05,pairs_clear_customer_centred,0,none
+L20261208-05,pairs_clear_expected_by_chance,2.9,"per side, if no group differed (two-tailed 0.025 each side)"

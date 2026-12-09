@@ -1,0 +1,9 @@
+output_id,metric,value,note
+L20261208-07,concepts,9,"Q13 items 1–9, each linked to behaviour codes (INFERRED)"
+L20261208-07,survey_classes,split 5; table stakes 2; differentiator 2,"all 319, beyond the worst-case SE"
+L20261208-07,survey_differentiator_range,0.2978 to 0.7241,"'Important, and a differentiator'"
+L20261208-07,written_classes,Q13_1 dissatisfier; Q13_2 both sides; Q13_3 satisfier; Q13_4 both sides; Q13_5 both sides; Q13_6 satisfier; Q13_7 both sides; Q13_8 both sides; Q13_9 satisfier,
+L20261208-07,convergence,expand 6; agree 3,agree / expand / disagree / silent (rule fixed in advance)
+L20261208-07,by_item,Q13_1 table stakes ↔ dissatisfier = agree; Q13_2 differentiator ↔ both sides = expand; Q13_3 differentiator ↔ satisfier = agree; Q13_4 split ↔ both sides = expand; Q13_5 split ↔ both sides = expand; Q13_6 split ↔ satisfier = expand; Q13_7 split ↔ both sides = expand; Q13_8 table stakes ↔ both sides = agree; Q13_9 split ↔ satisfier = expand,
+L20261208-07,insight_written,best 0.1437; worst 0.0652; Q21 0.0623,'Brings insight and ideas' alone (Q13_4): share of decision-makers naming it
+L20261208-07,business_problem,"survey: table stakes 0.3448, differentiator 0.6301; written: best 0.4938, worst 0.2246","Q13_3 'Addresses not only their product, but my business problems.'"

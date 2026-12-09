@@ -1,0 +1,41 @@
+unit,level,code,label,respondents,base,share,wilson_lo,wilson_hi
+frame,differentiator,A-VENDOR,The vendor organisation,124,289,0.4291,0.3733,0.4867
+frame,differentiator,A-SALESPERSON,The salesperson or sales team,152,289,0.526,0.4684,0.5828
+frame,differentiator,A-PRODUCT,The product or service,24,289,0.083,0.0564,0.1206
+frame,differentiator,A-OWN,The decision-maker's own company,1,289,0.0035,0.0006,0.0193
+frame,differentiator,A-NONE,No attribution,0,289,0.0,0.0,0.0131
+frame,best,A-VENDOR,The vendor organisation,108,160,0.675,0.5991,0.7427
+frame,best,A-SALESPERSON,The salesperson or sales team,109,160,0.6813,0.6055,0.7485
+frame,best,A-PRODUCT,The product or service,12,160,0.075,0.0434,0.1265
+frame,best,A-OWN,The decision-maker's own company,0,160,0.0,0.0,0.0234
+frame,best,A-NONE,No attribution,0,160,0.0,0.0,0.0234
+frame,worst,A-VENDOR,The vendor organisation,79,138,0.5725,0.4891,0.6519
+frame,worst,A-SALESPERSON,The salesperson or sales team,94,138,0.6812,0.5994,0.7531
+frame,worst,A-PRODUCT,The product or service,3,138,0.0217,0.0074,0.062
+frame,worst,A-OWN,The decision-maker's own company,0,138,0.0,0.0,0.0271
+frame,worst,A-NONE,No attribution,0,138,0.0,0.0,0.0271
+question,Q21,A-VENDOR,The vendor organisation,124,289,0.4291,0.3733,0.4867
+question,Q21,A-SALESPERSON,The salesperson or sales team,152,289,0.526,0.4684,0.5828
+question,Q21,A-PRODUCT,The product or service,24,289,0.083,0.0564,0.1206
+question,Q21,A-OWN,The decision-maker's own company,1,289,0.0035,0.0006,0.0193
+question,Q21,A-NONE,No attribution,0,289,0.0,0.0,0.0131
+question,Q22,A-VENDOR,The vendor organisation,102,115,0.887,0.8162,0.9327
+question,Q22,A-SALESPERSON,The salesperson or sales team,17,115,0.1478,0.0944,0.224
+question,Q22,A-PRODUCT,The product or service,12,115,0.1043,0.0607,0.1736
+question,Q22,A-OWN,The decision-maker's own company,0,115,0.0,0.0,0.0323
+question,Q22,A-NONE,No attribution,0,115,0.0,0.0,0.0323
+question,Q24,A-VENDOR,The vendor organisation,11,112,0.0982,0.0557,0.1673
+question,Q24,A-SALESPERSON,The salesperson or sales team,101,112,0.9018,0.8327,0.9443
+question,Q24,A-PRODUCT,The product or service,0,112,0.0,0.0,0.0332
+question,Q24,A-OWN,The decision-maker's own company,0,112,0.0,0.0,0.0332
+question,Q24,A-NONE,No attribution,0,112,0.0,0.0,0.0332
+question,Q23,A-VENDOR,The vendor organisation,72,87,0.8276,0.7348,0.8926
+question,Q23,A-SALESPERSON,The salesperson or sales team,17,87,0.1954,0.1257,0.2908
+question,Q23,A-PRODUCT,The product or service,1,87,0.0115,0.002,0.0623
+question,Q23,A-OWN,The decision-maker's own company,0,87,0.0,0.0,0.0423
+question,Q23,A-NONE,No attribution,0,87,0.0,0.0,0.0423
+question,Q25,A-VENDOR,The vendor organisation,16,106,0.1509,0.0951,0.2312
+question,Q25,A-SALESPERSON,The salesperson or sales team,88,106,0.8302,0.7475,0.8898
+question,Q25,A-PRODUCT,The product or service,2,106,0.0189,0.0052,0.0662
+question,Q25,A-OWN,The decision-maker's own company,0,106,0.0,0.0,0.035
+question,Q25,A-NONE,No attribution,0,106,0.0,0.0,0.035

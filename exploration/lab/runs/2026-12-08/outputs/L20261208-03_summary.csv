@@ -1,0 +1,13 @@
+output_id,metric,value,note
+L20261208-03,mean_pass_through_all,0.6216,average share of a vendor's requests that reach the decision-maker (midpoint model)
+L20261208-03,share_screened_over_60,0.1755,decision-makers whose staff screen out more than 60% of requests
+L20261208-03,heavily_screened_share_of_reach,0.0717,their share of requests that get through; lower / upper bound basis 0.0844 / 0.0517
+L20261208-03,lightly_screened_share_of_dm,0.2947,screen out 20% or less; share of requests reaching: 0.4266
+L20261208-03,level_mix,Manager 0.232→0.250 (0.235–0.266); Director 0.473→0.493 (0.472–0.512); Vice president 0.132→0.116 (0.103–0.130); C-level 0.163→0.141 (0.129–0.154),share of decision-makers → share of requests reaching; 95% bootstrap
+L20261208-03,level_pass_through,Manager 0.67; Director 0.65; Vice president 0.55; C-level 0.54,mean pass-through by level
+L20261208-03,region_mix,North America 0.492→0.506; Europe 0.508→0.494,
+L20261208-03,groups_usable,39,
+L20261208-03,groups_over_represented,4,Manager (Level — IT decision-makers); Manager (Level — combined); $1 billion to $4.9 billion (Company revenue); Utilities and Telecommunications (Industry — 7 groups)
+L20261208-03,groups_under_represented,5,"C-level (Level — IT decision-makers); C-level (Level — combined); Vice president (Level — combined); 20,000+ employees (Company employees); United Kingdom (Headquarters country)"
+L20261208-03,direction_stable_all_bases,38,"of 39 usable groups: over/under in the same direction on midpoint, lower and upper bound"
+L20261208-03,max_representation_gap_pp,2.84,"largest difference between a group's share of reach and of decision-makers, percentage points"
