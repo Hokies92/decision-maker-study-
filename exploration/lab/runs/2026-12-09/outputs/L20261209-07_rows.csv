@@ -1,0 +1,79 @@
+item,cohort,group,dimension,n,mass,dim1,dim2,ctr1,ctr2
+Q17,C-FUNCTION-ITDM,ITDM (Function (IT vs business)),Function (IT vs business),160,0.05156,-0.0233,0.0076,0.0022,0.0002
+Q17,C-FUNCTION-BDM,BDM (Function (IT vs business)),Function (IT vs business),159,0.05189,0.022,-0.0055,0.002,0.0001
+Q17,C-LEVEL-IT-C-LEVEL,C-level (Level — IT decision-makers),Level — IT decision-makers,34,0.01117,0.0258,-0.2226,0.0006,0.0459
+Q17,C-LEVEL-IT-DIRECTOR,Director (Level — IT decision-makers),Level — IT decision-makers,70,0.02266,-0.0599,-0.032,0.0063,0.0019
+Q17,C-LEVEL-IT-MANAGER,Manager (Level — IT decision-makers),Level — IT decision-makers,44,0.01412,0.001,0.311,0.0,0.1134
+Q17,C-LEVEL-BUS-VICE-PRESIDENT,Vice president (Level — business decision-makers),Level — business decision-makers,30,0.00952,-0.1107,0.1365,0.0091,0.0147
+Q17,C-LEVEL-BUS-DIRECTOR,Director (Level — business decision-makers),Level — business decision-makers,81,0.0266,0.1066,-0.012,0.0235,0.0003
+Q17,C-LEVEL-BUS-MANAGER,Manager (Level — business decision-makers),Level — business decision-makers,30,0.00985,-0.1785,0.0636,0.0244,0.0033
+Q17,C-LEVEL-C-LEVEL,C-level (Level — combined),Level — combined,52,0.01708,0.0825,-0.2564,0.009,0.0932
+Q17,C-LEVEL-VICE-PRESIDENT,Vice president (Level — combined),Level — combined,42,0.01314,-0.0912,0.0388,0.0085,0.0016
+Q17,C-LEVEL-DIRECTOR,Director (Level — combined),Level — combined,151,0.04926,0.03,-0.0212,0.0034,0.0018
+Q17,C-LEVEL-MANAGER,Manager (Level — combined),Level — combined,74,0.02397,-0.0728,0.2093,0.0099,0.0872
+Q17,C-COUNTRY-FRANCE,France (Headquarters country),Headquarters country,54,0.01741,0.2111,-0.0751,0.0602,0.0081
+Q17,C-COUNTRY-GERMANY,Germany (Headquarters country),Headquarters country,54,0.01741,-0.0131,-0.2659,0.0002,0.1021
+Q17,C-COUNTRY-UNITED-KINGDOM,United Kingdom (Headquarters country),Headquarters country,54,0.01741,-0.0692,0.0894,0.0065,0.0115
+Q17,C-COUNTRY-UNITED-STATES,United States (Headquarters country),Headquarters country,150,0.04893,-0.0184,0.0586,0.0013,0.0139
+Q17,C-REGION-NORTH-AMERICA,North America (Headquarters region),Headquarters region,157,0.05123,-0.0449,0.0875,0.008,0.0326
+Q17,C-REGION-EUROPE,Europe (Headquarters region),Headquarters region,162,0.05222,0.043,-0.0839,0.0075,0.0305
+Q17,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade (Industry — 7 groups),Industry — 7 groups,33,0.01084,0.0794,-0.1761,0.0053,0.0279
+Q17,C-INDUSTRY7-SERVICES,Services (Industry — 7 groups),Industry — 7 groups,60,0.01938,-0.0031,0.1259,0.0,0.0255
+Q17,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications (Industry — 7 groups),Industry — 7 groups,29,0.00887,-0.2895,-0.1611,0.0577,0.0191
+Q17,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance (Industry — 7 groups),Industry — 7 groups,60,0.0197,-0.161,-0.1074,0.0396,0.0189
+Q17,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector (Industry — 7 groups),Industry — 7 groups,26,0.00854,0.0493,0.0589,0.0016,0.0025
+Q17,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech (Industry — 7 groups),Industry — 7 groups,97,0.03153,0.1425,0.0845,0.0497,0.0187
+Q17,C-EMPLOYEES-1-0000-TO-4-999-EMPLOYEES,"1,0000 to 4,999 employees (Company employees)",Company employees,96,0.0312,-0.2244,-0.1164,0.122,0.0351
+Q17,C-EMPLOYEES-5-000-TO-19-999-EMPLOYEES,"5,000 to 19,999 employees (Company employees)",Company employees,94,0.03054,0.0174,0.0768,0.0007,0.0149
+Q17,C-EMPLOYEES-20-000-EMPLOYEES,"20,000+ employees (Company employees)",Company employees,129,0.04171,0.1538,0.0334,0.0766,0.0039
+Q17,C-REVENUE-750-MILLION-TO-999-9-MILLION,$750 million to $999.9 million (Company revenue),Company revenue,31,0.00952,-0.0911,-0.011,0.0061,0.0001
+Q17,C-REVENUE-1-BILLION-TO-4-9-BILLION,$1 billion to $4.9 billion (Company revenue),Company revenue,79,0.02594,-0.0616,-0.1174,0.0076,0.0297
+Q17,C-REVENUE-5-BILLION-TO-9-9-BILLION,$5 billion to $9.9 billion (Company revenue),Company revenue,37,0.01215,0.0506,0.1227,0.0024,0.0152
+Q17,C-REVENUE-10-BILLION-OR-GREATER,$10 billion or greater (Company revenue),Company revenue,117,0.03777,0.0504,-0.0109,0.0074,0.0004
+Q17,C-CONTACTFREQ-BETWEEN-ONCE-A-QUARTER-OR-ON,Between once a quarter or once a month (Frequency of contact with salespeople),Frequency of contact with salespeople,148,0.04762,-0.0616,-0.0928,0.014,0.034
+Q17,C-CONTACTFREQ-BETWEEN-ONCE-A-MONTH-AND-ONC,Between once a month and once a week (Frequency of contact with salespeople),Frequency of contact with salespeople,115,0.03744,-0.1376,0.1059,0.055,0.0349
+Q17,C-CONTACTFREQ-ONCE-A-WEEK-OR-MORE-OFTEN,Once a week or more often (Frequency of contact with salespeople),Frequency of contact with salespeople,56,0.01839,0.4365,0.0304,0.2721,0.0014
+Q17,C-SELLSTO-EXCLUSIVELY-CONSUMERS,Exclusively consumers (Company's own customers (B2B/B2C)),Company's own customers (B2B/B2C),28,0.0092,0.2649,-0.2393,0.0501,0.0437
+Q17,C-SELLSTO-MOSTLY-CONSUMERS-BUT-SOME-BU,"Mostly consumers, but some businesses (Company's own customers (B2B/B2C))",Company's own customers (B2B/B2C),71,0.02299,-0.018,-0.0058,0.0006,0.0001
+Q17,C-SELLSTO-CONSUMERS-AND-BUSINESSES-ROU,Consumers and businesses roughly equally (Company's own customers (B2B/B2C)),Company's own customers (B2B/B2C),112,0.03612,0.0577,0.0933,0.0093,0.0261
+Q17,C-SELLSTO-MOSTLY-BUSINESSES,Mostly businesses (Company's own customers (B2B/B2C)),Company's own customers (B2B/B2C),64,0.02069,-0.1007,-0.1681,0.0163,0.0485
+Q17,C-SELLSTO-EXCLUSIVELY-BUSINESSES,Exclusively businesses (Company's own customers (B2B/B2C)),Company's own customers (B2B/B2C),44,0.01445,-0.1439,0.1763,0.0232,0.0372
+Q18,C-FUNCTION-ITDM,ITDM (Function (IT vs business)),Function (IT vs business),160,0.05121,-0.1004,-0.0391,0.0213,0.0049
+Q18,C-FUNCTION-BDM,BDM (Function (IT vs business)),Function (IT vs business),159,0.0522,0.1012,0.0301,0.022,0.0029
+Q18,C-LEVEL-IT-C-LEVEL,C-level (Level — IT decision-makers),Level — IT decision-makers,34,0.01123,0.4522,-0.333,0.0947,0.0776
+Q18,C-LEVEL-IT-DIRECTOR,Director (Level — IT decision-makers),Level — IT decision-makers,70,0.02279,-0.2901,0.0428,0.0791,0.0026
+Q18,C-LEVEL-IT-MANAGER,Manager (Level — IT decision-makers),Level — IT decision-makers,44,0.01388,-0.2893,0.0042,0.0479,0.0
+Q18,C-LEVEL-BUS-VICE-PRESIDENT,Vice president (Level — business decision-makers),Level — business decision-makers,30,0.00958,-0.2088,-0.1012,0.0172,0.0061
+Q18,C-LEVEL-BUS-DIRECTOR,Director (Level — business decision-makers),Level — business decision-makers,81,0.02676,0.079,0.1717,0.0069,0.0492
+Q18,C-LEVEL-BUS-MANAGER,Manager (Level — business decision-makers),Level — business decision-makers,30,0.00991,0.0075,-0.092,0.0,0.0052
+Q18,C-LEVEL-C-LEVEL,C-level (Level — combined),Level — combined,52,0.01718,0.5922,-0.2844,0.2482,0.0865
+Q18,C-LEVEL-VICE-PRESIDENT,Vice president (Level — combined),Level — combined,42,0.01288,-0.1235,-0.0204,0.0081,0.0003
+Q18,C-LEVEL-DIRECTOR,Director (Level — combined),Level — combined,151,0.04955,-0.0908,0.1124,0.0168,0.039
+Q18,C-LEVEL-MANAGER,Manager (Level — combined),Level — combined,74,0.02379,-0.1656,-0.0359,0.0269,0.0019
+Q18,C-COUNTRY-FRANCE,France (Headquarters country),Headquarters country,54,0.01718,-0.1895,-0.2453,0.0254,0.0644
+Q18,C-COUNTRY-GERMANY,Germany (Headquarters country),Headquarters country,54,0.01751,0.1965,-0.2186,0.0279,0.0521
+Q18,C-COUNTRY-UNITED-KINGDOM,United Kingdom (Headquarters country),Headquarters country,54,0.01751,-0.3336,0.0362,0.0803,0.0014
+Q18,C-COUNTRY-UNITED-STATES,United States (Headquarters country),Headquarters country,150,0.04889,0.1207,0.1287,0.0294,0.0505
+Q18,C-REGION-NORTH-AMERICA,North America (Headquarters region),Headquarters region,157,0.05121,0.1132,0.1363,0.027,0.0592
+Q18,C-REGION-EUROPE,Europe (Headquarters region),Headquarters region,162,0.0522,-0.1083,-0.1419,0.0252,0.0655
+Q18,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade (Industry — 7 groups),Industry — 7 groups,33,0.01057,-0.0415,0.0338,0.0008,0.0008
+Q18,C-INDUSTRY7-SERVICES,Services (Industry — 7 groups),Industry — 7 groups,60,0.01949,0.1328,-0.0632,0.0142,0.0049
+Q18,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications (Industry — 7 groups),Industry — 7 groups,29,0.00925,-0.1293,-0.0818,0.0064,0.0039
+Q18,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance (Industry — 7 groups),Industry — 7 groups,60,0.01982,0.0174,-0.06,0.0002,0.0044
+Q18,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector (Industry — 7 groups),Industry — 7 groups,26,0.00826,-0.0064,0.3834,0.0,0.0756
+Q18,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech (Industry — 7 groups),Industry — 7 groups,97,0.03138,0.0306,-0.0472,0.0012,0.0044
+Q18,C-EMPLOYEES-1-0000-TO-4-999-EMPLOYEES,"1,0000 to 4,999 employees (Company employees)",Company employees,96,0.03072,-0.0993,-0.0703,0.0125,0.0095
+Q18,C-EMPLOYEES-5-000-TO-19-999-EMPLOYEES,"5,000 to 19,999 employees (Company employees)",Company employees,94,0.03039,0.0748,0.0142,0.007,0.0004
+Q18,C-EMPLOYEES-20-000-EMPLOYEES,"20,000+ employees (Company employees)",Company employees,129,0.04229,0.0218,0.0307,0.0008,0.0025
+Q18,C-REVENUE-750-MILLION-TO-999-9-MILLION,$750 million to $999.9 million (Company revenue),Company revenue,31,0.00925,-0.1286,0.1205,0.0063,0.0084
+Q18,C-REVENUE-1-BILLION-TO-4-9-BILLION,$1 billion to $4.9 billion (Company revenue),Company revenue,79,0.02577,-0.0838,0.0742,0.0075,0.0088
+Q18,C-REVENUE-5-BILLION-TO-9-9-BILLION,$5 billion to $9.9 billion (Company revenue),Company revenue,37,0.01222,0.2023,0.1304,0.0206,0.013
+Q18,C-REVENUE-10-BILLION-OR-GREATER,$10 billion or greater (Company revenue),Company revenue,117,0.03832,0.0765,0.0053,0.0092,0.0001
+Q18,C-CONTACTFREQ-BETWEEN-ONCE-A-QUARTER-OR-ON,Between once a quarter or once a month (Frequency of contact with salespeople),Frequency of contact with salespeople,148,0.04757,-0.1092,-0.0435,0.0234,0.0056
+Q18,C-CONTACTFREQ-BETWEEN-ONCE-A-MONTH-AND-ONC,Between once a month and once a week (Frequency of contact with salespeople),Frequency of contact with salespeople,115,0.03733,0.042,-0.0943,0.0027,0.0207
+Q18,C-CONTACTFREQ-ONCE-A-WEEK-OR-MORE-OFTEN,Once a week or more often (Frequency of contact with salespeople),Frequency of contact with salespeople,56,0.0185,0.2037,0.2789,0.0316,0.0897
+Q18,C-SELLSTO-EXCLUSIVELY-CONSUMERS,Exclusively consumers (Company's own customers (B2B/B2C)),Company's own customers (B2B/B2C),28,0.00892,0.3089,0.3805,0.0351,0.0804
+Q18,C-SELLSTO-MOSTLY-CONSUMERS-BUT-SOME-BU,"Mostly consumers, but some businesses (Company's own customers (B2B/B2C))",Company's own customers (B2B/B2C),71,0.02313,-0.1192,0.0716,0.0135,0.0074
+Q18,C-SELLSTO-CONSUMERS-AND-BUSINESSES-ROU,Consumers and businesses roughly equally (Company's own customers (B2B/B2C)),Company's own customers (B2B/B2C),112,0.03634,0.0033,-0.1946,0.0,0.0857
+Q18,C-SELLSTO-MOSTLY-BUSINESSES,Mostly businesses (Company's own customers (B2B/B2C)),Company's own customers (B2B/B2C),64,0.02081,0.036,0.0509,0.0011,0.0034
+Q18,C-SELLSTO-EXCLUSIVELY-BUSINESSES,Exclusively businesses (Company's own customers (B2B/B2C)),Company's own customers (B2B/B2C),44,0.01421,-0.0511,0.0375,0.0015,0.0012

@@ -1,0 +1,13 @@
+output_id,metric,value,note
+L20261209-05,dimensions,9,non-overlapping dimensions with >= 3 groups of n >= 25
+L20261209-05,all_significantly_more,0.2665,"'Yes, significantly more', all 319"
+L20261209-05,dims_tau_positive_significantly_more,5,Company revenue τ 0.035: pooled 0.251–0.293; Company employees τ 0.062: pooled 0.208–0.307; Headquarters country τ 0.018: pooled 0.255–0.269; Frequency of contact with salespeople τ 0.132: pooled 0.201–0.461; Company's own customers (B2B/B2C) τ 0.063: pooled 0.212–0.337
+L20261209-05,dims_tau_zero_significantly_more,4,Level — IT decision-makers; Level — business decision-makers; Level — combined; Industry — 7 groups
+L20261209-05,raw_range_significantly_more,0.1538 to 0.5000,across all usable groups in these dimensions
+L20261209-05,pooled_range_significantly_more,0.2009 to 0.4609,after partial pooling
+L20261209-05,all_more_at_all,0.7869,"'Yes' — significantly, moderately or somewhat more, all 319"
+L20261209-05,dims_tau_positive_more_at_all,5,Company revenue τ 0.022: pooled 0.769–0.785; Headquarters country τ 0.047: pooled 0.752–0.822; Frequency of contact with salespeople τ 0.029: pooled 0.771–0.802; Company's own customers (B2B/B2C) τ 0.034: pooled 0.764–0.802; Industry — 7 groups τ 0.088: pooled 0.631–0.844
+L20261209-05,dims_tau_zero_more_at_all,4,Level — IT decision-makers; Level — business decision-makers; Level — combined; Company employees
+L20261209-05,raw_range_more_at_all,0.5000 to 0.8864,across all usable groups in these dimensions
+L20261209-05,pooled_range_more_at_all,0.6308 to 0.8514,after partial pooling
+L20261209-05,contact_frequency_significantly_more,Between once a month and once a week raw 0.243 → 0.245; Between once a quarter or once a month raw 0.196 → 0.201; Once a week or more often raw 0.500 → 0.461,the line PT18 reads (direction unknown)

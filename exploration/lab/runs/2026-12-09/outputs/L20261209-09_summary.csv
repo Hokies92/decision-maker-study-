@@ -1,0 +1,8 @@
+output_id,metric,value,note
+L20261209-09,concepts,5,"Q19 items 1, 2, 3, 5, 6 (Q19_4 quality control and Q19_7 Other excluded, as in L20261208-01)"
+L20261209-09,survey_classes,Q19_1 secondary; Q19_2 secondary; Q19_3 secondary; Q19_5 secondary; Q19_6 split,all 319: very vs somewhat important beyond the worst-case SE
+L20261209-09,written_classes,Q19_1 both sides; Q19_2 no linked code; Q19_3 satisfier; Q19_5 satisfier; Q19_6 both sides,
+L20261209-09,convergence,expand 3; disagree 1; no counterpart 1,agree / expand / disagree / silent / no counterpart (rule fixed in advance)
+L20261209-09,by_item,Q19_1 secondary ↔ both sides = disagree; Q19_2 secondary ↔ no linked code = no counterpart; Q19_3 secondary ↔ satisfier = expand; Q19_5 secondary ↔ satisfier = expand; Q19_6 split ↔ both sides = expand,
+L20261209-09,q19_6_proving_value,"survey very 0.3918, somewhat 0.4702; written best 0.1250 (20), worst 0.1014 (14), Q21 0.0969",Q19_6 'A clear way to make sure the initiative continuously adds value' ↔ quantifies value; keeps promises
+L20261209-09,written_bases,best 160; worst 138; Q21 289,decision-makers with a codable answer in the frame

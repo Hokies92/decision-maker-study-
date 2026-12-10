@@ -1,0 +1,9 @@
+output_id,metric,value,note
+L20261209-03,tests,16,4 items × (C-level vs 3 other levels + IT vs business); Benjamini–Hochberg across all
+L20261209-03,expected_ok,16,tests with every expected count >= 5 (R15)
+L20261209-03,significant_bh,0,none
+L20261209-03,smallest_p_bh,0.1082,Q4_2: C-level vs Director
+L20261209-03,subordinate_by_level,C-level 0.308; Vice president 0.214; Director 0.179; Manager 0.149,"Q4_3 'Referral from a subordinate', 'Frequently'"
+L20261209-03,superior_by_level,C-level 0.404; Vice president 0.524; Director 0.510; Manager 0.392,"Q4_4 'Referral from a superior', 'Frequently'"
+L20261209-03,subordinate_clevel_vs_manager,+15.9 pts,Newcombe 95% +1.3 to +30.8; p_BH 0.1717
+L20261209-03,function_tests,Q4_1 -7.7 pts (p_BH 0.249); Q4_2 -5.1 pts (p_BH 0.272); Q4_3 -3.3 pts (p_BH 0.531); Q4_4 -8.4 pts (p_BH 0.249),IT minus business

@@ -1,0 +1,12 @@
+output_id,metric,value,note
+L20261209-08,threads,37,"27 connected, 10 isolated (no instrument link)"
+L20261209-08,greedy_equals_t06,True,recomputed greedy-modularity communities equal 04_analytics_library/outputs/T06/communities.csv
+L20261209-08,modularity_greedy,0.324,Louvain over 200 seeds: 0.3222 to 0.3240
+L20261209-08,modularity_gates,0.053,the gate sequence as a partition of the same graph
+L20261209-08,nmi_greedy_vs_gates,0.4791,"normalised mutual information, connected threads only (1 = same grouping)"
+L20261209-08,nmi_cores_vs_gates,0.5499,
+L20261209-08,cores,4,sets co-assigned in >= 90% of 200 Louvain runs; core 1: T-Q01; T-Q07; T-Q12; T-Q13; T-Q14; T-Q15; T-Q17; T-Q18; T-Q19; T-Q20; T-Q21; T-Q22; T-Q23; T-Q24; T-Q25 | core 2: T-Q03; T-Q04; T-Q08; T-Q09; T-Q10; T-Q11; T-Q16 | core 3: T-S01; T-S02; T-S03; T-S06
+L20261209-08,cores_spanning_gates,2,cores whose threads sit at two or more gates
+L20261209-08,lab_focus_by_core,core 1 (15 threads) 73 focused; core 2 (7 threads) 15 focused,"focused lab outputs on the core's question threads, all runs incl. today"
+L20261209-08,least_examined_core,core 2,T-Q03; T-Q04; T-Q08; T-Q09; T-Q10; T-Q11; T-Q16: 2.14 focused outputs per question
+L20261209-08,lab_outputs_counted,57,outputs naming at least one question (pattern syntheses excluded)
