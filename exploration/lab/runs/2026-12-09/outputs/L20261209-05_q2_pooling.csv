@@ -1,0 +1,71 @@
+cut,cut_label,dimension,cohort,group,n,x_reconstructed,raw_share,dimension_mean,Q,groups_in_dimension,tau,shrinkage_B,pooled_share,all_respondents_share
+significantly_more,"'Yes, significantly more'",Level — IT decision-makers,C-LEVEL-IT-C-LEVEL,C-level,34,12,0.3529,0.2973,1.633,3,0.0,1.0,0.2973,0.2665
+significantly_more,"'Yes, significantly more'",Level — IT decision-makers,C-LEVEL-IT-DIRECTOR,Director,70,22,0.3143,0.2973,1.633,3,0.0,1.0,0.2973,0.2665
+significantly_more,"'Yes, significantly more'",Level — IT decision-makers,C-LEVEL-IT-MANAGER,Manager,44,10,0.2273,0.2973,1.633,3,0.0,1.0,0.2973,0.2665
+significantly_more,"'Yes, significantly more'",Level — business decision-makers,C-LEVEL-BUS-DIRECTOR,Director,81,18,0.2222,0.227,1.544,3,0.0,1.0,0.227,0.2665
+significantly_more,"'Yes, significantly more'",Level — business decision-makers,C-LEVEL-BUS-MANAGER,Manager,30,5,0.1667,0.227,1.544,3,0.0,1.0,0.227,0.2665
+significantly_more,"'Yes, significantly more'",Level — business decision-makers,C-LEVEL-BUS-VICE-PRESIDENT,Vice president,30,9,0.3,0.227,1.544,3,0.0,1.0,0.227,0.2665
+significantly_more,"'Yes, significantly more'",Level — combined,C-LEVEL-C-LEVEL,C-level,52,16,0.3077,0.2665,2.954,4,0.0,1.0,0.2665,0.2665
+significantly_more,"'Yes, significantly more'",Level — combined,C-LEVEL-DIRECTOR,Director,151,40,0.2649,0.2665,2.954,4,0.0,1.0,0.2665,0.2665
+significantly_more,"'Yes, significantly more'",Level — combined,C-LEVEL-MANAGER,Manager,74,15,0.2027,0.2665,2.954,4,0.0,1.0,0.2665,0.2665
+significantly_more,"'Yes, significantly more'",Level — combined,C-LEVEL-VICE-PRESIDENT,Vice president,42,14,0.3333,0.2665,2.954,4,0.0,1.0,0.2665,0.2665
+significantly_more,"'Yes, significantly more'",Company revenue,C-REVENUE-1-BILLION-TO-4-9-BILLION,$1 billion to $4.9 billion,79,19,0.2405,0.2689,4.132,4,0.0352,0.6676,0.2595,0.2665
+significantly_more,"'Yes, significantly more'",Company revenue,C-REVENUE-10-BILLION-OR-GREATER,$10 billion or greater,117,38,0.3248,0.2689,4.132,4,0.0352,0.5756,0.2926,0.2665
+significantly_more,"'Yes, significantly more'",Company revenue,C-REVENUE-5-BILLION-TO-9-9-BILLION,$5 billion to $9.9 billion,37,9,0.2432,0.2689,4.132,4,0.0352,0.8109,0.2641,0.2665
+significantly_more,"'Yes, significantly more'",Company revenue,C-REVENUE-750-MILLION-TO-999-9-MILLION,$750 million to $999.9 million,31,5,0.1613,0.2689,4.132,4,0.0352,0.8366,0.2513,0.2665
+significantly_more,"'Yes, significantly more'",Company employees,C-EMPLOYEES-1-0000-TO-4-999-EMPLOYEES,"1,0000 to 4,999 employees",96,17,0.1771,0.2665,6.126,3,0.0619,0.3468,0.2081,0.2665
+significantly_more,"'Yes, significantly more'",Company employees,C-EMPLOYEES-20-000-EMPLOYEES,"20,000+ employees",129,37,0.2868,0.2665,6.126,3,0.0619,0.2832,0.2811,0.2665
+significantly_more,"'Yes, significantly more'",Company employees,C-EMPLOYEES-5-000-TO-19-999-EMPLOYEES,"5,000 to 19,999 employees",94,31,0.3298,0.2665,6.126,3,0.0619,0.3515,0.3075,0.2665
+significantly_more,"'Yes, significantly more'",Headquarters country,C-COUNTRY-FRANCE,France,54,14,0.2593,0.2628,3.364,4,0.0182,0.9152,0.2625,0.2665
+significantly_more,"'Yes, significantly more'",Headquarters country,C-COUNTRY-GERMANY,Germany,54,9,0.1667,0.2628,3.364,4,0.0182,0.9152,0.2547,0.2665
+significantly_more,"'Yes, significantly more'",Headquarters country,C-COUNTRY-UNITED-KINGDOM,United Kingdom,54,15,0.2778,0.2628,3.364,4,0.0182,0.9152,0.2641,0.2665
+significantly_more,"'Yes, significantly more'",Headquarters country,C-COUNTRY-UNITED-STATES,United States,150,44,0.2933,0.2628,3.364,4,0.0182,0.7953,0.2691,0.2665
+significantly_more,"'Yes, significantly more'",Frequency of contact with salespeople,C-CONTACTFREQ-BETWEEN-ONCE-A-MONTH-AND-ONC,Between once a month and once a week,115,28,0.2435,0.2665,19.702,3,0.1318,0.0891,0.2455,0.2665
+significantly_more,"'Yes, significantly more'",Frequency of contact with salespeople,C-CONTACTFREQ-BETWEEN-ONCE-A-QUARTER-OR-ON,Between once a quarter or once a month,148,29,0.1959,0.2665,19.702,3,0.1318,0.0706,0.2009,0.2665
+significantly_more,"'Yes, significantly more'",Frequency of contact with salespeople,C-CONTACTFREQ-ONCE-A-WEEK-OR-MORE-OFTEN,Once a week or more often,56,28,0.5,0.2665,19.702,3,0.1318,0.1672,0.4609,0.2665
+significantly_more,"'Yes, significantly more'",Company's own customers (B2B/B2C),C-SELLSTO-CONSUMERS-AND-BUSINESSES-ROU,Consumers and businesses roughly equally,112,21,0.1875,0.2665,8.924,5,0.063,0.3054,0.2116,0.2665
+significantly_more,"'Yes, significantly more'",Company's own customers (B2B/B2C),C-SELLSTO-EXCLUSIVELY-BUSINESSES,Exclusively businesses,44,13,0.2955,0.2665,8.924,5,0.063,0.5282,0.2801,0.2665
+significantly_more,"'Yes, significantly more'",Company's own customers (B2B/B2C),C-SELLSTO-EXCLUSIVELY-CONSUMERS,Exclusively consumers,28,8,0.2857,0.2665,8.924,5,0.063,0.6376,0.2734,0.2665
+significantly_more,"'Yes, significantly more'",Company's own customers (B2B/B2C),C-SELLSTO-MOSTLY-BUSINESSES,Mostly businesses,64,25,0.3906,0.2665,8.924,5,0.063,0.4349,0.3366,0.2665
+significantly_more,"'Yes, significantly more'",Company's own customers (B2B/B2C),C-SELLSTO-MOSTLY-CONSUMERS-BUT-SOME-BU,"Mostly consumers, but some businesses",71,18,0.2535,0.2665,8.924,5,0.063,0.4096,0.2588,0.2665
+significantly_more,"'Yes, significantly more'",Industry — 7 groups,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance,60,14,0.2333,0.2689,4.231,6,0.0,1.0,0.2689,0.2665
+significantly_more,"'Yes, significantly more'",Industry — 7 groups,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech,97,31,0.3196,0.2689,4.231,6,0.0,1.0,0.2689,0.2665
+significantly_more,"'Yes, significantly more'",Industry — 7 groups,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector,26,4,0.1538,0.2689,4.231,6,0.0,1.0,0.2689,0.2665
+significantly_more,"'Yes, significantly more'",Industry — 7 groups,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade,33,10,0.303,0.2689,4.231,6,0.0,1.0,0.2689,0.2665
+significantly_more,"'Yes, significantly more'",Industry — 7 groups,C-INDUSTRY7-SERVICES,Services,60,17,0.2833,0.2689,4.231,6,0.0,1.0,0.2689,0.2665
+significantly_more,"'Yes, significantly more'",Industry — 7 groups,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications,29,6,0.2069,0.2689,4.231,6,0.0,1.0,0.2689,0.2665
+more_at_all,"'Yes' — significantly, moderately or somewhat more",Level — IT decision-makers,C-LEVEL-IT-C-LEVEL,C-level,34,28,0.8235,0.8514,0.674,3,0.0,1.0,0.8514,0.7869
+more_at_all,"'Yes' — significantly, moderately or somewhat more",Level — IT decision-makers,C-LEVEL-IT-DIRECTOR,Director,70,59,0.8429,0.8514,0.674,3,0.0,1.0,0.8514,0.7869
+more_at_all,"'Yes' — significantly, moderately or somewhat more",Level — IT decision-makers,C-LEVEL-IT-MANAGER,Manager,44,39,0.8864,0.8514,0.674,3,0.0,1.0,0.8514,0.7869
+more_at_all,"'Yes' — significantly, moderately or somewhat more",Level — business decision-makers,C-LEVEL-BUS-DIRECTOR,Director,81,60,0.7407,0.7234,0.619,3,0.0,1.0,0.7234,0.7869
+more_at_all,"'Yes' — significantly, moderately or somewhat more",Level — business decision-makers,C-LEVEL-BUS-MANAGER,Manager,30,20,0.6667,0.7234,0.619,3,0.0,1.0,0.7234,0.7869
+more_at_all,"'Yes' — significantly, moderately or somewhat more",Level — business decision-makers,C-LEVEL-BUS-VICE-PRESIDENT,Vice president,30,22,0.7333,0.7234,0.619,3,0.0,1.0,0.7234,0.7869
+more_at_all,"'Yes' — significantly, moderately or somewhat more",Level — combined,C-LEVEL-C-LEVEL,C-level,52,43,0.8269,0.7868,1.866,4,0.0,1.0,0.7868,0.7869
+more_at_all,"'Yes' — significantly, moderately or somewhat more",Level — combined,C-LEVEL-DIRECTOR,Director,151,119,0.7881,0.7868,1.866,4,0.0,1.0,0.7868,0.7869
+more_at_all,"'Yes' — significantly, moderately or somewhat more",Level — combined,C-LEVEL-MANAGER,Manager,74,59,0.7973,0.7868,1.866,4,0.0,1.0,0.7868,0.7869
+more_at_all,"'Yes' — significantly, moderately or somewhat more",Level — combined,C-LEVEL-VICE-PRESIDENT,Vice president,42,30,0.7143,0.7868,1.866,4,0.0,1.0,0.7868,0.7869
+more_at_all,"'Yes' — significantly, moderately or somewhat more",Company revenue,C-REVENUE-1-BILLION-TO-4-9-BILLION,$1 billion to $4.9 billion,79,58,0.7342,0.7765,3.516,4,0.0223,0.8151,0.7687,0.7869
+more_at_all,"'Yes' — significantly, moderately or somewhat more",Company revenue,C-REVENUE-10-BILLION-OR-GREATER,$10 billion or greater,117,95,0.812,0.7765,3.516,4,0.0223,0.7485,0.7854,0.7869
+more_at_all,"'Yes' — significantly, moderately or somewhat more",Company revenue,C-REVENUE-5-BILLION-TO-9-9-BILLION,$5 billion to $9.9 billion,37,26,0.7027,0.7765,3.516,4,0.0223,0.904,0.7694,0.7869
+more_at_all,"'Yes' — significantly, moderately or somewhat more",Company revenue,C-REVENUE-750-MILLION-TO-999-9-MILLION,$750 million to $999.9 million,31,26,0.8387,0.7765,3.516,4,0.0223,0.9183,0.7816,0.7869
+more_at_all,"'Yes' — significantly, moderately or somewhat more",Company employees,C-EMPLOYEES-1-0000-TO-4-999-EMPLOYEES,"1,0000 to 4,999 employees",96,73,0.7604,0.7868,0.996,3,0.0,1.0,0.7868,0.7869
+more_at_all,"'Yes' — significantly, moderately or somewhat more",Company employees,C-EMPLOYEES-20-000-EMPLOYEES,"20,000+ employees",129,101,0.7829,0.7868,0.996,3,0.0,1.0,0.7868,0.7869
+more_at_all,"'Yes' — significantly, moderately or somewhat more",Company employees,C-EMPLOYEES-5-000-TO-19-999-EMPLOYEES,"5,000 to 19,999 employees",94,77,0.8191,0.7868,0.996,3,0.0,1.0,0.7868,0.7869
+more_at_all,"'Yes' — significantly, moderately or somewhat more",Headquarters country,C-COUNTRY-FRANCE,France,54,45,0.8333,0.7885,5.782,4,0.0468,0.5851,0.8071,0.7869
+more_at_all,"'Yes' — significantly, moderately or somewhat more",Headquarters country,C-COUNTRY-GERMANY,Germany,54,44,0.8148,0.7885,5.782,4,0.0468,0.5851,0.7994,0.7869
+more_at_all,"'Yes' — significantly, moderately or somewhat more",Headquarters country,C-COUNTRY-UNITED-KINGDOM,United Kingdom,54,47,0.8704,0.7885,5.782,4,0.0468,0.5851,0.8224,0.7869
+more_at_all,"'Yes' — significantly, moderately or somewhat more",Headquarters country,C-COUNTRY-UNITED-STATES,United States,150,110,0.7333,0.7885,5.782,4,0.0468,0.3367,0.7519,0.7869
+more_at_all,"'Yes' — significantly, moderately or somewhat more",Frequency of contact with salespeople,C-CONTACTFREQ-BETWEEN-ONCE-A-MONTH-AND-ONC,Between once a month and once a week,115,92,0.8,0.7868,2.966,3,0.0285,0.6417,0.7916,0.7869
+more_at_all,"'Yes' — significantly, moderately or somewhat more",Frequency of contact with salespeople,C-CONTACTFREQ-BETWEEN-ONCE-A-QUARTER-OR-ON,Between once a quarter or once a month,148,111,0.75,0.7868,2.966,3,0.0285,0.5819,0.7714,0.7869
+more_at_all,"'Yes' — significantly, moderately or somewhat more",Frequency of contact with salespeople,C-CONTACTFREQ-ONCE-A-WEEK-OR-MORE-OFTEN,Once a week or more often,56,48,0.8571,0.7868,2.966,3,0.0285,0.7862,0.8019,0.7869
+more_at_all,"'Yes' — significantly, moderately or somewhat more",Company's own customers (B2B/B2C),C-SELLSTO-CONSUMERS-AND-BUSINESSES-ROU,Consumers and businesses roughly equally,112,92,0.8214,0.7868,5.652,5,0.0338,0.5673,0.8018,0.7869
+more_at_all,"'Yes' — significantly, moderately or somewhat more",Company's own customers (B2B/B2C),C-SELLSTO-EXCLUSIVELY-BUSINESSES,Exclusively businesses,44,36,0.8182,0.7868,5.652,5,0.0338,0.7694,0.7941,0.7869
+more_at_all,"'Yes' — significantly, moderately or somewhat more",Company's own customers (B2B/B2C),C-SELLSTO-EXCLUSIVELY-CONSUMERS,Exclusively consumers,28,19,0.6786,0.7868,5.652,5,0.0338,0.8398,0.7695,0.7869
+more_at_all,"'Yes' — significantly, moderately or somewhat more",Company's own customers (B2B/B2C),C-SELLSTO-MOSTLY-BUSINESSES,Mostly businesses,64,53,0.8281,0.7868,5.652,5,0.0338,0.6964,0.7994,0.7869
+more_at_all,"'Yes' — significantly, moderately or somewhat more",Company's own customers (B2B/B2C),C-SELLSTO-MOSTLY-CONSUMERS-BUT-SOME-BU,"Mostly consumers, but some businesses",71,51,0.7183,0.7868,5.652,5,0.0338,0.674,0.7645,0.7869
+more_at_all,"'Yes' — significantly, moderately or somewhat more",Industry — 7 groups,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance,60,46,0.7667,0.7902,16.341,6,0.0881,0.2623,0.7728,0.7869
+more_at_all,"'Yes' — significantly, moderately or somewhat more",Industry — 7 groups,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech,97,80,0.8247,0.7902,16.341,6,0.0881,0.1803,0.8185,0.7869
+more_at_all,"'Yes' — significantly, moderately or somewhat more",Industry — 7 groups,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector,26,13,0.5,0.7902,16.341,6,0.0881,0.4508,0.6308,0.7869
+more_at_all,"'Yes' — significantly, moderately or somewhat more",Industry — 7 groups,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade,33,29,0.8788,0.7902,16.341,6,0.0881,0.3927,0.844,0.7869
+more_at_all,"'Yes' — significantly, moderately or somewhat more",Industry — 7 groups,C-INDUSTRY7-SERVICES,Services,60,50,0.8333,0.7902,16.341,6,0.0881,0.2623,0.822,0.7869
+more_at_all,"'Yes' — significantly, moderately or somewhat more",Industry — 7 groups,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications,29,23,0.7931,0.7902,16.341,6,0.0881,0.4239,0.7919,0.7869

@@ -1,0 +1,18 @@
+output_id,metric,value,note
+L20261209-07,groups,39,usable groups of 11 non-overlapping dimensions
+L20261209-07,Q17_total_inertia,0.03847,"null band (groups redrawn from all 319) 0.0390–0.0608, median 0.0496"
+L20261209-07,Q17_inertia_ratio_to_null_median,0.775,above 1 = more spread between groups than sampling alone; overlapping groups make this approximate
+L20261209-07,Q17_beyond_null,False,observed total inertia above the null band's 97.5th percentile
+L20261209-07,Q17_axis1_share,0.3348,
+L20261209-07,Q17_axis1_positive_options,"very easy; no capability, need external help; extremely challenging, done before",largest contributions
+L20261209-07,Q17_axis1_negative_options,always challenging; sometimes challenging,
+L20261209-07,Q17_axis1_positive_groups,"Once a week or more often (Frequency of contact with salespeople); 20,000+ employees (Company employees); France (Headquarters country)",
+L20261209-07,Q17_axis1_negative_groups,"1,0000 to 4,999 employees (Company employees); Utilities and Telecommunications (Industry — 7 groups); Between once a month and once a week (Frequency of contact with salespeople)",
+L20261209-07,Q18_total_inertia,0.05574,"null band (groups redrawn from all 319) 0.0389–0.0613, median 0.0489"
+L20261209-07,Q18_inertia_ratio_to_null_median,1.14,above 1 = more spread between groups than sampling alone; overlapping groups make this approximate
+L20261209-07,Q18_beyond_null,False,observed total inertia above the null band's 97.5th percentile
+L20261209-07,Q18_axis1_share,0.4354,
+L20261209-07,Q18_axis1_positive_options,"simple task; identify, not quantify — mostly ourselves",largest contributions
+L20261209-07,Q18_axis1_negative_options,"quantify, significant customisation; quantify, limited customisation; limited materials — all ourselves",
+L20261209-07,Q18_axis1_positive_groups,C-level (Level — combined); C-level (Level — IT decision-makers); Exclusively consumers (Company's own customers (B2B/B2C)),
+L20261209-07,Q18_axis1_negative_groups,United Kingdom (Headquarters country); Director (Level — IT decision-makers); Manager (Level — IT decision-makers),

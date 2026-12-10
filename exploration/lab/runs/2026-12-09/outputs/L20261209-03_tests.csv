@@ -1,0 +1,17 @@
+combo_id,item,group_a,group_b,line,n_a,n_b,share_a,share_b,diff_pts,newcombe_low_pts,newcombe_high_pts,z,p_two_sided,min_expected,expected_ok,p_bh,significant_bh_05
+IS03:Q4_1,Q4_1,C-level,Vice president,level (C-level vs other),52,42,0.3654,0.3333,3.2,-15.9,21.5,0.324,0.746182,14.74,True,0.795927,False
+IS03:Q4_1,Q4_1,C-level,Director,level (C-level vs other),52,151,0.3654,0.2583,10.7,-3.2,25.7,1.475,0.140337,14.86,True,0.249488,False
+IS03:Q4_1,Q4_1,C-level,Manager,level (C-level vs other),52,74,0.3654,0.2432,12.2,-3.8,28.2,1.482,0.138321,15.27,True,0.249488,False
+IS03:Q4_1,Q4_1,ITDM,BDM,function (IT vs business),160,159,0.2437,0.3208,-7.7,-17.4,2.2,-1.528,0.126505,44.86,True,0.249488,False
+IS03:Q4_2,Q4_2,C-level,Vice president,level (C-level vs other),52,42,0.2692,0.119,15.0,-1.6,29.9,1.803,0.071448,8.49,True,0.228634,False
+IS03:Q4_2,Q4_2,C-level,Director,level (C-level vs other),52,151,0.2692,0.1126,15.7,3.9,29.6,2.708,0.00676,7.94,True,0.108163,False
+IS03:Q4_2,Q4_2,C-level,Manager,level (C-level vs other),52,74,0.2692,0.1081,16.1,2.5,30.4,2.345,0.019003,9.08,True,0.152021,False
+IS03:Q4_2,Q4_2,ITDM,BDM,function (IT vs business),160,159,0.1125,0.1635,-5.1,-12.8,2.5,-1.321,0.186384,21.93,True,0.271581,False
+IS03:Q4_3,Q4_3,C-level,Vice president,level (C-level vs other),52,42,0.3077,0.2143,9.3,-8.8,26.0,1.019,0.308204,11.17,True,0.379328,False
+IS03:Q4_3,Q4_3,C-level,Director,level (C-level vs other),52,151,0.3077,0.1788,12.9,0.0,27.4,1.962,0.049791,11.01,True,0.199165,False
+IS03:Q4_3,Q4_3,C-level,Manager,level (C-level vs other),52,74,0.3077,0.1486,15.9,1.3,30.8,2.142,0.032193,11.14,True,0.171698,False
+IS03:Q4_3,Q4_3,ITDM,BDM,function (IT vs business),160,159,0.1812,0.2138,-3.3,-12.0,5.5,-0.731,0.464796,31.4,True,0.531195,False
+IS03:Q4_4,Q4_4,C-level,Vice president,level (C-level vs other),52,42,0.4038,0.5238,-12.0,-30.8,8.0,-1.161,0.245764,19.21,True,0.327686,False
+IS03:Q4_4,Q4_4,C-level,Director,level (C-level vs other),52,151,0.4038,0.5099,-10.6,-25.1,5.1,-1.32,0.186712,25.1,True,0.271581,False
+IS03:Q4_4,Q4_4,C-level,Manager,level (C-level vs other),52,74,0.4038,0.3919,1.2,-15.5,18.2,0.135,0.892587,20.63,True,0.892587,False
+IS03:Q4_4,Q4_4,ITDM,BDM,function (IT vs business),160,159,0.425,0.5094,-8.4,-19.1,2.5,-1.511,0.13071,74.27,True,0.249488,False
