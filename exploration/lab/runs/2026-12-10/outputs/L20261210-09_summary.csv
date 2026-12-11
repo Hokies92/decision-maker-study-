@@ -1,0 +1,12 @@
+output_id,metric,value,note
+L20261210-09,pairs,220,"10 questions; within-question item pairs, substantive items only"
+L20261210-09,pairs_ordered_all,134,all-319 difference beyond 1.96 × worst-case SE
+L20261210-09,looks,5226,ordered pairs × 39 groups
+L20261210-09,ordered_pairs_with_robust_reversal,3,of 134 ordered pairs
+L20261210-09,robust_reversals,3,"group × ordered-pair cells reversed beyond the bound, of 5226 looks"
+L20261210-09,ordered_pairs_with_any_flip,56,at least one group with the sign flipped (within or beyond the bound)
+L20261210-09,flips_within_bound,132,group × ordered-pair cells flipped but within the bound
+L20261210-09,by_question,"Q1 ordered 31 of 45, flipped in some group 15, reversed beyond the bound 3; Q3 ordered 13 of 15, flipped in some group 1, reversed beyond the bound 0; Q4 ordered 4 of 6, flipped in some group 0, reversed beyond the bound 0; Q7 ordered 17 of 21, flipped in some group 9, reversed beyond the bound 0; Q8 ordered 11 of 21, flipped in some group 2, reversed beyond the bound 0; Q11 ordered 11 of 15, flipped in some group 4, reversed beyond the bound 0; Q12 ordered 16 of 36, flipped in some group 11, reversed beyond the bound 0; Q13 ordered 19 of 36, flipped in some group 8, reversed beyond the bound 0; Q15 ordered 11 of 15, flipped in some group 6, reversed beyond the bound 0; Q19 ordered 1 of 10, flipped in some group 0, reversed beyond the bound 0",
+L20261210-09,reversals_list,Germany (Headquarters country): Q1_1 above Q1_6 (46% vs 7%); Germany (Headquarters country): Q1_5 above Q1_6 (31% vs 7%); Germany (Headquarters country): Q1_8 above Q1_6 (28% vs 7%),robust reversals of an ordered pair
+L20261210-09,reversing_groups,Germany (Headquarters country) 3,groups with at least one robust reversal
+L20261210-09,unordered_pairs,86,pairs the whole sample does not separate (not searched for reversals)

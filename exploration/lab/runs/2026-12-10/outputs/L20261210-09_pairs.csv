@@ -1,0 +1,221 @@
+question,measure,item_high_all,item_low_all,share_high_all,share_low_all,difference_pts_all,worst_case_se_pts_all,ordered_all,groups_reversed_separated,groups_flipped_within_bound,groups_reversed,combo_id
+Q1,chosen,Q1_2,Q1_1,0.4514,0.2445,20.7,5.2,True,0,2,,DS07:Q1_1+Q1_2
+Q1,chosen,Q1_3,Q1_1,0.4953,0.2445,25.1,5.2,True,0,1,,DS07:Q1_1+Q1_3
+Q1,chosen,Q1_4,Q1_1,0.2915,0.2445,4.7,5.0,False,0,12,,DS07:Q1_1+Q1_4
+Q1,chosen,Q1_5,Q1_1,0.2476,0.2445,0.3,4.8,False,0,15,,DS07:Q1_1+Q1_5
+Q1,chosen,Q1_6,Q1_1,0.3699,0.2445,12.5,5.1,True,1,5,Germany (Headquarters country),DS07:Q1_1+Q1_6
+Q1,chosen,Q1_7,Q1_1,0.2759,0.2445,3.1,4.9,False,0,13,,DS07:Q1_1+Q1_7
+Q1,chosen,Q1_8,Q1_1,0.2602,0.2445,1.6,4.9,False,0,15,,DS07:Q1_1+Q1_8
+Q1,chosen,Q1_1,Q1_9,0.2445,0.0502,19.4,3.6,True,0,0,,DS07:Q1_1+Q1_9
+Q1,chosen,Q1_1,Q1_10,0.2445,0.1442,10.0,4.4,True,0,4,,DS07:Q1_1+Q1_10
+Q1,chosen,Q1_3,Q1_2,0.4953,0.4514,4.4,5.6,False,0,12,,DS07:Q1_2+Q1_3
+Q1,chosen,Q1_2,Q1_4,0.4514,0.2915,16.0,5.3,True,0,1,,DS07:Q1_2+Q1_4
+Q1,chosen,Q1_2,Q1_5,0.4514,0.2476,20.4,5.2,True,0,1,,DS07:Q1_2+Q1_5
+Q1,chosen,Q1_2,Q1_6,0.4514,0.3699,8.2,5.5,False,0,4,,DS07:Q1_2+Q1_6
+Q1,chosen,Q1_2,Q1_7,0.4514,0.2759,17.6,5.3,True,0,1,,DS07:Q1_2+Q1_7
+Q1,chosen,Q1_2,Q1_8,0.4514,0.2602,19.1,5.2,True,0,0,,DS07:Q1_2+Q1_8
+Q1,chosen,Q1_2,Q1_9,0.4514,0.0502,40.1,4.0,True,0,0,,DS07:Q1_2+Q1_9
+Q1,chosen,Q1_2,Q1_10,0.4514,0.1442,30.7,4.8,True,0,0,,DS07:Q1_2+Q1_10
+Q1,chosen,Q1_3,Q1_4,0.4953,0.2915,20.4,5.3,True,0,0,,DS07:Q1_3+Q1_4
+Q1,chosen,Q1_3,Q1_5,0.4953,0.2476,24.8,5.2,True,0,0,,DS07:Q1_3+Q1_5
+Q1,chosen,Q1_3,Q1_6,0.4953,0.3699,12.5,5.5,True,0,1,,DS07:Q1_3+Q1_6
+Q1,chosen,Q1_3,Q1_7,0.4953,0.2759,21.9,5.3,True,0,0,,DS07:Q1_3+Q1_7
+Q1,chosen,Q1_3,Q1_8,0.4953,0.2602,23.5,5.3,True,0,0,,DS07:Q1_3+Q1_8
+Q1,chosen,Q1_3,Q1_9,0.4953,0.0502,44.5,4.0,True,0,0,,DS07:Q1_3+Q1_9
+Q1,chosen,Q1_3,Q1_10,0.4953,0.1442,35.1,4.8,True,0,0,,DS07:Q1_3+Q1_10
+Q1,chosen,Q1_4,Q1_5,0.2915,0.2476,4.4,5.0,False,0,12,,DS07:Q1_4+Q1_5
+Q1,chosen,Q1_6,Q1_4,0.3699,0.2915,7.8,5.2,False,1,6,Germany (Headquarters country),DS07:Q1_4+Q1_6
+Q1,chosen,Q1_4,Q1_7,0.2915,0.2759,1.6,5.0,False,0,14,,DS07:Q1_4+Q1_7
+Q1,chosen,Q1_4,Q1_8,0.2915,0.2602,3.1,5.0,False,0,10,,DS07:Q1_4+Q1_8
+Q1,chosen,Q1_4,Q1_9,0.2915,0.0502,24.1,3.8,True,0,0,,DS07:Q1_4+Q1_9
+Q1,chosen,Q1_4,Q1_10,0.2915,0.1442,14.7,4.5,True,0,0,,DS07:Q1_4+Q1_10
+Q1,chosen,Q1_6,Q1_5,0.3699,0.2476,12.2,5.1,True,1,4,Germany (Headquarters country),DS07:Q1_5+Q1_6
+Q1,chosen,Q1_7,Q1_5,0.2759,0.2476,2.8,4.9,False,0,11,,DS07:Q1_5+Q1_7
+Q1,chosen,Q1_8,Q1_5,0.2602,0.2476,1.3,4.9,False,0,20,,DS07:Q1_5+Q1_8
+Q1,chosen,Q1_5,Q1_9,0.2476,0.0502,19.7,3.6,True,0,0,,DS07:Q1_5+Q1_9
+Q1,chosen,Q1_5,Q1_10,0.2476,0.1442,10.3,4.4,True,0,1,,DS07:Q1_5+Q1_10
+Q1,chosen,Q1_6,Q1_7,0.3699,0.2759,9.4,5.2,False,0,4,,DS07:Q1_6+Q1_7
+Q1,chosen,Q1_6,Q1_8,0.3699,0.2602,11.0,5.2,True,1,0,Germany (Headquarters country),DS07:Q1_6+Q1_8
+Q1,chosen,Q1_6,Q1_9,0.3699,0.0502,32.0,3.9,True,0,1,,DS07:Q1_6+Q1_9
+Q1,chosen,Q1_6,Q1_10,0.3699,0.1442,22.6,4.7,True,0,1,,DS07:Q1_6+Q1_10
+Q1,chosen,Q1_7,Q1_8,0.2759,0.2602,1.6,5.0,False,0,16,,DS07:Q1_7+Q1_8
+Q1,chosen,Q1_7,Q1_9,0.2759,0.0502,22.6,3.7,True,0,0,,DS07:Q1_7+Q1_9
+Q1,chosen,Q1_7,Q1_10,0.2759,0.1442,13.2,4.5,True,0,0,,DS07:Q1_7+Q1_10
+Q1,chosen,Q1_8,Q1_9,0.2602,0.0502,21.0,3.7,True,0,0,,DS07:Q1_8+Q1_9
+Q1,chosen,Q1_8,Q1_10,0.2602,0.1442,11.6,4.4,True,0,2,,DS07:Q1_8+Q1_10
+Q1,chosen,Q1_10,Q1_9,0.1442,0.0502,9.4,3.2,True,0,1,,DS07:Q1_9+Q1_10
+Q3,'Frequently',Q3_1,Q3_2,0.3918,0.1787,21.3,4.9,True,0,0,,DS07:Q3_1__topbox+Q3_2__topbox
+Q3,'Frequently',Q3_3,Q3_1,0.5329,0.3918,14.1,5.5,True,0,1,,DS07:Q3_1__topbox+Q3_3__topbox
+Q3,'Frequently',Q3_1,Q3_4,0.3918,0.0596,33.2,4.1,True,0,0,,DS07:Q3_1__topbox+Q3_4__topbox
+Q3,'Frequently',Q3_1,Q3_5,0.3918,0.0282,36.4,3.7,True,0,0,,DS07:Q3_1__topbox+Q3_5__topbox
+Q3,'Frequently',Q3_1,Q3_6,0.3918,0.232,16.0,5.1,True,0,0,,DS07:Q3_1__topbox+Q3_6__topbox
+Q3,'Frequently',Q3_3,Q3_2,0.5329,0.1787,35.4,4.9,True,0,0,,DS07:Q3_2__topbox+Q3_3__topbox
+Q3,'Frequently',Q3_2,Q3_4,0.1787,0.0596,11.9,3.5,True,0,0,,DS07:Q3_2__topbox+Q3_4__topbox
+Q3,'Frequently',Q3_2,Q3_5,0.1787,0.0282,15.0,3.1,True,0,0,,DS07:Q3_2__topbox+Q3_5__topbox
+Q3,'Frequently',Q3_6,Q3_2,0.232,0.1787,5.3,4.5,False,0,4,,DS07:Q3_2__topbox+Q3_6__topbox
+Q3,'Frequently',Q3_3,Q3_4,0.5329,0.0596,47.3,4.1,True,0,0,,DS07:Q3_3__topbox+Q3_4__topbox
+Q3,'Frequently',Q3_3,Q3_5,0.5329,0.0282,50.5,3.7,True,0,0,,DS07:Q3_3__topbox+Q3_5__topbox
+Q3,'Frequently',Q3_3,Q3_6,0.5329,0.232,30.1,5.2,True,0,0,,DS07:Q3_3__topbox+Q3_6__topbox
+Q3,'Frequently',Q3_4,Q3_5,0.0596,0.0282,3.1,2.3,False,0,0,,DS07:Q3_4__topbox+Q3_5__topbox
+Q3,'Frequently',Q3_6,Q3_4,0.232,0.0596,17.2,3.7,True,0,0,,DS07:Q3_4__topbox+Q3_6__topbox
+Q3,'Frequently',Q3_6,Q3_5,0.232,0.0282,20.4,3.3,True,0,0,,DS07:Q3_5__topbox+Q3_6__topbox
+Q4,'Frequently',Q4_1,Q4_2,0.2821,0.1379,14.4,4.5,True,0,0,,DS07:Q4_1__topbox+Q4_2__topbox
+Q4,'Frequently',Q4_1,Q4_3,0.2821,0.1975,8.5,4.7,False,0,3,,DS07:Q4_1__topbox+Q4_3__topbox
+Q4,'Frequently',Q4_4,Q4_1,0.4671,0.2821,18.5,5.3,True,0,0,,DS07:Q4_1__topbox+Q4_4__topbox
+Q4,'Frequently',Q4_3,Q4_2,0.1975,0.1379,6.0,4.2,False,0,4,,DS07:Q4_2__topbox+Q4_3__topbox
+Q4,'Frequently',Q4_4,Q4_2,0.4671,0.1379,32.9,4.7,True,0,0,,DS07:Q4_2__topbox+Q4_4__topbox
+Q4,'Frequently',Q4_4,Q4_3,0.4671,0.1975,27.0,5.0,True,0,0,,DS07:Q4_3__topbox+Q4_4__topbox
+Q7,chosen,Q7_1,Q7_2,0.627,0.5705,5.6,5.5,False,0,4,,DS07:Q7_1+Q7_2
+Q7,chosen,Q7_1,Q7_3,0.627,0.442,18.5,5.5,True,0,4,,DS07:Q7_1+Q7_3
+Q7,chosen,Q7_1,Q7_4,0.627,0.2978,32.9,5.3,True,0,0,,DS07:Q7_1+Q7_4
+Q7,chosen,Q7_1,Q7_5,0.627,0.3354,29.2,5.4,True,0,1,,DS07:Q7_1+Q7_5
+Q7,chosen,Q7_1,Q7_6,0.627,0.4138,21.3,5.5,True,0,0,,DS07:Q7_1+Q7_6
+Q7,chosen,Q7_1,Q7_7,0.627,0.1944,43.3,4.9,True,0,0,,DS07:Q7_1+Q7_7
+Q7,chosen,Q7_2,Q7_3,0.5705,0.442,12.8,5.6,True,0,7,,DS07:Q7_2+Q7_3
+Q7,chosen,Q7_2,Q7_4,0.5705,0.2978,27.3,5.3,True,0,0,,DS07:Q7_2+Q7_4
+Q7,chosen,Q7_2,Q7_5,0.5705,0.3354,23.5,5.4,True,0,2,,DS07:Q7_2+Q7_5
+Q7,chosen,Q7_2,Q7_6,0.5705,0.4138,15.7,5.5,True,0,0,,DS07:Q7_2+Q7_6
+Q7,chosen,Q7_2,Q7_7,0.5705,0.1944,37.6,5.0,True,0,0,,DS07:Q7_2+Q7_7
+Q7,chosen,Q7_3,Q7_4,0.442,0.2978,14.4,5.3,True,0,8,,DS07:Q7_3+Q7_4
+Q7,chosen,Q7_3,Q7_5,0.442,0.3354,10.7,5.4,True,0,6,,DS07:Q7_3+Q7_5
+Q7,chosen,Q7_3,Q7_6,0.442,0.4138,2.8,5.5,False,1,14,BDM (Function (IT vs business)),DS07:Q7_3+Q7_6
+Q7,chosen,Q7_3,Q7_7,0.442,0.1944,24.8,5.0,True,0,1,,DS07:Q7_3+Q7_7
+Q7,chosen,Q7_5,Q7_4,0.3354,0.2978,3.8,5.2,False,0,13,,DS07:Q7_4+Q7_5
+Q7,chosen,Q7_6,Q7_4,0.4138,0.2978,11.6,5.3,True,0,3,,DS07:Q7_4+Q7_6
+Q7,chosen,Q7_4,Q7_7,0.2978,0.1944,10.3,4.8,True,0,0,,DS07:Q7_4+Q7_7
+Q7,chosen,Q7_6,Q7_5,0.4138,0.3354,7.8,5.4,False,0,6,,DS07:Q7_5+Q7_6
+Q7,chosen,Q7_5,Q7_7,0.3354,0.1944,14.1,4.9,True,0,3,,DS07:Q7_5+Q7_7
+Q7,chosen,Q7_6,Q7_7,0.4138,0.1944,21.9,5.0,True,0,0,,DS07:Q7_6+Q7_7
+Q8,'Frequently',Q8_1,Q8_2,0.6238,0.4201,20.4,5.5,True,0,3,,DS07:Q8_1__topbox+Q8_2__topbox
+Q8,'Frequently',Q8_1,Q8_3,0.6238,0.2445,37.9,5.1,True,0,0,,DS07:Q8_1__topbox+Q8_3__topbox
+Q8,'Frequently',Q8_1,Q8_4,0.6238,0.232,39.2,5.1,True,0,0,,DS07:Q8_1__topbox+Q8_4__topbox
+Q8,'Frequently',Q8_1,Q8_5,0.6238,0.2226,40.1,5.0,True,0,0,,DS07:Q8_1__topbox+Q8_5__topbox
+Q8,'Frequently',Q8_1,Q8_6,0.6238,0.3009,32.3,5.3,True,0,0,,DS07:Q8_1__topbox+Q8_6__topbox
+Q8,'Frequently',Q8_1,Q8_7,0.6238,0.2132,41.1,5.0,True,0,0,,DS07:Q8_1__topbox+Q8_7__topbox
+Q8,'Frequently',Q8_2,Q8_3,0.4201,0.2445,17.6,5.2,True,0,0,,DS07:Q8_2__topbox+Q8_3__topbox
+Q8,'Frequently',Q8_2,Q8_4,0.4201,0.232,18.8,5.1,True,0,0,,DS07:Q8_2__topbox+Q8_4__topbox
+Q8,'Frequently',Q8_2,Q8_5,0.4201,0.2226,19.7,5.1,True,0,0,,DS07:Q8_2__topbox+Q8_5__topbox
+Q8,'Frequently',Q8_2,Q8_6,0.4201,0.3009,11.9,5.3,True,0,1,,DS07:Q8_2__topbox+Q8_6__topbox
+Q8,'Frequently',Q8_2,Q8_7,0.4201,0.2132,20.7,5.1,True,0,0,,DS07:Q8_2__topbox+Q8_7__topbox
+Q8,'Frequently',Q8_3,Q8_4,0.2445,0.232,1.2,4.8,False,1,11,Director (Level — IT decision-makers),DS07:Q8_3__topbox+Q8_4__topbox
+Q8,'Frequently',Q8_3,Q8_5,0.2445,0.2226,2.2,4.7,False,0,8,,DS07:Q8_3__topbox+Q8_5__topbox
+Q8,'Frequently',Q8_6,Q8_3,0.3009,0.2445,5.6,5.0,False,0,6,,DS07:Q8_3__topbox+Q8_6__topbox
+Q8,'Frequently',Q8_3,Q8_7,0.2445,0.2132,3.1,4.7,False,0,6,,DS07:Q8_3__topbox+Q8_7__topbox
+Q8,'Frequently',Q8_4,Q8_5,0.232,0.2226,0.9,4.7,False,0,17,,DS07:Q8_4__topbox+Q8_5__topbox
+Q8,'Frequently',Q8_6,Q8_4,0.3009,0.232,6.9,4.9,False,0,4,,DS07:Q8_4__topbox+Q8_6__topbox
+Q8,'Frequently',Q8_4,Q8_7,0.232,0.2132,1.9,4.7,False,0,16,,DS07:Q8_4__topbox+Q8_7__topbox
+Q8,'Frequently',Q8_6,Q8_5,0.3009,0.2226,7.8,4.9,False,0,1,,DS07:Q8_5__topbox+Q8_6__topbox
+Q8,'Frequently',Q8_5,Q8_7,0.2226,0.2132,0.9,4.6,False,0,17,,DS07:Q8_5__topbox+Q8_7__topbox
+Q8,'Frequently',Q8_6,Q8_7,0.3009,0.2132,8.8,4.9,False,0,0,,DS07:Q8_6__topbox+Q8_7__topbox
+Q11,chosen,Q11_1,Q11_2,0.5423,0.4013,14.1,5.5,True,0,3,,DS07:Q11_1+Q11_2
+Q11,chosen,Q11_3,Q11_1,0.6144,0.5423,7.2,5.5,False,0,6,,DS07:Q11_1+Q11_3
+Q11,chosen,Q11_1,Q11_4,0.5423,0.4922,5.0,5.6,False,0,11,,DS07:Q11_1+Q11_4
+Q11,chosen,Q11_1,Q11_5,0.5423,0.3417,20.1,5.4,True,0,1,,DS07:Q11_1+Q11_5
+Q11,chosen,Q11_1,Q11_6,0.5423,0.1599,38.2,4.8,True,0,0,,DS07:Q11_1+Q11_6
+Q11,chosen,Q11_3,Q11_2,0.6144,0.4013,21.3,5.5,True,0,3,,DS07:Q11_2+Q11_3
+Q11,chosen,Q11_4,Q11_2,0.4922,0.4013,9.1,5.5,False,0,8,,DS07:Q11_2+Q11_4
+Q11,chosen,Q11_2,Q11_5,0.4013,0.3417,6.0,5.4,False,0,8,,DS07:Q11_2+Q11_5
+Q11,chosen,Q11_2,Q11_6,0.4013,0.1599,24.1,4.8,True,0,0,,DS07:Q11_2+Q11_6
+Q11,chosen,Q11_3,Q11_4,0.6144,0.4922,12.2,5.5,True,0,4,,DS07:Q11_3+Q11_4
+Q11,chosen,Q11_3,Q11_5,0.6144,0.3417,27.3,5.4,True,0,0,,DS07:Q11_3+Q11_5
+Q11,chosen,Q11_3,Q11_6,0.6144,0.1599,45.4,4.8,True,0,0,,DS07:Q11_3+Q11_6
+Q11,chosen,Q11_4,Q11_5,0.4922,0.3417,15.1,5.5,True,0,0,,DS07:Q11_4+Q11_5
+Q11,chosen,Q11_4,Q11_6,0.4922,0.1599,33.2,4.9,True,0,0,,DS07:Q11_4+Q11_6
+Q11,chosen,Q11_5,Q11_6,0.3417,0.1599,18.2,4.7,True,0,0,,DS07:Q11_5+Q11_6
+Q12,agree or strongly agree,Q12_2,Q12_1,0.746,0.6175,12.8,5.2,True,0,1,,DS07:Q12_1__top2+Q12_2__top2
+Q12,agree or strongly agree,Q12_3,Q12_1,0.652,0.6175,3.4,5.4,False,0,8,,DS07:Q12_1__top2+Q12_3__top2
+Q12,agree or strongly agree,Q12_4,Q12_1,0.7461,0.6175,12.9,5.2,True,0,3,,DS07:Q12_1__top2+Q12_4__top2
+Q12,agree or strongly agree,Q12_1,Q12_5,0.6175,0.5455,7.2,5.5,False,0,10,,DS07:Q12_1__top2+Q12_5__top2
+Q12,agree or strongly agree,Q12_1,Q12_6,0.6175,0.5016,11.6,5.5,True,0,8,,DS07:Q12_1__top2+Q12_6__top2
+Q12,agree or strongly agree,Q12_1,Q12_7,0.6175,0.5078,11.0,5.5,True,0,6,,DS07:Q12_1__top2+Q12_7__top2
+Q12,agree or strongly agree,Q12_1,Q12_8,0.6175,0.5894,2.8,5.5,False,0,16,,DS07:Q12_1__top2+Q12_8__top2
+Q12,agree or strongly agree,Q12_1,Q12_9,0.6175,0.58,3.7,5.5,False,0,10,,DS07:Q12_1__top2+Q12_9__top2
+Q12,agree or strongly agree,Q12_2,Q12_3,0.746,0.652,9.4,5.1,False,0,1,,DS07:Q12_2__top2+Q12_3__top2
+Q12,agree or strongly agree,Q12_4,Q12_2,0.7461,0.746,0.0,4.9,False,0,19,,DS07:Q12_2__top2+Q12_4__top2
+Q12,agree or strongly agree,Q12_2,Q12_5,0.746,0.5455,20.1,5.2,True,0,0,,DS07:Q12_2__top2+Q12_5__top2
+Q12,agree or strongly agree,Q12_2,Q12_6,0.746,0.5016,24.4,5.2,True,0,0,,DS07:Q12_2__top2+Q12_6__top2
+Q12,agree or strongly agree,Q12_2,Q12_7,0.746,0.5078,23.8,5.2,True,0,0,,DS07:Q12_2__top2+Q12_7__top2
+Q12,agree or strongly agree,Q12_2,Q12_8,0.746,0.5894,15.7,5.2,True,0,1,,DS07:Q12_2__top2+Q12_8__top2
+Q12,agree or strongly agree,Q12_2,Q12_9,0.746,0.58,16.6,5.2,True,0,0,,DS07:Q12_2__top2+Q12_9__top2
+Q12,agree or strongly agree,Q12_4,Q12_3,0.7461,0.652,9.4,5.1,False,0,2,,DS07:Q12_3__top2+Q12_4__top2
+Q12,agree or strongly agree,Q12_3,Q12_5,0.652,0.5455,10.6,5.5,False,0,4,,DS07:Q12_3__top2+Q12_5__top2
+Q12,agree or strongly agree,Q12_3,Q12_6,0.652,0.5016,15.0,5.5,True,0,2,,DS07:Q12_3__top2+Q12_6__top2
+Q12,agree or strongly agree,Q12_3,Q12_7,0.652,0.5078,14.4,5.5,True,0,1,,DS07:Q12_3__top2+Q12_7__top2
+Q12,agree or strongly agree,Q12_3,Q12_8,0.652,0.5894,6.3,5.4,False,0,6,,DS07:Q12_3__top2+Q12_8__top2
+Q12,agree or strongly agree,Q12_3,Q12_9,0.652,0.58,7.2,5.4,False,0,3,,DS07:Q12_3__top2+Q12_9__top2
+Q12,agree or strongly agree,Q12_4,Q12_5,0.7461,0.5455,20.1,5.2,True,0,2,,DS07:Q12_4__top2+Q12_5__top2
+Q12,agree or strongly agree,Q12_4,Q12_6,0.7461,0.5016,24.4,5.2,True,0,1,,DS07:Q12_4__top2+Q12_6__top2
+Q12,agree or strongly agree,Q12_4,Q12_7,0.7461,0.5078,23.8,5.2,True,0,1,,DS07:Q12_4__top2+Q12_7__top2
+Q12,agree or strongly agree,Q12_4,Q12_8,0.7461,0.5894,15.7,5.2,True,0,0,,DS07:Q12_4__top2+Q12_8__top2
+Q12,agree or strongly agree,Q12_4,Q12_9,0.7461,0.58,16.6,5.2,True,0,1,,DS07:Q12_4__top2+Q12_9__top2
+Q12,agree or strongly agree,Q12_5,Q12_6,0.5455,0.5016,4.4,5.6,False,0,5,,DS07:Q12_5__top2+Q12_6__top2
+Q12,agree or strongly agree,Q12_5,Q12_7,0.5455,0.5078,3.8,5.6,False,0,5,,DS07:Q12_5__top2+Q12_7__top2
+Q12,agree or strongly agree,Q12_8,Q12_5,0.5894,0.5455,4.4,5.5,False,0,12,,DS07:Q12_5__top2+Q12_8__top2
+Q12,agree or strongly agree,Q12_9,Q12_5,0.58,0.5455,3.5,5.6,False,0,11,,DS07:Q12_5__top2+Q12_9__top2
+Q12,agree or strongly agree,Q12_7,Q12_6,0.5078,0.5016,0.6,5.6,False,0,19,,DS07:Q12_6__top2+Q12_7__top2
+Q12,agree or strongly agree,Q12_8,Q12_6,0.5894,0.5016,8.8,5.6,False,0,11,,DS07:Q12_6__top2+Q12_8__top2
+Q12,agree or strongly agree,Q12_9,Q12_6,0.58,0.5016,7.8,5.6,False,0,8,,DS07:Q12_6__top2+Q12_9__top2
+Q12,agree or strongly agree,Q12_8,Q12_7,0.5894,0.5078,8.2,5.6,False,0,7,,DS07:Q12_7__top2+Q12_8__top2
+Q12,agree or strongly agree,Q12_9,Q12_7,0.58,0.5078,7.2,5.6,False,0,5,,DS07:Q12_7__top2+Q12_9__top2
+Q12,agree or strongly agree,Q12_8,Q12_9,0.5894,0.58,0.9,5.5,False,0,18,,DS07:Q12_8__top2+Q12_9__top2
+Q13,"'Important, and a differentiator'",Q13_2,Q13_1,0.7241,0.2978,42.6,5.1,True,0,0,,DS07:Q13_1__differentiator+Q13_2__differentiator
+Q13,"'Important, and a differentiator'",Q13_3,Q13_1,0.6301,0.2978,33.2,5.3,True,0,0,,DS07:Q13_1__differentiator+Q13_3__differentiator
+Q13,"'Important, and a differentiator'",Q13_4,Q13_1,0.4545,0.2978,15.7,5.3,True,0,0,,DS07:Q13_1__differentiator+Q13_4__differentiator
+Q13,"'Important, and a differentiator'",Q13_5,Q13_1,0.4828,0.2978,18.5,5.4,True,0,1,,DS07:Q13_1__differentiator+Q13_5__differentiator
+Q13,"'Important, and a differentiator'",Q13_6,Q13_1,0.4545,0.2978,15.7,5.3,True,0,2,,DS07:Q13_1__differentiator+Q13_6__differentiator
+Q13,"'Important, and a differentiator'",Q13_7,Q13_1,0.4922,0.2978,19.4,5.4,True,0,0,,DS07:Q13_1__differentiator+Q13_7__differentiator
+Q13,"'Important, and a differentiator'",Q13_8,Q13_1,0.3856,0.2978,8.8,5.3,False,0,4,,DS07:Q13_1__differentiator+Q13_8__differentiator
+Q13,"'Important, and a differentiator'",Q13_9,Q13_1,0.4451,0.2978,14.7,5.3,True,0,0,,DS07:Q13_1__differentiator+Q13_9__differentiator
+Q13,"'Important, and a differentiator'",Q13_2,Q13_3,0.7241,0.6301,9.4,5.2,False,0,3,,DS07:Q13_2__differentiator+Q13_3__differentiator
+Q13,"'Important, and a differentiator'",Q13_2,Q13_4,0.7241,0.4545,27.0,5.3,True,0,0,,DS07:Q13_2__differentiator+Q13_4__differentiator
+Q13,"'Important, and a differentiator'",Q13_2,Q13_5,0.7241,0.4828,24.1,5.3,True,0,0,,DS07:Q13_2__differentiator+Q13_5__differentiator
+Q13,"'Important, and a differentiator'",Q13_2,Q13_6,0.7241,0.4545,27.0,5.3,True,0,0,,DS07:Q13_2__differentiator+Q13_6__differentiator
+Q13,"'Important, and a differentiator'",Q13_2,Q13_7,0.7241,0.4922,23.2,5.3,True,0,0,,DS07:Q13_2__differentiator+Q13_7__differentiator
+Q13,"'Important, and a differentiator'",Q13_2,Q13_8,0.7241,0.3856,33.8,5.2,True,0,0,,DS07:Q13_2__differentiator+Q13_8__differentiator
+Q13,"'Important, and a differentiator'",Q13_2,Q13_9,0.7241,0.4451,27.9,5.3,True,0,0,,DS07:Q13_2__differentiator+Q13_9__differentiator
+Q13,"'Important, and a differentiator'",Q13_3,Q13_4,0.6301,0.4545,17.6,5.5,True,0,3,,DS07:Q13_3__differentiator+Q13_4__differentiator
+Q13,"'Important, and a differentiator'",Q13_3,Q13_5,0.6301,0.4828,14.7,5.5,True,0,4,,DS07:Q13_3__differentiator+Q13_5__differentiator
+Q13,"'Important, and a differentiator'",Q13_3,Q13_6,0.6301,0.4545,17.6,5.5,True,0,3,,DS07:Q13_3__differentiator+Q13_6__differentiator
+Q13,"'Important, and a differentiator'",Q13_3,Q13_7,0.6301,0.4922,13.8,5.5,True,0,4,,DS07:Q13_3__differentiator+Q13_7__differentiator
+Q13,"'Important, and a differentiator'",Q13_3,Q13_8,0.6301,0.3856,24.4,5.4,True,0,1,,DS07:Q13_3__differentiator+Q13_8__differentiator
+Q13,"'Important, and a differentiator'",Q13_3,Q13_9,0.6301,0.4451,18.5,5.5,True,0,3,,DS07:Q13_3__differentiator+Q13_9__differentiator
+Q13,"'Important, and a differentiator'",Q13_5,Q13_4,0.4828,0.4545,2.8,5.6,False,0,5,,DS07:Q13_4__differentiator+Q13_5__differentiator
+Q13,"'Important, and a differentiator'",Q13_4,Q13_6,0.4545,0.4545,0.0,5.6,False,0,17,,DS07:Q13_4__differentiator+Q13_6__differentiator
+Q13,"'Important, and a differentiator'",Q13_7,Q13_4,0.4922,0.4545,3.8,5.6,False,0,8,,DS07:Q13_4__differentiator+Q13_7__differentiator
+Q13,"'Important, and a differentiator'",Q13_4,Q13_8,0.4545,0.3856,6.9,5.5,False,0,5,,DS07:Q13_4__differentiator+Q13_8__differentiator
+Q13,"'Important, and a differentiator'",Q13_4,Q13_9,0.4545,0.4451,0.9,5.6,False,0,11,,DS07:Q13_4__differentiator+Q13_9__differentiator
+Q13,"'Important, and a differentiator'",Q13_5,Q13_6,0.4828,0.4545,2.8,5.6,False,0,8,,DS07:Q13_5__differentiator+Q13_6__differentiator
+Q13,"'Important, and a differentiator'",Q13_7,Q13_5,0.4922,0.4828,0.9,5.6,False,0,17,,DS07:Q13_5__differentiator+Q13_7__differentiator
+Q13,"'Important, and a differentiator'",Q13_5,Q13_8,0.4828,0.3856,9.7,5.5,False,0,3,,DS07:Q13_5__differentiator+Q13_8__differentiator
+Q13,"'Important, and a differentiator'",Q13_5,Q13_9,0.4828,0.4451,3.8,5.6,False,0,9,,DS07:Q13_5__differentiator+Q13_9__differentiator
+Q13,"'Important, and a differentiator'",Q13_7,Q13_6,0.4922,0.4545,3.8,5.6,False,0,13,,DS07:Q13_6__differentiator+Q13_7__differentiator
+Q13,"'Important, and a differentiator'",Q13_6,Q13_8,0.4545,0.3856,6.9,5.5,False,0,4,,DS07:Q13_6__differentiator+Q13_8__differentiator
+Q13,"'Important, and a differentiator'",Q13_6,Q13_9,0.4545,0.4451,0.9,5.6,False,0,16,,DS07:Q13_6__differentiator+Q13_9__differentiator
+Q13,"'Important, and a differentiator'",Q13_7,Q13_8,0.4922,0.3856,10.7,5.5,False,0,4,,DS07:Q13_7__differentiator+Q13_8__differentiator
+Q13,"'Important, and a differentiator'",Q13_7,Q13_9,0.4922,0.4451,4.7,5.6,False,0,7,,DS07:Q13_7__differentiator+Q13_9__differentiator
+Q13,"'Important, and a differentiator'",Q13_9,Q13_8,0.4451,0.3856,5.9,5.5,False,0,9,,DS07:Q13_8__differentiator+Q13_9__differentiator
+Q15,chosen,Q15_1,Q15_2,0.4734,0.4232,5.0,5.6,False,0,6,,DS07:Q15_1+Q15_2
+Q15,chosen,Q15_1,Q15_3,0.4734,0.2727,20.1,5.3,True,0,1,,DS07:Q15_1+Q15_3
+Q15,chosen,Q15_1,Q15_4,0.4734,0.2571,21.6,5.2,True,0,0,,DS07:Q15_1+Q15_4
+Q15,chosen,Q15_1,Q15_5,0.4734,0.2382,23.5,5.2,True,0,0,,DS07:Q15_1+Q15_5
+Q15,chosen,Q15_1,Q15_6,0.4734,0.1191,35.4,4.6,True,0,0,,DS07:Q15_1+Q15_6
+Q15,chosen,Q15_2,Q15_3,0.4232,0.2727,15.1,5.3,True,0,1,,DS07:Q15_2+Q15_3
+Q15,chosen,Q15_2,Q15_4,0.4232,0.2571,16.6,5.2,True,0,1,,DS07:Q15_2+Q15_4
+Q15,chosen,Q15_2,Q15_5,0.4232,0.2382,18.5,5.2,True,0,1,,DS07:Q15_2+Q15_5
+Q15,chosen,Q15_2,Q15_6,0.4232,0.1191,30.4,4.6,True,0,0,,DS07:Q15_2+Q15_6
+Q15,chosen,Q15_3,Q15_4,0.2727,0.2571,1.6,4.9,False,0,9,,DS07:Q15_3+Q15_4
+Q15,chosen,Q15_3,Q15_5,0.2727,0.2382,3.5,4.9,False,0,8,,DS07:Q15_3+Q15_5
+Q15,chosen,Q15_3,Q15_6,0.2727,0.1191,15.4,4.3,True,0,1,,DS07:Q15_3+Q15_6
+Q15,chosen,Q15_4,Q15_5,0.2571,0.2382,1.9,4.8,False,0,12,,DS07:Q15_4+Q15_5
+Q15,chosen,Q15_4,Q15_6,0.2571,0.1191,13.8,4.3,True,0,0,,DS07:Q15_4+Q15_6
+Q15,chosen,Q15_5,Q15_6,0.2382,0.1191,11.9,4.2,True,0,2,,DS07:Q15_5+Q15_6
+Q19,very or somewhat important,Q19_1,Q19_2,0.8966,0.8496,4.7,3.7,False,0,6,,DS07:Q19_1__top2+Q19_2__top2
+Q19,very or somewhat important,Q19_1,Q19_3,0.8966,0.8402,5.6,3.8,False,0,6,,DS07:Q19_1__top2+Q19_3__top2
+Q19,very or somewhat important,Q19_1,Q19_5,0.8966,0.8025,9.4,3.9,True,0,0,,DS07:Q19_1__top2+Q19_5__top2
+Q19,very or somewhat important,Q19_1,Q19_6,0.8966,0.862,3.5,3.6,False,0,10,,DS07:Q19_1__top2+Q19_6__top2
+Q19,very or somewhat important,Q19_2,Q19_3,0.8496,0.8402,0.9,4.1,False,0,15,,DS07:Q19_2__top2+Q19_3__top2
+Q19,very or somewhat important,Q19_2,Q19_5,0.8496,0.8025,4.7,4.2,False,0,5,,DS07:Q19_2__top2+Q19_5__top2
+Q19,very or somewhat important,Q19_6,Q19_2,0.862,0.8496,1.2,3.9,False,0,14,,DS07:Q19_2__top2+Q19_6__top2
+Q19,very or somewhat important,Q19_3,Q19_5,0.8402,0.8025,3.8,4.3,False,0,8,,DS07:Q19_3__top2+Q19_5__top2
+Q19,very or somewhat important,Q19_6,Q19_3,0.862,0.8402,2.2,4.0,False,0,12,,DS07:Q19_3__top2+Q19_6__top2
+Q19,very or somewhat important,Q19_6,Q19_5,0.862,0.8025,5.9,4.2,False,0,2,,DS07:Q19_5__top2+Q19_6__top2

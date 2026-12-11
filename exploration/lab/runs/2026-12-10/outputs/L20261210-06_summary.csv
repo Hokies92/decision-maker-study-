@@ -1,0 +1,11 @@
+output_id,metric,value,note
+L20261210-06,bases,Q22 115; Q23 87; Q24 112; Q25 106,respondents with a codable answer
+L20261210-06,profile_Q22_team_best,Reliability 10%; Responsiveness 21%; Assurance 43%; Empathy 49%; Tangibles 3%,
+L20261210-06,profile_Q23_team_worst,Reliability 14%; Responsiveness 16%; Assurance 22%; Empathy 56%; Tangibles 6%,
+L20261210-06,profile_Q24_person_best,Reliability 4%; Responsiveness 27%; Assurance 28%; Empathy 54%; Tangibles 0%,
+L20261210-06,profile_Q25_person_worst,Reliability 2%; Responsiveness 17%; Assurance 23%; Empathy 60%; Tangibles 1%,
+L20261210-06,leading_dimension,Q22 Empathy; Q23 Empathy; Q24 Empathy; Q25 Empathy,most-written dimension per question
+L20261210-06,separated_contrasts,2,worst: team vs person: Reliability 14% vs 2%; team: best vs worst: Assurance 43% vs 22%
+L20261210-06,contrasts,20,4 contrasts × 5 dimensions; worst-case SE
+L20261210-06,level_contrasts_separated,1,"team vs person, within best or within worst"
+L20261210-06,frame_contrasts_separated,1,"best vs worst, within team or within person"

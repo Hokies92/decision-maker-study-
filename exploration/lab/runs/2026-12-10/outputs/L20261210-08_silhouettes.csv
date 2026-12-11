@@ -1,0 +1,14 @@
+question,k,silhouette,chosen,null_p95_best,null_median_best,beyond_null,ari,p_perm
+Q1,2,0.4094,True,0.4386,0.3287,False,,
+Q1,3,0.3303,False,0.4386,0.3287,,,
+Q1,4,0.21,False,0.4386,0.3287,,,
+Q1,5,0.1684,False,0.4386,0.3287,,,
+Q1,6,0.142,False,0.4386,0.3287,,,
+Q11,2,0.4062,True,0.476,0.3556,False,,
+Q11,3,0.2506,False,0.476,0.3556,,,
+Q11,4,0.1562,False,0.476,0.3556,,,
+Q11,5,0.1946,False,0.476,0.3556,,,
+Q11,6,0.1439,False,0.476,0.3556,,,
+Q1 vs Q11 (adjusted Rand),best,,,,,,-0.0344,1.0
+Q1 vs Q11 (adjusted Rand),2,,,,,,-0.0344,1.0
+Q1 vs Q11 (adjusted Rand),3,,,,,,-0.0631,1.0

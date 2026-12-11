@@ -1,0 +1,11 @@
+output_id,metric,value,note
+L20261210-08,Q1_small_cluster_profile,"Germany (Headquarters country): Q1_6 7% vs median 38%, Q1_1 46% vs median 24%",two items where each small-cluster group sits furthest from the median group
+L20261210-08,Q1_best_k,2,mean silhouette 0.409; null p95 0.439 (median 0.329); beyond null: False
+L20261210-08,Q1_cluster_sizes,cluster 1 38; cluster 2 1,groups per cluster
+L20261210-08,Q1_small_clusters,Germany (Headquarters country) (cluster 2),members of clusters with <= 3 groups
+L20261210-08,Q11_small_cluster_profile,"Vice president (Level — business decision-makers): Q11_2 13% vs median 40%, Q11_4 67% vs median 48%; Vice president (Level — combined): Q11_2 26% vs median 40%, Q11_3 76% vs median 63%",two items where each small-cluster group sits furthest from the median group
+L20261210-08,Q11_best_k,2,mean silhouette 0.406; null p95 0.476 (median 0.356); beyond null: False
+L20261210-08,Q11_cluster_sizes,cluster 1 2; cluster 2 37,groups per cluster
+L20261210-08,Q11_small_clusters,Vice president (Level — business decision-makers) (cluster 1); Vice president (Level — combined) (cluster 1),members of clusters with <= 3 groups
+L20261210-08,ari,k best: ARI -0.034 (p 1.000); k 2: ARI -0.034 (p 1.000); k 3: ARI -0.063 (p 1.000),agreement of the Q1 and Q11 partitions; 0 = no more than chance
+L20261210-08,groups,39,"groups with n >= 25 in non-overlapping, tabulated dimensions"

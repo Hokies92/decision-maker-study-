@@ -1,0 +1,25 @@
+code,polarity,side_INFERRED,label,frame,respondents,answers,base_respondents,share_of_base,items,combo_id
+B-INSIGHT,+,effective,Brings insight and ideas (+),differentiator,18,18,289,0.0623,Q21,QL02:CODE:behaviour
+B-INSIGHT,+,effective,Brings insight and ideas (+),best,22,22,160,0.1375,Q22; Q24,QL02:CODE:behaviour
+B-INSIGHT,+,effective,Brings insight and ideas (+),worst,0,0,138,0.0,—,QL02:CODE:behaviour
+L13,none,effective,Being taught something,differentiator,3,3,289,0.0104,Q21,QL02:CODE:lexicon
+L13,none,effective,Being taught something,best,5,5,160,0.0312,Q22; Q24,QL02:CODE:lexicon
+L13,none,effective,Being taught something,worst,0,0,138,0.0,—,QL02:CODE:lexicon
+B-INSIGHT,-,ineffective,Brings insight and ideas (−),differentiator,0,0,289,0.0,—,QL02:CODE:behaviour
+B-INSIGHT,-,ineffective,Brings insight and ideas (−),best,1,1,160,0.0063,Q22,QL02:CODE:behaviour
+B-INSIGHT,-,ineffective,Brings insight and ideas (−),worst,9,9,138,0.0652,Q23; Q25,QL02:CODE:behaviour
+L28,none,ineffective,Being condescended to,differentiator,1,1,289,0.0035,Q21,QL02:CODE:lexicon
+L28,none,ineffective,Being condescended to,best,0,0,160,0.0,—,QL02:CODE:lexicon
+L28,none,ineffective,Being condescended to,worst,8,9,138,0.058,Q23; Q25,QL02:CODE:lexicon
+B-RESPECT,-,ineffective,Treats me with respect (−),differentiator,0,0,289,0.0,—,QL02:CODE:behaviour
+B-RESPECT,-,ineffective,Treats me with respect (−),best,0,0,160,0.0,—,QL02:CODE:behaviour
+B-RESPECT,-,ineffective,Treats me with respect (−),worst,17,18,138,0.1232,Q23; Q25,QL02:CODE:behaviour
+B-LISTENS,-,ineffective,Listens (−),differentiator,0,0,289,0.0,—,QL02:CODE:behaviour
+B-LISTENS,-,ineffective,Listens (−),best,0,0,160,0.0,—,QL02:CODE:behaviour
+B-LISTENS,-,ineffective,Listens (−),worst,10,11,138,0.0725,Q23; Q25,QL02:CODE:behaviour
+FAMILY,,effective,any effective teaching incident,differentiator,18,18,289,0.0623,Q21,QL02:CODE:behaviour; QL02:CODE:lexicon
+FAMILY,,effective,any effective teaching incident,best,22,23,160,0.1375,Q22; Q24,QL02:CODE:behaviour; QL02:CODE:lexicon
+FAMILY,,effective,any effective teaching incident,worst,0,0,138,0.0,—,QL02:CODE:behaviour; QL02:CODE:lexicon
+FAMILY,,ineffective,any ineffective teaching incident,differentiator,1,1,289,0.0035,Q21,QL02:CODE:behaviour; QL02:CODE:lexicon
+FAMILY,,ineffective,any ineffective teaching incident,best,1,1,160,0.0063,Q22,QL02:CODE:behaviour; QL02:CODE:lexicon
+FAMILY,,ineffective,any ineffective teaching incident,worst,31,35,138,0.2246,Q23; Q25,QL02:CODE:behaviour; QL02:CODE:lexicon

@@ -1,0 +1,13 @@
+code,polarity,label,answer_id,respid,item,frame,text_VERBATIM
+B-INSIGHT,+,Brings insight and ideas (+),Q21-R194,1755,Q21,differentiator,vision
+B-INSIGHT,+,Brings insight and ideas (+),Q21-R258,2313,Q21,differentiator,Vision
+L13,none,Being taught something,Q21-R179,1567,Q21,differentiator,find innovative ways to solve the problem
+L13,none,Being taught something,Q21-R006,112,Q21,differentiator,They understand my specific business and have ideas for solutions.
+B-INSIGHT,-,Brings insight and ideas (−),Q25-R279,2669,Q25,worst,Product specialist  Too narrow
+B-INSIGHT,-,Brings insight and ideas (−),Q25-R147,1264,Q25,worst,product specialists are limited to just their product
+L28,none,Being condescended to,Q23-R226,2100,Q23,worst,oracle is too expensive and arrogant
+L28,none,Being condescended to,Q23-R123,1077,Q23,worst,Microsoft: impersonal; DHL: overly confident in its efficiency; Free: does not understand anything about companies
+B-RESPECT,-,Treats me with respect (−),Q25-R122,1074,Q25,worst,"young, ignorant hot-shots"
+B-RESPECT,-,Treats me with respect (−),Q23-R226,2100,Q23,worst,oracle is too expensive and arrogant
+B-LISTENS,-,Listens (−),Q25-R018,227,Q25,worst,Sales - doesn't listen
+B-LISTENS,-,Listens (−),Q25-R178,1564,Q25,worst,"Don't listen, just talk."

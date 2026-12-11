@@ -1,0 +1,13 @@
+output_id,metric,value,note
+L20261210-03,items,50,one-answer or grid survey items with an IN02 engine combination
+L20261210-03,sellsto_cells,250,5 groups × 50 items
+L20261210-03,sellsto_beyond_null_p95,7,expected by chance ≈ 12.5 (5%)
+L20261210-03,sellsto_significant_bh,0,none
+L20261210-03,sellsto_by_group,"Exclusively consumers 0 of 50; Mostly consumers, but some businesses 0 of 50; Consumers and businesses roughly equally 1 of 50; Mostly businesses 1 of 50; Exclusively businesses 5 of 50","items beyond the null 95th percentile, by group"
+L20261210-03,sellsto_top_ratio,Consumers and businesses roughly equally: Q3_5 ×5.9; Exclusively businesses: Q3_4 ×5.0; Mostly businesses: Q4_3 ×4.2; Exclusively consumers: Q13_2 ×4.2; Exclusively businesses: Q12_5 ×3.8; Exclusively consumers: Q10 ×3.3,largest divergence relative to the null median
+L20261210-03,sellsto_line_rank,9 of 11,share of cells beyond null p95: 0.028; lines ranked by that share
+L20261210-03,lines_by_share_beyond_p95,Headquarters country 0.165; Headquarters region 0.110; Level — IT decision-makers 0.093; Level — combined 0.080; Frequency of contact with salespeople 0.073; Company revenue 0.065; Industry — 7 groups 0.033; Level — business decision-makers 0.033; Company's own customers (B2B/B2C) 0.028; Company employees 0.027; Function (IT vs business) 0.000,every non-overlapping dimension (reference)
+L20261210-03,significant_bh_all_lines,0,"of 1950 group × item cells, corrected together"
+L20261210-03,beyond_p95_by_gate_all_lines,Baseline 2 of 39 (5.1%); Access 61 of 468 (13.0%); Agree 20 of 351 (5.7%); Vision 30 of 819 (3.7%); Case 11 of 273 (4.0%),"every line together, by gate of the item"
+L20261210-03,beyond_p95_by_gate_geography,Baseline 0 of 6 (0.0%); Access 23 of 72 (31.9%); Agree 9 of 54 (16.7%); Vision 7 of 126 (5.6%); Case 5 of 42 (11.9%),"headquarters country and region, by gate of the item"
+L20261210-03,exclusively_businesses_items,Q3_4 ×5.0; Q3_5 ×3.2; Q12_5 ×3.8; Q12_7 ×3.1; Q17 ×2.4,items beyond the null p95 for decision-makers whose companies sell only to businesses

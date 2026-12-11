@@ -1,0 +1,11 @@
+output_id,metric,value,note
+L20261210-05,base_respondents,differentiator 289; best 160; worst 138,respondents with at least one codable answer in the frame
+L20261210-05,effective_by_frame,differentiator 18 (6.2%); best 22 (13.8%); worst 0 (0.0%),respondents with any effective teaching incident
+L20261210-05,ineffective_by_frame,differentiator 1 (0.4%); best 1 (0.6%); worst 31 (22.5%),respondents with any ineffective teaching incident
+L20261210-05,effective_best_vs_worst,0.138 vs 0.000,worst-case SE 0.027; separated beyond 1.96 × SE: True
+L20261210-05,ineffective_worst_vs_best,0.225 vs 0.006,worst-case SE 0.042; separated beyond 1.96 × SE: True
+L20261210-05,codes_best,Brings insight and ideas (+) 22; Being taught something 5; Brings insight and ideas (−) 1; Being condescended to 0; Treats me with respect (−) 0; Listens (−) 0,respondents
+L20261210-05,codes_worst,Brings insight and ideas (+) 0; Being taught something 0; Brings insight and ideas (−) 9; Being condescended to 8; Treats me with respect (−) 17; Listens (−) 10,respondents
+L20261210-05,codes_differentiator,Brings insight and ideas (+) 18; Being taught something 3; Brings insight and ideas (−) 0; Being condescended to 1; Treats me with respect (−) 0; Listens (−) 0,respondents
+L20261210-05,l28_items,Q23; Q25,where 'being condescended to' is written among the worst
+L20261210-05,quotes,12,"shortest answers carrying each code (VERBATIM), in outputs/L20261210-05_quotes.csv"

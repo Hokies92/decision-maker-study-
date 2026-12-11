@@ -1,0 +1,12 @@
+dimension,dimension_name,groups,cells,beyond_p95,significant_bh_all,median_ratio,share_beyond_p95
+D-COUNTRY,Headquarters country,4,200,33,0,1.198,0.165
+D-REGION,Headquarters region,2,100,11,0,1.1179999999999999,0.11
+D-LEVEL-IT,Level — IT decision-makers,3,150,14,0,1.1045,0.0933
+D-LEVEL,Level — combined,4,200,16,0,1.0219999999999998,0.08
+D-CONTACTFREQ,Frequency of contact with salespeople,3,150,11,0,0.999,0.0733
+D-REVENUE,Company revenue,4,200,13,0,0.789,0.065
+D-INDUSTRY7,Industry — 7 groups,6,300,10,0,0.8105,0.0333
+D-LEVEL-BUS,Level — business decision-makers,3,150,5,0,0.9624999999999999,0.0333
+D-SELLSTO,Company's own customers (B2B/B2C),5,250,7,0,0.9285000000000001,0.028
+D-EMPLOYEES,Company employees,3,150,4,0,0.7364999999999999,0.0267
+D-FUNCTION,Function (IT vs business),2,100,0,0,0.6315,0.0

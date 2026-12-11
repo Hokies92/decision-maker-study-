@@ -1,0 +1,1082 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1293.699531pt" height="752.404102pt" viewBox="0 0 1293.699531 752.404102" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 752.404102 
+L 1293.699531 752.404102 
+L 1293.699531 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 147.96 648 
+L 492.905455 648 
+L 492.905455 93.6 
+L 147.96 93.6 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 492.905455 648 
+L 492.905455 93.6 
+" clip-path="url(#pe98e755ad4)" style="fill: none; stroke: #d9d9d9; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="m9a1ceb51b7" d="M 0 0 
+L 0 3.5 
+" style="stroke: #1a1a1a; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m9a1ceb51b7" x="492.905455" y="648" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="492.905455" y="662.597656" transform="rotate(-0 492.905455 662.597656)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 416.449408 648 
+L 416.449408 93.6 
+" clip-path="url(#pe98e755ad4)" style="fill: none; stroke: #d9d9d9; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m9a1ceb51b7" x="416.449408" y="648" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="416.449408" y="662.597656" transform="rotate(-0 416.449408 662.597656)">10</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 339.993362 648 
+L 339.993362 93.6 
+" clip-path="url(#pe98e755ad4)" style="fill: none; stroke: #d9d9d9; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m9a1ceb51b7" x="339.993362" y="648" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="339.993362" y="662.597656" transform="rotate(-0 339.993362 662.597656)">20</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 263.537316 648 
+L 263.537316 93.6 
+" clip-path="url(#pe98e755ad4)" style="fill: none; stroke: #d9d9d9; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m9a1ceb51b7" x="263.537316" y="648" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="263.537316" y="662.597656" transform="rotate(-0 263.537316 662.597656)">30</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 187.08127 648 
+L 187.08127 93.6 
+" clip-path="url(#pe98e755ad4)" style="fill: none; stroke: #d9d9d9; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m9a1ceb51b7" x="187.08127" y="648" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="187.08127" y="662.597656" transform="rotate(-0 187.08127 662.597656)">40</text>
+     </g>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="320.432727" y="676.598438" transform="rotate(-0 320.432727 676.598438)">Average-linkage distance (percentage points)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="text_7">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="499.905455" y="643.551761" transform="rotate(-0 499.905455 643.551761)">Germany (Headquarters country)</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="text_8">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="499.905455" y="629.336376" transform="rotate(-0 499.905455 629.336376)">France (Headquarters country)</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="text_9">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="499.905455" y="615.120992" transform="rotate(-0 499.905455 615.120992)">United Kingdom (Headquarters country)</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="text_10">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="499.905455" y="600.905607" transform="rotate(-0 499.905455 600.905607)">Exclusively consumers (Company's own customer…</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="text_11">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="499.905455" y="586.690222" transform="rotate(-0 499.905455 586.690222)">$750 million to $999.9 million (Company reven…</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="text_12">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="499.905455" y="572.474838" transform="rotate(-0 499.905455 572.474838)">Retail and Wholesale Trade (Industry — 7 grou…</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="text_13">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="499.905455" y="558.259453" transform="rotate(-0 499.905455 558.259453)">Mostly businesses (Company's own customers (B…</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="text_14">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="499.905455" y="544.044069" transform="rotate(-0 499.905455 544.044069)">C-level (Level — IT decision-makers)</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="text_15">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="499.905455" y="529.828684" transform="rotate(-0 499.905455 529.828684)">C-level (Level — combined)</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="text_16">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="499.905455" y="515.613299" transform="rotate(-0 499.905455 515.613299)">Exclusively businesses (Company's own custome…</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="text_17">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="499.905455" y="501.397915" transform="rotate(-0 499.905455 501.397915)">Manager (Level — IT decision-makers)</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="text_18">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="499.905455" y="487.18253" transform="rotate(-0 499.905455 487.18253)">Manager (Level — combined)</text>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="text_19">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="499.905455" y="472.967145" transform="rotate(-0 499.905455 472.967145)">Services (Industry — 7 groups)</text>
+     </g>
+    </g>
+    <g id="ytick_14">
+     <g id="text_20">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="499.905455" y="458.751761" transform="rotate(-0 499.905455 458.751761)">United States (Headquarters country)</text>
+     </g>
+    </g>
+    <g id="ytick_15">
+     <g id="text_21">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="499.905455" y="444.536376" transform="rotate(-0 499.905455 444.536376)">North America (Headquarters region)</text>
+     </g>
+    </g>
+    <g id="ytick_16">
+     <g id="text_22">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="499.905455" y="430.320992" transform="rotate(-0 499.905455 430.320992)">Once a week or more often (Frequency of conta…</text>
+     </g>
+    </g>
+    <g id="ytick_17">
+     <g id="text_23">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="499.905455" y="416.105607" transform="rotate(-0 499.905455 416.105607)">5,000 to 19,999 employees (Company employees)</text>
+     </g>
+    </g>
+    <g id="ytick_18">
+     <g id="text_24">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="499.905455" y="401.890222" transform="rotate(-0 499.905455 401.890222)">Manufacturing and HighTech (Industry — 7 grou…</text>
+     </g>
+    </g>
+    <g id="ytick_19">
+     <g id="text_25">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="499.905455" y="387.674838" transform="rotate(-0 499.905455 387.674838)">Director (Level — IT decision-makers)</text>
+     </g>
+    </g>
+    <g id="ytick_20">
+     <g id="text_26">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="499.905455" y="373.459453" transform="rotate(-0 499.905455 373.459453)">Between once a month and once a week (Frequen…</text>
+     </g>
+    </g>
+    <g id="ytick_21">
+     <g id="text_27">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="499.905455" y="359.244069" transform="rotate(-0 499.905455 359.244069)">ITDM (Function (IT vs business))</text>
+     </g>
+    </g>
+    <g id="ytick_22">
+     <g id="text_28">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="499.905455" y="345.028684" transform="rotate(-0 499.905455 345.028684)">Director (Level — combined)</text>
+     </g>
+    </g>
+    <g id="ytick_23">
+     <g id="text_29">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="499.905455" y="330.813299" transform="rotate(-0 499.905455 330.813299)">$1 billion to $4.9 billion (Company revenue)</text>
+     </g>
+    </g>
+    <g id="ytick_24">
+     <g id="text_30">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="499.905455" y="316.597915" transform="rotate(-0 499.905455 316.597915)">1,0000 to 4,999 employees (Company employees)</text>
+     </g>
+    </g>
+    <g id="ytick_25">
+     <g id="text_31">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="499.905455" y="302.38253" transform="rotate(-0 499.905455 302.38253)">Finance and Insurance (Industry — 7 groups)</text>
+     </g>
+    </g>
+    <g id="ytick_26">
+     <g id="text_32">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="499.905455" y="288.167145" transform="rotate(-0 499.905455 288.167145)">Europe (Headquarters region)</text>
+     </g>
+    </g>
+    <g id="ytick_27">
+     <g id="text_33">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="499.905455" y="273.951761" transform="rotate(-0 499.905455 273.951761)">$10 billion or greater (Company revenue)</text>
+     </g>
+    </g>
+    <g id="ytick_28">
+     <g id="text_34">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="499.905455" y="259.736376" transform="rotate(-0 499.905455 259.736376)">20,000+ employees (Company employees)</text>
+     </g>
+    </g>
+    <g id="ytick_29">
+     <g id="text_35">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="499.905455" y="245.520992" transform="rotate(-0 499.905455 245.520992)">Consumers and businesses roughly equally (Com…</text>
+     </g>
+    </g>
+    <g id="ytick_30">
+     <g id="text_36">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="499.905455" y="231.305607" transform="rotate(-0 499.905455 231.305607)">Director (Level — business decision-makers)</text>
+     </g>
+    </g>
+    <g id="ytick_31">
+     <g id="text_37">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="499.905455" y="217.090222" transform="rotate(-0 499.905455 217.090222)">BDM (Function (IT vs business))</text>
+     </g>
+    </g>
+    <g id="ytick_32">
+     <g id="text_38">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="499.905455" y="202.874838" transform="rotate(-0 499.905455 202.874838)">Between once a quarter or once a month (Frequ…</text>
+     </g>
+    </g>
+    <g id="ytick_33">
+     <g id="text_39">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="499.905455" y="188.659453" transform="rotate(-0 499.905455 188.659453)">Utilities and Telecommunications (Industry —…</text>
+     </g>
+    </g>
+    <g id="ytick_34">
+     <g id="text_40">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="499.905455" y="174.444069" transform="rotate(-0 499.905455 174.444069)">Vice president (Level — business decision-mak…</text>
+     </g>
+    </g>
+    <g id="ytick_35">
+     <g id="text_41">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="499.905455" y="160.228684" transform="rotate(-0 499.905455 160.228684)">Vice president (Level — combined)</text>
+     </g>
+    </g>
+    <g id="ytick_36">
+     <g id="text_42">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="499.905455" y="146.013299" transform="rotate(-0 499.905455 146.013299)">Mostly consumers, but some businesses (Compan…</text>
+     </g>
+    </g>
+    <g id="ytick_37">
+     <g id="text_43">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="499.905455" y="131.797915" transform="rotate(-0 499.905455 131.797915)">Manager (Level — business decision-makers)</text>
+     </g>
+    </g>
+    <g id="ytick_38">
+     <g id="text_44">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="499.905455" y="117.58253" transform="rotate(-0 499.905455 117.58253)">$5 billion to $9.9 billion (Company revenue)</text>
+     </g>
+    </g>
+    <g id="ytick_39">
+     <g id="text_45">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="499.905455" y="103.367145" transform="rotate(-0 499.905455 103.367145)">Public Sector (Industry — 7 groups)</text>
+     </g>
+    </g>
+   </g>
+   <g id="LineCollection_1">
+    <path d="M 492.905455 612.461538 
+L 305.7008 612.461538 
+L 305.7008 598.246154 
+L 492.905455 598.246154 
+" clip-path="url(#pe98e755ad4)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 492.905455 541.384615 
+L 386.848379 541.384615 
+L 386.848379 527.169231 
+L 492.905455 527.169231 
+" clip-path="url(#pe98e755ad4)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 492.905455 555.6 
+L 375.501221 555.6 
+L 375.501221 534.276923 
+L 386.848379 534.276923 
+" clip-path="url(#pe98e755ad4)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 492.905455 569.815385 
+L 344.897642 569.815385 
+L 344.897642 544.938462 
+L 375.501221 544.938462 
+" clip-path="url(#pe98e755ad4)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 492.905455 584.030769 
+L 320.844093 584.030769 
+L 320.844093 557.376923 
+L 344.897642 557.376923 
+" clip-path="url(#pe98e755ad4)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 492.905455 498.738462 
+L 414.684193 498.738462 
+L 414.684193 484.523077 
+L 492.905455 484.523077 
+" clip-path="url(#pe98e755ad4)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 492.905455 456.092308 
+L 475.283373 456.092308 
+L 475.283373 441.876923 
+L 492.905455 441.876923 
+" clip-path="url(#pe98e755ad4)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 492.905455 470.307692 
+L 412.488467 470.307692 
+L 412.488467 448.984615 
+L 475.283373 448.984615 
+" clip-path="url(#pe98e755ad4)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 414.684193 491.630769 
+L 367.103337 491.630769 
+L 367.103337 459.646154 
+L 412.488467 459.646154 
+" clip-path="url(#pe98e755ad4)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 492.905455 413.446154 
+L 402.722575 413.446154 
+L 402.722575 399.230769 
+L 492.905455 399.230769 
+" clip-path="url(#pe98e755ad4)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 492.905455 427.661538 
+L 358.190016 427.661538 
+L 358.190016 406.338462 
+L 402.722575 406.338462 
+" clip-path="url(#pe98e755ad4)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 492.905455 356.584615 
+L 429.152572 356.584615 
+L 429.152572 342.369231 
+L 492.905455 342.369231 
+" clip-path="url(#pe98e755ad4)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 492.905455 370.8 
+L 406.292521 370.8 
+L 406.292521 349.476923 
+L 429.152572 349.476923 
+" clip-path="url(#pe98e755ad4)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 492.905455 385.015385 
+L 399.092449 385.015385 
+L 399.092449 360.138462 
+L 406.292521 360.138462 
+" clip-path="url(#pe98e755ad4)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 492.905455 328.153846 
+L 394.820095 328.153846 
+L 394.820095 313.938462 
+L 492.905455 313.938462 
+" clip-path="url(#pe98e755ad4)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 399.092449 372.576923 
+L 383.401083 372.576923 
+L 383.401083 321.046154 
+L 394.820095 321.046154 
+" clip-path="url(#pe98e755ad4)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 492.905455 271.292308 
+L 441.332238 271.292308 
+L 441.332238 257.076923 
+L 492.905455 257.076923 
+" clip-path="url(#pe98e755ad4)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 492.905455 214.430769 
+L 435.820378 214.430769 
+L 435.820378 200.215385 
+L 492.905455 200.215385 
+" clip-path="url(#pe98e755ad4)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 492.905455 228.646154 
+L 425.109858 228.646154 
+L 425.109858 207.323077 
+L 435.820378 207.323077 
+" clip-path="url(#pe98e755ad4)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 492.905455 242.861538 
+L 415.579018 242.861538 
+L 415.579018 217.984615 
+L 425.109858 217.984615 
+" clip-path="url(#pe98e755ad4)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 441.332238 264.184615 
+L 398.025479 264.184615 
+L 398.025479 230.423077 
+L 415.579018 230.423077 
+" clip-path="url(#pe98e755ad4)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 492.905455 285.507692 
+L 375.561077 285.507692 
+L 375.561077 247.303846 
+L 398.025479 247.303846 
+" clip-path="url(#pe98e755ad4)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 492.905455 299.723077 
+L 359.652389 299.723077 
+L 359.652389 266.405769 
+L 375.561077 266.405769 
+" clip-path="url(#pe98e755ad4)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 383.401083 346.811538 
+L 353.20672 346.811538 
+L 353.20672 283.064423 
+L 359.652389 283.064423 
+" clip-path="url(#pe98e755ad4)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 358.190016 417 
+L 349.447161 417 
+L 349.447161 314.937981 
+L 353.20672 314.937981 
+" clip-path="url(#pe98e755ad4)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 367.103337 475.638462 
+L 343.865956 475.638462 
+L 343.865956 365.96899 
+L 349.447161 365.96899 
+" clip-path="url(#pe98e755ad4)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 492.905455 171.784615 
+L 420.778221 171.784615 
+L 420.778221 157.569231 
+L 492.905455 157.569231 
+" clip-path="url(#pe98e755ad4)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 492.905455 186 
+L 336.273206 186 
+L 336.273206 164.676923 
+L 420.778221 164.676923 
+" clip-path="url(#pe98e755ad4)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 343.865956 420.803726 
+L 326.291831 420.803726 
+L 326.291831 175.338462 
+L 336.273206 175.338462 
+" clip-path="url(#pe98e755ad4)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 492.905455 512.953846 
+L 313.140055 512.953846 
+L 313.140055 298.071094 
+L 326.291831 298.071094 
+" clip-path="url(#pe98e755ad4)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 320.844093 570.703846 
+L 294.381372 570.703846 
+L 294.381372 405.51247 
+L 313.140055 405.51247 
+" clip-path="url(#pe98e755ad4)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 492.905455 114.923077 
+L 356.785239 114.923077 
+L 356.785239 100.707692 
+L 492.905455 100.707692 
+" clip-path="url(#pe98e755ad4)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 492.905455 129.138462 
+L 323.416564 129.138462 
+L 323.416564 107.815385 
+L 356.785239 107.815385 
+" clip-path="url(#pe98e755ad4)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 492.905455 143.353846 
+L 281.225971 143.353846 
+L 281.225971 118.476923 
+L 323.416564 118.476923 
+" clip-path="url(#pe98e755ad4)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 294.381372 488.108158 
+L 277.754227 488.108158 
+L 277.754227 130.915385 
+L 281.225971 130.915385 
+" clip-path="url(#pe98e755ad4)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 305.7008 605.353846 
+L 258.502074 605.353846 
+L 258.502074 309.511771 
+L 277.754227 309.511771 
+" clip-path="url(#pe98e755ad4)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 492.905455 626.676923 
+L 188.377196 626.676923 
+L 188.377196 457.432809 
+L 258.502074 457.432809 
+" clip-path="url(#pe98e755ad4)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 492.905455 640.892308 
+L 164.385974 640.892308 
+L 164.385974 542.054866 
+L 188.377196 542.054866 
+" clip-path="url(#pe98e755ad4)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 147.96 648 
+L 147.96 93.6 
+" style="fill: none; stroke: #1a1a1a; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 147.96 648 
+L 492.905455 648 
+" style="fill: none; stroke: #1a1a1a; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #1a1a1a" transform="translate(147.96 76.797539)">Baseline — Q1 'What qualities make a vendor a strategic, value-added provider?'</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #1a1a1a" transform="translate(147.96 87.6)">best k = 2, silhouette 0.41 vs null 95th pct 0.44 → within noise</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_5">
+    <path d="M 751.614545 648 
+L 1096.56 648 
+L 1096.56 93.6 
+L 751.614545 93.6 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 1096.56 648 
+L 1096.56 93.6 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #d9d9d9; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m9a1ceb51b7" x="1096.56" y="648" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_47">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="1096.56" y="662.597656" transform="rotate(-0 1096.56 662.597656)">0</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_13">
+      <path d="M 1048.439317 648 
+L 1048.439317 93.6 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #d9d9d9; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m9a1ceb51b7" x="1048.439317" y="648" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_48">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="1048.439317" y="662.597656" transform="rotate(-0 1048.439317 662.597656)">5</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_15">
+      <path d="M 1000.318635 648 
+L 1000.318635 93.6 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #d9d9d9; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m9a1ceb51b7" x="1000.318635" y="648" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_49">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="1000.318635" y="662.597656" transform="rotate(-0 1000.318635 662.597656)">10</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_17">
+      <path d="M 952.197952 648 
+L 952.197952 93.6 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #d9d9d9; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m9a1ceb51b7" x="952.197952" y="648" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_50">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="952.197952" y="662.597656" transform="rotate(-0 952.197952 662.597656)">15</text>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_19">
+      <path d="M 904.07727 648 
+L 904.07727 93.6 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #d9d9d9; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#m9a1ceb51b7" x="904.07727" y="648" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_51">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="904.07727" y="662.597656" transform="rotate(-0 904.07727 662.597656)">20</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_21">
+      <path d="M 855.956587 648 
+L 855.956587 93.6 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #d9d9d9; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#m9a1ceb51b7" x="855.956587" y="648" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_52">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="855.956587" y="662.597656" transform="rotate(-0 855.956587 662.597656)">25</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_23">
+      <path d="M 807.835905 648 
+L 807.835905 93.6 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #d9d9d9; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#m9a1ceb51b7" x="807.835905" y="648" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_53">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="807.835905" y="662.597656" transform="rotate(-0 807.835905 662.597656)">30</text>
+     </g>
+    </g>
+    <g id="xtick_13">
+     <g id="line2d_25">
+      <path d="M 759.715222 648 
+L 759.715222 93.6 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #d9d9d9; stroke-width: 0.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_26">
+      <g>
+       <use xlink:href="#m9a1ceb51b7" x="759.715222" y="648" style="fill: #1a1a1a; stroke: #1a1a1a; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_54">
+      <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="759.715222" y="662.597656" transform="rotate(-0 759.715222 662.597656)">35</text>
+     </g>
+    </g>
+    <g id="text_55">
+     <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1a1a1a" x="924.087273" y="676.598438" transform="rotate(-0 924.087273 676.598438)">Average-linkage distance (percentage points)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_40">
+     <g id="text_56">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="1103.56" y="643.551761" transform="rotate(-0 1103.56 643.551761)">Vice president (Level — business decision-mak…</text>
+     </g>
+    </g>
+    <g id="ytick_41">
+     <g id="text_57">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="1103.56" y="629.336376" transform="rotate(-0 1103.56 629.336376)">Vice president (Level — combined)</text>
+     </g>
+    </g>
+    <g id="ytick_42">
+     <g id="text_58">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="1103.56" y="615.120992" transform="rotate(-0 1103.56 615.120992)">Manager (Level — IT decision-makers)</text>
+     </g>
+    </g>
+    <g id="ytick_43">
+     <g id="text_59">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="1103.56" y="600.905607" transform="rotate(-0 1103.56 600.905607)">Manager (Level — business decision-makers)</text>
+     </g>
+    </g>
+    <g id="ytick_44">
+     <g id="text_60">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="1103.56" y="586.690222" transform="rotate(-0 1103.56 586.690222)">$750 million to $999.9 million (Company reven…</text>
+     </g>
+    </g>
+    <g id="ytick_45">
+     <g id="text_61">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="1103.56" y="572.474838" transform="rotate(-0 1103.56 572.474838)">Germany (Headquarters country)</text>
+     </g>
+    </g>
+    <g id="ytick_46">
+     <g id="text_62">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="1103.56" y="558.259453" transform="rotate(-0 1103.56 558.259453)">Retail and Wholesale Trade (Industry — 7 grou…</text>
+     </g>
+    </g>
+    <g id="ytick_47">
+     <g id="text_63">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="1103.56" y="544.044069" transform="rotate(-0 1103.56 544.044069)">Finance and Insurance (Industry — 7 groups)</text>
+     </g>
+    </g>
+    <g id="ytick_48">
+     <g id="text_64">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="1103.56" y="529.828684" transform="rotate(-0 1103.56 529.828684)">France (Headquarters country)</text>
+     </g>
+    </g>
+    <g id="ytick_49">
+     <g id="text_65">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="1103.56" y="515.613299" transform="rotate(-0 1103.56 515.613299)">Manager (Level — combined)</text>
+     </g>
+    </g>
+    <g id="ytick_50">
+     <g id="text_66">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="1103.56" y="501.397915" transform="rotate(-0 1103.56 501.397915)">Utilities and Telecommunications (Industry —…</text>
+     </g>
+    </g>
+    <g id="ytick_51">
+     <g id="text_67">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="1103.56" y="487.18253" transform="rotate(-0 1103.56 487.18253)">C-level (Level — IT decision-makers)</text>
+     </g>
+    </g>
+    <g id="ytick_52">
+     <g id="text_68">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="1103.56" y="472.967145" transform="rotate(-0 1103.56 472.967145)">C-level (Level — combined)</text>
+     </g>
+    </g>
+    <g id="ytick_53">
+     <g id="text_69">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="1103.56" y="458.751761" transform="rotate(-0 1103.56 458.751761)">Mostly consumers, but some businesses (Compan…</text>
+     </g>
+    </g>
+    <g id="ytick_54">
+     <g id="text_70">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="1103.56" y="444.536376" transform="rotate(-0 1103.56 444.536376)">Europe (Headquarters region)</text>
+     </g>
+    </g>
+    <g id="ytick_55">
+     <g id="text_71">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="1103.56" y="430.320992" transform="rotate(-0 1103.56 430.320992)">Consumers and businesses roughly equally (Com…</text>
+     </g>
+    </g>
+    <g id="ytick_56">
+     <g id="text_72">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="1103.56" y="416.105607" transform="rotate(-0 1103.56 416.105607)">1,0000 to 4,999 employees (Company employees)</text>
+     </g>
+    </g>
+    <g id="ytick_57">
+     <g id="text_73">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="1103.56" y="401.890222" transform="rotate(-0 1103.56 401.890222)">ITDM (Function (IT vs business))</text>
+     </g>
+    </g>
+    <g id="ytick_58">
+     <g id="text_74">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="1103.56" y="387.674838" transform="rotate(-0 1103.56 387.674838)">Between once a month and once a week (Frequen…</text>
+     </g>
+    </g>
+    <g id="ytick_59">
+     <g id="text_75">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="1103.56" y="373.459453" transform="rotate(-0 1103.56 373.459453)">Director (Level — IT decision-makers)</text>
+     </g>
+    </g>
+    <g id="ytick_60">
+     <g id="text_76">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="1103.56" y="359.244069" transform="rotate(-0 1103.56 359.244069)">United Kingdom (Headquarters country)</text>
+     </g>
+    </g>
+    <g id="ytick_61">
+     <g id="text_77">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="1103.56" y="345.028684" transform="rotate(-0 1103.56 345.028684)">Services (Industry — 7 groups)</text>
+     </g>
+    </g>
+    <g id="ytick_62">
+     <g id="text_78">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="1103.56" y="330.813299" transform="rotate(-0 1103.56 330.813299)">$10 billion or greater (Company revenue)</text>
+     </g>
+    </g>
+    <g id="ytick_63">
+     <g id="text_79">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="1103.56" y="316.597915" transform="rotate(-0 1103.56 316.597915)">20,000+ employees (Company employees)</text>
+     </g>
+    </g>
+    <g id="ytick_64">
+     <g id="text_80">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="1103.56" y="302.38253" transform="rotate(-0 1103.56 302.38253)">$1 billion to $4.9 billion (Company revenue)</text>
+     </g>
+    </g>
+    <g id="ytick_65">
+     <g id="text_81">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="1103.56" y="288.167145" transform="rotate(-0 1103.56 288.167145)">United States (Headquarters country)</text>
+     </g>
+    </g>
+    <g id="ytick_66">
+     <g id="text_82">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="1103.56" y="273.951761" transform="rotate(-0 1103.56 273.951761)">North America (Headquarters region)</text>
+     </g>
+    </g>
+    <g id="ytick_67">
+     <g id="text_83">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="1103.56" y="259.736376" transform="rotate(-0 1103.56 259.736376)">Exclusively businesses (Company's own custome…</text>
+     </g>
+    </g>
+    <g id="ytick_68">
+     <g id="text_84">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="1103.56" y="245.520992" transform="rotate(-0 1103.56 245.520992)">Director (Level — combined)</text>
+     </g>
+    </g>
+    <g id="ytick_69">
+     <g id="text_85">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="1103.56" y="231.305607" transform="rotate(-0 1103.56 231.305607)">Manufacturing and HighTech (Industry — 7 grou…</text>
+     </g>
+    </g>
+    <g id="ytick_70">
+     <g id="text_86">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="1103.56" y="217.090222" transform="rotate(-0 1103.56 217.090222)">5,000 to 19,999 employees (Company employees)</text>
+     </g>
+    </g>
+    <g id="ytick_71">
+     <g id="text_87">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="1103.56" y="202.874838" transform="rotate(-0 1103.56 202.874838)">Between once a quarter or once a month (Frequ…</text>
+     </g>
+    </g>
+    <g id="ytick_72">
+     <g id="text_88">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="1103.56" y="188.659453" transform="rotate(-0 1103.56 188.659453)">Exclusively consumers (Company's own customer…</text>
+     </g>
+    </g>
+    <g id="ytick_73">
+     <g id="text_89">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="1103.56" y="174.444069" transform="rotate(-0 1103.56 174.444069)">Public Sector (Industry — 7 groups)</text>
+     </g>
+    </g>
+    <g id="ytick_74">
+     <g id="text_90">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="1103.56" y="160.228684" transform="rotate(-0 1103.56 160.228684)">Director (Level — business decision-makers)</text>
+     </g>
+    </g>
+    <g id="ytick_75">
+     <g id="text_91">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="1103.56" y="146.013299" transform="rotate(-0 1103.56 146.013299)">$5 billion to $9.9 billion (Company revenue)</text>
+     </g>
+    </g>
+    <g id="ytick_76">
+     <g id="text_92">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="1103.56" y="131.797915" transform="rotate(-0 1103.56 131.797915)">Mostly businesses (Company's own customers (B…</text>
+     </g>
+    </g>
+    <g id="ytick_77">
+     <g id="text_93">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="1103.56" y="117.58253" transform="rotate(-0 1103.56 117.58253)">BDM (Function (IT vs business))</text>
+     </g>
+    </g>
+    <g id="ytick_78">
+     <g id="text_94">
+      <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="1103.56" y="103.367145" transform="rotate(-0 1103.56 103.367145)">Once a week or more often (Frequency of conta…</text>
+     </g>
+    </g>
+   </g>
+   <g id="LineCollection_2">
+    <path d="M 1096.56 640.892308 
+L 910.562438 640.892308 
+L 910.562438 626.676923 
+L 1096.56 626.676923 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 1096.56 584.030769 
+L 993.762914 584.030769 
+L 993.762914 569.815385 
+L 1096.56 569.815385 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 1096.56 512.953846 
+L 1028.872619 512.953846 
+L 1028.872619 498.738462 
+L 1096.56 498.738462 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 1096.56 527.169231 
+L 986.923415 527.169231 
+L 986.923415 505.846154 
+L 1028.872619 505.846154 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 1096.56 541.384615 
+L 959.372692 541.384615 
+L 959.372692 516.507692 
+L 986.923415 516.507692 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 1096.56 484.523077 
+L 992.574601 484.523077 
+L 992.574601 470.307692 
+L 1096.56 470.307692 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 1096.56 441.876923 
+L 1034.819083 441.876923 
+L 1034.819083 427.661538 
+L 1096.56 427.661538 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 1096.56 399.230769 
+L 1046.10134 399.230769 
+L 1046.10134 385.015385 
+L 1096.56 385.015385 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 1096.56 413.446154 
+L 1013.229509 413.446154 
+L 1013.229509 392.123077 
+L 1046.10134 392.123077 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 1034.819083 434.769231 
+L 993.060806 434.769231 
+L 993.060806 402.784615 
+L 1013.229509 402.784615 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 1096.56 456.092308 
+L 987.425437 456.092308 
+L 987.425437 418.776923 
+L 993.060806 418.776923 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 992.574601 477.415385 
+L 958.210849 477.415385 
+L 958.210849 437.434615 
+L 987.425437 437.434615 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 959.372692 528.946154 
+L 937.823717 528.946154 
+L 937.823717 457.425 
+L 958.210849 457.425 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 1096.56 555.6 
+L 907.63852 555.6 
+L 907.63852 493.185577 
+L 937.823717 493.185577 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 993.762914 576.923077 
+L 896.511683 576.923077 
+L 896.511683 524.392788 
+L 907.63852 524.392788 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 1096.56 328.153846 
+L 1067.647358 328.153846 
+L 1067.647358 313.938462 
+L 1096.56 313.938462 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 1096.56 342.369231 
+L 1003.453862 342.369231 
+L 1003.453862 321.046154 
+L 1067.647358 321.046154 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 1096.56 356.584615 
+L 978.608554 356.584615 
+L 978.608554 331.707692 
+L 1003.453862 331.707692 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 1096.56 285.507692 
+L 1077.641043 285.507692 
+L 1077.641043 271.292308 
+L 1096.56 271.292308 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 1096.56 242.861538 
+L 1025.8651 242.861538 
+L 1025.8651 228.646154 
+L 1096.56 228.646154 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 1096.56 257.076923 
+L 1012.020864 257.076923 
+L 1012.020864 235.753846 
+L 1025.8651 235.753846 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 1077.641043 278.4 
+L 1004.55854 278.4 
+L 1004.55854 246.415385 
+L 1012.020864 246.415385 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 1096.56 299.723077 
+L 998.982523 299.723077 
+L 998.982523 262.407692 
+L 1004.55854 262.407692 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 1096.56 200.215385 
+L 1044.158278 200.215385 
+L 1044.158278 186 
+L 1096.56 186 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 1096.56 214.430769 
+L 994.919742 214.430769 
+L 994.919742 193.107692 
+L 1044.158278 193.107692 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 998.982523 281.065385 
+L 970.947129 281.065385 
+L 970.947129 203.769231 
+L 994.919742 203.769231 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 978.608554 344.146154 
+L 964.319701 344.146154 
+L 964.319701 242.417308 
+L 970.947129 242.417308 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 1096.56 114.923077 
+L 1037.638116 114.923077 
+L 1037.638116 100.707692 
+L 1096.56 100.707692 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 1096.56 129.138462 
+L 1024.298566 129.138462 
+L 1024.298566 107.815385 
+L 1037.638116 107.815385 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 1096.56 143.353846 
+L 979.599033 143.353846 
+L 979.599033 118.476923 
+L 1024.298566 118.476923 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 1096.56 157.569231 
+L 957.823984 157.569231 
+L 957.823984 130.915385 
+L 979.599033 130.915385 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 1096.56 171.784615 
+L 943.557954 171.784615 
+L 943.557954 144.242308 
+L 957.823984 144.242308 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 964.319701 293.281731 
+L 932.59121 293.281731 
+L 932.59121 158.013462 
+L 943.557954 158.013462 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 1096.56 370.8 
+L 887.258324 370.8 
+L 887.258324 225.647596 
+L 932.59121 225.647596 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 896.511683 550.657933 
+L 885.520931 550.657933 
+L 885.520931 298.223798 
+L 887.258324 298.223798 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 1096.56 598.246154 
+L 845.322295 598.246154 
+L 845.322295 424.440865 
+L 885.520931 424.440865 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 1096.56 612.461538 
+L 814.118161 612.461538 
+L 814.118161 511.34351 
+L 845.322295 511.34351 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+    <path d="M 910.562438 633.784615 
+L 768.040519 633.784615 
+L 768.040519 561.902524 
+L 814.118161 561.902524 
+" clip-path="url(#pc4f97c7446)" style="fill: none; stroke: #1a1a1a; stroke-width: 1.5"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 751.614545 648 
+L 751.614545 93.6 
+" style="fill: none; stroke: #1a1a1a; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 751.614545 648 
+L 1096.56 648 
+" style="fill: none; stroke: #1a1a1a; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_95">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #1a1a1a" transform="translate(751.614545 76.797539)">Agree — Q11 'What would you consider a valuable meeting with a vendor sales pe…</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #1a1a1a" transform="translate(751.614545 87.6)">best k = 2, silhouette 0.41 vs null 95th pct 0.48 → within noise</text>
+   </g>
+  </g>
+  <g id="text_96">
+   <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #1a1a1a" x="7.2" y="15.178359" transform="rotate(-0 7.2 15.178359)">Do decision-makers fall into types by what they value? Adjusted Rand between the two partitions: k best -0.03 (p 1.00); k 2 -0.03 (p 1.00); k 3 -0.06 (p 1.00)</text>
+  </g>
+  <g id="text_97">
+   <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; fill: #5f5f5f" transform="translate(7.2 733.649561)">L20261210-08 · CM02 cohort profile clustering (Kaufman &amp; Rousseeuw 1990), adjusted Rand (Hubert &amp; Arabie 1985) · data outputs/L20261210-08_clusters.csv, outputs/L20261210-08_silhouettes.csv · null: 300 redraws per question at each group's n from the all-respondent shares (items independent) · groups share people across</text>
+   <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; fill: #5f5f5f" transform="translate(7.2 742.651611)">dimensions (R07) · readings INFERRED</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pe98e755ad4">
+   <rect x="147.96" y="93.6" width="344.945455" height="554.4"/>
+  </clipPath>
+  <clipPath id="pc4f97c7446">
+   <rect x="751.614545" y="93.6" width="344.945455" height="554.4"/>
+  </clipPath>
+ </defs>
+</svg>
