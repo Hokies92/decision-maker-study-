@@ -1,0 +1,10 @@
+output_id,metric,value,note
+L20261210-02,q7_4_by_level,Manager 0.216; Director 0.305; Vice president 0.309; C-level 0.385,manager → director → vice president → C-level; share choosing Q7_4
+L20261210-02,q7_4_level_trend,z 1.94; p 0.0525; p_BH 0.5770,"departure from trend chi2 0.53 on 2 df, p 0.767; min expected 12.51"
+L20261210-02,q7_4_c_level_vs_manager,0.385 vs 0.216,Wilson 95%: C-level 0.265–0.520; manager 0.138–0.323
+L20261210-02,tests,11,11 with every expected count >= 5 (R15); corrected together (Benjamini–Hochberg)
+L20261210-02,level_trends_significant_bh,0,none
+L20261210-02,level_trends_all,Q7_1 z +0.69; Q7_2 z +0.68; Q7_3 z +0.71; Q7_4 z +1.94; Q7_5 z -0.50; Q7_6 z -0.09; Q7_7 z +0.43,sign = direction up the org chart (+ = more at higher levels)
+L20261210-02,departures_significant_bh,0,none
+L20261210-02,q7_4_other_lines,"Company employees: z +1.20, p_BH 0.813; Company revenue: z +0.50, p_BH 0.813; Frequency of contact with salespeople: z +0.07, p_BH 0.948; Company's own customers (B2B/B2C): z -0.58, p_BH 0.813",Q7_4 along the other ordered lines
+L20261210-02,smallest_p_bh,0.5770,Q7_4 along Level — combined

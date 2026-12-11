@@ -1,0 +1,12 @@
+output_id,metric,value,note
+L20261209-06,items,47,"ordinal items asked of all 319 (one-answer and grid), Baseline to Case"
+L20261209-06,consensus_range,0.4843 to 0.7618,"Tastle–Wierman, all 319"
+L20261209-06,by_gate_median,Baseline 0.650 (1 items); Access 0.595 (10 items); Agree 0.720 (9 items); Vision 0.646 (21 items); Case 0.668 (6 items),median consensus of the gate's items
+L20261209-06,lowest_items,Q13_8 0.484; Q13_5 0.486; Q13_4 0.491; Q3_6 0.513; Q13_9 0.518,least agreement among decision-makers
+L20261209-06,highest_items,Q8_5 0.762; Q10 0.755; Q9 0.745; Q16 0.726; Q8_4 0.724,most agreement
+L20261209-06,item_dimension_pairs,517,every item × every non-overlapping dimension with >= 2 usable groups
+L20261209-06,gain_beyond_null,5,"of 517: splitting by the dimension makes groups more of one mind than sampling alone (one-sided, 97.5th percentile)"
+L20261209-06,expected_by_chance,12.9,pairs expected beyond the null band by chance alone
+L20261209-06,gain_beyond_null_by_dimension,Company revenue 1; Headquarters country 1; Headquarters region 1; Level — IT decision-makers 1; Level — business decision-makers 1,
+L20261209-06,gain_beyond_null_pairs,Q3_5 × Level — business decision-makers +0.097; Q3_5 × Company revenue +0.058; Q3_6 × Headquarters country +0.068; Q3_6 × Headquarters region +0.067; Q18 × Level — IT decision-makers +0.059,
+L20261209-06,median_gain,+0.0025,median gain over all pairs (consensus points)

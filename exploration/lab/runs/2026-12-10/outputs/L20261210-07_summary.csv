@@ -1,0 +1,11 @@
+output_id,metric,value,note
+L20261210-07,cells,550,50 answer fields × 11 non-overlapping dimensions
+L20261210-07,tau_median_all,0.0097,null median of medians 0.0086; tau range 0.0003–0.0787
+L20261210-07,tau_max,0.0787,Q16 by Headquarters country
+L20261210-07,cells_tau_ge_0.05,7,cells where knowing the group removes at least 5% of the error
+L20261210-07,cells_tau_ge_0.02,106,cells where knowing the group removes at least 2% of the error
+L20261210-07,beyond_null_p95,94,expected by chance ≈ 28
+L20261210-07,beyond_null_bh,13,Q16 by Headquarters country τ 0.079; Q3_5 by Company's own customers (B2B/B2C) τ 0.063; Q3_6 by Headquarters country τ 0.059; Q3_6 by Headquarters region τ 0.053; Q4_4 by Headquarters country τ 0.050; Q19_1 by Headquarters region τ 0.042; Q4_4 by Headquarters region τ 0.038; Q5 by Level — combined τ 0.037; Q5 by Headquarters country τ 0.036; Q6 by Frequency of contact with salespeople τ 0.029; Q3_1 by Company employees τ 0.028; Q6 by Headquarters country τ 0.028; Q2 by Frequency of contact with salespeople τ 0.023
+L20261210-07,by_gate,"Baseline median τ 0.0124, beyond p95 2 of 11; Access median τ 0.0121, beyond p95 37 of 132; Agree median τ 0.0117, beyond p95 20 of 99; Vision median τ 0.0077, beyond p95 22 of 231; Case median τ 0.0090, beyond p95 13 of 77",
+L20261210-07,by_dimension_median,Headquarters country 0.0158; Level — IT decision-makers 0.0148; Industry — 7 groups 0.0138; Company's own customers (B2B/B2C) 0.0128; Level — combined 0.0118; Level — business decision-makers 0.0096; Company revenue 0.0088; Frequency of contact with salespeople 0.0079; Company employees 0.0056; Headquarters region 0.0055; Function (IT vs business) 0.0027,"median tau across fields, high to low"
+L20261210-07,top_cells,Q16 by Headquarters country 0.079; Q13_3 by Level — IT decision-makers 0.067; Q3_5 by Company's own customers (B2B/B2C) 0.063; Q3_6 by Headquarters country 0.059; Q3_6 by Headquarters region 0.053; Q5 by Level — IT decision-makers 0.053,largest tau

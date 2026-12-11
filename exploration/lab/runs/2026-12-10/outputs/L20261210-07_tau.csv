@@ -1,0 +1,551 @@
+item,gate,dimension,dimension_name,groups,n_covered,options,tau,null_median,null_p95,tau_excess,p_empirical,combo_id,p_bh,beyond_null_bh,beyond_null_p95
+Q2,baseline,D-FUNCTION,Function (IT vs business),2,319,6,0.00619,0.00254,0.00849,0.00366,0.12987012987012986,IN02:Q2 (eligibility list; LM12 has no engine entry),0.46992481203007513,False,False
+Q2,baseline,D-LEVEL-IT,Level — IT decision-makers,3,148,6,0.02293,0.01209,0.02671,0.01084,0.0959040959040959,IN02:Q2 (eligibility list; LM12 has no engine entry),0.42735042735042733,False,False
+Q2,baseline,D-LEVEL-BUS,Level — business decision-makers,3,141,5,0.00829,0.01328,0.03003,-0.00499,0.7802197802197802,IN02:Q2 (eligibility list; LM12 has no engine entry),0.9248294808639637,False,False
+Q2,baseline,D-LEVEL,Level — combined,4,319,6,0.01443,0.00913,0.01744,0.0053,0.12987012987012986,IN02:Q2 (eligibility list; LM12 has no engine entry),0.46992481203007513,False,False
+Q2,baseline,D-REVENUE,Company revenue,4,264,6,0.01229,0.01045,0.02097,0.00184,0.3856143856143856,IN02:Q2 (eligibility list; LM12 has no engine entry),0.7420414636909483,False,False
+Q2,baseline,D-EMPLOYEES,Company employees,3,319,6,0.0104,0.00544,0.01246,0.00496,0.10989010989010989,IN02:Q2 (eligibility list; LM12 has no engine entry),0.4379678292721771,False,False
+Q2,baseline,D-COUNTRY,Headquarters country,4,312,6,0.01243,0.00878,0.01708,0.00366,0.22777222777222778,IN02:Q2 (eligibility list; LM12 has no engine entry),0.6043956043956044,False,False
+Q2,baseline,D-REGION,Headquarters region,2,319,6,0.00893,0.00241,0.00798,0.00652,0.03796203796203796,IN02:Q2 (eligibility list; LM12 has no engine entry),0.26132404181184665,False,True
+Q2,baseline,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,6,0.02308,0.00536,0.0129,0.01773,0.000999000999000999,IN02:Q2 (eligibility list; LM12 has no engine entry),0.0422654268808115,True,True
+Q2,baseline,D-SELLSTO,Company's own customers (B2B/B2C),5,319,6,0.01679,0.01186,0.02148,0.00494,0.17282717282717283,IN02:Q2 (eligibility list; LM12 has no engine entry),0.5138105138105138,False,False
+Q2,baseline,D-INDUSTRY7,Industry — 7 groups,6,305,6,0.02017,0.0158,0.02663,0.00437,0.23876123876123875,IN02:Q2 (eligibility list; LM12 has no engine entry),0.6043956043956044,False,False
+Q3_1,ACCESS,D-FUNCTION,Function (IT vs business),2,319,4,0.00111,0.00244,0.00859,-0.00133,0.7652347652347652,IN02:Q3_1 (eligibility list; LM12 has no engine entry),0.9169479757715052,False,False
+Q3_1,ACCESS,D-LEVEL-IT,Level — IT decision-makers,3,148,4,0.04252,0.01131,0.03037,0.03121,0.013986013986013986,IN02:Q3_1 (eligibility list; LM12 has no engine entry),0.17094017094017094,False,True
+Q3_1,ACCESS,D-LEVEL-BUS,Level — business decision-makers,3,141,4,0.01183,0.01198,0.03354,-0.00015,0.5084915084915085,IN02:Q3_1 (eligibility list; LM12 has no engine entry),0.8123000918389967,False,False
+Q3_1,ACCESS,D-LEVEL,Level — combined,4,319,4,0.01187,0.00865,0.01904,0.00321,0.26973026973026976,IN02:Q3_1 (eligibility list; LM12 has no engine entry),0.6386775617544849,False,False
+Q3_1,ACCESS,D-REVENUE,Company revenue,4,264,4,0.01653,0.00996,0.02279,0.00657,0.16483516483516483,IN02:Q3_1 (eligibility list; LM12 has no engine entry),0.5121996647420376,False,False
+Q3_1,ACCESS,D-EMPLOYEES,Company employees,3,319,4,0.02848,0.00554,0.01405,0.02294,0.000999000999000999,IN02:Q3_1 (eligibility list; LM12 has no engine entry),0.0422654268808115,True,True
+Q3_1,ACCESS,D-COUNTRY,Headquarters country,4,312,4,0.03351,0.00871,0.01854,0.0248,0.001998001998001998,IN02:Q3_1 (eligibility list; LM12 has no engine entry),0.05232862375719519,False,True
+Q3_1,ACCESS,D-REGION,Headquarters region,2,319,4,0.00917,0.00228,0.0082,0.0069,0.03496503496503497,IN02:Q3_1 (eligibility list; LM12 has no engine entry),0.26132404181184665,False,True
+Q3_1,ACCESS,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,4,0.01227,0.00544,0.0148,0.00683,0.1068931068931069,IN02:Q3_1 (eligibility list; LM12 has no engine entry),0.43715408678912326,False,False
+Q3_1,ACCESS,D-SELLSTO,Company's own customers (B2B/B2C),5,319,4,0.00772,0.01156,0.02293,-0.00384,0.8061938061938062,IN02:Q3_1 (eligibility list; LM12 has no engine entry),0.9295735710830051,False,False
+Q3_1,ACCESS,D-INDUSTRY7,Industry — 7 groups,6,305,4,0.01159,0.01541,0.02806,-0.00382,0.7512487512487512,IN02:Q3_1 (eligibility list; LM12 has no engine entry),0.9169479757715052,False,False
+Q3_2,ACCESS,D-FUNCTION,Function (IT vs business),2,319,4,0.00125,0.0025,0.00879,-0.00125,0.7682317682317682,IN02:Q3_2 (eligibility list; LM12 has no engine entry),0.9185379837553751,False,False
+Q3_2,ACCESS,D-LEVEL-IT,Level — IT decision-makers,3,148,4,0.01979,0.01196,0.02785,0.00783,0.18681318681318682,IN02:Q3_2 (eligibility list; LM12 has no engine entry),0.5379437316610092,False,False
+Q3_2,ACCESS,D-LEVEL-BUS,Level — business decision-makers,3,141,4,0.01808,0.01277,0.03035,0.00531,0.2857142857142857,IN02:Q3_2 (eligibility list; LM12 has no engine entry),0.6442577030812324,False,False
+Q3_2,ACCESS,D-LEVEL,Level — combined,4,319,4,0.01073,0.00867,0.01785,0.00207,0.35264735264735264,IN02:Q3_2 (eligibility list; LM12 has no engine entry),0.7052947052947053,False,False
+Q3_2,ACCESS,D-REVENUE,Company revenue,4,264,4,0.00782,0.01025,0.02154,-0.00243,0.7172827172827173,IN02:Q3_2 (eligibility list; LM12 has no engine entry),0.9136360175621144,False,False
+Q3_2,ACCESS,D-EMPLOYEES,Company employees,3,319,4,0.00744,0.00552,0.0139,0.00192,0.30569430569430567,IN02:Q3_2 (eligibility list; LM12 has no engine entry),0.6516739074878609,False,False
+Q3_2,ACCESS,D-COUNTRY,Headquarters country,4,312,4,0.01051,0.00862,0.01871,0.00189,0.35764235764235763,IN02:Q3_2 (eligibility list; LM12 has no engine entry),0.7126931039974518,False,False
+Q3_2,ACCESS,D-REGION,Headquarters region,2,319,4,0.00213,0.00226,0.00833,-0.00014,0.5254745254745254,IN02:Q3_2 (eligibility list; LM12 has no engine entry),0.8257456828885401,False,False
+Q3_2,ACCESS,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,4,0.00605,0.0056,0.01352,0.00045,0.45454545454545453,IN02:Q3_2 (eligibility list; LM12 has no engine entry),0.7878913539290897,False,False
+Q3_2,ACCESS,D-SELLSTO,Company's own customers (B2B/B2C),5,319,4,0.00764,0.01244,0.02334,-0.0048,0.8441558441558441,IN02:Q3_2 (eligibility list; LM12 has no engine entry),0.9376142448549494,False,False
+Q3_2,ACCESS,D-INDUSTRY7,Industry — 7 groups,6,305,4,0.01078,0.01579,0.02792,-0.00501,0.8231768231768232,IN02:Q3_2 (eligibility list; LM12 has no engine entry),0.9354282081554809,False,False
+Q3_3,ACCESS,D-FUNCTION,Function (IT vs business),2,319,4,0.00244,0.00209,0.00992,0.00035,0.44755244755244755,IN02:Q3_3 (eligibility list; LM12 has no engine entry),0.7878913539290897,False,False
+Q3_3,ACCESS,D-LEVEL-IT,Level — IT decision-makers,3,148,4,0.0071,0.01039,0.03609,-0.00329,0.6753246753246753,IN02:Q3_3 (eligibility list; LM12 has no engine entry),0.9059233449477352,False,False
+Q3_3,ACCESS,D-LEVEL-BUS,Level — business decision-makers,3,141,4,0.00885,0.01161,0.03126,-0.00276,0.6373626373626373,IN02:Q3_3 (eligibility list; LM12 has no engine entry),0.8852258852258851,False,False
+Q3_3,ACCESS,D-LEVEL,Level — combined,4,319,4,0.00753,0.00827,0.01964,-0.00074,0.5624375624375625,IN02:Q3_3 (eligibility list; LM12 has no engine entry),0.8428900799473008,False,False
+Q3_3,ACCESS,D-REVENUE,Company revenue,4,264,4,0.00783,0.00976,0.02359,-0.00193,0.6593406593406593,IN02:Q3_3 (eligibility list; LM12 has no engine entry),0.89675756342423,False,False
+Q3_3,ACCESS,D-EMPLOYEES,Company employees,3,319,4,0.01219,0.00503,0.01561,0.00717,0.0959040959040959,IN02:Q3_3 (eligibility list; LM12 has no engine entry),0.42735042735042733,False,False
+Q3_3,ACCESS,D-COUNTRY,Headquarters country,4,312,4,0.00415,0.00808,0.02027,-0.00393,0.8471528471528471,IN02:Q3_3 (eligibility list; LM12 has no engine entry),0.9376142448549494,False,False
+Q3_3,ACCESS,D-REGION,Headquarters region,2,319,4,0.00312,0.0021,0.00958,0.00103,0.3626373626373626,IN02:Q3_3 (eligibility list; LM12 has no engine entry),0.7174480196062929,False,False
+Q3_3,ACCESS,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,4,0.00288,0.00526,0.01584,-0.00239,0.7522477522477522,IN02:Q3_3 (eligibility list; LM12 has no engine entry),0.9169479757715052,False,False
+Q3_3,ACCESS,D-SELLSTO,Company's own customers (B2B/B2C),5,319,4,0.01128,0.01109,0.02477,0.00019,0.4875124875124875,IN02:Q3_3 (eligibility list; LM12 has no engine entry),0.8076261088309281,False,False
+Q3_3,ACCESS,D-INDUSTRY7,Industry — 7 groups,6,305,4,0.01859,0.0151,0.0313,0.00349,0.33166833166833165,IN02:Q3_3 (eligibility list; LM12 has no engine entry),0.6781322766452877,False,False
+Q3_4,ACCESS,D-FUNCTION,Function (IT vs business),2,319,4,0.00541,0.00237,0.00897,0.00304,0.17282717282717283,IN02:Q3_4 (eligibility list; LM12 has no engine entry),0.5138105138105138,False,False
+Q3_4,ACCESS,D-LEVEL-IT,Level — IT decision-makers,3,148,4,0.05275,0.01101,0.03033,0.04174,0.001998001998001998,IN02:Q3_4 (eligibility list; LM12 has no engine entry),0.05232862375719519,False,True
+Q3_4,ACCESS,D-LEVEL-BUS,Level — business decision-makers,3,141,4,0.00778,0.01191,0.03274,-0.00413,0.7122877122877123,IN02:Q3_4 (eligibility list; LM12 has no engine entry),0.9136360175621144,False,False
+Q3_4,ACCESS,D-LEVEL,Level — combined,4,319,4,0.02216,0.00864,0.01807,0.01352,0.02097902097902098,IN02:Q3_4 (eligibility list; LM12 has no engine entry),0.19816249324446047,False,True
+Q3_4,ACCESS,D-REVENUE,Company revenue,4,264,4,0.01107,0.01021,0.02236,0.00086,0.4485514485514486,IN02:Q3_4 (eligibility list; LM12 has no engine entry),0.7878913539290897,False,False
+Q3_4,ACCESS,D-EMPLOYEES,Company employees,3,319,4,0.00545,0.00524,0.01399,0.00021,0.4755244755244755,IN02:Q3_4 (eligibility list; LM12 has no engine entry),0.7998118089861209,False,False
+Q3_4,ACCESS,D-COUNTRY,Headquarters country,4,312,4,0.02602,0.00853,0.01876,0.01749,0.004995004995004995,IN02:Q3_4 (eligibility list; LM12 has no engine entry),0.09811616954474098,False,True
+Q3_4,ACCESS,D-REGION,Headquarters region,2,319,4,0.01416,0.00217,0.00876,0.012,0.012987012987012988,IN02:Q3_4 (eligibility list; LM12 has no engine entry),0.16611295681063123,False,True
+Q3_4,ACCESS,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,4,0.02067,0.00547,0.01458,0.0152,0.007992007992007992,IN02:Q3_4 (eligibility list; LM12 has no engine entry),0.1292824822236587,False,True
+Q3_4,ACCESS,D-SELLSTO,Company's own customers (B2B/B2C),5,319,4,0.02839,0.01149,0.02255,0.0169,0.013986013986013986,IN02:Q3_4 (eligibility list; LM12 has no engine entry),0.17094017094017094,False,True
+Q3_4,ACCESS,D-INDUSTRY7,Industry — 7 groups,6,305,4,0.02175,0.01568,0.0302,0.00607,0.2137862137862138,IN02:Q3_4 (eligibility list; LM12 has no engine entry),0.5819303848860499,False,False
+Q3_5,ACCESS,D-FUNCTION,Function (IT vs business),2,319,4,0.02068,0.0021,0.00999,0.01859,0.006993006993006993,IN02:Q3_5 (eligibility list; LM12 has no engine entry),0.1201923076923077,False,True
+Q3_5,ACCESS,D-LEVEL-IT,Level — IT decision-makers,3,148,4,0.03553,0.01169,0.03228,0.02385,0.03796203796203796,IN02:Q3_5 (eligibility list; LM12 has no engine entry),0.26132404181184665,False,True
+Q3_5,ACCESS,D-LEVEL-BUS,Level — business decision-makers,3,141,4,0.00958,0.01127,0.0348,-0.0017,0.5804195804195804,IN02:Q3_5 (eligibility list; LM12 has no engine entry),0.857142857142857,False,False
+Q3_5,ACCESS,D-LEVEL,Level — combined,4,319,4,0.02895,0.00844,0.02072,0.02051,0.006993006993006993,IN02:Q3_5 (eligibility list; LM12 has no engine entry),0.1201923076923077,False,True
+Q3_5,ACCESS,D-REVENUE,Company revenue,4,264,4,0.03999,0.00981,0.02527,0.03018,0.003996003996003996,IN02:Q3_5 (eligibility list; LM12 has no engine entry),0.084530853761623,False,True
+Q3_5,ACCESS,D-EMPLOYEES,Company employees,3,319,4,0.00629,0.00531,0.01541,0.00098,0.4015984015984016,IN02:Q3_5 (eligibility list; LM12 has no engine entry),0.7487427826410877,False,False
+Q3_5,ACCESS,D-COUNTRY,Headquarters country,4,312,4,0.02078,0.00894,0.02088,0.01184,0.055944055944055944,IN02:Q3_5 (eligibility list; LM12 has no engine entry),0.3139717425431711,False,False
+Q3_5,ACCESS,D-REGION,Headquarters region,2,319,4,0.01683,0.00228,0.00996,0.01455,0.006993006993006993,IN02:Q3_5 (eligibility list; LM12 has no engine entry),0.1201923076923077,False,True
+Q3_5,ACCESS,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,4,0.00628,0.00513,0.01538,0.00114,0.3786213786213786,IN02:Q3_5 (eligibility list; LM12 has no engine entry),0.7358366015609832,False,False
+Q3_5,ACCESS,D-SELLSTO,Company's own customers (B2B/B2C),5,319,4,0.06332,0.01126,0.02527,0.05207,0.000999000999000999,IN02:Q3_5 (eligibility list; LM12 has no engine entry),0.0422654268808115,True,True
+Q3_5,ACCESS,D-INDUSTRY7,Industry — 7 groups,6,305,4,0.02845,0.01546,0.02967,0.01299,0.06393606393606394,IN02:Q3_5 (eligibility list; LM12 has no engine entry),0.33490319204604924,False,False
+Q3_6,ACCESS,D-FUNCTION,Function (IT vs business),2,319,4,0.00078,0.00225,0.00866,-0.00147,0.8471528471528471,IN02:Q3_6 (eligibility list; LM12 has no engine entry),0.9376142448549494,False,False
+Q3_6,ACCESS,D-LEVEL-IT,Level — IT decision-makers,3,148,4,0.01534,0.01165,0.02762,0.00369,0.31368631368631367,IN02:Q3_6 (eligibility list; LM12 has no engine entry),0.6635672020287405,False,False
+Q3_6,ACCESS,D-LEVEL-BUS,Level — business decision-makers,3,141,4,0.01362,0.01213,0.03106,0.00149,0.4245754245754246,IN02:Q3_6 (eligibility list; LM12 has no engine entry),0.7681463273568536,False,False
+Q3_6,ACCESS,D-LEVEL,Level — combined,4,319,4,0.01817,0.00881,0.01843,0.00936,0.055944055944055944,IN02:Q3_6 (eligibility list; LM12 has no engine entry),0.3139717425431711,False,False
+Q3_6,ACCESS,D-REVENUE,Company revenue,4,264,4,0.02348,0.01048,0.02252,0.013,0.03996003996003996,IN02:Q3_6 (eligibility list; LM12 has no engine entry),0.2616431187859759,False,True
+Q3_6,ACCESS,D-EMPLOYEES,Company employees,3,319,4,0.01182,0.00543,0.014,0.00639,0.10789210789210789,IN02:Q3_6 (eligibility list; LM12 has no engine entry),0.43715408678912326,False,False
+Q3_6,ACCESS,D-COUNTRY,Headquarters country,4,312,4,0.05864,0.00865,0.01889,0.05,0.000999000999000999,IN02:Q3_6 (eligibility list; LM12 has no engine entry),0.0422654268808115,True,True
+Q3_6,ACCESS,D-REGION,Headquarters region,2,319,4,0.05298,0.00249,0.00894,0.05049,0.000999000999000999,IN02:Q3_6 (eligibility list; LM12 has no engine entry),0.0422654268808115,True,True
+Q3_6,ACCESS,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,4,0.00759,0.00526,0.01346,0.00233,0.2887112887112887,IN02:Q3_6 (eligibility list; LM12 has no engine entry),0.6442577030812324,False,False
+Q3_6,ACCESS,D-SELLSTO,Company's own customers (B2B/B2C),5,319,4,0.01785,0.01149,0.02222,0.00636,0.16083916083916083,IN02:Q3_6 (eligibility list; LM12 has no engine entry),0.5083996463306808,False,False
+Q3_6,ACCESS,D-INDUSTRY7,Industry — 7 groups,6,305,4,0.0058,0.01564,0.02882,-0.00983,0.975024975024975,IN02:Q3_6 (eligibility list; LM12 has no engine entry),0.9839701582820849,False,False
+Q4_1,ACCESS,D-FUNCTION,Function (IT vs business),2,319,4,0.0038,0.00197,0.00928,0.00183,0.2757242757242757,IN02:Q4_1 (eligibility list; LM12 has no engine entry),0.6417951796103056,False,False
+Q4_1,ACCESS,D-LEVEL-IT,Level — IT decision-makers,3,148,4,0.0124,0.01113,0.03324,0.00127,0.4385614385614386,IN02:Q4_1 (eligibility list; LM12 has no engine entry),0.7780928748670685,False,False
+Q4_1,ACCESS,D-LEVEL-BUS,Level — business decision-makers,3,141,4,0.01337,0.01116,0.0357,0.00221,0.4155844155844156,IN02:Q4_1 (eligibility list; LM12 has no engine entry),0.7543611504007544,False,False
+Q4_1,ACCESS,D-LEVEL,Level — combined,4,319,4,0.01173,0.00813,0.0198,0.0036,0.26173826173826176,IN02:Q4_1 (eligibility list; LM12 has no engine entry),0.6258958432871476,False,False
+Q4_1,ACCESS,D-REVENUE,Company revenue,4,264,4,0.01075,0.00985,0.0271,0.00091,0.4515484515484515,IN02:Q4_1 (eligibility list; LM12 has no engine entry),0.7878913539290897,False,False
+Q4_1,ACCESS,D-EMPLOYEES,Company employees,3,319,4,0.00356,0.00505,0.01525,-0.00149,0.6603396603396603,IN02:Q4_1 (eligibility list; LM12 has no engine entry),0.89675756342423,False,False
+Q4_1,ACCESS,D-COUNTRY,Headquarters country,4,312,4,0.02163,0.0083,0.01971,0.01333,0.03796203796203796,IN02:Q4_1 (eligibility list; LM12 has no engine entry),0.26132404181184665,False,True
+Q4_1,ACCESS,D-REGION,Headquarters region,2,319,4,0.01196,0.00212,0.01065,0.00984,0.04095904095904096,IN02:Q4_1 (eligibility list; LM12 has no engine entry),0.2650290885585003,False,True
+Q4_1,ACCESS,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,4,0.00473,0.00521,0.01535,-0.00048,0.5504495504495505,IN02:Q4_1 (eligibility list; LM12 has no engine entry),0.8409645909645909,False,False
+Q4_1,ACCESS,D-SELLSTO,Company's own customers (B2B/B2C),5,319,4,0.0115,0.01146,0.02388,3e-05,0.4985014985014985,IN02:Q4_1 (eligibility list; LM12 has no engine entry),0.81209113467178,False,False
+Q4_1,ACCESS,D-INDUSTRY7,Industry — 7 groups,6,305,4,0.01312,0.01532,0.03063,-0.0022,0.6283716283716284,IN02:Q4_1 (eligibility list; LM12 has no engine entry),0.8832939212686047,False,False
+Q4_2,ACCESS,D-FUNCTION,Function (IT vs business),2,319,4,0.0052,0.00225,0.00959,0.00294,0.19480519480519481,IN02:Q4_2 (eligibility list; LM12 has no engine entry),0.5580357142857143,False,False
+Q4_2,ACCESS,D-LEVEL-IT,Level — IT decision-makers,3,148,4,0.00588,0.01127,0.03534,-0.00538,0.7892107892107892,IN02:Q4_2 (eligibility list; LM12 has no engine entry),0.9258826280102875,False,False
+Q4_2,ACCESS,D-LEVEL-BUS,Level — business decision-makers,3,141,4,0.0339,0.01186,0.03187,0.02205,0.03696303696303696,IN02:Q4_2 (eligibility list; LM12 has no engine entry),0.26132404181184665,False,True
+Q4_2,ACCESS,D-LEVEL,Level — combined,4,319,4,0.01655,0.00823,0.02026,0.00832,0.1008991008991009,IN02:Q4_2 (eligibility list; LM12 has no engine entry),0.4335508241758242,False,False
+Q4_2,ACCESS,D-REVENUE,Company revenue,4,264,4,0.00974,0.01049,0.02542,-0.00075,0.5564435564435565,IN02:Q4_2 (eligibility list; LM12 has no engine entry),0.8414872798434442,False,False
+Q4_2,ACCESS,D-EMPLOYEES,Company employees,3,319,4,0.01036,0.00521,0.01521,0.00514,0.15784215784215785,IN02:Q4_2 (eligibility list; LM12 has no engine entry),0.5018103283999238,False,False
+Q4_2,ACCESS,D-COUNTRY,Headquarters country,4,312,4,0.00416,0.00821,0.0205,-0.00405,0.8671328671328671,IN02:Q4_2 (eligibility list; LM12 has no engine entry),0.9376142448549494,False,False
+Q4_2,ACCESS,D-REGION,Headquarters region,2,319,4,0.00069,0.00218,0.00938,-0.0015,0.8161838161838162,IN02:Q4_2 (eligibility list; LM12 has no engine entry),0.9332663178817026,False,False
+Q4_2,ACCESS,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,4,0.00372,0.00508,0.01477,-0.00136,0.6463536463536463,IN02:Q4_2 (eligibility list; LM12 has no engine entry),0.8932022751118228,False,False
+Q4_2,ACCESS,D-SELLSTO,Company's own customers (B2B/B2C),5,319,4,0.01447,0.01114,0.025,0.00333,0.31868131868131866,IN02:Q4_2 (eligibility list; LM12 has no engine entry),0.6655608542400996,False,False
+Q4_2,ACCESS,D-INDUSTRY7,Industry — 7 groups,6,305,4,0.02624,0.01563,0.03088,0.0106,0.11788211788211789,IN02:Q4_2 (eligibility list; LM12 has no engine entry),0.45723507261968804,False,False
+Q4_3,ACCESS,D-FUNCTION,Function (IT vs business),2,319,4,0.00083,0.00212,0.00825,-0.00129,0.7912087912087912,IN02:Q4_3 (eligibility list; LM12 has no engine entry),0.9258826280102875,False,False
+Q4_3,ACCESS,D-LEVEL-IT,Level — IT decision-makers,3,148,4,0.03277,0.01152,0.03082,0.02125,0.03896103896103896,IN02:Q4_3 (eligibility list; LM12 has no engine entry),0.26132404181184665,False,True
+Q4_3,ACCESS,D-LEVEL-BUS,Level — business decision-makers,3,141,4,0.01177,0.01188,0.03362,-0.00011,0.5034965034965035,IN02:Q4_3 (eligibility list; LM12 has no engine entry),0.81209113467178,False,False
+Q4_3,ACCESS,D-LEVEL,Level — combined,4,319,4,0.00917,0.00849,0.01884,0.00067,0.44155844155844154,IN02:Q4_3 (eligibility list; LM12 has no engine entry),0.7808911345888837,False,False
+Q4_3,ACCESS,D-REVENUE,Company revenue,4,264,4,0.00256,0.01003,0.0234,-0.00747,0.9820179820179821,IN02:Q4_3 (eligibility list; LM12 has no engine entry),0.9892122529485167,False,False
+Q4_3,ACCESS,D-EMPLOYEES,Company employees,3,319,4,0.00511,0.00548,0.01571,-0.00037,0.5314685314685315,IN02:Q4_3 (eligibility list; LM12 has no engine entry),0.8304195804195804,False,False
+Q4_3,ACCESS,D-COUNTRY,Headquarters country,4,312,4,0.01881,0.00875,0.01917,0.01006,0.059940059940059943,IN02:Q4_3 (eligibility list; LM12 has no engine entry),0.32640626700032643,False,False
+Q4_3,ACCESS,D-REGION,Headquarters region,2,319,4,0.00231,0.00227,0.00978,4e-05,0.4945054945054945,IN02:Q4_3 (eligibility list; LM12 has no engine entry),0.8118746924717075,False,False
+Q4_3,ACCESS,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,4,0.00715,0.00507,0.01381,0.00208,0.3246753246753247,IN02:Q4_3 (eligibility list; LM12 has no engine entry),0.6713211600429646,False,False
+Q4_3,ACCESS,D-SELLSTO,Company's own customers (B2B/B2C),5,319,4,0.01861,0.01132,0.02308,0.00729,0.13486513486513488,IN02:Q4_3 (eligibility list; LM12 has no engine entry),0.4816611959469103,False,False
+Q4_3,ACCESS,D-INDUSTRY7,Industry — 7 groups,6,305,4,0.00838,0.01539,0.02973,-0.00702,0.8921078921078921,IN02:Q4_3 (eligibility list; LM12 has no engine entry),0.9472188043616615,False,False
+Q4_4,ACCESS,D-FUNCTION,Function (IT vs business),2,319,4,0.008,0.00193,0.01159,0.00607,0.10789210789210789,IN02:Q4_4 (eligibility list; LM12 has no engine entry),0.43715408678912326,False,False
+Q4_4,ACCESS,D-LEVEL-IT,Level — IT decision-makers,3,148,3,0.01004,0.01012,0.03533,-8e-05,0.5034965034965035,IN02:Q4_4 (eligibility list; LM12 has no engine entry),0.81209113467178,False,False
+Q4_4,ACCESS,D-LEVEL-BUS,Level — business decision-makers,3,141,4,0.01663,0.01064,0.03509,0.00598,0.2947052947052947,IN02:Q4_4 (eligibility list; LM12 has no engine entry),0.6442577030812324,False,False
+Q4_4,ACCESS,D-LEVEL,Level — combined,4,319,4,0.01466,0.008,0.02284,0.00666,0.1838161838161838,IN02:Q4_4 (eligibility list; LM12 has no engine entry),0.5320994794679005,False,False
+Q4_4,ACCESS,D-REVENUE,Company revenue,4,264,4,0.01171,0.00913,0.02731,0.00258,0.3726273726273726,IN02:Q4_4 (eligibility list; LM12 has no engine entry),0.7293418325446795,False,False
+Q4_4,ACCESS,D-EMPLOYEES,Company employees,3,319,4,0.00095,0.00488,0.0163,-0.00393,0.9470529470529471,IN02:Q4_4 (eligibility list; LM12 has no engine entry),0.9736058334189176,False,False
+Q4_4,ACCESS,D-COUNTRY,Headquarters country,4,312,4,0.04996,0.00788,0.02115,0.04209,0.000999000999000999,IN02:Q4_4 (eligibility list; LM12 has no engine entry),0.0422654268808115,True,True
+Q4_4,ACCESS,D-REGION,Headquarters region,2,319,4,0.03793,0.00192,0.01078,0.03601,0.000999000999000999,IN02:Q4_4 (eligibility list; LM12 has no engine entry),0.0422654268808115,True,True
+Q4_4,ACCESS,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,4,0.00789,0.00489,0.01619,0.003,0.28771228771228774,IN02:Q4_4 (eligibility list; LM12 has no engine entry),0.6442577030812324,False,False
+Q4_4,ACCESS,D-SELLSTO,Company's own customers (B2B/B2C),5,319,4,0.02537,0.01072,0.02663,0.01465,0.061938061938061936,IN02:Q4_4 (eligibility list; LM12 has no engine entry),0.33073722394110744,False,False
+Q4_4,ACCESS,D-INDUSTRY7,Industry — 7 groups,6,305,4,0.0126,0.01497,0.03236,-0.00238,0.6293706293706294,IN02:Q4_4 (eligibility list; LM12 has no engine entry),0.8832939212686047,False,False
+Q5,ACCESS,D-FUNCTION,Function (IT vs business),2,319,5,0.00512,0.00258,0.00833,0.00255,0.1798201798201798,IN02:Q5 (eligibility list; LM12 has no engine entry),0.5232862375719518,False,False
+Q5,ACCESS,D-LEVEL-IT,Level — IT decision-makers,3,148,5,0.05278,0.01212,0.02813,0.04067,0.001998001998001998,IN02:Q5 (eligibility list; LM12 has no engine entry),0.05232862375719519,False,True
+Q5,ACCESS,D-LEVEL-BUS,Level — business decision-makers,3,141,5,0.02708,0.01298,0.02821,0.0141,0.060939060939060936,IN02:Q5 (eligibility list; LM12 has no engine entry),0.3285929756517992,False,False
+Q5,ACCESS,D-LEVEL,Level — combined,4,319,5,0.03721,0.00874,0.01863,0.02847,0.000999000999000999,IN02:Q5 (eligibility list; LM12 has no engine entry),0.0422654268808115,True,True
+Q5,ACCESS,D-REVENUE,Company revenue,4,264,5,0.02943,0.0107,0.02135,0.01873,0.008991008991008992,IN02:Q5 (eligibility list; LM12 has no engine entry),0.13365013365013365,False,True
+Q5,ACCESS,D-EMPLOYEES,Company employees,3,319,5,0.01934,0.00562,0.01282,0.01372,0.003996003996003996,IN02:Q5 (eligibility list; LM12 has no engine entry),0.084530853761623,False,True
+Q5,ACCESS,D-COUNTRY,Headquarters country,4,312,5,0.03646,0.0087,0.01805,0.02777,0.000999000999000999,IN02:Q5 (eligibility list; LM12 has no engine entry),0.0422654268808115,True,True
+Q5,ACCESS,D-REGION,Headquarters region,2,319,5,0.01808,0.00255,0.00834,0.01553,0.001998001998001998,IN02:Q5 (eligibility list; LM12 has no engine entry),0.05232862375719519,False,True
+Q5,ACCESS,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,5,0.01524,0.00566,0.0128,0.00958,0.022977022977022976,IN02:Q5 (eligibility list; LM12 has no engine entry),0.20059305773591488,False,True
+Q5,ACCESS,D-SELLSTO,Company's own customers (B2B/B2C),5,319,5,0.01417,0.01207,0.02126,0.00209,0.3166833166833167,IN02:Q5 (eligibility list; LM12 has no engine entry),0.6647932220451305,False,False
+Q5,ACCESS,D-INDUSTRY7,Industry — 7 groups,6,305,5,0.01997,0.0156,0.02712,0.00437,0.25274725274725274,IN02:Q5 (eligibility list; LM12 has no engine entry),0.6175240688515025,False,False
+Q6,ACCESS,D-FUNCTION,Function (IT vs business),2,319,14,0.00092,0.00256,0.00698,-0.00164,0.938061938061938,IN02:Q6 (eligibility list; LM12 has no engine entry),0.9733711980902993,False,False
+Q6,ACCESS,D-LEVEL-IT,Level — IT decision-makers,3,148,13,0.01955,0.0125,0.02494,0.00705,0.14685314685314685,IN02:Q6 (eligibility list; LM12 has no engine entry),0.4924953095684803,False,False
+Q6,ACCESS,D-LEVEL-BUS,Level — business decision-makers,3,141,10,0.03063,0.01271,0.02689,0.01791,0.02197802197802198,IN02:Q6 (eligibility list; LM12 has no engine entry),0.19816249324446047,False,True
+Q6,ACCESS,D-LEVEL,Level — combined,4,319,14,0.01655,0.00874,0.01577,0.00781,0.04195804195804196,IN02:Q6 (eligibility list; LM12 has no engine entry),0.26833631484794274,False,True
+Q6,ACCESS,D-REVENUE,Company revenue,4,264,12,0.01161,0.0107,0.01951,0.0009,0.4155844155844156,IN02:Q6 (eligibility list; LM12 has no engine entry),0.7543611504007544,False,False
+Q6,ACCESS,D-EMPLOYEES,Company employees,3,319,14,0.00742,0.00575,0.01177,0.00166,0.2707292707292707,IN02:Q6 (eligibility list; LM12 has no engine entry),0.6386775617544849,False,False
+Q6,ACCESS,D-COUNTRY,Headquarters country,4,312,14,0.0282,0.00892,0.01612,0.01929,0.000999000999000999,IN02:Q6 (eligibility list; LM12 has no engine entry),0.0422654268808115,True,True
+Q6,ACCESS,D-REGION,Headquarters region,2,319,14,0.01617,0.00249,0.00687,0.01368,0.001998001998001998,IN02:Q6 (eligibility list; LM12 has no engine entry),0.05232862375719519,False,True
+Q6,ACCESS,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,14,0.0291,0.00571,0.01152,0.02339,0.000999000999000999,IN02:Q6 (eligibility list; LM12 has no engine entry),0.0422654268808115,True,True
+Q6,ACCESS,D-SELLSTO,Company's own customers (B2B/B2C),5,319,14,0.01261,0.01217,0.02002,0.00044,0.4675324675324675,IN02:Q6 (eligibility list; LM12 has no engine entry),0.7936507936507935,False,False
+Q6,ACCESS,D-INDUSTRY7,Industry — 7 groups,6,305,14,0.02393,0.01597,0.02555,0.00796,0.07792207792207792,IN02:Q6 (eligibility list; LM12 has no engine entry),0.37267080745341613,False,False
+Q8_1,AGREE,D-FUNCTION,Function (IT vs business),2,319,4,0.0173,0.00181,0.01132,0.01549,0.008991008991008992,IN02:Q8_1 (eligibility list; LM12 has no engine entry),0.13365013365013365,False,True
+Q8_1,AGREE,D-LEVEL-IT,Level — IT decision-makers,3,148,4,0.01908,0.01039,0.03679,0.00869,0.22077922077922077,IN02:Q8_1 (eligibility list; LM12 has no engine entry),0.5923344947735191,False,False
+Q8_1,AGREE,D-LEVEL-BUS,Level — business decision-makers,3,141,3,0.00964,0.01028,0.03939,-0.00064,0.5234765234765235,IN02:Q8_1 (eligibility list; LM12 has no engine entry),0.8257456828885401,False,False
+Q8_1,AGREE,D-LEVEL,Level — combined,4,319,4,0.01758,0.00748,0.02252,0.0101,0.0979020979020979,IN02:Q8_1 (eligibility list; LM12 has no engine entry),0.42735042735042733,False,False
+Q8_1,AGREE,D-REVENUE,Company revenue,4,264,4,0.03375,0.00987,0.02605,0.02388,0.017982017982017984,IN02:Q8_1 (eligibility list; LM12 has no engine entry),0.18660584698320548,False,True
+Q8_1,AGREE,D-EMPLOYEES,Company employees,3,319,4,0.03131,0.00517,0.01774,0.02614,0.002997002997002997,IN02:Q8_1 (eligibility list; LM12 has no engine entry),0.0716674629718108,False,True
+Q8_1,AGREE,D-COUNTRY,Headquarters country,4,312,4,0.03951,0.00795,0.02229,0.03155,0.001998001998001998,IN02:Q8_1 (eligibility list; LM12 has no engine entry),0.05232862375719519,False,True
+Q8_1,AGREE,D-REGION,Headquarters region,2,319,4,0.01946,0.0019,0.0117,0.01755,0.007992007992007992,IN02:Q8_1 (eligibility list; LM12 has no engine entry),0.1292824822236587,False,True
+Q8_1,AGREE,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,4,0.00578,0.00477,0.01646,0.00101,0.39760239760239763,IN02:Q8_1 (eligibility list; LM12 has no engine entry),0.7463526234857293,False,False
+Q8_1,AGREE,D-SELLSTO,Company's own customers (B2B/B2C),5,319,4,0.02157,0.01094,0.02547,0.01063,0.10589410589410589,IN02:Q8_1 (eligibility list; LM12 has no engine entry),0.43715408678912326,False,False
+Q8_1,AGREE,D-INDUSTRY7,Industry — 7 groups,6,305,4,0.02132,0.0147,0.03529,0.00662,0.23976023976023977,IN02:Q8_1 (eligibility list; LM12 has no engine entry),0.6043956043956044,False,False
+Q8_2,AGREE,D-FUNCTION,Function (IT vs business),2,319,4,0.00037,0.00198,0.0098,-0.00161,0.8711288711288712,IN02:Q8_2 (eligibility list; LM12 has no engine entry),0.9376142448549494,False,False
+Q8_2,AGREE,D-LEVEL-IT,Level — IT decision-makers,3,148,3,0.00874,0.01099,0.03274,-0.00224,0.6063936063936064,IN02:Q8_2 (eligibility list; LM12 has no engine entry),0.8730797997813704,False,False
+Q8_2,AGREE,D-LEVEL-BUS,Level — business decision-makers,3,141,4,0.01798,0.01134,0.03452,0.00664,0.2777222777222777,IN02:Q8_2 (eligibility list; LM12 has no engine entry),0.6417951796103056,False,False
+Q8_2,AGREE,D-LEVEL,Level — combined,4,319,4,0.00703,0.00848,0.02153,-0.00145,0.6153846153846154,IN02:Q8_2 (eligibility list; LM12 has no engine entry),0.8791208791208791,False,False
+Q8_2,AGREE,D-REVENUE,Company revenue,4,264,4,0.01169,0.00973,0.02581,0.00196,0.4015984015984016,IN02:Q8_2 (eligibility list; LM12 has no engine entry),0.7487427826410877,False,False
+Q8_2,AGREE,D-EMPLOYEES,Company employees,3,319,4,0.00227,0.00483,0.01474,-0.00256,0.8031968031968032,IN02:Q8_2 (eligibility list; LM12 has no engine entry),0.9295735710830051,False,False
+Q8_2,AGREE,D-COUNTRY,Headquarters country,4,312,4,0.02661,0.0081,0.0205,0.01851,0.016983016983016984,IN02:Q8_2 (eligibility list; LM12 has no engine entry),0.18660584698320548,False,True
+Q8_2,AGREE,D-REGION,Headquarters region,2,319,4,0.01486,0.00207,0.00949,0.01279,0.015984015984015984,IN02:Q8_2 (eligibility list; LM12 has no engine entry),0.1794124243103835,False,True
+Q8_2,AGREE,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,4,0.00379,0.00506,0.01649,-0.00126,0.6513486513486514,IN02:Q8_2 (eligibility list; LM12 has no engine entry),0.8933709681839358,False,False
+Q8_2,AGREE,D-SELLSTO,Company's own customers (B2B/B2C),5,319,4,0.02097,0.01116,0.02607,0.00981,0.10789210789210789,IN02:Q8_2 (eligibility list; LM12 has no engine entry),0.43715408678912326,False,False
+Q8_2,AGREE,D-INDUSTRY7,Industry — 7 groups,6,305,4,0.02127,0.01545,0.03306,0.00582,0.2707292707292707,IN02:Q8_2 (eligibility list; LM12 has no engine entry),0.6386775617544849,False,False
+Q8_3,AGREE,D-FUNCTION,Function (IT vs business),2,319,4,0.00462,0.00204,0.00935,0.00258,0.2047952047952048,IN02:Q8_3 (eligibility list; LM12 has no engine entry),0.5744255744255744,False,False
+Q8_3,AGREE,D-LEVEL-IT,Level — IT decision-makers,3,148,4,0.04913,0.01149,0.03326,0.03764,0.008991008991008992,IN02:Q8_3 (eligibility list; LM12 has no engine entry),0.13365013365013365,False,True
+Q8_3,AGREE,D-LEVEL-BUS,Level — business decision-makers,3,141,4,0.00459,0.01177,0.03445,-0.00718,0.8581418581418582,IN02:Q8_3 (eligibility list; LM12 has no engine entry),0.9376142448549494,False,False
+Q8_3,AGREE,D-LEVEL,Level — combined,4,319,4,0.01112,0.00834,0.01924,0.00278,0.2917082917082917,IN02:Q8_3 (eligibility list; LM12 has no engine entry),0.6442577030812324,False,False
+Q8_3,AGREE,D-REVENUE,Company revenue,4,264,4,0.00738,0.01021,0.02362,-0.00283,0.6953046953046953,IN02:Q8_3 (eligibility list; LM12 has no engine entry),0.9136360175621144,False,False
+Q8_3,AGREE,D-EMPLOYEES,Company employees,3,319,4,0.01016,0.00522,0.01511,0.00494,0.16183816183816183,IN02:Q8_3 (eligibility list; LM12 has no engine entry),0.5086342229199372,False,False
+Q8_3,AGREE,D-COUNTRY,Headquarters country,4,312,4,0.01599,0.00837,0.0194,0.00762,0.12287712287712288,IN02:Q8_3 (eligibility list; LM12 has no engine entry),0.4597443372953577,False,False
+Q8_3,AGREE,D-REGION,Headquarters region,2,319,4,0.00935,0.00219,0.0093,0.00716,0.05094905094905095,IN02:Q8_3 (eligibility list; LM12 has no engine entry),0.29810614916997896,False,True
+Q8_3,AGREE,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,4,0.01149,0.00541,0.01513,0.00608,0.13486513486513488,IN02:Q8_3 (eligibility list; LM12 has no engine entry),0.4816611959469103,False,False
+Q8_3,AGREE,D-SELLSTO,Company's own customers (B2B/B2C),5,319,4,0.02458,0.01141,0.02469,0.01317,0.052947052947052944,IN02:Q8_3 (eligibility list; LM12 has no engine entry),0.3065355696934644,False,False
+Q8_3,AGREE,D-INDUSTRY7,Industry — 7 groups,6,305,4,0.03679,0.01585,0.03003,0.02094,0.012987012987012988,IN02:Q8_3 (eligibility list; LM12 has no engine entry),0.16611295681063123,False,True
+Q8_4,AGREE,D-FUNCTION,Function (IT vs business),2,319,4,0.00121,0.0021,0.00893,-0.00089,0.6733266733266733,IN02:Q8_4 (eligibility list; LM12 has no engine entry),0.9059233449477352,False,False
+Q8_4,AGREE,D-LEVEL-IT,Level — IT decision-makers,3,148,3,0.01098,0.01109,0.03251,-0.00012,0.5064935064935064,IN02:Q8_4 (eligibility list; LM12 has no engine entry),0.8123000918389967,False,False
+Q8_4,AGREE,D-LEVEL-BUS,Level — business decision-makers,3,141,4,0.03827,0.01153,0.03381,0.02674,0.029970029970029972,IN02:Q8_4 (eligibility list; LM12 has no engine entry),0.2460226340823356,False,True
+Q8_4,AGREE,D-LEVEL,Level — combined,4,319,4,0.02441,0.00844,0.02037,0.01598,0.01898101898101898,IN02:Q8_4 (eligibility list; LM12 has no engine entry),0.19332519332519332,False,True
+Q8_4,AGREE,D-REVENUE,Company revenue,4,264,4,0.00797,0.01021,0.02424,-0.00225,0.6503496503496503,IN02:Q8_4 (eligibility list; LM12 has no engine entry),0.8933709681839358,False,False
+Q8_4,AGREE,D-EMPLOYEES,Company employees,3,319,4,0.01257,0.00494,0.01469,0.00763,0.0959040959040959,IN02:Q8_4 (eligibility list; LM12 has no engine entry),0.42735042735042733,False,False
+Q8_4,AGREE,D-COUNTRY,Headquarters country,4,312,4,0.02608,0.00854,0.021,0.01754,0.017982017982017984,IN02:Q8_4 (eligibility list; LM12 has no engine entry),0.18660584698320548,False,True
+Q8_4,AGREE,D-REGION,Headquarters region,2,319,4,0.00473,0.00222,0.0092,0.00251,0.21078921078921078,IN02:Q8_4 (eligibility list; LM12 has no engine entry),0.5819303848860499,False,False
+Q8_4,AGREE,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,4,0.00438,0.00531,0.01488,-0.00093,0.5844155844155844,IN02:Q8_4 (eligibility list; LM12 has no engine entry),0.857142857142857,False,False
+Q8_4,AGREE,D-SELLSTO,Company's own customers (B2B/B2C),5,319,4,0.00201,0.01147,0.02385,-0.00946,0.998001998001998,IN02:Q8_4 (eligibility list; LM12 has no engine entry),0.998001998001998,False,False
+Q8_4,AGREE,D-INDUSTRY7,Industry — 7 groups,6,305,4,0.01648,0.01508,0.02989,0.0014,0.42957042957042957,IN02:Q8_4 (eligibility list; LM12 has no engine entry),0.7721037132801839,False,False
+Q8_5,AGREE,D-FUNCTION,Function (IT vs business),2,319,4,0.00715,0.00197,0.00999,0.00518,0.0959040959040959,IN02:Q8_5 (eligibility list; LM12 has no engine entry),0.42735042735042733,False,False
+Q8_5,AGREE,D-LEVEL-IT,Level — IT decision-makers,3,148,3,0.01814,0.01081,0.03258,0.00733,0.26073926073926074,IN02:Q8_5 (eligibility list; LM12 has no engine entry),0.6258958432871476,False,False
+Q8_5,AGREE,D-LEVEL-BUS,Level — business decision-makers,3,141,4,0.03762,0.01172,0.03301,0.0259,0.03296703296703297,IN02:Q8_5 (eligibility list; LM12 has no engine entry),0.2553784243925089,False,True
+Q8_5,AGREE,D-LEVEL,Level — combined,4,319,4,0.01963,0.00837,0.02174,0.01126,0.07892107892107893,IN02:Q8_5 (eligibility list; LM12 has no engine entry),0.3741947707464949,False,False
+Q8_5,AGREE,D-REVENUE,Company revenue,4,264,4,0.00541,0.00979,0.02494,-0.00437,0.7972027972027972,IN02:Q8_5 (eligibility list; LM12 has no engine entry),0.9269799967474386,False,False
+Q8_5,AGREE,D-EMPLOYEES,Company employees,3,319,4,0.00421,0.00485,0.01514,-0.00065,0.5614385614385614,IN02:Q8_5 (eligibility list; LM12 has no engine entry),0.8428900799473008,False,False
+Q8_5,AGREE,D-COUNTRY,Headquarters country,4,312,4,0.01979,0.00804,0.02134,0.01175,0.06993006993006994,IN02:Q8_5 (eligibility list; LM12 has no engine entry),0.3528581510232887,False,False
+Q8_5,AGREE,D-REGION,Headquarters region,2,319,4,0.00568,0.002,0.00839,0.00368,0.14885114885114886,IN02:Q8_5 (eligibility list; LM12 has no engine entry),0.4931815172779028,False,False
+Q8_5,AGREE,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,4,0.00844,0.00505,0.01493,0.00339,0.24175824175824176,IN02:Q8_5 (eligibility list; LM12 has no engine entry),0.6043956043956044,False,False
+Q8_5,AGREE,D-SELLSTO,Company's own customers (B2B/B2C),5,319,4,0.00969,0.01149,0.02415,-0.0018,0.6283716283716284,IN02:Q8_5 (eligibility list; LM12 has no engine entry),0.8832939212686047,False,False
+Q8_5,AGREE,D-INDUSTRY7,Industry — 7 groups,6,305,4,0.00566,0.01529,0.03116,-0.00964,0.971028971028971,IN02:Q8_5 (eligibility list; LM12 has no engine entry),0.9839701582820849,False,False
+Q8_6,AGREE,D-FUNCTION,Function (IT vs business),2,319,4,0.00521,0.00202,0.00953,0.00319,0.19880119880119881,IN02:Q8_6 (eligibility list; LM12 has no engine entry),0.5607213299520992,False,False
+Q8_6,AGREE,D-LEVEL-IT,Level — IT decision-makers,3,148,4,0.01667,0.01137,0.03788,0.0053,0.2987012987012987,IN02:Q8_6 (eligibility list; LM12 has no engine entry),0.6442577030812324,False,False
+Q8_6,AGREE,D-LEVEL-BUS,Level — business decision-makers,3,141,3,0.01108,0.0119,0.03426,-0.00082,0.5354645354645354,IN02:Q8_6 (eligibility list; LM12 has no engine entry),0.8334362266946538,False,False
+Q8_6,AGREE,D-LEVEL,Level — combined,4,319,4,0.01874,0.00865,0.02084,0.01009,0.09090909090909091,IN02:Q8_6 (eligibility list; LM12 has no engine entry),0.423728813559322,False,False
+Q8_6,AGREE,D-REVENUE,Company revenue,4,264,4,0.0176,0.00981,0.02435,0.00779,0.14885114885114886,IN02:Q8_6 (eligibility list; LM12 has no engine entry),0.4931815172779028,False,False
+Q8_6,AGREE,D-EMPLOYEES,Company employees,3,319,4,0.00724,0.0048,0.01595,0.00245,0.3046953046953047,IN02:Q8_6 (eligibility list; LM12 has no engine entry),0.6516739074878609,False,False
+Q8_6,AGREE,D-COUNTRY,Headquarters country,4,312,4,0.0159,0.00835,0.02116,0.00754,0.14985014985014986,IN02:Q8_6 (eligibility list; LM12 has no engine entry),0.49351845759031393,False,False
+Q8_6,AGREE,D-REGION,Headquarters region,2,319,4,0.01315,0.00208,0.00856,0.01107,0.017982017982017984,IN02:Q8_6 (eligibility list; LM12 has no engine entry),0.18660584698320548,False,True
+Q8_6,AGREE,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,4,0.00553,0.00539,0.01585,0.00014,0.4835164835164835,IN02:Q8_6 (eligibility list; LM12 has no engine entry),0.8076261088309281,False,False
+Q8_6,AGREE,D-SELLSTO,Company's own customers (B2B/B2C),5,319,4,0.00834,0.01126,0.02492,-0.00292,0.6953046953046953,IN02:Q8_6 (eligibility list; LM12 has no engine entry),0.9136360175621144,False,False
+Q8_6,AGREE,D-INDUSTRY7,Industry — 7 groups,6,305,4,0.01363,0.01575,0.03042,-0.00212,0.6283716283716284,IN02:Q8_6 (eligibility list; LM12 has no engine entry),0.8832939212686047,False,False
+Q8_7,AGREE,D-FUNCTION,Function (IT vs business),2,319,4,0.00243,0.00208,0.00847,0.00035,0.43756243756243757,IN02:Q8_7 (eligibility list; LM12 has no engine entry),0.7780928748670685,False,False
+Q8_7,AGREE,D-LEVEL-IT,Level — IT decision-makers,3,148,4,0.02322,0.01103,0.03078,0.01219,0.12787212787212787,IN02:Q8_7 (eligibility list; LM12 has no engine entry),0.46992481203007513,False,False
+Q8_7,AGREE,D-LEVEL-BUS,Level — business decision-makers,3,141,4,0.01161,0.01134,0.0332,0.00028,0.4875124875124875,IN02:Q8_7 (eligibility list; LM12 has no engine entry),0.8076261088309281,False,False
+Q8_7,AGREE,D-LEVEL,Level — combined,4,319,4,0.01263,0.0084,0.02025,0.00423,0.23776223776223776,IN02:Q8_7 (eligibility list; LM12 has no engine entry),0.6043956043956044,False,False
+Q8_7,AGREE,D-REVENUE,Company revenue,4,264,4,0.00857,0.00999,0.02366,-0.00143,0.5914085914085914,IN02:Q8_7 (eligibility list; LM12 has no engine entry),0.8627976797738071,False,False
+Q8_7,AGREE,D-EMPLOYEES,Company employees,3,319,4,0.00308,0.00551,0.01467,-0.00243,0.7552447552447552,IN02:Q8_7 (eligibility list; LM12 has no engine entry),0.9169479757715052,False,False
+Q8_7,AGREE,D-COUNTRY,Headquarters country,4,312,4,0.0154,0.00881,0.01973,0.0066,0.14385614385614387,IN02:Q8_7 (eligibility list; LM12 has no engine entry),0.4924953095684803,False,False
+Q8_7,AGREE,D-REGION,Headquarters region,2,319,4,0.01068,0.00222,0.00851,0.00846,0.024975024975024976,IN02:Q8_7 (eligibility list; LM12 has no engine entry),0.2146291208791209,False,True
+Q8_7,AGREE,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,4,0.02429,0.00488,0.01412,0.01941,0.002997002997002997,IN02:Q8_7 (eligibility list; LM12 has no engine entry),0.0716674629718108,False,True
+Q8_7,AGREE,D-SELLSTO,Company's own customers (B2B/B2C),5,319,4,0.013,0.0117,0.02425,0.0013,0.41358641358641357,IN02:Q8_7 (eligibility list; LM12 has no engine entry),0.7543611504007544,False,False
+Q8_7,AGREE,D-INDUSTRY7,Industry — 7 groups,6,305,4,0.01422,0.01537,0.03181,-0.00115,0.5584415584415584,IN02:Q8_7 (eligibility list; LM12 has no engine entry),0.8414872798434442,False,False
+Q9,AGREE,D-FUNCTION,Function (IT vs business),2,319,4,0.00228,0.00211,0.00999,0.00017,0.4775224775224775,IN02:Q9 (eligibility list; LM12 has no engine entry),0.8007236665773251,False,False
+Q9,AGREE,D-LEVEL-IT,Level — IT decision-makers,3,148,4,0.0324,0.01089,0.03054,0.02151,0.03896103896103896,IN02:Q9 (eligibility list; LM12 has no engine entry),0.26132404181184665,False,True
+Q9,AGREE,D-LEVEL-BUS,Level — business decision-makers,3,141,4,0.03206,0.01149,0.03435,0.02056,0.06493506493506493,IN02:Q9 (eligibility list; LM12 has no engine entry),0.33577533577533575,False,False
+Q9,AGREE,D-LEVEL,Level — combined,4,319,4,0.02267,0.00852,0.01901,0.01414,0.022977022977022976,IN02:Q9 (eligibility list; LM12 has no engine entry),0.20059305773591488,False,True
+Q9,AGREE,D-REVENUE,Company revenue,4,264,4,0.00459,0.01022,0.02436,-0.00563,0.8781218781218781,IN02:Q9 (eligibility list; LM12 has no engine entry),0.9396245777568736,False,False
+Q9,AGREE,D-EMPLOYEES,Company employees,3,319,4,0.00549,0.0053,0.0154,0.00019,0.4865134865134865,IN02:Q9 (eligibility list; LM12 has no engine entry),0.8076261088309281,False,False
+Q9,AGREE,D-COUNTRY,Headquarters country,4,312,4,0.02913,0.00868,0.02046,0.02045,0.00999000999000999,IN02:Q9 (eligibility list; LM12 has no engine entry),0.14088475626937166,False,True
+Q9,AGREE,D-REGION,Headquarters region,2,319,4,0.00339,0.00212,0.009,0.00127,0.33966033966033965,IN02:Q9 (eligibility list; LM12 has no engine entry),0.6868131868131868,False,False
+Q9,AGREE,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,4,0.00494,0.00528,0.01587,-0.00034,0.5394605394605395,IN02:Q9 (eligibility list; LM12 has no engine entry),0.8334362266946538,False,False
+Q9,AGREE,D-SELLSTO,Company's own customers (B2B/B2C),5,319,4,0.01502,0.01128,0.02451,0.00374,0.2957042957042957,IN02:Q9 (eligibility list; LM12 has no engine entry),0.6442577030812324,False,False
+Q9,AGREE,D-INDUSTRY7,Industry — 7 groups,6,305,4,0.00921,0.01512,0.03001,-0.00592,0.8601398601398601,IN02:Q9 (eligibility list; LM12 has no engine entry),0.9376142448549494,False,False
+Q10,AGREE,D-FUNCTION,Function (IT vs business),2,319,4,0.00052,0.00206,0.00927,-0.00153,0.8561438561438561,IN02:Q10 (eligibility list; LM12 has no engine entry),0.9376142448549494,False,False
+Q10,AGREE,D-LEVEL-IT,Level — IT decision-makers,3,148,4,0.03186,0.01091,0.03342,0.02095,0.056943056943056944,IN02:Q10 (eligibility list; LM12 has no engine entry),0.31635031635031635,False,False
+Q10,AGREE,D-LEVEL-BUS,Level — business decision-makers,3,141,3,0.00389,0.01112,0.03347,-0.00722,0.8771228771228772,IN02:Q10 (eligibility list; LM12 has no engine entry),0.9396245777568736,False,False
+Q10,AGREE,D-LEVEL,Level — combined,4,319,4,0.01093,0.00856,0.0211,0.00238,0.3356643356643357,IN02:Q10 (eligibility list; LM12 has no engine entry),0.6837606837606838,False,False
+Q10,AGREE,D-REVENUE,Company revenue,4,264,4,0.00257,0.00978,0.02516,-0.00721,0.973026973026973,IN02:Q10 (eligibility list; LM12 has no engine entry),0.9839701582820849,False,False
+Q10,AGREE,D-EMPLOYEES,Company employees,3,319,4,0.01245,0.00513,0.01617,0.00731,0.1088911088911089,IN02:Q10 (eligibility list; LM12 has no engine entry),0.43715408678912326,False,False
+Q10,AGREE,D-COUNTRY,Headquarters country,4,312,4,0.01874,0.00829,0.02057,0.01045,0.07492507492507493,IN02:Q10 (eligibility list; LM12 has no engine entry),0.36793563579277866,False,False
+Q10,AGREE,D-REGION,Headquarters region,2,319,4,0.0067,0.00192,0.00955,0.00478,0.11488511488511488,IN02:Q10 (eligibility list; LM12 has no engine entry),0.45458138983318835,False,False
+Q10,AGREE,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,4,0.01196,0.00509,0.01599,0.00687,0.11888111888111888,IN02:Q10 (eligibility list; LM12 has no engine entry),0.45723507261968804,False,False
+Q10,AGREE,D-SELLSTO,Company's own customers (B2B/B2C),5,319,4,0.00605,0.0116,0.02492,-0.00555,0.8661338661338661,IN02:Q10 (eligibility list; LM12 has no engine entry),0.9376142448549494,False,False
+Q10,AGREE,D-INDUSTRY7,Industry — 7 groups,6,305,4,0.01228,0.01499,0.03148,-0.00271,0.6453546453546454,IN02:Q10 (eligibility list; LM12 has no engine entry),0.8932022751118228,False,False
+Q12_1,VISION,D-FUNCTION,Function (IT vs business),2,319,4,0.00309,0.00196,0.00989,0.00113,0.33166833166833165,IN02:Q12_1 (eligibility list; LM12 has no engine entry),0.6781322766452877,False,False
+Q12_1,VISION,D-LEVEL-IT,Level — IT decision-makers,3,148,4,0.00961,0.01152,0.03197,-0.00191,0.5864135864135864,IN02:Q12_1 (eligibility list; LM12 has no engine entry),0.8577858311900866,False,False
+Q12_1,VISION,D-LEVEL-BUS,Level — business decision-makers,3,141,4,0.01877,0.01131,0.03744,0.00747,0.23576423576423577,IN02:Q12_1 (eligibility list; LM12 has no engine entry),0.6043956043956044,False,False
+Q12_1,VISION,D-LEVEL,Level — combined,4,319,4,0.0095,0.00808,0.02132,0.00142,0.3926073926073926,IN02:Q12_1 (eligibility list; LM12 has no engine entry),0.7420414636909483,False,False
+Q12_1,VISION,D-REVENUE,Company revenue,4,264,4,0.00724,0.00993,0.02444,-0.00269,0.7032967032967034,IN02:Q12_1 (eligibility list; LM12 has no engine entry),0.9136360175621144,False,False
+Q12_1,VISION,D-EMPLOYEES,Company employees,3,319,4,0.00294,0.00493,0.0161,-0.00199,0.7522477522477522,IN02:Q12_1 (eligibility list; LM12 has no engine entry),0.9169479757715052,False,False
+Q12_1,VISION,D-COUNTRY,Headquarters country,4,312,4,0.02654,0.00815,0.02061,0.0184,0.015984015984015984,IN02:Q12_1 (eligibility list; LM12 has no engine entry),0.1794124243103835,False,True
+Q12_1,VISION,D-REGION,Headquarters region,2,319,4,0.00137,0.0021,0.00978,-0.00074,0.6313686313686314,IN02:Q12_1 (eligibility list; LM12 has no engine entry),0.8832939212686047,False,False
+Q12_1,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,4,0.00648,0.00541,0.01593,0.00107,0.4035964035964036,IN02:Q12_1 (eligibility list; LM12 has no engine entry),0.7499257499257499,False,False
+Q12_1,VISION,D-SELLSTO,Company's own customers (B2B/B2C),5,319,4,0.00442,0.01147,0.02573,-0.00704,0.9440559440559441,IN02:Q12_1 (eligibility list; LM12 has no engine entry),0.9733711980902993,False,False
+Q12_1,VISION,D-INDUSTRY7,Industry — 7 groups,6,305,4,0.00685,0.01489,0.03139,-0.00804,0.9300699300699301,IN02:Q12_1 (eligibility list; LM12 has no engine entry),0.9706612173405342,False,False
+Q12_2,VISION,D-FUNCTION,Function (IT vs business),2,319,4,0.00422,0.00206,0.0094,0.00215,0.23876123876123875,IN02:Q12_2 (eligibility list; LM12 has no engine entry),0.6043956043956044,False,False
+Q12_2,VISION,D-LEVEL-IT,Level — IT decision-makers,3,148,4,0.00693,0.01139,0.03214,-0.00447,0.7462537462537463,IN02:Q12_2 (eligibility list; LM12 has no engine entry),0.9169479757715052,False,False
+Q12_2,VISION,D-LEVEL-BUS,Level — business decision-makers,3,141,4,0.00485,0.01175,0.03426,-0.0069,0.8681318681318682,IN02:Q12_2 (eligibility list; LM12 has no engine entry),0.9376142448549494,False,False
+Q12_2,VISION,D-LEVEL,Level — combined,4,319,4,0.00785,0.00842,0.02027,-0.00058,0.5484515484515484,IN02:Q12_2 (eligibility list; LM12 has no engine entry),0.8402461048700604,False,False
+Q12_2,VISION,D-REVENUE,Company revenue,4,264,4,0.00272,0.01033,0.0256,-0.00761,0.972027972027972,IN02:Q12_2 (eligibility list; LM12 has no engine entry),0.9839701582820849,False,False
+Q12_2,VISION,D-EMPLOYEES,Company employees,3,319,4,0.00285,0.00542,0.01439,-0.00257,0.7832167832167832,IN02:Q12_2 (eligibility list; LM12 has no engine entry),0.9258826280102875,False,False
+Q12_2,VISION,D-COUNTRY,Headquarters country,4,312,4,0.00667,0.00868,0.02068,-0.00202,0.6753246753246753,IN02:Q12_2 (eligibility list; LM12 has no engine entry),0.9059233449477352,False,False
+Q12_2,VISION,D-REGION,Headquarters region,2,319,4,0.00079,0.00206,0.00956,-0.00127,0.7972027972027972,IN02:Q12_2 (eligibility list; LM12 has no engine entry),0.9269799967474386,False,False
+Q12_2,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,4,0.01548,0.00533,0.01494,0.01015,0.04495504495504495,IN02:Q12_2 (eligibility list; LM12 has no engine entry),0.2809690309690309,False,True
+Q12_2,VISION,D-SELLSTO,Company's own customers (B2B/B2C),5,319,4,0.01638,0.01159,0.02475,0.00479,0.24075924075924077,IN02:Q12_2 (eligibility list; LM12 has no engine entry),0.6043956043956044,False,False
+Q12_2,VISION,D-INDUSTRY7,Industry — 7 groups,6,305,4,0.00762,0.01516,0.02954,-0.00753,0.9210789210789211,IN02:Q12_2 (eligibility list; LM12 has no engine entry),0.9649398220826793,False,False
+Q12_3,VISION,D-FUNCTION,Function (IT vs business),2,319,4,0.0018,0.00194,0.00968,-0.00015,0.5374625374625375,IN02:Q12_3 (eligibility list; LM12 has no engine entry),0.8334362266946538,False,False
+Q12_3,VISION,D-LEVEL-IT,Level — IT decision-makers,3,148,4,0.02018,0.01123,0.03432,0.00896,0.19880119880119881,IN02:Q12_3 (eligibility list; LM12 has no engine entry),0.5607213299520992,False,False
+Q12_3,VISION,D-LEVEL-BUS,Level — business decision-makers,3,141,3,0.00614,0.01106,0.03788,-0.00491,0.7372627372627373,IN02:Q12_3 (eligibility list; LM12 has no engine entry),0.9169479757715052,False,False
+Q12_3,VISION,D-LEVEL,Level — combined,4,319,4,0.01145,0.00842,0.02106,0.00303,0.30569430569430567,IN02:Q12_3 (eligibility list; LM12 has no engine entry),0.6516739074878609,False,False
+Q12_3,VISION,D-REVENUE,Company revenue,4,264,4,0.00394,0.00973,0.02457,-0.00579,0.8971028971028971,IN02:Q12_3 (eligibility list; LM12 has no engine entry),0.9480922148868406,False,False
+Q12_3,VISION,D-EMPLOYEES,Company employees,3,319,4,0.00277,0.00489,0.01582,-0.00212,0.7492507492507493,IN02:Q12_3 (eligibility list; LM12 has no engine entry),0.9169479757715052,False,False
+Q12_3,VISION,D-COUNTRY,Headquarters country,4,312,4,0.00896,0.00835,0.02071,0.00062,0.45554445554445555,IN02:Q12_3 (eligibility list; LM12 has no engine entry),0.7878913539290897,False,False
+Q12_3,VISION,D-REGION,Headquarters region,2,319,4,0.00562,0.00205,0.00922,0.00357,0.14585414585414586,IN02:Q12_3 (eligibility list; LM12 has no engine entry),0.4924953095684803,False,False
+Q12_3,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,4,0.00846,0.00496,0.01474,0.0035,0.23576423576423577,IN02:Q12_3 (eligibility list; LM12 has no engine entry),0.6043956043956044,False,False
+Q12_3,VISION,D-SELLSTO,Company's own customers (B2B/B2C),5,319,4,0.00846,0.01116,0.02701,-0.0027,0.6863136863136863,IN02:Q12_3 (eligibility list; LM12 has no engine entry),0.9117693900302596,False,False
+Q12_3,VISION,D-INDUSTRY7,Industry — 7 groups,6,305,4,0.00443,0.01468,0.03233,-0.01024,0.988011988011988,IN02:Q12_3 (eligibility list; LM12 has no engine entry),0.9898116455493504,False,False
+Q12_4,VISION,D-FUNCTION,Function (IT vs business),2,319,4,0.00076,0.00208,0.00976,-0.00132,0.8081918081918081,IN02:Q12_4 (eligibility list; LM12 has no engine entry),0.929927812773001,False,False
+Q12_4,VISION,D-LEVEL-IT,Level — IT decision-makers,3,148,4,0.01308,0.01074,0.03408,0.00233,0.4065934065934066,IN02:Q12_4 (eligibility list; LM12 has no engine entry),0.752950752950753,False,False
+Q12_4,VISION,D-LEVEL-BUS,Level — business decision-makers,3,141,4,0.0023,0.01289,0.03415,-0.01059,0.974025974025974,IN02:Q12_4 (eligibility list; LM12 has no engine entry),0.9839701582820849,False,False
+Q12_4,VISION,D-LEVEL,Level — combined,4,319,4,0.00731,0.00817,0.0199,-0.00085,0.5834165834165834,IN02:Q12_4 (eligibility list; LM12 has no engine entry),0.857142857142857,False,False
+Q12_4,VISION,D-REVENUE,Company revenue,4,264,4,0.02955,0.0102,0.02455,0.01935,0.025974025974025976,IN02:Q12_4 (eligibility list; LM12 has no engine entry),0.2197802197802198,False,True
+Q12_4,VISION,D-EMPLOYEES,Company employees,3,319,4,0.00477,0.00545,0.0143,-0.00068,0.5574425574425574,IN02:Q12_4 (eligibility list; LM12 has no engine entry),0.8414872798434442,False,False
+Q12_4,VISION,D-COUNTRY,Headquarters country,4,312,4,0.00376,0.00826,0.02067,-0.00449,0.8871128871128872,IN02:Q12_4 (eligibility list; LM12 has no engine entry),0.9455660618451317,False,False
+Q12_4,VISION,D-REGION,Headquarters region,2,319,4,0.00114,0.00222,0.00928,-0.00108,0.7192807192807192,IN02:Q12_4 (eligibility list; LM12 has no engine entry),0.9136360175621144,False,False
+Q12_4,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,4,0.00666,0.00546,0.01486,0.00119,0.39760239760239763,IN02:Q12_4 (eligibility list; LM12 has no engine entry),0.7463526234857293,False,False
+Q12_4,VISION,D-SELLSTO,Company's own customers (B2B/B2C),5,319,4,0.01205,0.01155,0.02371,0.00051,0.4645354645354645,IN02:Q12_4 (eligibility list; LM12 has no engine entry),0.7927057462661178,False,False
+Q12_4,VISION,D-INDUSTRY7,Industry — 7 groups,6,305,4,0.03147,0.015,0.03018,0.01646,0.03996003996003996,IN02:Q12_4 (eligibility list; LM12 has no engine entry),0.2616431187859759,False,True
+Q12_5,VISION,D-FUNCTION,Function (IT vs business),2,319,4,0.00192,0.00169,0.00927,0.00023,0.46053946053946054,IN02:Q12_5 (eligibility list; LM12 has no engine entry),0.7915521978021978,False,False
+Q12_5,VISION,D-LEVEL-IT,Level — IT decision-makers,3,148,4,0.01908,0.0101,0.03437,0.00899,0.23076923076923078,IN02:Q12_5 (eligibility list; LM12 has no engine entry),0.6043956043956044,False,False
+Q12_5,VISION,D-LEVEL-BUS,Level — business decision-makers,3,141,4,0.02617,0.01184,0.03767,0.01432,0.15084915084915085,IN02:Q12_5 (eligibility list; LM12 has no engine entry),0.49385138670852957,False,False
+Q12_5,VISION,D-LEVEL,Level — combined,4,319,4,0.01705,0.00777,0.02422,0.00928,0.12987012987012986,IN02:Q12_5 (eligibility list; LM12 has no engine entry),0.46992481203007513,False,False
+Q12_5,VISION,D-REVENUE,Company revenue,4,264,4,0.01038,0.00972,0.02767,0.00065,0.47152847152847155,IN02:Q12_5 (eligibility list; LM12 has no engine entry),0.795523494909998,False,False
+Q12_5,VISION,D-EMPLOYEES,Company employees,3,319,4,0.00511,0.00475,0.01559,0.00037,0.46553446553446554,IN02:Q12_5 (eligibility list; LM12 has no engine entry),0.7927057462661178,False,False
+Q12_5,VISION,D-COUNTRY,Headquarters country,4,312,4,0.01125,0.008,0.02153,0.00326,0.2907092907092907,IN02:Q12_5 (eligibility list; LM12 has no engine entry),0.6442577030812324,False,False
+Q12_5,VISION,D-REGION,Headquarters region,2,319,4,0.00611,0.00182,0.01136,0.00429,0.14685314685314685,IN02:Q12_5 (eligibility list; LM12 has no engine entry),0.4924953095684803,False,False
+Q12_5,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,4,0.0058,0.0049,0.0171,0.0009,0.4095904095904096,IN02:Q12_5 (eligibility list; LM12 has no engine entry),0.7543611504007544,False,False
+Q12_5,VISION,D-SELLSTO,Company's own customers (B2B/B2C),5,319,4,0.01892,0.01092,0.02632,0.008,0.16983016983016982,IN02:Q12_5 (eligibility list; LM12 has no engine entry),0.5138105138105138,False,False
+Q12_5,VISION,D-INDUSTRY7,Industry — 7 groups,6,305,4,0.02164,0.01566,0.03287,0.00599,0.23676323676323677,IN02:Q12_5 (eligibility list; LM12 has no engine entry),0.6043956043956044,False,False
+Q12_6,VISION,D-FUNCTION,Function (IT vs business),2,319,4,0.01376,0.00204,0.00946,0.01172,0.02197802197802198,IN02:Q12_6 (eligibility list; LM12 has no engine entry),0.19816249324446047,False,True
+Q12_6,VISION,D-LEVEL-IT,Level — IT decision-makers,3,148,4,0.01251,0.01024,0.03383,0.00227,0.3906093906093906,IN02:Q12_6 (eligibility list; LM12 has no engine entry),0.7420414636909483,False,False
+Q12_6,VISION,D-LEVEL-BUS,Level — business decision-makers,3,141,4,0.0411,0.01218,0.03798,0.02891,0.03596403596403597,IN02:Q12_6 (eligibility list; LM12 has no engine entry),0.26132404181184665,False,True
+Q12_6,VISION,D-LEVEL,Level — combined,4,319,4,0.02653,0.00831,0.02101,0.01822,0.02197802197802198,IN02:Q12_6 (eligibility list; LM12 has no engine entry),0.19816249324446047,False,True
+Q12_6,VISION,D-REVENUE,Company revenue,4,264,4,0.00444,0.00998,0.0258,-0.00554,0.8651348651348651,IN02:Q12_6 (eligibility list; LM12 has no engine entry),0.9376142448549494,False,False
+Q12_6,VISION,D-EMPLOYEES,Company employees,3,319,4,0.00833,0.00507,0.01537,0.00326,0.25674325674325676,IN02:Q12_6 (eligibility list; LM12 has no engine entry),0.6220651595100934,False,False
+Q12_6,VISION,D-COUNTRY,Headquarters country,4,312,4,0.02205,0.00801,0.0208,0.01404,0.03796203796203796,IN02:Q12_6 (eligibility list; LM12 has no engine entry),0.26132404181184665,False,True
+Q12_6,VISION,D-REGION,Headquarters region,2,319,4,0.01565,0.00201,0.00967,0.01364,0.011988011988011988,IN02:Q12_6 (eligibility list; LM12 has no engine entry),0.16483516483516483,False,True
+Q12_6,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,4,0.02156,0.00476,0.01706,0.0168,0.01998001998001998,IN02:Q12_6 (eligibility list; LM12 has no engine entry),0.19623233908948196,False,True
+Q12_6,VISION,D-SELLSTO,Company's own customers (B2B/B2C),5,319,4,0.00742,0.01143,0.02703,-0.00401,0.7652347652347652,IN02:Q12_6 (eligibility list; LM12 has no engine entry),0.9169479757715052,False,False
+Q12_6,VISION,D-INDUSTRY7,Industry — 7 groups,6,305,4,0.01972,0.01516,0.03218,0.00456,0.2857142857142857,IN02:Q12_6 (eligibility list; LM12 has no engine entry),0.6442577030812324,False,False
+Q12_7,VISION,D-FUNCTION,Function (IT vs business),2,319,4,0.00077,0.00205,0.01077,-0.00128,0.7852147852147852,IN02:Q12_7 (eligibility list; LM12 has no engine entry),0.9258826280102875,False,False
+Q12_7,VISION,D-LEVEL-IT,Level — IT decision-makers,3,148,4,0.02497,0.01074,0.03309,0.01423,0.1258741258741259,IN02:Q12_7 (eligibility list; LM12 has no engine entry),0.46777546777546786,False,False
+Q12_7,VISION,D-LEVEL-BUS,Level — business decision-makers,3,141,4,0.01781,0.01106,0.03862,0.00675,0.27672327672327673,IN02:Q12_7 (eligibility list; LM12 has no engine entry),0.6417951796103056,False,False
+Q12_7,VISION,D-LEVEL,Level — combined,4,319,4,0.02493,0.00812,0.02279,0.01681,0.03796203796203796,IN02:Q12_7 (eligibility list; LM12 has no engine entry),0.26132404181184665,False,True
+Q12_7,VISION,D-REVENUE,Company revenue,4,264,4,0.00811,0.00935,0.025,-0.00125,0.5804195804195804,IN02:Q12_7 (eligibility list; LM12 has no engine entry),0.857142857142857,False,False
+Q12_7,VISION,D-EMPLOYEES,Company employees,3,319,4,0.0036,0.00462,0.01704,-0.00102,0.6323676323676324,IN02:Q12_7 (eligibility list; LM12 has no engine entry),0.8832939212686047,False,False
+Q12_7,VISION,D-COUNTRY,Headquarters country,4,312,4,0.01282,0.00839,0.02138,0.00444,0.25374625374625376,IN02:Q12_7 (eligibility list; LM12 has no engine entry),0.6175240688515025,False,False
+Q12_7,VISION,D-REGION,Headquarters region,2,319,4,0.00889,0.00192,0.01046,0.00698,0.07292707292707293,IN02:Q12_7 (eligibility list; LM12 has no engine entry),0.3646353646353646,False,False
+Q12_7,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,4,0.01552,0.00489,0.01614,0.01063,0.06293706293706294,IN02:Q12_7 (eligibility list; LM12 has no engine entry),0.33284023668639057,False,False
+Q12_7,VISION,D-SELLSTO,Company's own customers (B2B/B2C),5,319,4,0.02607,0.01123,0.02565,0.01484,0.04695304695304695,IN02:Q12_7 (eligibility list; LM12 has no engine entry),0.2898200700398502,False,True
+Q12_7,VISION,D-INDUSTRY7,Industry — 7 groups,6,305,4,0.01259,0.015,0.0329,-0.0024,0.6333666333666333,IN02:Q12_7 (eligibility list; LM12 has no engine entry),0.8832939212686047,False,False
+Q12_8,VISION,D-FUNCTION,Function (IT vs business),2,319,4,0.00402,0.00223,0.0089,0.00179,0.25874125874125875,IN02:Q12_8 (eligibility list; LM12 has no engine entry),0.6241565452091768,False,False
+Q12_8,VISION,D-LEVEL-IT,Level — IT decision-makers,3,148,4,0.00446,0.01185,0.03061,-0.0074,0.9020979020979021,IN02:Q12_8 (eligibility list; LM12 has no engine entry),0.9504862953138815,False,False
+Q12_8,VISION,D-LEVEL-BUS,Level — business decision-makers,3,141,4,0.01288,0.01161,0.03111,0.00126,0.45054945054945056,IN02:Q12_8 (eligibility list; LM12 has no engine entry),0.7878913539290897,False,False
+Q12_8,VISION,D-LEVEL,Level — combined,4,319,4,0.00564,0.00831,0.01957,-0.00268,0.7562437562437563,IN02:Q12_8 (eligibility list; LM12 has no engine entry),0.9169479757715052,False,False
+Q12_8,VISION,D-REVENUE,Company revenue,4,264,4,0.02308,0.01006,0.02345,0.01302,0.058941058941058944,IN02:Q12_8 (eligibility list; LM12 has no engine entry),0.32417582417582413,False,False
+Q12_8,VISION,D-EMPLOYEES,Company employees,3,319,4,0.00285,0.00527,0.01427,-0.00242,0.8061938061938062,IN02:Q12_8 (eligibility list; LM12 has no engine entry),0.9295735710830051,False,False
+Q12_8,VISION,D-COUNTRY,Headquarters country,4,312,4,0.00691,0.00856,0.01976,-0.00165,0.6333666333666333,IN02:Q12_8 (eligibility list; LM12 has no engine entry),0.8832939212686047,False,False
+Q12_8,VISION,D-REGION,Headquarters region,2,319,4,0.00542,0.00227,0.00847,0.00314,0.15584415584415584,IN02:Q12_8 (eligibility list; LM12 has no engine entry),0.5012531328320802,False,False
+Q12_8,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,4,0.01085,0.00555,0.01468,0.0053,0.13686313686313686,IN02:Q12_8 (eligibility list; LM12 has no engine entry),0.4825302902225979,False,False
+Q12_8,VISION,D-SELLSTO,Company's own customers (B2B/B2C),5,319,4,0.00634,0.01161,0.02465,-0.00528,0.8851148851148851,IN02:Q12_8 (eligibility list; LM12 has no engine entry),0.9452683239091005,False,False
+Q12_8,VISION,D-INDUSTRY7,Industry — 7 groups,6,305,4,0.02504,0.01523,0.03032,0.00981,0.12087912087912088,IN02:Q12_8 (eligibility list; LM12 has no engine entry),0.4597443372953577,False,False
+Q12_9,VISION,D-FUNCTION,Function (IT vs business),2,319,4,0.0048,0.00194,0.00968,0.00285,0.20679320679320679,IN02:Q12_9 (eligibility list; LM12 has no engine entry),0.5744255744255744,False,False
+Q12_9,VISION,D-LEVEL-IT,Level — IT decision-makers,3,148,4,0.00242,0.01116,0.03134,-0.00874,0.962037962037962,IN02:Q12_9 (eligibility list; LM12 has no engine entry),0.9816713898346551,False,False
+Q12_9,VISION,D-LEVEL-BUS,Level — business decision-makers,3,141,4,0.00356,0.01134,0.03492,-0.00778,0.936063936063936,IN02:Q12_9 (eligibility list; LM12 has no engine entry),0.9733711980902993,False,False
+Q12_9,VISION,D-LEVEL,Level — combined,4,319,4,0.00529,0.00809,0.02008,-0.0028,0.7492507492507493,IN02:Q12_9 (eligibility list; LM12 has no engine entry),0.9169479757715052,False,False
+Q12_9,VISION,D-REVENUE,Company revenue,4,264,4,0.00775,0.01028,0.02466,-0.00254,0.6813186813186813,IN02:Q12_9 (eligibility list; LM12 has no engine entry),0.907325120400181,False,False
+Q12_9,VISION,D-EMPLOYEES,Company employees,3,319,4,0.00339,0.00512,0.01534,-0.00173,0.7152847152847153,IN02:Q12_9 (eligibility list; LM12 has no engine entry),0.9136360175621144,False,False
+Q12_9,VISION,D-COUNTRY,Headquarters country,4,312,4,0.01044,0.00841,0.02198,0.00203,0.3596403596403596,IN02:Q12_9 (eligibility list; LM12 has no engine entry),0.7140873566866346,False,False
+Q12_9,VISION,D-REGION,Headquarters region,2,319,4,0.00432,0.00218,0.01041,0.00214,0.25274725274725274,IN02:Q12_9 (eligibility list; LM12 has no engine entry),0.6175240688515025,False,False
+Q12_9,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,4,0.002,0.00509,0.01604,-0.00309,0.8701298701298701,IN02:Q12_9 (eligibility list; LM12 has no engine entry),0.9376142448549494,False,False
+Q12_9,VISION,D-SELLSTO,Company's own customers (B2B/B2C),5,319,4,0.00858,0.01096,0.02459,-0.00238,0.6663336663336663,IN02:Q12_9 (eligibility list; LM12 has no engine entry),0.9004509004509005,False,False
+Q12_9,VISION,D-INDUSTRY7,Industry — 7 groups,6,305,4,0.00481,0.0155,0.02993,-0.01069,0.985014985014985,IN02:Q12_9 (eligibility list; LM12 has no engine entry),0.9896125772038182,False,False
+Q13_1,VISION,D-FUNCTION,Function (IT vs business),2,319,3,0.00563,0.00199,0.00973,0.00364,0.17182817182817184,IN02:Q13_1 (eligibility list; LM12 has no engine entry),0.5138105138105138,False,False
+Q13_1,VISION,D-LEVEL-IT,Level — IT decision-makers,3,148,3,0.00709,0.01079,0.03328,-0.00371,0.7082917082917083,IN02:Q13_1 (eligibility list; LM12 has no engine entry),0.9136360175621144,False,False
+Q13_1,VISION,D-LEVEL-BUS,Level — business decision-makers,3,141,3,0.0049,0.01031,0.04225,-0.0054,0.7642357642357642,IN02:Q13_1 (eligibility list; LM12 has no engine entry),0.9169479757715052,False,False
+Q13_1,VISION,D-LEVEL,Level — combined,4,319,3,0.00385,0.00802,0.02242,-0.00417,0.8501498501498501,IN02:Q13_1 (eligibility list; LM12 has no engine entry),0.9376142448549494,False,False
+Q13_1,VISION,D-REVENUE,Company revenue,4,264,3,0.01978,0.00955,0.02546,0.01022,0.11588411588411589,IN02:Q13_1 (eligibility list; LM12 has no engine entry),0.4552590266875981,False,False
+Q13_1,VISION,D-EMPLOYEES,Company employees,3,319,3,0.01335,0.00456,0.01503,0.00879,0.07392607392607392,IN02:Q13_1 (eligibility list; LM12 has no engine entry),0.3663003663003663,False,False
+Q13_1,VISION,D-COUNTRY,Headquarters country,4,312,3,0.01095,0.00836,0.02247,0.00259,0.34765234765234765,IN02:Q13_1 (eligibility list; LM12 has no engine entry),0.7003985025963048,False,False
+Q13_1,VISION,D-REGION,Headquarters region,2,319,3,0.00359,0.0021,0.01058,0.00149,0.33966033966033965,IN02:Q13_1 (eligibility list; LM12 has no engine entry),0.6868131868131868,False,False
+Q13_1,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,3,0.00475,0.00496,0.01598,-0.00021,0.5254745254745254,IN02:Q13_1 (eligibility list; LM12 has no engine entry),0.8257456828885401,False,False
+Q13_1,VISION,D-SELLSTO,Company's own customers (B2B/B2C),5,319,3,0.02226,0.01097,0.02656,0.01129,0.1088911088911089,IN02:Q13_1 (eligibility list; LM12 has no engine entry),0.43715408678912326,False,False
+Q13_1,VISION,D-INDUSTRY7,Industry — 7 groups,6,305,3,0.02822,0.01485,0.03186,0.01338,0.0969030969030969,IN02:Q13_1 (eligibility list; LM12 has no engine entry),0.42735042735042733,False,False
+Q13_2,VISION,D-FUNCTION,Function (IT vs business),2,319,3,0.0086,0.00154,0.01249,0.00707,0.10589410589410589,IN02:Q13_2 (eligibility list; LM12 has no engine entry),0.43715408678912326,False,False
+Q13_2,VISION,D-LEVEL-IT,Level — IT decision-makers,3,148,2,0.01522,0.00962,0.04073,0.0056,0.3196803196803197,IN02:Q13_2 (eligibility list; LM12 has no engine entry),0.6655608542400996,False,False
+Q13_2,VISION,D-LEVEL-BUS,Level — business decision-makers,3,141,2,0.02523,0.00922,0.04185,0.01601,0.15684315684315683,IN02:Q13_2 (eligibility list; LM12 has no engine entry),0.5015333503705597,False,False
+Q13_2,VISION,D-LEVEL,Level — combined,4,319,3,0.02455,0.0078,0.02492,0.01675,0.054945054945054944,IN02:Q13_2 (eligibility list; LM12 has no engine entry),0.3139717425431711,False,False
+Q13_2,VISION,D-REVENUE,Company revenue,4,264,3,0.03321,0.00924,0.03164,0.02397,0.03896103896103896,IN02:Q13_2 (eligibility list; LM12 has no engine entry),0.26132404181184665,False,True
+Q13_2,VISION,D-EMPLOYEES,Company employees,3,319,3,0.01326,0.00482,0.0197,0.00844,0.13986013986013987,IN02:Q13_2 (eligibility list; LM12 has no engine entry),0.4868549172346641,False,False
+Q13_2,VISION,D-COUNTRY,Headquarters country,4,312,3,0.01995,0.00766,0.02342,0.01229,0.0989010989010989,IN02:Q13_2 (eligibility list; LM12 has no engine entry),0.4283118456346803,False,False
+Q13_2,VISION,D-REGION,Headquarters region,2,319,3,0.00188,0.00147,0.01088,0.0004,0.45554445554445555,IN02:Q13_2 (eligibility list; LM12 has no engine entry),0.7878913539290897,False,False
+Q13_2,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,3,0.00271,0.00475,0.01997,-0.00203,0.7002997002997003,IN02:Q13_2 (eligibility list; LM12 has no engine entry),0.9136360175621144,False,False
+Q13_2,VISION,D-SELLSTO,Company's own customers (B2B/B2C),5,319,3,0.02152,0.01062,0.03071,0.0109,0.14485514485514486,IN02:Q13_2 (eligibility list; LM12 has no engine entry),0.4924953095684803,False,False
+Q13_2,VISION,D-INDUSTRY7,Industry — 7 groups,6,305,3,0.00638,0.01412,0.03352,-0.00775,0.8641358641358642,IN02:Q13_2 (eligibility list; LM12 has no engine entry),0.9376142448549494,False,False
+Q13_3,VISION,D-FUNCTION,Function (IT vs business),2,319,3,0.01425,0.0017,0.01156,0.01256,0.030969030969030968,IN02:Q13_3 (eligibility list; LM12 has no engine entry),0.2504848093083387,False,True
+Q13_3,VISION,D-LEVEL-IT,Level — IT decision-makers,3,148,3,0.06666,0.01049,0.03973,0.05617,0.00999000999000999,IN02:Q13_3 (eligibility list; LM12 has no engine entry),0.14088475626937166,False,True
+Q13_3,VISION,D-LEVEL-BUS,Level — business decision-makers,3,141,3,0.00252,0.01044,0.03769,-0.00793,0.9210789210789211,IN02:Q13_3 (eligibility list; LM12 has no engine entry),0.9649398220826793,False,False
+Q13_3,VISION,D-LEVEL,Level — combined,4,319,3,0.02759,0.00743,0.02386,0.02016,0.03296703296703297,IN02:Q13_3 (eligibility list; LM12 has no engine entry),0.2553784243925089,False,True
+Q13_3,VISION,D-REVENUE,Company revenue,4,264,3,0.04963,0.00973,0.02713,0.0399,0.001998001998001998,IN02:Q13_3 (eligibility list; LM12 has no engine entry),0.05232862375719519,False,True
+Q13_3,VISION,D-EMPLOYEES,Company employees,3,319,3,0.02368,0.00429,0.01799,0.01939,0.02097902097902098,IN02:Q13_3 (eligibility list; LM12 has no engine entry),0.19816249324446047,False,True
+Q13_3,VISION,D-COUNTRY,Headquarters country,4,312,3,0.01572,0.00806,0.02396,0.00766,0.17782217782217782,IN02:Q13_3 (eligibility list; LM12 has no engine entry),0.5232862375719518,False,False
+Q13_3,VISION,D-REGION,Headquarters region,2,319,3,0.00424,0.0015,0.01172,0.00274,0.23976023976023977,IN02:Q13_3 (eligibility list; LM12 has no engine entry),0.6043956043956044,False,False
+Q13_3,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,3,0.0138,0.00462,0.01795,0.00919,0.11888111888111888,IN02:Q13_3 (eligibility list; LM12 has no engine entry),0.45723507261968804,False,False
+Q13_3,VISION,D-SELLSTO,Company's own customers (B2B/B2C),5,319,3,0.00786,0.01131,0.02927,-0.00345,0.6983016983016983,IN02:Q13_3 (eligibility list; LM12 has no engine entry),0.9136360175621144,False,False
+Q13_3,VISION,D-INDUSTRY7,Industry — 7 groups,6,305,3,0.01105,0.01474,0.03538,-0.00369,0.6593406593406593,IN02:Q13_3 (eligibility list; LM12 has no engine entry),0.89675756342423,False,False
+Q13_4,VISION,D-FUNCTION,Function (IT vs business),2,319,3,0.00056,0.00186,0.01116,-0.0013,0.7992007992007992,IN02:Q13_4 (eligibility list; LM12 has no engine entry),0.9273426994945982,False,False
+Q13_4,VISION,D-LEVEL-IT,Level — IT decision-makers,3,148,3,0.00175,0.01002,0.03709,-0.00827,0.945054945054945,IN02:Q13_4 (eligibility list; LM12 has no engine entry),0.9733711980902993,False,False
+Q13_4,VISION,D-LEVEL-BUS,Level — business decision-makers,3,141,3,0.00653,0.0112,0.03773,-0.00468,0.7162837162837162,IN02:Q13_4 (eligibility list; LM12 has no engine entry),0.9136360175621144,False,False
+Q13_4,VISION,D-LEVEL,Level — combined,4,319,3,0.00775,0.00774,0.02035,1e-05,0.4995004995004995,IN02:Q13_4 (eligibility list; LM12 has no engine entry),0.81209113467178,False,False
+Q13_4,VISION,D-REVENUE,Company revenue,4,264,3,0.00742,0.00933,0.02471,-0.00191,0.6343656343656343,IN02:Q13_4 (eligibility list; LM12 has no engine entry),0.8832939212686047,False,False
+Q13_4,VISION,D-EMPLOYEES,Company employees,3,319,3,0.00189,0.0047,0.01546,-0.00282,0.8491508491508492,IN02:Q13_4 (eligibility list; LM12 has no engine entry),0.9376142448549494,False,False
+Q13_4,VISION,D-COUNTRY,Headquarters country,4,312,3,0.00511,0.00793,0.02349,-0.00282,0.7152847152847153,IN02:Q13_4 (eligibility list; LM12 has no engine entry),0.9136360175621144,False,False
+Q13_4,VISION,D-REGION,Headquarters region,2,319,3,0.00033,0.00188,0.01041,-0.00156,0.8941058941058941,IN02:Q13_4 (eligibility list; LM12 has no engine entry),0.9475110631179995,False,False
+Q13_4,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,3,0.00108,0.00477,0.01651,-0.00369,0.942057942057942,IN02:Q13_4 (eligibility list; LM12 has no engine entry),0.9733711980902993,False,False
+Q13_4,VISION,D-SELLSTO,Company's own customers (B2B/B2C),5,319,3,0.0113,0.01081,0.02733,0.00049,0.4695304695304695,IN02:Q13_4 (eligibility list; LM12 has no engine entry),0.7945900253592562,False,False
+Q13_4,VISION,D-INDUSTRY7,Industry — 7 groups,6,305,3,0.01117,0.01454,0.03271,-0.00338,0.7012987012987013,IN02:Q13_4 (eligibility list; LM12 has no engine entry),0.9136360175621144,False,False
+Q13_5,VISION,D-FUNCTION,Function (IT vs business),2,319,3,0.00157,0.00176,0.01068,-0.00019,0.5384615384615384,IN02:Q13_5 (eligibility list; LM12 has no engine entry),0.8334362266946538,False,False
+Q13_5,VISION,D-LEVEL-IT,Level — IT decision-makers,3,148,3,0.00913,0.01,0.03497,-0.00086,0.5434565434565435,IN02:Q13_5 (eligibility list; LM12 has no engine entry),0.837257980115123,False,False
+Q13_5,VISION,D-LEVEL-BUS,Level — business decision-makers,3,141,3,0.00357,0.01102,0.0372,-0.00745,0.8671328671328671,IN02:Q13_5 (eligibility list; LM12 has no engine entry),0.9376142448549494,False,False
+Q13_5,VISION,D-LEVEL,Level — combined,4,319,3,0.0111,0.00825,0.02107,0.00285,0.3206793206793207,IN02:Q13_5 (eligibility list; LM12 has no engine entry),0.6655608542400996,False,False
+Q13_5,VISION,D-REVENUE,Company revenue,4,264,3,0.00455,0.01038,0.0272,-0.00583,0.8311688311688312,IN02:Q13_5 (eligibility list; LM12 has no engine entry),0.9376142448549494,False,False
+Q13_5,VISION,D-EMPLOYEES,Company employees,3,319,3,0.00539,0.005,0.01654,0.00038,0.4645354645354645,IN02:Q13_5 (eligibility list; LM12 has no engine entry),0.7927057462661178,False,False
+Q13_5,VISION,D-COUNTRY,Headquarters country,4,312,3,0.01275,0.00804,0.02314,0.00471,0.23576423576423577,IN02:Q13_5 (eligibility list; LM12 has no engine entry),0.6043956043956044,False,False
+Q13_5,VISION,D-REGION,Headquarters region,2,319,3,0.00075,0.00175,0.01013,-0.001,0.7252747252747253,IN02:Q13_5 (eligibility list; LM12 has no engine entry),0.9169479757715052,False,False
+Q13_5,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,3,0.00782,0.00475,0.01666,0.00306,0.27172827172827174,IN02:Q13_5 (eligibility list; LM12 has no engine entry),0.6386775617544849,False,False
+Q13_5,VISION,D-SELLSTO,Company's own customers (B2B/B2C),5,319,3,0.01062,0.01134,0.02648,-0.00072,0.5554445554445554,IN02:Q13_5 (eligibility list; LM12 has no engine entry),0.8414872798434442,False,False
+Q13_5,VISION,D-INDUSTRY7,Industry — 7 groups,6,305,3,0.01332,0.01464,0.03097,-0.00132,0.5484515484515484,IN02:Q13_5 (eligibility list; LM12 has no engine entry),0.8402461048700604,False,False
+Q13_6,VISION,D-FUNCTION,Function (IT vs business),2,319,3,0.00125,0.00158,0.01012,-0.00033,0.5544455544455544,IN02:Q13_6 (eligibility list; LM12 has no engine entry),0.8414872798434442,False,False
+Q13_6,VISION,D-LEVEL-IT,Level — IT decision-makers,3,148,3,0.00937,0.00899,0.03708,0.00039,0.48951048951048953,IN02:Q13_6 (eligibility list; LM12 has no engine entry),0.8085008085008085,False,False
+Q13_6,VISION,D-LEVEL-BUS,Level — business decision-makers,3,141,3,0.0124,0.01052,0.04115,0.00188,0.4275724275724276,IN02:Q13_6 (eligibility list; LM12 has no engine entry),0.7710322464420826,False,False
+Q13_6,VISION,D-LEVEL,Level — combined,4,319,3,0.00378,0.0078,0.02428,-0.00402,0.8121878121878122,IN02:Q13_6 (eligibility list; LM12 has no engine entry),0.9317765567765568,False,False
+Q13_6,VISION,D-REVENUE,Company revenue,4,264,3,0.00223,0.00915,0.0256,-0.00692,0.952047952047952,IN02:Q13_6 (eligibility list; LM12 has no engine entry),0.974304505903019,False,False
+Q13_6,VISION,D-EMPLOYEES,Company employees,3,319,3,0.00436,0.00434,0.01866,2e-05,0.4995004995004995,IN02:Q13_6 (eligibility list; LM12 has no engine entry),0.81209113467178,False,False
+Q13_6,VISION,D-COUNTRY,Headquarters country,4,312,3,0.02457,0.00739,0.02438,0.01717,0.04995004995004995,IN02:Q13_6 (eligibility list; LM12 has no engine entry),0.29810614916997896,False,True
+Q13_6,VISION,D-REGION,Headquarters region,2,319,3,0.0032,0.00155,0.01142,0.00165,0.2977022977022977,IN02:Q13_6 (eligibility list; LM12 has no engine entry),0.6442577030812324,False,False
+Q13_6,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,3,0.00293,0.00495,0.01894,-0.00202,0.7002997002997003,IN02:Q13_6 (eligibility list; LM12 has no engine entry),0.9136360175621144,False,False
+Q13_6,VISION,D-SELLSTO,Company's own customers (B2B/B2C),5,319,3,0.02335,0.01098,0.02726,0.01237,0.1018981018981019,IN02:Q13_6 (eligibility list; LM12 has no engine entry),0.434449271658574,False,False
+Q13_6,VISION,D-INDUSTRY7,Industry — 7 groups,6,305,3,0.02456,0.01486,0.03446,0.0097,0.1798201798201798,IN02:Q13_6 (eligibility list; LM12 has no engine entry),0.5232862375719518,False,False
+Q13_7,VISION,D-FUNCTION,Function (IT vs business),2,319,3,0.02334,0.00158,0.01052,0.02176,0.004995004995004995,IN02:Q13_7 (eligibility list; LM12 has no engine entry),0.09811616954474098,False,True
+Q13_7,VISION,D-LEVEL-IT,Level — IT decision-makers,3,148,3,0.00444,0.00974,0.03815,-0.0053,0.7632367632367633,IN02:Q13_7 (eligibility list; LM12 has no engine entry),0.9169479757715052,False,False
+Q13_7,VISION,D-LEVEL-BUS,Level — business decision-makers,3,141,3,0.0081,0.0112,0.03867,-0.00309,0.6343656343656343,IN02:Q13_7 (eligibility list; LM12 has no engine entry),0.8832939212686047,False,False
+Q13_7,VISION,D-LEVEL,Level — combined,4,319,3,0.00326,0.00787,0.02297,-0.00461,0.8441558441558441,IN02:Q13_7 (eligibility list; LM12 has no engine entry),0.9376142448549494,False,False
+Q13_7,VISION,D-REVENUE,Company revenue,4,264,3,0.00901,0.00929,0.02561,-0.00028,0.5114885114885115,IN02:Q13_7 (eligibility list; LM12 has no engine entry),0.8123000918389967,False,False
+Q13_7,VISION,D-EMPLOYEES,Company employees,3,319,3,0.00052,0.00469,0.01758,-0.00417,0.974025974025974,IN02:Q13_7 (eligibility list; LM12 has no engine entry),0.9839701582820849,False,False
+Q13_7,VISION,D-COUNTRY,Headquarters country,4,312,3,0.01196,0.00773,0.02269,0.00423,0.27472527472527475,IN02:Q13_7 (eligibility list; LM12 has no engine entry),0.6417951796103056,False,False
+Q13_7,VISION,D-REGION,Headquarters region,2,319,3,0.00068,0.00187,0.01128,-0.00119,0.7402597402597403,IN02:Q13_7 (eligibility list; LM12 has no engine entry),0.9169479757715052,False,False
+Q13_7,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,3,0.00441,0.00481,0.01941,-0.0004,0.5294705294705294,IN02:Q13_7 (eligibility list; LM12 has no engine entry),0.8296546758085219,False,False
+Q13_7,VISION,D-SELLSTO,Company's own customers (B2B/B2C),5,319,3,0.01435,0.01039,0.02836,0.00396,0.3116883116883117,IN02:Q13_7 (eligibility list; LM12 has no engine entry),0.6618863761720905,False,False
+Q13_7,VISION,D-INDUSTRY7,Industry — 7 groups,6,305,3,0.01567,0.0148,0.03368,0.00087,0.45754245754245754,IN02:Q13_7 (eligibility list; LM12 has no engine entry),0.7888663061076854,False,False
+Q13_8,VISION,D-FUNCTION,Function (IT vs business),2,319,3,0.00145,0.00208,0.01055,-0.00063,0.6123876123876124,IN02:Q13_8 (eligibility list; LM12 has no engine entry),0.8785485347985348,False,False
+Q13_8,VISION,D-LEVEL-IT,Level — IT decision-makers,3,148,3,0.0143,0.01062,0.03395,0.00368,0.34965034965034963,IN02:Q13_8 (eligibility list; LM12 has no engine entry),0.7018528916339135,False,False
+Q13_8,VISION,D-LEVEL-BUS,Level — business decision-makers,3,141,3,0.00405,0.01117,0.03602,-0.00713,0.8581418581418582,IN02:Q13_8 (eligibility list; LM12 has no engine entry),0.9376142448549494,False,False
+Q13_8,VISION,D-LEVEL,Level — combined,4,319,3,0.00818,0.00834,0.02061,-0.00016,0.5124875124875125,IN02:Q13_8 (eligibility list; LM12 has no engine entry),0.8123000918389967,False,False
+Q13_8,VISION,D-REVENUE,Company revenue,4,264,3,0.00421,0.00925,0.02513,-0.00504,0.8581418581418582,IN02:Q13_8 (eligibility list; LM12 has no engine entry),0.9376142448549494,False,False
+Q13_8,VISION,D-EMPLOYEES,Company employees,3,319,3,0.00423,0.00518,0.01662,-0.00095,0.5814185814185814,IN02:Q13_8 (eligibility list; LM12 has no engine entry),0.857142857142857,False,False
+Q13_8,VISION,D-COUNTRY,Headquarters country,4,312,3,0.02849,0.00853,0.02135,0.01995,0.015984015984015984,IN02:Q13_8 (eligibility list; LM12 has no engine entry),0.1794124243103835,False,True
+Q13_8,VISION,D-REGION,Headquarters region,2,319,3,0.00752,0.00198,0.00959,0.00553,0.07692307692307693,IN02:Q13_8 (eligibility list; LM12 has no engine entry),0.37112010796221323,False,False
+Q13_8,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,3,0.00761,0.00476,0.01502,0.00284,0.2817182817182817,IN02:Q13_8 (eligibility list; LM12 has no engine entry),0.6442577030812324,False,False
+Q13_8,VISION,D-SELLSTO,Company's own customers (B2B/B2C),5,319,3,0.00759,0.01099,0.02565,-0.0034,0.7322677322677322,IN02:Q13_8 (eligibility list; LM12 has no engine entry),0.9169479757715052,False,False
+Q13_8,VISION,D-INDUSTRY7,Industry — 7 groups,6,305,3,0.01176,0.01495,0.0322,-0.00319,0.6793206793206793,IN02:Q13_8 (eligibility list; LM12 has no engine entry),0.906860130161101,False,False
+Q13_9,VISION,D-FUNCTION,Function (IT vs business),2,319,3,0.00808,0.00198,0.011,0.0061,0.0979020979020979,IN02:Q13_9 (eligibility list; LM12 has no engine entry),0.42735042735042733,False,False
+Q13_9,VISION,D-LEVEL-IT,Level — IT decision-makers,3,148,3,0.00513,0.01038,0.03751,-0.00525,0.7702297702297702,IN02:Q13_9 (eligibility list; LM12 has no engine entry),0.9189292269552573,False,False
+Q13_9,VISION,D-LEVEL-BUS,Level — business decision-makers,3,141,3,0.00382,0.0107,0.0405,-0.00688,0.8471528471528471,IN02:Q13_9 (eligibility list; LM12 has no engine entry),0.9376142448549494,False,False
+Q13_9,VISION,D-LEVEL,Level — combined,4,319,3,0.00556,0.00773,0.02169,-0.00217,0.6593406593406593,IN02:Q13_9 (eligibility list; LM12 has no engine entry),0.89675756342423,False,False
+Q13_9,VISION,D-REVENUE,Company revenue,4,264,3,0.00939,0.00949,0.0255,-0.0001,0.5104895104895105,IN02:Q13_9 (eligibility list; LM12 has no engine entry),0.8123000918389967,False,False
+Q13_9,VISION,D-EMPLOYEES,Company employees,3,319,3,0.00386,0.00475,0.01543,-0.00089,0.5824175824175825,IN02:Q13_9 (eligibility list; LM12 has no engine entry),0.857142857142857,False,False
+Q13_9,VISION,D-COUNTRY,Headquarters country,4,312,3,0.00466,0.00798,0.02264,-0.00332,0.7392607392607392,IN02:Q13_9 (eligibility list; LM12 has no engine entry),0.9169479757715052,False,False
+Q13_9,VISION,D-REGION,Headquarters region,2,319,3,0.00056,0.00174,0.01004,-0.00118,0.7742257742257742,IN02:Q13_9 (eligibility list; LM12 has no engine entry),0.9216973502687789,False,False
+Q13_9,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,3,0.01065,0.00471,0.01636,0.00595,0.15484515484515485,IN02:Q13_9 (eligibility list; LM12 has no engine entry),0.5009696186166774,False,False
+Q13_9,VISION,D-SELLSTO,Company's own customers (B2B/B2C),5,319,3,0.00808,0.01131,0.02762,-0.00322,0.6783216783216783,IN02:Q13_9 (eligibility list; LM12 has no engine entry),0.906860130161101,False,False
+Q13_9,VISION,D-INDUSTRY7,Industry — 7 groups,6,305,3,0.00747,0.01449,0.03312,-0.00702,0.8381618381618382,IN02:Q13_9 (eligibility list; LM12 has no engine entry),0.9376142448549494,False,False
+Q14,VISION,D-FUNCTION,Function (IT vs business),2,319,5,0.00095,0.00229,0.00736,-0.00133,0.8231768231768232,IN02:Q14 (eligibility list; LM12 has no engine entry),0.9354282081554809,False,False
+Q14,VISION,D-LEVEL-IT,Level — IT decision-makers,3,148,5,0.01012,0.01194,0.02801,-0.00182,0.6003996003996004,IN02:Q14 (eligibility list; LM12 has no engine entry),0.8710449655331545,False,False
+Q14,VISION,D-LEVEL-BUS,Level — business decision-makers,3,141,5,0.00693,0.01253,0.02929,-0.00559,0.8291708291708292,IN02:Q14 (eligibility list; LM12 has no engine entry),0.9376142448549494,False,False
+Q14,VISION,D-LEVEL,Level — combined,4,319,5,0.00395,0.00877,0.01816,-0.00481,0.9440559440559441,IN02:Q14 (eligibility list; LM12 has no engine entry),0.9733711980902993,False,False
+Q14,VISION,D-REVENUE,Company revenue,4,264,5,0.00966,0.01078,0.02125,-0.00112,0.6033966033966034,IN02:Q14 (eligibility list; LM12 has no engine entry),0.8710449655331545,False,False
+Q14,VISION,D-EMPLOYEES,Company employees,3,319,5,0.00207,0.00565,0.01289,-0.00358,0.9230769230769231,IN02:Q14 (eligibility list; LM12 has no engine entry),0.9651945013161745,False,False
+Q14,VISION,D-COUNTRY,Headquarters country,4,312,5,0.006,0.00904,0.01778,-0.00304,0.7912087912087912,IN02:Q14 (eligibility list; LM12 has no engine entry),0.9258826280102875,False,False
+Q14,VISION,D-REGION,Headquarters region,2,319,5,0.00331,0.00246,0.00896,0.00085,0.3646353646353646,IN02:Q14 (eligibility list; LM12 has no engine entry),0.7188152349442671,False,False
+Q14,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,5,0.00976,0.00581,0.01286,0.00396,0.16283716283716285,IN02:Q14 (eligibility list; LM12 has no engine entry),0.5088661338661339,False,False
+Q14,VISION,D-SELLSTO,Company's own customers (B2B/B2C),5,319,5,0.0077,0.01179,0.02183,-0.00409,0.8411588411588412,IN02:Q14 (eligibility list; LM12 has no engine entry),0.9376142448549494,False,False
+Q14,VISION,D-INDUSTRY7,Industry — 7 groups,6,305,5,0.0213,0.01576,0.02717,0.00554,0.1968031968031968,IN02:Q14 (eligibility list; LM12 has no engine entry),0.5607213299520992,False,False
+Q16,VISION,D-FUNCTION,Function (IT vs business),2,319,4,0.00169,0.00221,0.00935,-0.00053,0.6023976023976024,IN02:Q16 (eligibility list; LM12 has no engine entry),0.8710449655331545,False,False
+Q16,VISION,D-LEVEL-IT,Level — IT decision-makers,3,148,4,0.00582,0.01066,0.03267,-0.00484,0.7762237762237763,IN02:Q16 (eligibility list; LM12 has no engine entry),0.9220800797474664,False,False
+Q16,VISION,D-LEVEL-BUS,Level — business decision-makers,3,141,4,0.01885,0.01168,0.03504,0.00717,0.24775224775224775,IN02:Q16 (eligibility list; LM12 has no engine entry),0.6110481446804317,False,False
+Q16,VISION,D-LEVEL,Level — combined,4,319,4,0.01335,0.00873,0.01961,0.00462,0.23176823176823177,IN02:Q16 (eligibility list; LM12 has no engine entry),0.6043956043956044,False,False
+Q16,VISION,D-REVENUE,Company revenue,4,264,4,0.00639,0.01014,0.0242,-0.00374,0.7462537462537463,IN02:Q16 (eligibility list; LM12 has no engine entry),0.9169479757715052,False,False
+Q16,VISION,D-EMPLOYEES,Company employees,3,319,4,0.00241,0.00499,0.01419,-0.00258,0.8181818181818182,IN02:Q16 (eligibility list; LM12 has no engine entry),0.9336099585062241,False,False
+Q16,VISION,D-COUNTRY,Headquarters country,4,312,4,0.07869,0.00846,0.01892,0.07023,0.000999000999000999,IN02:Q16 (eligibility list; LM12 has no engine entry),0.0422654268808115,True,True
+Q16,VISION,D-REGION,Headquarters region,2,319,4,0.00815,0.0021,0.00926,0.00605,0.06593406593406594,IN02:Q16 (eligibility list; LM12 has no engine entry),0.33577533577533575,False,False
+Q16,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,4,0.01232,0.00504,0.01446,0.00728,0.09490509490509491,IN02:Q16 (eligibility list; LM12 has no engine entry),0.42735042735042733,False,False
+Q16,VISION,D-SELLSTO,Company's own customers (B2B/B2C),5,319,4,0.01516,0.01113,0.02485,0.00402,0.2837162837162837,IN02:Q16 (eligibility list; LM12 has no engine entry),0.6442577030812324,False,False
+Q16,VISION,D-INDUSTRY7,Industry — 7 groups,6,305,4,0.007,0.01508,0.03079,-0.00808,0.949050949050949,IN02:Q16 (eligibility list; LM12 has no engine entry),0.9738395932425783,False,False
+Q17,VISION,D-FUNCTION,Function (IT vs business),2,319,6,0.001,0.0022,0.00886,-0.0012,0.7872127872127872,IN02:Q17 (eligibility list; LM12 has no engine entry),0.9258826280102875,False,False
+Q17,VISION,D-LEVEL-IT,Level — IT decision-makers,3,148,6,0.02757,0.01108,0.0299,0.01648,0.07592407592407592,IN02:Q17 (eligibility list; LM12 has no engine entry),0.36954196246231646,False,False
+Q17,VISION,D-LEVEL-BUS,Level — business decision-makers,3,141,6,0.00776,0.01213,0.03044,-0.00437,0.7432567432567433,IN02:Q17 (eligibility list; LM12 has no engine entry),0.9169479757715052,False,False
+Q17,VISION,D-LEVEL,Level — combined,4,319,6,0.01207,0.00863,0.0195,0.00344,0.24475524475524477,IN02:Q17 (eligibility list; LM12 has no engine entry),0.6091193873999303,False,False
+Q17,VISION,D-REVENUE,Company revenue,4,264,6,0.00762,0.01023,0.0237,-0.00261,0.7142857142857143,IN02:Q17 (eligibility list; LM12 has no engine entry),0.9136360175621144,False,False
+Q17,VISION,D-EMPLOYEES,Company employees,3,319,6,0.00926,0.00559,0.01443,0.00366,0.21478521478521478,IN02:Q17 (eligibility list; LM12 has no engine entry),0.5819303848860499,False,False
+Q17,VISION,D-COUNTRY,Headquarters country,4,312,6,0.00995,0.00859,0.02033,0.00135,0.3876123876123876,IN02:Q17 (eligibility list; LM12 has no engine entry),0.7420414636909483,False,False
+Q17,VISION,D-REGION,Headquarters region,2,319,6,0.00431,0.00229,0.00914,0.00203,0.21978021978021978,IN02:Q17 (eligibility list; LM12 has no engine entry),0.5923344947735191,False,False
+Q17,VISION,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,6,0.01049,0.00523,0.0142,0.00526,0.13686313686313686,IN02:Q17 (eligibility list; LM12 has no engine entry),0.4825302902225979,False,False
+Q17,VISION,D-SELLSTO,Company's own customers (B2B/B2C),5,319,6,0.01233,0.01103,0.02378,0.0013,0.41358641358641357,IN02:Q17 (eligibility list; LM12 has no engine entry),0.7543611504007544,False,False
+Q17,VISION,D-INDUSTRY7,Industry — 7 groups,6,305,6,0.0125,0.01548,0.02895,-0.00298,0.7132867132867133,IN02:Q17 (eligibility list; LM12 has no engine entry),0.9136360175621144,False,False
+Q18,CASE,D-FUNCTION,Function (IT vs business),2,319,7,0.00306,0.00236,0.00823,0.00069,0.3756243756243756,IN02:Q18 (eligibility list; LM12 has no engine entry),0.7326007326007327,False,False
+Q18,CASE,D-LEVEL-IT,Level — IT decision-makers,3,148,7,0.03588,0.01201,0.02797,0.02387,0.014985014985014986,IN02:Q18 (eligibility list; LM12 has no engine entry),0.179168657429527,False,True
+Q18,CASE,D-LEVEL-BUS,Level — business decision-makers,3,141,6,0.00668,0.01287,0.02846,-0.00619,0.8761238761238761,IN02:Q18 (eligibility list; LM12 has no engine entry),0.9396245777568736,False,False
+Q18,CASE,D-LEVEL,Level — combined,4,319,7,0.01708,0.0088,0.01696,0.00828,0.04795204795204795,IN02:Q18 (eligibility list; LM12 has no engine entry),0.2898200700398502,False,True
+Q18,CASE,D-REVENUE,Company revenue,4,264,6,0.00638,0.01043,0.0215,-0.00405,0.8611388611388612,IN02:Q18 (eligibility list; LM12 has no engine entry),0.9376142448549494,False,False
+Q18,CASE,D-EMPLOYEES,Company employees,3,319,7,0.00563,0.00555,0.01337,8e-05,0.4935064935064935,IN02:Q18 (eligibility list; LM12 has no engine entry),0.8118746924717075,False,False
+Q18,CASE,D-COUNTRY,Headquarters country,4,312,7,0.02499,0.00872,0.01774,0.01626,0.003996003996003996,IN02:Q18 (eligibility list; LM12 has no engine entry),0.084530853761623,False,True
+Q18,CASE,D-REGION,Headquarters region,2,319,7,0.00992,0.00243,0.00808,0.00749,0.027972027972027972,IN02:Q18 (eligibility list; LM12 has no engine entry),0.23310023310023312,False,True
+Q18,CASE,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,7,0.01347,0.00556,0.0123,0.00791,0.03296703296703297,IN02:Q18 (eligibility list; LM12 has no engine entry),0.2553784243925089,False,True
+Q18,CASE,D-SELLSTO,Company's own customers (B2B/B2C),5,319,7,0.00897,0.01191,0.02101,-0.00294,0.7602397602397603,IN02:Q18 (eligibility list; LM12 has no engine entry),0.9169479757715052,False,False
+Q18,CASE,D-INDUSTRY7,Industry — 7 groups,6,305,7,0.01332,0.01617,0.02691,-0.00284,0.6973026973026973,IN02:Q18 (eligibility list; LM12 has no engine entry),0.9136360175621144,False,False
+Q19_1,CASE,D-FUNCTION,Function (IT vs business),2,319,4,0.00453,0.00204,0.00965,0.00249,0.21478521478521478,IN02:Q19_1 (eligibility list; LM12 has no engine entry),0.5819303848860499,False,False
+Q19_1,CASE,D-LEVEL-IT,Level — IT decision-makers,3,148,4,0.0062,0.01062,0.0344,-0.00442,0.7282717282717283,IN02:Q19_1 (eligibility list; LM12 has no engine entry),0.9169479757715052,False,False
+Q19_1,CASE,D-LEVEL-BUS,Level — business decision-makers,3,141,4,0.00848,0.01139,0.03391,-0.00292,0.6513486513486514,IN02:Q19_1 (eligibility list; LM12 has no engine entry),0.8933709681839358,False,False
+Q19_1,CASE,D-LEVEL,Level — combined,4,319,4,0.00959,0.00803,0.0205,0.00156,0.3926073926073926,IN02:Q19_1 (eligibility list; LM12 has no engine entry),0.7420414636909483,False,False
+Q19_1,CASE,D-REVENUE,Company revenue,4,264,4,0.02565,0.01004,0.02557,0.01561,0.05094905094905095,IN02:Q19_1 (eligibility list; LM12 has no engine entry),0.29810614916997896,False,True
+Q19_1,CASE,D-EMPLOYEES,Company employees,3,319,4,0.00575,0.00497,0.01489,0.00078,0.4355644355644356,IN02:Q19_1 (eligibility list; LM12 has no engine entry),0.7777936349364921,False,False
+Q19_1,CASE,D-COUNTRY,Headquarters country,4,312,4,0.04426,0.0082,0.02288,0.03606,0.001998001998001998,IN02:Q19_1 (eligibility list; LM12 has no engine entry),0.05232862375719519,False,True
+Q19_1,CASE,D-REGION,Headquarters region,2,319,4,0.04155,0.00198,0.01071,0.03957,0.000999000999000999,IN02:Q19_1 (eligibility list; LM12 has no engine entry),0.0422654268808115,True,True
+Q19_1,CASE,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,4,0.00107,0.00511,0.01596,-0.00404,0.9530469530469531,IN02:Q19_1 (eligibility list; LM12 has no engine entry),0.974304505903019,False,False
+Q19_1,CASE,D-SELLSTO,Company's own customers (B2B/B2C),5,319,4,0.01339,0.01135,0.02532,0.00204,0.3676323676323676,IN02:Q19_1 (eligibility list; LM12 has no engine entry),0.7221350078492935,False,False
+Q19_1,CASE,D-INDUSTRY7,Industry — 7 groups,6,305,4,0.01699,0.01536,0.03191,0.00163,0.41058941058941056,IN02:Q19_1 (eligibility list; LM12 has no engine entry),0.7543611504007544,False,False
+Q19_2,CASE,D-FUNCTION,Function (IT vs business),2,319,4,0.00042,0.00212,0.01028,-0.0017,0.8981018981018981,IN02:Q19_2 (eligibility list; LM12 has no engine entry),0.9480922148868406,False,False
+Q19_2,CASE,D-LEVEL-IT,Level — IT decision-makers,3,148,4,0.00527,0.01108,0.0329,-0.00581,0.8131868131868132,IN02:Q19_2 (eligibility list; LM12 has no engine entry),0.9317765567765568,False,False
+Q19_2,CASE,D-LEVEL-BUS,Level — business decision-makers,3,141,4,0.00949,0.01211,0.03407,-0.00262,0.6133866133866134,IN02:Q19_2 (eligibility list; LM12 has no engine entry),0.8785485347985348,False,False
+Q19_2,CASE,D-LEVEL,Level — combined,4,319,4,0.0053,0.00798,0.0201,-0.00268,0.7532467532467533,IN02:Q19_2 (eligibility list; LM12 has no engine entry),0.9169479757715052,False,False
+Q19_2,CASE,D-REVENUE,Company revenue,4,264,4,0.00319,0.01004,0.02358,-0.00685,0.942057942057942,IN02:Q19_2 (eligibility list; LM12 has no engine entry),0.9733711980902993,False,False
+Q19_2,CASE,D-EMPLOYEES,Company employees,3,319,4,0.00976,0.00541,0.01522,0.00434,0.17082917082917082,IN02:Q19_2 (eligibility list; LM12 has no engine entry),0.5138105138105138,False,False
+Q19_2,CASE,D-COUNTRY,Headquarters country,4,312,4,0.0146,0.00852,0.0203,0.00607,0.17182817182817184,IN02:Q19_2 (eligibility list; LM12 has no engine entry),0.5138105138105138,False,False
+Q19_2,CASE,D-REGION,Headquarters region,2,319,4,0.00331,0.00205,0.00909,0.00126,0.32867132867132864,IN02:Q19_2 (eligibility list; LM12 has no engine entry),0.6770383174877556,False,False
+Q19_2,CASE,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,4,0.00215,0.0053,0.01622,-0.00316,0.8371628371628371,IN02:Q19_2 (eligibility list; LM12 has no engine entry),0.9376142448549494,False,False
+Q19_2,CASE,D-SELLSTO,Company's own customers (B2B/B2C),5,319,4,0.00802,0.0118,0.02479,-0.00378,0.7472527472527473,IN02:Q19_2 (eligibility list; LM12 has no engine entry),0.9169479757715052,False,False
+Q19_2,CASE,D-INDUSTRY7,Industry — 7 groups,6,305,4,0.02291,0.01488,0.03183,0.00803,0.16683316683316685,IN02:Q19_2 (eligibility list; LM12 has no engine entry),0.5138105138105138,False,False
+Q19_3,CASE,D-FUNCTION,Function (IT vs business),2,319,4,0.00655,0.002,0.00926,0.00455,0.12287712287712288,IN02:Q19_3 (eligibility list; LM12 has no engine entry),0.4597443372953577,False,False
+Q19_3,CASE,D-LEVEL-IT,Level — IT decision-makers,3,148,3,0.01346,0.01046,0.03446,0.003,0.38961038961038963,IN02:Q19_3 (eligibility list; LM12 has no engine entry),0.7420414636909483,False,False
+Q19_3,CASE,D-LEVEL-BUS,Level — business decision-makers,3,141,4,0.00697,0.01175,0.03222,-0.00478,0.7572427572427572,IN02:Q19_3 (eligibility list; LM12 has no engine entry),0.9169479757715052,False,False
+Q19_3,CASE,D-LEVEL,Level — combined,4,319,4,0.00691,0.00795,0.02017,-0.00104,0.5994005994005994,IN02:Q19_3 (eligibility list; LM12 has no engine entry),0.8710449655331545,False,False
+Q19_3,CASE,D-REVENUE,Company revenue,4,264,4,0.01397,0.01032,0.02427,0.00365,0.2917082917082917,IN02:Q19_3 (eligibility list; LM12 has no engine entry),0.6442577030812324,False,False
+Q19_3,CASE,D-EMPLOYEES,Company employees,3,319,4,0.00578,0.00512,0.01447,0.00067,0.4325674325674326,IN02:Q19_3 (eligibility list; LM12 has no engine entry),0.7749579410817196,False,False
+Q19_3,CASE,D-COUNTRY,Headquarters country,4,312,4,0.01307,0.00855,0.01953,0.00453,0.20679320679320679,IN02:Q19_3 (eligibility list; LM12 has no engine entry),0.5744255744255744,False,False
+Q19_3,CASE,D-REGION,Headquarters region,2,319,4,0.0035,0.00204,0.00953,0.00146,0.2957042957042957,IN02:Q19_3 (eligibility list; LM12 has no engine entry),0.6442577030812324,False,False
+Q19_3,CASE,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,4,0.01374,0.00514,0.01522,0.0086,0.06593406593406594,IN02:Q19_3 (eligibility list; LM12 has no engine entry),0.33577533577533575,False,False
+Q19_3,CASE,D-SELLSTO,Company's own customers (B2B/B2C),5,319,4,0.0173,0.01166,0.02407,0.00565,0.21478521478521478,IN02:Q19_3 (eligibility list; LM12 has no engine entry),0.5819303848860499,False,False
+Q19_3,CASE,D-INDUSTRY7,Industry — 7 groups,6,305,4,0.01403,0.01536,0.02965,-0.00133,0.5674325674325674,IN02:Q19_3 (eligibility list; LM12 has no engine entry),0.848064978499761,False,False
+Q19_5,CASE,D-FUNCTION,Function (IT vs business),2,319,4,0.00974,0.00194,0.00932,0.0078,0.04795204795204795,IN02:Q19_5 (eligibility list; LM12 has no engine entry),0.2898200700398502,False,True
+Q19_5,CASE,D-LEVEL-IT,Level — IT decision-makers,3,148,3,0.02403,0.01156,0.03356,0.01247,0.14285714285714285,IN02:Q19_5 (eligibility list; LM12 has no engine entry),0.4924953095684803,False,False
+Q19_5,CASE,D-LEVEL-BUS,Level — business decision-makers,3,141,4,0.00729,0.01164,0.03395,-0.00436,0.7222777222777222,IN02:Q19_5 (eligibility list; LM12 has no engine entry),0.9153289107206157,False,False
+Q19_5,CASE,D-LEVEL,Level — combined,4,319,4,0.01541,0.00818,0.01928,0.00723,0.13786213786213786,IN02:Q19_5 (eligibility list; LM12 has no engine entry),0.4829565339119479,False,False
+Q19_5,CASE,D-REVENUE,Company revenue,4,264,4,0.00381,0.00977,0.02398,-0.00596,0.9200799200799201,IN02:Q19_5 (eligibility list; LM12 has no engine entry),0.9649398220826793,False,False
+Q19_5,CASE,D-EMPLOYEES,Company employees,3,319,4,0.00172,0.00534,0.01417,-0.00362,0.8921078921078921,IN02:Q19_5 (eligibility list; LM12 has no engine entry),0.9472188043616615,False,False
+Q19_5,CASE,D-COUNTRY,Headquarters country,4,312,4,0.01308,0.00869,0.02081,0.00439,0.22777222777222778,IN02:Q19_5 (eligibility list; LM12 has no engine entry),0.6043956043956044,False,False
+Q19_5,CASE,D-REGION,Headquarters region,2,319,4,0.0055,0.00216,0.00999,0.00334,0.16783216783216784,IN02:Q19_5 (eligibility list; LM12 has no engine entry),0.5138105138105138,False,False
+Q19_5,CASE,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,4,0.02147,0.00509,0.01501,0.01638,0.012987012987012988,IN02:Q19_5 (eligibility list; LM12 has no engine entry),0.16611295681063123,False,True
+Q19_5,CASE,D-SELLSTO,Company's own customers (B2B/B2C),5,319,4,0.00315,0.01116,0.02576,-0.00801,0.986013986013986,IN02:Q19_5 (eligibility list; LM12 has no engine entry),0.9896125772038182,False,False
+Q19_5,CASE,D-INDUSTRY7,Industry — 7 groups,6,305,4,0.02061,0.01523,0.02899,0.00538,0.24775224775224775,IN02:Q19_5 (eligibility list; LM12 has no engine entry),0.6110481446804317,False,False
+Q19_6,CASE,D-FUNCTION,Function (IT vs business),2,319,4,0.0018,0.00222,0.01015,-0.00042,0.5714285714285714,IN02:Q19_6 (eligibility list; LM12 has no engine entry),0.8517228029423151,False,False
+Q19_6,CASE,D-LEVEL-IT,Level — IT decision-makers,3,148,3,0.00416,0.01058,0.03295,-0.00642,0.8401598401598401,IN02:Q19_6 (eligibility list; LM12 has no engine entry),0.9376142448549494,False,False
+Q19_6,CASE,D-LEVEL-BUS,Level — business decision-makers,3,141,4,0.0062,0.0115,0.03563,-0.0053,0.7452547452547452,IN02:Q19_6 (eligibility list; LM12 has no engine entry),0.9169479757715052,False,False
+Q19_6,CASE,D-LEVEL,Level — combined,4,319,4,0.0057,0.00839,0.01988,-0.00269,0.7182817182817183,IN02:Q19_6 (eligibility list; LM12 has no engine entry),0.9136360175621144,False,False
+Q19_6,CASE,D-REVENUE,Company revenue,4,264,4,0.01174,0.00988,0.02463,0.00187,0.38961038961038963,IN02:Q19_6 (eligibility list; LM12 has no engine entry),0.7420414636909483,False,False
+Q19_6,CASE,D-EMPLOYEES,Company employees,3,319,4,0.0064,0.00517,0.01625,0.00123,0.3866133866133866,IN02:Q19_6 (eligibility list; LM12 has no engine entry),0.7420414636909483,False,False
+Q19_6,CASE,D-COUNTRY,Headquarters country,4,312,4,0.00857,0.0086,0.02206,-3e-05,0.5034965034965035,IN02:Q19_6 (eligibility list; LM12 has no engine entry),0.81209113467178,False,False
+Q19_6,CASE,D-REGION,Headquarters region,2,319,4,0.00369,0.00208,0.00975,0.00162,0.2987012987012987,IN02:Q19_6 (eligibility list; LM12 has no engine entry),0.6442577030812324,False,False
+Q19_6,CASE,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,4,0.01273,0.00482,0.01606,0.0079,0.09090909090909091,IN02:Q19_6 (eligibility list; LM12 has no engine entry),0.423728813559322,False,False
+Q19_6,CASE,D-SELLSTO,Company's own customers (B2B/B2C),5,319,4,0.01813,0.01105,0.02496,0.00708,0.1798201798201798,IN02:Q19_6 (eligibility list; LM12 has no engine entry),0.5232862375719518,False,False
+Q19_6,CASE,D-INDUSTRY7,Industry — 7 groups,6,305,4,0.00964,0.01465,0.03093,-0.00501,0.7972027972027972,IN02:Q19_6 (eligibility list; LM12 has no engine entry),0.9269799967474386,False,False
+Q20_PurchaseLimit,CASE,D-FUNCTION,Function (IT vs business),2,319,4,0.00127,0.00195,0.01049,-0.00069,0.6633366633366633,IN02:Q20_PurchaseLimit (eligibility list; LM12 has no engine entry),0.8986087803821793,False,False
+Q20_PurchaseLimit,CASE,D-LEVEL-IT,Level — IT decision-makers,3,148,4,0.04164,0.01127,0.03416,0.03037,0.01998001998001998,IN02:Q20_PurchaseLimit (eligibility list; LM12 has no engine entry),0.19623233908948196,False,True
+Q20_PurchaseLimit,CASE,D-LEVEL-BUS,Level — business decision-makers,3,141,4,0.01735,0.01095,0.03552,0.00641,0.2907092907092907,IN02:Q20_PurchaseLimit (eligibility list; LM12 has no engine entry),0.6442577030812324,False,False
+Q20_PurchaseLimit,CASE,D-LEVEL,Level — combined,4,319,4,0.02983,0.00789,0.01988,0.02194,0.006993006993006993,IN02:Q20_PurchaseLimit (eligibility list; LM12 has no engine entry),0.1201923076923077,False,True
+Q20_PurchaseLimit,CASE,D-REVENUE,Company revenue,4,264,4,0.00719,0.00981,0.02639,-0.00262,0.6913086913086913,IN02:Q20_PurchaseLimit (eligibility list; LM12 has no engine entry),0.9136360175621144,False,False
+Q20_PurchaseLimit,CASE,D-EMPLOYEES,Company employees,3,319,4,0.00729,0.005,0.01638,0.00229,0.3156843156843157,IN02:Q20_PurchaseLimit (eligibility list; LM12 has no engine entry),0.6647932220451305,False,False
+Q20_PurchaseLimit,CASE,D-COUNTRY,Headquarters country,4,312,4,0.00796,0.00803,0.02235,-7e-05,0.5094905094905094,IN02:Q20_PurchaseLimit (eligibility list; LM12 has no engine entry),0.8123000918389967,False,False
+Q20_PurchaseLimit,CASE,D-REGION,Headquarters region,2,319,4,0.00545,0.00201,0.00982,0.00344,0.15484515484515485,IN02:Q20_PurchaseLimit (eligibility list; LM12 has no engine entry),0.5009696186166774,False,False
+Q20_PurchaseLimit,CASE,D-CONTACTFREQ,Frequency of contact with salespeople,3,319,4,0.01547,0.00489,0.01436,0.01058,0.04495504495504495,IN02:Q20_PurchaseLimit (eligibility list; LM12 has no engine entry),0.2809690309690309,False,True
+Q20_PurchaseLimit,CASE,D-SELLSTO,Company's own customers (B2B/B2C),5,319,4,0.02063,0.01103,0.02466,0.0096,0.12187812187812187,IN02:Q20_PurchaseLimit (eligibility list; LM12 has no engine entry),0.4597443372953577,False,False
+Q20_PurchaseLimit,CASE,D-INDUSTRY7,Industry — 7 groups,6,305,4,0.02011,0.0154,0.03131,0.00471,0.2817182817182817,IN02:Q20_PurchaseLimit (eligibility list; LM12 has no engine entry),0.6442577030812324,False,False
