@@ -1,0 +1,12 @@
+output_id,metric,value,note
+L20261210-04,all_q1,Q1_3 0.495; Q1_2 0.451; Q1_6 0.370; Q1_4 0.291; Q1_7 0.276; Q1_8 0.260; Q1_5 0.248; Q1_1 0.244; Q1_10 0.144; Q1_9 0.050,"share choosing each quality, all 319, high to low"
+L20261210-04,all_q1_classes,Q1_3 sale; Q1_2 relationship; Q1_6 sale; Q1_4 sale; Q1_7 sale; Q1_8 sale; Q1_5 relationship; Q1_1 relationship; Q1_10 relationship; Q1_9 sale,"class INFERRED, in the order above"
+L20261210-04,all_top_two,Q1_3 and Q1_2,0.495 and 0.451; Q1_2 above every lower quality beyond the worst-case SE: False (7 of 8)
+L20261210-04,groups_usable,39,"groups with n >= 25 in non-overlapping, tabulated dimensions"
+L20261210-04,leader_by_group,Q1_3 22; Q1_2 14; Q1_1 2; Q1_6 1,"most-chosen quality, count of groups"
+L20261210-04,top_two_class_by_group,can be shown in the sale 45; shows only in the relationship 36,class of the qualities ranked 1–2 in each group (81 item-group slots incl. ties)
+L20261210-04,groups_q1_3_or_q1_2_lead,36,of 39
+L20261210-04,received_all,Q8_1 0.624; Q8_3 0.244; Q8_5 0.223,"Q8 share 'Frequently', all 319 (Agree; another question — beside, not compared to Q1)"
+L20261210-04,received_ref_first_groups,39,groups where Q8_1 (own company and products) is the most frequent of the three; of 39
+L20261210-04,received_ref_above_both_separated,31,groups where Q8_1 is above both linked items beyond the worst-case SE; of 39
+L20261210-04,q1_9_language,0.050,the quality least often chosen (communicate in our language)
