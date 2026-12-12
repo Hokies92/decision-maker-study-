@@ -1,0 +1,12 @@
+comparison,item,item_text_VERBATIM,it_group,n_it,share_it,count_it,business_group,n_business,share_business,count_business,diff_it_minus_business,z,p,min_expected,expected_ok_R15,combo_id,p_bh,significant_bh
+Function,Q7_1,I was already actively looking for the product that the vendor provides.,C-FUNCTION-ITDM,160,0.5938,95,C-FUNCTION-BDM,159,0.6604,105,-0.0666,-1.2303,0.218577,59.31,True,IS03:Q7_1,0.300544,False
+Function,Q7_2,The vendor addressed a business problem that I currently have.,C-FUNCTION-ITDM,160,0.525,84,C-FUNCTION-BDM,159,0.6164,98,-0.0914,-1.6481,0.099337,68.29,True,IS03:Q7_2,0.182118,False
+Function,Q7_3,The vendor addressed an IT problem that I currently have.,C-FUNCTION-ITDM,160,0.5938,95,C-FUNCTION-BDM,159,0.2893,46,0.3045,5.4744,0.0,70.28,True,IS03:Q7_3,0.0,True
+Function,Q7_4,The appointment was made through a referral from a trusted colleague.,C-FUNCTION-ITDM,160,0.2313,37,C-FUNCTION-BDM,159,0.3648,58,-0.1335,-2.6076,0.009117,47.35,True,IS03:Q7_4,0.025072,True
+Function,Q7_5,The timing worked out well.,C-FUNCTION-ITDM,160,0.3063,49,C-FUNCTION-BDM,159,0.3648,58,-0.0585,-1.1071,0.268267,53.33,True,IS03:Q7_5,0.327882,False
+Function,Q7_6,I have met with this vendor in the past.,C-FUNCTION-ITDM,160,0.375,60,C-FUNCTION-BDM,159,0.4528,72,-0.0778,-1.4112,0.15818,65.79,True,IS03:Q7_6,0.248569,False
+Function,Q7_7,I had a compelling conversation with the sales person who scheduled the meeting.,C-FUNCTION-ITDM,160,0.1562,25,C-FUNCTION-BDM,159,0.2327,37,-0.0765,-1.7254,0.084452,30.9,True,IS03:Q7_7,0.182118,False
+Director,Q7_2,The vendor addressed a business problem that I currently have.,C-LEVEL-IT-DIRECTOR,70,0.5714,40,C-LEVEL-BUS-DIRECTOR,81,0.6296,51,-0.0582,-0.7288,0.466118,27.81,True,IS03:Q7_2,0.512729,False
+Director,Q7_3,The vendor addressed an IT problem that I currently have.,C-LEVEL-IT-DIRECTOR,70,0.6143,43,C-LEVEL-BUS-DIRECTOR,81,0.3704,30,0.2439,2.991,0.002781,33.84,True,IS03:Q7_3,0.010197,True
+Manager,Q7_2,The vendor addressed a business problem that I currently have.,C-LEVEL-IT-MANAGER,44,0.4773,21,C-LEVEL-BUS-MANAGER,30,0.5333,16,-0.056,-0.4735,0.635826,15.0,True,IS03:Q7_2,0.635826,False
+Manager,Q7_3,The vendor addressed an IT problem that I currently have.,C-LEVEL-IT-MANAGER,44,0.5455,24,C-LEVEL-BUS-MANAGER,30,0.1667,5,0.3788,3.2771,0.001049,11.76,True,IS03:Q7_3,0.005768,True

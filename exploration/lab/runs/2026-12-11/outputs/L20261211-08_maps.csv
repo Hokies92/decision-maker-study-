@@ -1,0 +1,664 @@
+question,gate,combo_id,cohort,group,n,axis1,axis2
+Q1,Baseline,CM03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11,C-FUNCTION-ITDM,ITDM (Function (IT vs business)),160,-0.21506,0.34583
+Q1,Baseline,CM03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11,C-FUNCTION-BDM,BDM (Function (IT vs business)),159,0.19721,-0.30133
+Q1,Baseline,CM03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11,C-LEVEL-IT-C-LEVEL,C-level (Level — IT decision-makers),34,0.47509,-0.22127
+Q1,Baseline,CM03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11,C-LEVEL-IT-DIRECTOR,Director (Level — IT decision-makers),70,0.01061,0.34392
+Q1,Baseline,CM03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11,C-LEVEL-IT-MANAGER,Manager (Level — IT decision-makers),44,-0.85357,0.45607
+Q1,Baseline,CM03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11,C-LEVEL-BUS-VICE-PRESIDENT,Vice president (Level — business decision-makers),30,0.28622,-0.61491
+Q1,Baseline,CM03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11,C-LEVEL-BUS-DIRECTOR,Director (Level — business decision-makers),81,0.24278,0.34874
+Q1,Baseline,CM03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11,C-LEVEL-BUS-MANAGER,Manager (Level — business decision-makers),30,-1.05644,-0.83384
+Q1,Baseline,CM03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11,C-LEVEL-C-LEVEL,C-level (Level — combined),52,0.99944,-0.01325
+Q1,Baseline,CM03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11,C-LEVEL-VICE-PRESIDENT,Vice president (Level — combined),42,0.23967,-0.52432
+Q1,Baseline,CM03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11,C-LEVEL-DIRECTOR,Director (Level — combined),151,0.18895,0.48046
+Q1,Baseline,CM03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11,C-LEVEL-MANAGER,Manager (Level — combined),74,-1.32633,-0.18801
+Q1,Baseline,CM03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11,C-REVENUE-750-MILLION-TO-999-9-MILLION,$750 million to $999.9 million (Company revenue),31,1.00231,0.15036
+Q1,Baseline,CM03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11,C-REVENUE-1-BILLION-TO-4-9-BILLION,$1 billion to $4.9 billion (Company revenue),79,-0.18097,0.52013
+Q1,Baseline,CM03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11,C-REVENUE-5-BILLION-TO-9-9-BILLION,$5 billion to $9.9 billion (Company revenue),37,-0.63997,-0.47957
+Q1,Baseline,CM03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11,C-REVENUE-10-BILLION-OR-GREATER,$10 billion or greater (Company revenue),117,-0.44437,-0.65698
+Q1,Baseline,CM03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11,C-EMPLOYEES-1-0000-TO-4-999-EMPLOYEES,"1,0000 to 4,999 employees (Company employees)",96,0.5031,0.63283
+Q1,Baseline,CM03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11,C-EMPLOYEES-5-000-TO-19-999-EMPLOYEES,"5,000 to 19,999 employees (Company employees)",94,-0.10267,0.35811
+Q1,Baseline,CM03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11,C-EMPLOYEES-20-000-EMPLOYEES,"20,000+ employees (Company employees)",129,-0.37209,-0.78967
+Q1,Baseline,CM03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11,C-COUNTRY-FRANCE,France (Headquarters country),54,-1.36696,1.82724
+Q1,Baseline,CM03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11,C-COUNTRY-GERMANY,Germany (Headquarters country),54,2.6644,-0.92731
+Q1,Baseline,CM03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11,C-COUNTRY-UNITED-KINGDOM,United Kingdom (Headquarters country),54,0.74651,0.78633
+Q1,Baseline,CM03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11,C-COUNTRY-UNITED-STATES,United States (Headquarters country),150,-1.23651,-1.13962
+Q1,Baseline,CM03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11,C-REGION-NORTH-AMERICA,North America (Headquarters region),157,-1.22565,-0.92669
+Q1,Baseline,CM03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11,C-REGION-EUROPE,Europe (Headquarters region),162,1.18758,0.95701
+Q1,Baseline,CM03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11,C-CONTACTFREQ-BETWEEN-ONCE-A-QUARTER-OR-ON,Between once a quarter or once a month (Frequency of contact with salespeople),148,0.30738,-0.18671
+Q1,Baseline,CM03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11,C-CONTACTFREQ-BETWEEN-ONCE-A-MONTH-AND-ONC,Between once a month and once a week (Frequency of contact with salespeople),115,-0.64774,0.29871
+Q1,Baseline,CM03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11,C-CONTACTFREQ-ONCE-A-WEEK-OR-MORE-OFTEN,Once a week or more often (Frequency of contact with salespeople),56,0.38964,-0.03222
+Q1,Baseline,CM03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11,C-SELLSTO-EXCLUSIVELY-CONSUMERS,Exclusively consumers (Company's own customers (B2B/B2C)),28,0.68722,-0.41231
+Q1,Baseline,CM03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11,C-SELLSTO-MOSTLY-CONSUMERS-BUT-SOME-BU,"Mostly consumers, but some businesses (Company's own customers (B2B/B2C))",71,-1.55987,0.15819
+Q1,Baseline,CM03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11,C-SELLSTO-CONSUMERS-AND-BUSINESSES-ROU,Consumers and businesses roughly equally (Company's own customers (B2B/B2C)),112,0.72539,-0.05733
+Q1,Baseline,CM03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11,C-SELLSTO-MOSTLY-BUSINESSES,Mostly businesses (Company's own customers (B2B/B2C)),64,0.42397,-0.14113
+Q1,Baseline,CM03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11,C-SELLSTO-EXCLUSIVELY-BUSINESSES,Exclusively businesses (Company's own customers (B2B/B2C)),44,-0.29264,0.52266
+Q1,Baseline,CM03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade (Industry — 7 groups),33,0.75966,-0.01968
+Q1,Baseline,CM03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11,C-INDUSTRY7-SERVICES,Services (Industry — 7 groups),60,-0.38777,-0.34139
+Q1,Baseline,CM03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications (Industry — 7 groups),29,0.18638,0.17725
+Q1,Baseline,CM03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance (Industry — 7 groups),60,0.16531,0.43232
+Q1,Baseline,CM03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector (Industry — 7 groups),26,-0.18738,-0.64313
+Q1,Baseline,CM03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech (Industry — 7 groups),97,-0.29283,0.6545
+Q2,Baseline,CM03:Q2,C-FUNCTION-ITDM,ITDM (Function (IT vs business)),160,-0.3828,-0.7488
+Q2,Baseline,CM03:Q2,C-FUNCTION-BDM,BDM (Function (IT vs business)),159,0.4007,0.72713
+Q2,Baseline,CM03:Q2,C-LEVEL-IT-C-LEVEL,C-level (Level — IT decision-makers),34,-0.80894,-0.00117
+Q2,Baseline,CM03:Q2,C-LEVEL-IT-DIRECTOR,Director (Level — IT decision-makers),70,-0.13774,-0.65077
+Q2,Baseline,CM03:Q2,C-LEVEL-IT-MANAGER,Manager (Level — IT decision-makers),44,0.63144,-0.83224
+Q2,Baseline,CM03:Q2,C-LEVEL-BUS-VICE-PRESIDENT,Vice president (Level — business decision-makers),30,-0.43646,0.58569
+Q2,Baseline,CM03:Q2,C-LEVEL-BUS-DIRECTOR,Director (Level — business decision-makers),81,0.39946,0.3458
+Q2,Baseline,CM03:Q2,C-LEVEL-BUS-MANAGER,Manager (Level — business decision-makers),30,0.50693,0.54364
+Q2,Baseline,CM03:Q2,C-LEVEL-C-LEVEL,C-level (Level — combined),52,-0.49634,-0.03216
+Q2,Baseline,CM03:Q2,C-LEVEL-VICE-PRESIDENT,Vice president (Level — combined),42,-0.84494,0.7116
+Q2,Baseline,CM03:Q2,C-LEVEL-DIRECTOR,Director (Level — combined),151,0.19515,-0.18484
+Q2,Baseline,CM03:Q2,C-LEVEL-MANAGER,Manager (Level — combined),74,0.80667,-0.29128
+Q2,Baseline,CM03:Q2,C-REVENUE-750-MILLION-TO-999-9-MILLION,$750 million to $999.9 million (Company revenue),31,0.74022,-0.05935
+Q2,Baseline,CM03:Q2,C-REVENUE-1-BILLION-TO-4-9-BILLION,$1 billion to $4.9 billion (Company revenue),79,0.21022,0.2072
+Q2,Baseline,CM03:Q2,C-REVENUE-5-BILLION-TO-9-9-BILLION,$5 billion to $9.9 billion (Company revenue),37,0.10859,0.45062
+Q2,Baseline,CM03:Q2,C-REVENUE-10-BILLION-OR-GREATER,$10 billion or greater (Company revenue),117,-0.73868,-0.20001
+Q2,Baseline,CM03:Q2,C-EMPLOYEES-1-0000-TO-4-999-EMPLOYEES,"1,0000 to 4,999 employees (Company employees)",96,0.98456,0.42495
+Q2,Baseline,CM03:Q2,C-EMPLOYEES-5-000-TO-19-999-EMPLOYEES,"5,000 to 19,999 employees (Company employees)",94,-0.76393,-0.26774
+Q2,Baseline,CM03:Q2,C-EMPLOYEES-20-000-EMPLOYEES,"20,000+ employees (Company employees)",129,-0.17451,-0.16913
+Q2,Baseline,CM03:Q2,C-COUNTRY-FRANCE,France (Headquarters country),54,0.20208,-0.35323
+Q2,Baseline,CM03:Q2,C-COUNTRY-GERMANY,Germany (Headquarters country),54,0.8457,0.04226
+Q2,Baseline,CM03:Q2,C-COUNTRY-UNITED-KINGDOM,United Kingdom (Headquarters country),54,0.27278,-0.79858
+Q2,Baseline,CM03:Q2,C-COUNTRY-UNITED-STATES,United States (Headquarters country),150,-0.66922,0.60347
+Q2,Baseline,CM03:Q2,C-REGION-NORTH-AMERICA,North America (Headquarters region),157,-0.75248,0.61892
+Q2,Baseline,CM03:Q2,C-REGION-EUROPE,Europe (Headquarters region),162,0.7571,-0.63254
+Q2,Baseline,CM03:Q2,C-CONTACTFREQ-BETWEEN-ONCE-A-QUARTER-OR-ON,Between once a quarter or once a month (Frequency of contact with salespeople),148,0.70632,0.45876
+Q2,Baseline,CM03:Q2,C-CONTACTFREQ-BETWEEN-ONCE-A-MONTH-AND-ONC,Between once a month and once a week (Frequency of contact with salespeople),115,0.46418,-0.08754
+Q2,Baseline,CM03:Q2,C-CONTACTFREQ-ONCE-A-WEEK-OR-MORE-OFTEN,Once a week or more often (Frequency of contact with salespeople),56,-1.78014,-0.66659
+Q2,Baseline,CM03:Q2,C-SELLSTO-EXCLUSIVELY-CONSUMERS,Exclusively consumers (Company's own customers (B2B/B2C)),28,-0.36532,0.30217
+Q2,Baseline,CM03:Q2,C-SELLSTO-MOSTLY-CONSUMERS-BUT-SOME-BU,"Mostly consumers, but some businesses (Company's own customers (B2B/B2C))",71,-0.02329,0.33973
+Q2,Baseline,CM03:Q2,C-SELLSTO-CONSUMERS-AND-BUSINESSES-ROU,Consumers and businesses roughly equally (Company's own customers (B2B/B2C)),112,1.22207,-0.28187
+Q2,Baseline,CM03:Q2,C-SELLSTO-MOSTLY-BUSINESSES,Mostly businesses (Company's own customers (B2B/B2C)),64,-1.12384,-0.1869
+Q2,Baseline,CM03:Q2,C-SELLSTO-EXCLUSIVELY-BUSINESSES,Exclusively businesses (Company's own customers (B2B/B2C)),44,-0.22488,-0.06538
+Q2,Baseline,CM03:Q2,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade (Industry — 7 groups),33,0.00989,-0.75675
+Q2,Baseline,CM03:Q2,C-INDUSTRY7-SERVICES,Services (Industry — 7 groups),60,0.18445,-0.57209
+Q2,Baseline,CM03:Q2,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications (Industry — 7 groups),29,0.49117,0.02506
+Q2,Baseline,CM03:Q2,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance (Industry — 7 groups),60,0.16601,0.12322
+Q2,Baseline,CM03:Q2,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector (Industry — 7 groups),26,0.04335,1.47682
+Q2,Baseline,CM03:Q2,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech (Industry — 7 groups),97,-0.62554,-0.14808
+Q3,Access,CM03:Q3_1+Q3_2+Q3_3+Q3_4+Q3_5+Q3_6,C-FUNCTION-ITDM,ITDM (Function (IT vs business)),160,0.88412,1.34168
+Q3,Access,CM03:Q3_1+Q3_2+Q3_3+Q3_4+Q3_5+Q3_6,C-FUNCTION-BDM,BDM (Function (IT vs business)),159,-0.94351,-1.23103
+Q3,Access,CM03:Q3_1+Q3_2+Q3_3+Q3_4+Q3_5+Q3_6,C-LEVEL-IT-C-LEVEL,C-level (Level — IT decision-makers),34,2.87525,-0.28069
+Q3,Access,CM03:Q3_1+Q3_2+Q3_3+Q3_4+Q3_5+Q3_6,C-LEVEL-IT-DIRECTOR,Director (Level — IT decision-makers),70,-0.50788,1.15063
+Q3,Access,CM03:Q3_1+Q3_2+Q3_3+Q3_4+Q3_5+Q3_6,C-LEVEL-IT-MANAGER,Manager (Level — IT decision-makers),44,-0.07632,0.76709
+Q3,Access,CM03:Q3_1+Q3_2+Q3_3+Q3_4+Q3_5+Q3_6,C-LEVEL-BUS-VICE-PRESIDENT,Vice president (Level — business decision-makers),30,-1.13786,0.18016
+Q3,Access,CM03:Q3_1+Q3_2+Q3_3+Q3_4+Q3_5+Q3_6,C-LEVEL-BUS-DIRECTOR,Director (Level — business decision-makers),81,-1.32103,-1.74564
+Q3,Access,CM03:Q3_1+Q3_2+Q3_3+Q3_4+Q3_5+Q3_6,C-LEVEL-BUS-MANAGER,Manager (Level — business decision-makers),30,0.03884,-0.36142
+Q3,Access,CM03:Q3_1+Q3_2+Q3_3+Q3_4+Q3_5+Q3_6,C-LEVEL-C-LEVEL,C-level (Level — combined),52,3.12512,0.00511
+Q3,Access,CM03:Q3_1+Q3_2+Q3_3+Q3_4+Q3_5+Q3_6,C-LEVEL-VICE-PRESIDENT,Vice president (Level — combined),42,-1.12954,0.83232
+Q3,Access,CM03:Q3_1+Q3_2+Q3_3+Q3_4+Q3_5+Q3_6,C-LEVEL-DIRECTOR,Director (Level — combined),151,-1.30119,-0.51878
+Q3,Access,CM03:Q3_1+Q3_2+Q3_3+Q3_4+Q3_5+Q3_6,C-LEVEL-MANAGER,Manager (Level — combined),74,-0.02245,0.33784
+Q3,Access,CM03:Q3_1+Q3_2+Q3_3+Q3_4+Q3_5+Q3_6,C-REVENUE-750-MILLION-TO-999-9-MILLION,$750 million to $999.9 million (Company revenue),31,2.78701,0.58664
+Q3,Access,CM03:Q3_1+Q3_2+Q3_3+Q3_4+Q3_5+Q3_6,C-REVENUE-1-BILLION-TO-4-9-BILLION,$1 billion to $4.9 billion (Company revenue),79,-0.81777,0.08112
+Q3,Access,CM03:Q3_1+Q3_2+Q3_3+Q3_4+Q3_5+Q3_6,C-REVENUE-5-BILLION-TO-9-9-BILLION,$5 billion to $9.9 billion (Company revenue),37,-1.20568,0.00732
+Q3,Access,CM03:Q3_1+Q3_2+Q3_3+Q3_4+Q3_5+Q3_6,C-REVENUE-10-BILLION-OR-GREATER,$10 billion or greater (Company revenue),117,-1.61224,-0.45147
+Q3,Access,CM03:Q3_1+Q3_2+Q3_3+Q3_4+Q3_5+Q3_6,C-EMPLOYEES-1-0000-TO-4-999-EMPLOYEES,"1,0000 to 4,999 employees (Company employees)",96,1.97913,-0.58177
+Q3,Access,CM03:Q3_1+Q3_2+Q3_3+Q3_4+Q3_5+Q3_6,C-EMPLOYEES-5-000-TO-19-999-EMPLOYEES,"5,000 to 19,999 employees (Company employees)",94,-0.01176,-0.22175
+Q3,Access,CM03:Q3_1+Q3_2+Q3_3+Q3_4+Q3_5+Q3_6,C-EMPLOYEES-20-000-EMPLOYEES,"20,000+ employees (Company employees)",129,-1.77379,0.84572
+Q3,Access,CM03:Q3_1+Q3_2+Q3_3+Q3_4+Q3_5+Q3_6,C-COUNTRY-FRANCE,France (Headquarters country),54,2.12248,-1.22177
+Q3,Access,CM03:Q3_1+Q3_2+Q3_3+Q3_4+Q3_5+Q3_6,C-COUNTRY-GERMANY,Germany (Headquarters country),54,1.2956,-1.24804
+Q3,Access,CM03:Q3_1+Q3_2+Q3_3+Q3_4+Q3_5+Q3_6,C-COUNTRY-UNITED-KINGDOM,United Kingdom (Headquarters country),54,1.45982,0.78866
+Q3,Access,CM03:Q3_1+Q3_2+Q3_3+Q3_4+Q3_5+Q3_6,C-COUNTRY-UNITED-STATES,United States (Headquarters country),150,-2.80912,1.1815
+Q3,Access,CM03:Q3_1+Q3_2+Q3_3+Q3_4+Q3_5+Q3_6,C-REGION-NORTH-AMERICA,North America (Headquarters region),157,-2.93884,1.14261
+Q3,Access,CM03:Q3_1+Q3_2+Q3_3+Q3_4+Q3_5+Q3_6,C-REGION-EUROPE,Europe (Headquarters region),162,2.83675,-1.01189
+Q3,Access,CM03:Q3_1+Q3_2+Q3_3+Q3_4+Q3_5+Q3_6,C-CONTACTFREQ-BETWEEN-ONCE-A-QUARTER-OR-ON,Between once a quarter or once a month (Frequency of contact with salespeople),148,-1.06938,-0.34621
+Q3,Access,CM03:Q3_1+Q3_2+Q3_3+Q3_4+Q3_5+Q3_6,C-CONTACTFREQ-BETWEEN-ONCE-A-MONTH-AND-ONC,Between once a month and once a week (Frequency of contact with salespeople),115,0.24871,0.40568
+Q3,Access,CM03:Q3_1+Q3_2+Q3_3+Q3_4+Q3_5+Q3_6,C-CONTACTFREQ-ONCE-A-WEEK-OR-MORE-OFTEN,Once a week or more often (Frequency of contact with salespeople),56,1.26788,0.21192
+Q3,Access,CM03:Q3_1+Q3_2+Q3_3+Q3_4+Q3_5+Q3_6,C-SELLSTO-EXCLUSIVELY-CONSUMERS,Exclusively consumers (Company's own customers (B2B/B2C)),28,-0.59152,-0.93169
+Q3,Access,CM03:Q3_1+Q3_2+Q3_3+Q3_4+Q3_5+Q3_6,C-SELLSTO-MOSTLY-CONSUMERS-BUT-SOME-BU,"Mostly consumers, but some businesses (Company's own customers (B2B/B2C))",71,-0.25415,-1.15344
+Q3,Access,CM03:Q3_1+Q3_2+Q3_3+Q3_4+Q3_5+Q3_6,C-SELLSTO-CONSUMERS-AND-BUSINESSES-ROU,Consumers and businesses roughly equally (Company's own customers (B2B/B2C)),112,1.64968,2.27747
+Q3,Access,CM03:Q3_1+Q3_2+Q3_3+Q3_4+Q3_5+Q3_6,C-SELLSTO-MOSTLY-BUSINESSES,Mostly businesses (Company's own customers (B2B/B2C)),64,-0.49343,0.66489
+Q3,Access,CM03:Q3_1+Q3_2+Q3_3+Q3_4+Q3_5+Q3_6,C-SELLSTO-EXCLUSIVELY-BUSINESSES,Exclusively businesses (Company's own customers (B2B/B2C)),44,-1.41014,-1.89312
+Q3,Access,CM03:Q3_1+Q3_2+Q3_3+Q3_4+Q3_5+Q3_6,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade (Industry — 7 groups),33,-0.05818,0.32261
+Q3,Access,CM03:Q3_1+Q3_2+Q3_3+Q3_4+Q3_5+Q3_6,C-INDUSTRY7-SERVICES,Services (Industry — 7 groups),60,1.41176,0.82273
+Q3,Access,CM03:Q3_1+Q3_2+Q3_3+Q3_4+Q3_5+Q3_6,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications (Industry — 7 groups),29,-1.1445,-1.16465
+Q3,Access,CM03:Q3_1+Q3_2+Q3_3+Q3_4+Q3_5+Q3_6,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance (Industry — 7 groups),60,-0.32993,0.99804
+Q3,Access,CM03:Q3_1+Q3_2+Q3_3+Q3_4+Q3_5+Q3_6,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector (Industry — 7 groups),26,-0.43093,0.3918
+Q3,Access,CM03:Q3_1+Q3_2+Q3_3+Q3_4+Q3_5+Q3_6,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech (Industry — 7 groups),97,-0.59098,-0.98019
+Q4,Access,CM03:Q4_1+Q4_2+Q4_3+Q4_4,C-FUNCTION-ITDM,ITDM (Function (IT vs business)),160,-0.80594,-0.77305
+Q4,Access,CM03:Q4_1+Q4_2+Q4_3+Q4_4,C-FUNCTION-BDM,BDM (Function (IT vs business)),159,0.83329,0.79561
+Q4,Access,CM03:Q4_1+Q4_2+Q4_3+Q4_4,C-LEVEL-IT-C-LEVEL,C-level (Level — IT decision-makers),34,-0.06041,0.86534
+Q4,Access,CM03:Q4_1+Q4_2+Q4_3+Q4_4,C-LEVEL-IT-DIRECTOR,Director (Level — IT decision-makers),70,0.08466,-0.55921
+Q4,Access,CM03:Q4_1+Q4_2+Q4_3+Q4_4,C-LEVEL-IT-MANAGER,Manager (Level — IT decision-makers),44,-1.15501,-1.04024
+Q4,Access,CM03:Q4_1+Q4_2+Q4_3+Q4_4,C-LEVEL-BUS-VICE-PRESIDENT,Vice president (Level — business decision-makers),30,1.68157,-0.35302
+Q4,Access,CM03:Q4_1+Q4_2+Q4_3+Q4_4,C-LEVEL-BUS-DIRECTOR,Director (Level — business decision-makers),81,0.57852,0.24376
+Q4,Access,CM03:Q4_1+Q4_2+Q4_3+Q4_4,C-LEVEL-BUS-MANAGER,Manager (Level — business decision-makers),30,-0.24588,1.1775
+Q4,Access,CM03:Q4_1+Q4_2+Q4_3+Q4_4,C-LEVEL-C-LEVEL,C-level (Level — combined),52,-0.38972,1.17359
+Q4,Access,CM03:Q4_1+Q4_2+Q4_3+Q4_4,C-LEVEL-VICE-PRESIDENT,Vice president (Level — combined),42,0.99329,-0.7839
+Q4,Access,CM03:Q4_1+Q4_2+Q4_3+Q4_4,C-LEVEL-DIRECTOR,Director (Level — combined),151,0.47645,-0.20634
+Q4,Access,CM03:Q4_1+Q4_2+Q4_3+Q4_4,C-LEVEL-MANAGER,Manager (Level — combined),74,-1.05166,-0.05711
+Q4,Access,CM03:Q4_1+Q4_2+Q4_3+Q4_4,C-REVENUE-750-MILLION-TO-999-9-MILLION,$750 million to $999.9 million (Company revenue),31,-1.28291,-0.64075
+Q4,Access,CM03:Q4_1+Q4_2+Q4_3+Q4_4,C-REVENUE-1-BILLION-TO-4-9-BILLION,$1 billion to $4.9 billion (Company revenue),79,-0.12997,-0.17772
+Q4,Access,CM03:Q4_1+Q4_2+Q4_3+Q4_4,C-REVENUE-5-BILLION-TO-9-9-BILLION,$5 billion to $9.9 billion (Company revenue),37,0.33338,-0.34119
+Q4,Access,CM03:Q4_1+Q4_2+Q4_3+Q4_4,C-REVENUE-10-BILLION-OR-GREATER,$10 billion or greater (Company revenue),117,0.36671,0.55343
+Q4,Access,CM03:Q4_1+Q4_2+Q4_3+Q4_4,C-EMPLOYEES-1-0000-TO-4-999-EMPLOYEES,"1,0000 to 4,999 employees (Company employees)",96,0.02143,0.03065
+Q4,Access,CM03:Q4_1+Q4_2+Q4_3+Q4_4,C-EMPLOYEES-5-000-TO-19-999-EMPLOYEES,"5,000 to 19,999 employees (Company employees)",94,-0.31481,0.38842
+Q4,Access,CM03:Q4_1+Q4_2+Q4_3+Q4_4,C-EMPLOYEES-20-000-EMPLOYEES,"20,000+ employees (Company employees)",129,0.28408,-0.33021
+Q4,Access,CM03:Q4_1+Q4_2+Q4_3+Q4_4,C-COUNTRY-FRANCE,France (Headquarters country),54,-0.62573,0.35163
+Q4,Access,CM03:Q4_1+Q4_2+Q4_3+Q4_4,C-COUNTRY-GERMANY,Germany (Headquarters country),54,-1.72106,0.79076
+Q4,Access,CM03:Q4_1+Q4_2+Q4_3+Q4_4,C-COUNTRY-UNITED-KINGDOM,United Kingdom (Headquarters country),54,-1.251,-1.22914
+Q4,Access,CM03:Q4_1+Q4_2+Q4_3+Q4_4,C-COUNTRY-UNITED-STATES,United States (Headquarters country),150,2.45182,0.119
+Q4,Access,CM03:Q4_1+Q4_2+Q4_3+Q4_4,C-REGION-NORTH-AMERICA,North America (Headquarters region),157,2.14393,0.07917
+Q4,Access,CM03:Q4_1+Q4_2+Q4_3+Q4_4,C-REGION-EUROPE,Europe (Headquarters region),162,-2.08612,-0.05831
+Q4,Access,CM03:Q4_1+Q4_2+Q4_3+Q4_4,C-CONTACTFREQ-BETWEEN-ONCE-A-QUARTER-OR-ON,Between once a quarter or once a month (Frequency of contact with salespeople),148,0.15494,-0.00884
+Q4,Access,CM03:Q4_1+Q4_2+Q4_3+Q4_4,C-CONTACTFREQ-BETWEEN-ONCE-A-MONTH-AND-ONC,Between once a month and once a week (Frequency of contact with salespeople),115,-0.62689,-0.6041
+Q4,Access,CM03:Q4_1+Q4_2+Q4_3+Q4_4,C-CONTACTFREQ-ONCE-A-WEEK-OR-MORE-OFTEN,Once a week or more often (Frequency of contact with salespeople),56,0.69835,0.92079
+Q4,Access,CM03:Q4_1+Q4_2+Q4_3+Q4_4,C-SELLSTO-EXCLUSIVELY-CONSUMERS,Exclusively consumers (Company's own customers (B2B/B2C)),28,-0.3056,-0.84428
+Q4,Access,CM03:Q4_1+Q4_2+Q4_3+Q4_4,C-SELLSTO-MOSTLY-CONSUMERS-BUT-SOME-BU,"Mostly consumers, but some businesses (Company's own customers (B2B/B2C))",71,1.19098,0.57433
+Q4,Access,CM03:Q4_1+Q4_2+Q4_3+Q4_4,C-SELLSTO-CONSUMERS-AND-BUSINESSES-ROU,Consumers and businesses roughly equally (Company's own customers (B2B/B2C)),112,-1.1473,0.64569
+Q4,Access,CM03:Q4_1+Q4_2+Q4_3+Q4_4,C-SELLSTO-MOSTLY-BUSINESSES,Mostly businesses (Company's own customers (B2B/B2C)),64,1.18765,-0.93943
+Q4,Access,CM03:Q4_1+Q4_2+Q4_3+Q4_4,C-SELLSTO-EXCLUSIVELY-BUSINESSES,Exclusively businesses (Company's own customers (B2B/B2C)),44,-0.79837,0.10713
+Q4,Access,CM03:Q4_1+Q4_2+Q4_3+Q4_4,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade (Industry — 7 groups),33,-0.00518,0.03757
+Q4,Access,CM03:Q4_1+Q4_2+Q4_3+Q4_4,C-INDUSTRY7-SERVICES,Services (Industry — 7 groups),60,-0.54431,-0.43311
+Q4,Access,CM03:Q4_1+Q4_2+Q4_3+Q4_4,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications (Industry — 7 groups),29,-0.16423,0.57261
+Q4,Access,CM03:Q4_1+Q4_2+Q4_3+Q4_4,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance (Industry — 7 groups),60,1.53694,-0.73121
+Q4,Access,CM03:Q4_1+Q4_2+Q4_3+Q4_4,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector (Industry — 7 groups),26,0.21922,-0.41513
+Q4,Access,CM03:Q4_1+Q4_2+Q4_3+Q4_4,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech (Industry — 7 groups),97,-0.52511,1.09932
+Q7,Access,CM03:Q7_1+Q7_2+Q7_3+Q7_4+Q7_5+Q7_6+Q7_7+Q7_8,C-FUNCTION-ITDM,ITDM (Function (IT vs business)),160,-1.99275,-1.13347
+Q7,Access,CM03:Q7_1+Q7_2+Q7_3+Q7_4+Q7_5+Q7_6+Q7_7+Q7_8,C-FUNCTION-BDM,BDM (Function (IT vs business)),159,1.99328,1.07431
+Q7,Access,CM03:Q7_1+Q7_2+Q7_3+Q7_4+Q7_5+Q7_6+Q7_7+Q7_8,C-LEVEL-IT-C-LEVEL,C-level (Level — IT decision-makers),34,-1.24247,-0.24727
+Q7,Access,CM03:Q7_1+Q7_2+Q7_3+Q7_4+Q7_5+Q7_6+Q7_7+Q7_8,C-LEVEL-IT-DIRECTOR,Director (Level — IT decision-makers),70,-1.08613,-1.24428
+Q7,Access,CM03:Q7_1+Q7_2+Q7_3+Q7_4+Q7_5+Q7_6+Q7_7+Q7_8,C-LEVEL-IT-MANAGER,Manager (Level — IT decision-makers),44,-1.27966,-0.26482
+Q7,Access,CM03:Q7_1+Q7_2+Q7_3+Q7_4+Q7_5+Q7_6+Q7_7+Q7_8,C-LEVEL-BUS-VICE-PRESIDENT,Vice president (Level — business decision-makers),30,1.31192,0.20079
+Q7,Access,CM03:Q7_1+Q7_2+Q7_3+Q7_4+Q7_5+Q7_6+Q7_7+Q7_8,C-LEVEL-BUS-DIRECTOR,Director (Level — business decision-makers),81,1.17032,0.52809
+Q7,Access,CM03:Q7_1+Q7_2+Q7_3+Q7_4+Q7_5+Q7_6+Q7_7+Q7_8,C-LEVEL-BUS-MANAGER,Manager (Level — business decision-makers),30,0.73607,1.28366
+Q7,Access,CM03:Q7_1+Q7_2+Q7_3+Q7_4+Q7_5+Q7_6+Q7_7+Q7_8,C-LEVEL-C-LEVEL,C-level (Level — combined),52,-0.53907,-0.14642
+Q7,Access,CM03:Q7_1+Q7_2+Q7_3+Q7_4+Q7_5+Q7_6+Q7_7+Q7_8,C-LEVEL-VICE-PRESIDENT,Vice president (Level — combined),42,1.04581,0.01246
+Q7,Access,CM03:Q7_1+Q7_2+Q7_3+Q7_4+Q7_5+Q7_6+Q7_7+Q7_8,C-LEVEL-DIRECTOR,Director (Level — combined),151,0.11903,-0.4471
+Q7,Access,CM03:Q7_1+Q7_2+Q7_3+Q7_4+Q7_5+Q7_6+Q7_7+Q7_8,C-LEVEL-MANAGER,Manager (Level — combined),74,-0.51712,0.62642
+Q7,Access,CM03:Q7_1+Q7_2+Q7_3+Q7_4+Q7_5+Q7_6+Q7_7+Q7_8,C-REVENUE-750-MILLION-TO-999-9-MILLION,$750 million to $999.9 million (Company revenue),31,-1.23302,0.83119
+Q7,Access,CM03:Q7_1+Q7_2+Q7_3+Q7_4+Q7_5+Q7_6+Q7_7+Q7_8,C-REVENUE-1-BILLION-TO-4-9-BILLION,$1 billion to $4.9 billion (Company revenue),79,0.31413,-0.07145
+Q7,Access,CM03:Q7_1+Q7_2+Q7_3+Q7_4+Q7_5+Q7_6+Q7_7+Q7_8,C-REVENUE-5-BILLION-TO-9-9-BILLION,$5 billion to $9.9 billion (Company revenue),37,0.27484,-0.2487
+Q7,Access,CM03:Q7_1+Q7_2+Q7_3+Q7_4+Q7_5+Q7_6+Q7_7+Q7_8,C-REVENUE-10-BILLION-OR-GREATER,$10 billion or greater (Company revenue),117,1.12597,-0.71298
+Q7,Access,CM03:Q7_1+Q7_2+Q7_3+Q7_4+Q7_5+Q7_6+Q7_7+Q7_8,C-EMPLOYEES-1-0000-TO-4-999-EMPLOYEES,"1,0000 to 4,999 employees (Company employees)",96,-0.83822,0.38779
+Q7,Access,CM03:Q7_1+Q7_2+Q7_3+Q7_4+Q7_5+Q7_6+Q7_7+Q7_8,C-EMPLOYEES-5-000-TO-19-999-EMPLOYEES,"5,000 to 19,999 employees (Company employees)",94,-0.10531,0.17608
+Q7,Access,CM03:Q7_1+Q7_2+Q7_3+Q7_4+Q7_5+Q7_6+Q7_7+Q7_8,C-EMPLOYEES-20-000-EMPLOYEES,"20,000+ employees (Company employees)",129,0.80531,-0.57031
+Q7,Access,CM03:Q7_1+Q7_2+Q7_3+Q7_4+Q7_5+Q7_6+Q7_7+Q7_8,C-COUNTRY-FRANCE,France (Headquarters country),54,-1.6632,1.36388
+Q7,Access,CM03:Q7_1+Q7_2+Q7_3+Q7_4+Q7_5+Q7_6+Q7_7+Q7_8,C-COUNTRY-GERMANY,Germany (Headquarters country),54,-0.83997,-0.59172
+Q7,Access,CM03:Q7_1+Q7_2+Q7_3+Q7_4+Q7_5+Q7_6+Q7_7+Q7_8,C-COUNTRY-UNITED-KINGDOM,United Kingdom (Headquarters country),54,-0.14272,0.6029
+Q7,Access,CM03:Q7_1+Q7_2+Q7_3+Q7_4+Q7_5+Q7_6+Q7_7+Q7_8,C-COUNTRY-UNITED-STATES,United States (Headquarters country),150,1.68647,-1.01897
+Q7,Access,CM03:Q7_1+Q7_2+Q7_3+Q7_4+Q7_5+Q7_6+Q7_7+Q7_8,C-REGION-NORTH-AMERICA,North America (Headquarters region),157,1.54409,-0.89399
+Q7,Access,CM03:Q7_1+Q7_2+Q7_3+Q7_4+Q7_5+Q7_6+Q7_7+Q7_8,C-REGION-EUROPE,Europe (Headquarters region),162,-1.52558,0.81697
+Q7,Access,CM03:Q7_1+Q7_2+Q7_3+Q7_4+Q7_5+Q7_6+Q7_7+Q7_8,C-CONTACTFREQ-BETWEEN-ONCE-A-QUARTER-OR-ON,Between once a quarter or once a month (Frequency of contact with salespeople),148,0.56458,0.30016
+Q7,Access,CM03:Q7_1+Q7_2+Q7_3+Q7_4+Q7_5+Q7_6+Q7_7+Q7_8,C-CONTACTFREQ-BETWEEN-ONCE-A-MONTH-AND-ONC,Between once a month and once a week (Frequency of contact with salespeople),115,-0.83473,0.68867
+Q7,Access,CM03:Q7_1+Q7_2+Q7_3+Q7_4+Q7_5+Q7_6+Q7_7+Q7_8,C-CONTACTFREQ-ONCE-A-WEEK-OR-MORE-OFTEN,Once a week or more often (Frequency of contact with salespeople),56,0.26658,-1.60261
+Q7,Access,CM03:Q7_1+Q7_2+Q7_3+Q7_4+Q7_5+Q7_6+Q7_7+Q7_8,C-SELLSTO-EXCLUSIVELY-CONSUMERS,Exclusively consumers (Company's own customers (B2B/B2C)),28,1.09394,0.5213
+Q7,Access,CM03:Q7_1+Q7_2+Q7_3+Q7_4+Q7_5+Q7_6+Q7_7+Q7_8,C-SELLSTO-MOSTLY-CONSUMERS-BUT-SOME-BU,"Mostly consumers, but some businesses (Company's own customers (B2B/B2C))",71,-0.42671,0.65047
+Q7,Access,CM03:Q7_1+Q7_2+Q7_3+Q7_4+Q7_5+Q7_6+Q7_7+Q7_8,C-SELLSTO-CONSUMERS-AND-BUSINESSES-ROU,Consumers and businesses roughly equally (Company's own customers (B2B/B2C)),112,-0.8362,-1.14579
+Q7,Access,CM03:Q7_1+Q7_2+Q7_3+Q7_4+Q7_5+Q7_6+Q7_7+Q7_8,C-SELLSTO-MOSTLY-BUSINESSES,Mostly businesses (Company's own customers (B2B/B2C)),64,0.60687,-0.02672
+Q7,Access,CM03:Q7_1+Q7_2+Q7_3+Q7_4+Q7_5+Q7_6+Q7_7+Q7_8,C-SELLSTO-EXCLUSIVELY-BUSINESSES,Exclusively businesses (Company's own customers (B2B/B2C)),44,0.25671,0.43315
+Q7,Access,CM03:Q7_1+Q7_2+Q7_3+Q7_4+Q7_5+Q7_6+Q7_7+Q7_8,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade (Industry — 7 groups),33,0.06793,-0.42762
+Q7,Access,CM03:Q7_1+Q7_2+Q7_3+Q7_4+Q7_5+Q7_6+Q7_7+Q7_8,C-INDUSTRY7-SERVICES,Services (Industry — 7 groups),60,-0.82694,-0.33797
+Q7,Access,CM03:Q7_1+Q7_2+Q7_3+Q7_4+Q7_5+Q7_6+Q7_7+Q7_8,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications (Industry — 7 groups),29,-0.03713,-0.24938
+Q7,Access,CM03:Q7_1+Q7_2+Q7_3+Q7_4+Q7_5+Q7_6+Q7_7+Q7_8,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance (Industry — 7 groups),60,0.46464,0.50609
+Q7,Access,CM03:Q7_1+Q7_2+Q7_3+Q7_4+Q7_5+Q7_6+Q7_7+Q7_8,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector (Industry — 7 groups),26,0.13836,0.68761
+Q7,Access,CM03:Q7_1+Q7_2+Q7_3+Q7_4+Q7_5+Q7_6+Q7_7+Q7_8,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech (Industry — 7 groups),97,0.38009,-0.31043
+Q8,Agree,CM03:Q8_1+Q8_2+Q8_3+Q8_4+Q8_5+Q8_6+Q8_7,C-FUNCTION-ITDM,ITDM (Function (IT vs business)),160,-0.26808,-1.12706
+Q8,Agree,CM03:Q8_1+Q8_2+Q8_3+Q8_4+Q8_5+Q8_6+Q8_7,C-FUNCTION-BDM,BDM (Function (IT vs business)),159,0.38352,1.15733
+Q8,Agree,CM03:Q8_1+Q8_2+Q8_3+Q8_4+Q8_5+Q8_6+Q8_7,C-LEVEL-IT-C-LEVEL,C-level (Level — IT decision-makers),34,-1.88407,-0.51584
+Q8,Agree,CM03:Q8_1+Q8_2+Q8_3+Q8_4+Q8_5+Q8_6+Q8_7,C-LEVEL-IT-DIRECTOR,Director (Level — IT decision-makers),70,1.41175,-0.13211
+Q8,Agree,CM03:Q8_1+Q8_2+Q8_3+Q8_4+Q8_5+Q8_6+Q8_7,C-LEVEL-IT-MANAGER,Manager (Level — IT decision-makers),44,-0.38152,-0.66107
+Q8,Agree,CM03:Q8_1+Q8_2+Q8_3+Q8_4+Q8_5+Q8_6+Q8_7,C-LEVEL-BUS-VICE-PRESIDENT,Vice president (Level — business decision-makers),30,1.04826,-1.11357
+Q8,Agree,CM03:Q8_1+Q8_2+Q8_3+Q8_4+Q8_5+Q8_6+Q8_7,C-LEVEL-BUS-DIRECTOR,Director (Level — business decision-makers),81,0.66779,2.33403
+Q8,Agree,CM03:Q8_1+Q8_2+Q8_3+Q8_4+Q8_5+Q8_6+Q8_7,C-LEVEL-BUS-MANAGER,Manager (Level — business decision-makers),30,-0.60353,-0.42867
+Q8,Agree,CM03:Q8_1+Q8_2+Q8_3+Q8_4+Q8_5+Q8_6+Q8_7,C-LEVEL-C-LEVEL,C-level (Level — combined),52,-1.95406,-0.11825
+Q8,Agree,CM03:Q8_1+Q8_2+Q8_3+Q8_4+Q8_5+Q8_6+Q8_7,C-LEVEL-VICE-PRESIDENT,Vice president (Level — combined),42,0.70592,-1.80869
+Q8,Agree,CM03:Q8_1+Q8_2+Q8_3+Q8_4+Q8_5+Q8_6+Q8_7,C-LEVEL-DIRECTOR,Director (Level — combined),151,1.42679,1.61437
+Q8,Agree,CM03:Q8_1+Q8_2+Q8_3+Q8_4+Q8_5+Q8_6+Q8_7,C-LEVEL-MANAGER,Manager (Level — combined),74,-0.70164,-0.7884
+Q8,Agree,CM03:Q8_1+Q8_2+Q8_3+Q8_4+Q8_5+Q8_6+Q8_7,C-REVENUE-750-MILLION-TO-999-9-MILLION,$750 million to $999.9 million (Company revenue),31,-1.88066,-0.34304
+Q8,Agree,CM03:Q8_1+Q8_2+Q8_3+Q8_4+Q8_5+Q8_6+Q8_7,C-REVENUE-1-BILLION-TO-4-9-BILLION,$1 billion to $4.9 billion (Company revenue),79,0.631,-0.72012
+Q8,Agree,CM03:Q8_1+Q8_2+Q8_3+Q8_4+Q8_5+Q8_6+Q8_7,C-REVENUE-5-BILLION-TO-9-9-BILLION,$5 billion to $9.9 billion (Company revenue),37,-0.06457,0.40473
+Q8,Agree,CM03:Q8_1+Q8_2+Q8_3+Q8_4+Q8_5+Q8_6+Q8_7,C-REVENUE-10-BILLION-OR-GREATER,$10 billion or greater (Company revenue),117,1.6857,0.85115
+Q8,Agree,CM03:Q8_1+Q8_2+Q8_3+Q8_4+Q8_5+Q8_6+Q8_7,C-EMPLOYEES-1-0000-TO-4-999-EMPLOYEES,"1,0000 to 4,999 employees (Company employees)",96,-1.11694,-0.92354
+Q8,Agree,CM03:Q8_1+Q8_2+Q8_3+Q8_4+Q8_5+Q8_6+Q8_7,C-EMPLOYEES-5-000-TO-19-999-EMPLOYEES,"5,000 to 19,999 employees (Company employees)",94,-0.86847,-0.59665
+Q8,Agree,CM03:Q8_1+Q8_2+Q8_3+Q8_4+Q8_5+Q8_6+Q8_7,C-EMPLOYEES-20-000-EMPLOYEES,"20,000+ employees (Company employees)",129,1.86053,1.34426
+Q8,Agree,CM03:Q8_1+Q8_2+Q8_3+Q8_4+Q8_5+Q8_6+Q8_7,C-COUNTRY-FRANCE,France (Headquarters country),54,-0.73735,0.17245
+Q8,Agree,CM03:Q8_1+Q8_2+Q8_3+Q8_4+Q8_5+Q8_6+Q8_7,C-COUNTRY-GERMANY,Germany (Headquarters country),54,-2.84424,1.63852
+Q8,Agree,CM03:Q8_1+Q8_2+Q8_3+Q8_4+Q8_5+Q8_6+Q8_7,C-COUNTRY-UNITED-KINGDOM,United Kingdom (Headquarters country),54,-0.63342,-1.20068
+Q8,Agree,CM03:Q8_1+Q8_2+Q8_3+Q8_4+Q8_5+Q8_6+Q8_7,C-COUNTRY-UNITED-STATES,United States (Headquarters country),150,2.44835,-0.17177
+Q8,Agree,CM03:Q8_1+Q8_2+Q8_3+Q8_4+Q8_5+Q8_6+Q8_7,C-REGION-NORTH-AMERICA,North America (Headquarters region),157,2.62925,-0.32055
+Q8,Agree,CM03:Q8_1+Q8_2+Q8_3+Q8_4+Q8_5+Q8_6+Q8_7,C-REGION-EUROPE,Europe (Headquarters region),162,-2.47479,0.34232
+Q8,Agree,CM03:Q8_1+Q8_2+Q8_3+Q8_4+Q8_5+Q8_6+Q8_7,C-CONTACTFREQ-BETWEEN-ONCE-A-QUARTER-OR-ON,Between once a quarter or once a month (Frequency of contact with salespeople),148,0.58557,-0.15154
+Q8,Agree,CM03:Q8_1+Q8_2+Q8_3+Q8_4+Q8_5+Q8_6+Q8_7,C-CONTACTFREQ-BETWEEN-ONCE-A-MONTH-AND-ONC,Between once a month and once a week (Frequency of contact with salespeople),115,-0.36876,-0.84368
+Q8,Agree,CM03:Q8_1+Q8_2+Q8_3+Q8_4+Q8_5+Q8_6+Q8_7,C-CONTACTFREQ-ONCE-A-WEEK-OR-MORE-OFTEN,Once a week or more often (Frequency of contact with salespeople),56,-0.19199,1.51004
+Q8,Agree,CM03:Q8_1+Q8_2+Q8_3+Q8_4+Q8_5+Q8_6+Q8_7,C-SELLSTO-EXCLUSIVELY-CONSUMERS,Exclusively consumers (Company's own customers (B2B/B2C)),28,-0.29448,0.3288
+Q8,Agree,CM03:Q8_1+Q8_2+Q8_3+Q8_4+Q8_5+Q8_6+Q8_7,C-SELLSTO-MOSTLY-CONSUMERS-BUT-SOME-BU,"Mostly consumers, but some businesses (Company's own customers (B2B/B2C))",71,1.24714,-0.67357
+Q8,Agree,CM03:Q8_1+Q8_2+Q8_3+Q8_4+Q8_5+Q8_6+Q8_7,C-SELLSTO-CONSUMERS-AND-BUSINESSES-ROU,Consumers and businesses roughly equally (Company's own customers (B2B/B2C)),112,-1.02187,0.09878
+Q8,Agree,CM03:Q8_1+Q8_2+Q8_3+Q8_4+Q8_5+Q8_6+Q8_7,C-SELLSTO-MOSTLY-BUSINESSES,Mostly businesses (Company's own customers (B2B/B2C)),64,0.30164,-0.13779
+Q8,Agree,CM03:Q8_1+Q8_2+Q8_3+Q8_4+Q8_5+Q8_6+Q8_7,C-SELLSTO-EXCLUSIVELY-BUSINESSES,Exclusively businesses (Company's own customers (B2B/B2C)),44,0.25291,0.68313
+Q8,Agree,CM03:Q8_1+Q8_2+Q8_3+Q8_4+Q8_5+Q8_6+Q8_7,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade (Industry — 7 groups),33,-0.02644,0.57294
+Q8,Agree,CM03:Q8_1+Q8_2+Q8_3+Q8_4+Q8_5+Q8_6+Q8_7,C-INDUSTRY7-SERVICES,Services (Industry — 7 groups),60,-1.20264,0.57565
+Q8,Agree,CM03:Q8_1+Q8_2+Q8_3+Q8_4+Q8_5+Q8_6+Q8_7,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications (Industry — 7 groups),29,-0.24044,0.5409
+Q8,Agree,CM03:Q8_1+Q8_2+Q8_3+Q8_4+Q8_5+Q8_6+Q8_7,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance (Industry — 7 groups),60,0.8294,-0.26599
+Q8,Agree,CM03:Q8_1+Q8_2+Q8_3+Q8_4+Q8_5+Q8_6+Q8_7,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector (Industry — 7 groups),26,1.28822,-1.42
+Q8,Agree,CM03:Q8_1+Q8_2+Q8_3+Q8_4+Q8_5+Q8_6+Q8_7,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech (Industry — 7 groups),97,0.35623,0.29317
+Q9,Agree,CM03:Q9,C-FUNCTION-ITDM,ITDM (Function (IT vs business)),160,-0.29747,-0.40987
+Q9,Agree,CM03:Q9,C-FUNCTION-BDM,BDM (Function (IT vs business)),159,0.25545,0.2721
+Q9,Agree,CM03:Q9,C-LEVEL-IT-C-LEVEL,C-level (Level — IT decision-makers),34,-0.90872,-0.44547
+Q9,Agree,CM03:Q9,C-LEVEL-IT-DIRECTOR,Director (Level — IT decision-makers),70,0.09546,-1.04992
+Q9,Agree,CM03:Q9,C-LEVEL-IT-MANAGER,Manager (Level — IT decision-makers),44,-0.17746,0.87292
+Q9,Agree,CM03:Q9,C-LEVEL-BUS-VICE-PRESIDENT,Vice president (Level — business decision-makers),30,1.19149,0.47686
+Q9,Agree,CM03:Q9,C-LEVEL-BUS-DIRECTOR,Director (Level — business decision-makers),81,-0.34469,-0.42858
+Q9,Agree,CM03:Q9,C-LEVEL-BUS-MANAGER,Manager (Level — business decision-makers),30,-0.66914,0.26075
+Q9,Agree,CM03:Q9,C-LEVEL-C-LEVEL,C-level (Level — combined),52,-0.2814,0.00626
+Q9,Agree,CM03:Q9,C-LEVEL-VICE-PRESIDENT,Vice president (Level — combined),42,1.26982,0.36784
+Q9,Agree,CM03:Q9,C-LEVEL-DIRECTOR,Director (Level — combined),151,-0.17819,-1.00034
+Q9,Agree,CM03:Q9,C-LEVEL-MANAGER,Manager (Level — combined),74,-0.55354,0.86791
+Q9,Agree,CM03:Q9,C-REVENUE-750-MILLION-TO-999-9-MILLION,$750 million to $999.9 million (Company revenue),31,-0.31367,-0.24483
+Q9,Agree,CM03:Q9,C-REVENUE-1-BILLION-TO-4-9-BILLION,$1 billion to $4.9 billion (Company revenue),79,0.60407,0.06116
+Q9,Agree,CM03:Q9,C-REVENUE-5-BILLION-TO-9-9-BILLION,$5 billion to $9.9 billion (Company revenue),37,0.18019,-0.20759
+Q9,Agree,CM03:Q9,C-REVENUE-10-BILLION-OR-GREATER,$10 billion or greater (Company revenue),117,0.00577,0.43764
+Q9,Agree,CM03:Q9,C-EMPLOYEES-1-0000-TO-4-999-EMPLOYEES,"1,0000 to 4,999 employees (Company employees)",96,-0.74578,-0.3496
+Q9,Agree,CM03:Q9,C-EMPLOYEES-5-000-TO-19-999-EMPLOYEES,"5,000 to 19,999 employees (Company employees)",94,0.06417,-0.04266
+Q9,Agree,CM03:Q9,C-EMPLOYEES-20-000-EMPLOYEES,"20,000+ employees (Company employees)",129,0.52835,0.15004
+Q9,Agree,CM03:Q9,C-COUNTRY-FRANCE,France (Headquarters country),54,-1.6224,0.84656
+Q9,Agree,CM03:Q9,C-COUNTRY-GERMANY,Germany (Headquarters country),54,-0.03553,0.13349
+Q9,Agree,CM03:Q9,C-COUNTRY-UNITED-KINGDOM,United Kingdom (Headquarters country),54,0.67451,-1.00535
+Q9,Agree,CM03:Q9,C-COUNTRY-UNITED-STATES,United States (Headquarters country),150,0.4647,-0.08103
+Q9,Agree,CM03:Q9,C-REGION-NORTH-AMERICA,North America (Headquarters region),157,0.51585,-0.17633
+Q9,Agree,CM03:Q9,C-REGION-EUROPE,Europe (Headquarters region),162,-0.55193,0.03655
+Q9,Agree,CM03:Q9,C-CONTACTFREQ-BETWEEN-ONCE-A-QUARTER-OR-ON,Between once a quarter or once a month (Frequency of contact with salespeople),148,-0.05373,-0.3418
+Q9,Agree,CM03:Q9,C-CONTACTFREQ-BETWEEN-ONCE-A-MONTH-AND-ONC,Between once a month and once a week (Frequency of contact with salespeople),115,-0.123,-0.32963
+Q9,Agree,CM03:Q9,C-CONTACTFREQ-ONCE-A-WEEK-OR-MORE-OFTEN,Once a week or more often (Frequency of contact with salespeople),56,0.17558,0.74534
+Q9,Agree,CM03:Q9,C-SELLSTO-EXCLUSIVELY-CONSUMERS,Exclusively consumers (Company's own customers (B2B/B2C)),28,0.85247,0.57928
+Q9,Agree,CM03:Q9,C-SELLSTO-MOSTLY-CONSUMERS-BUT-SOME-BU,"Mostly consumers, but some businesses (Company's own customers (B2B/B2C))",71,0.2059,-0.71652
+Q9,Agree,CM03:Q9,C-SELLSTO-CONSUMERS-AND-BUSINESSES-ROU,Consumers and businesses roughly equally (Company's own customers (B2B/B2C)),112,-0.62224,-0.15994
+Q9,Agree,CM03:Q9,C-SELLSTO-MOSTLY-BUSINESSES,Mostly businesses (Company's own customers (B2B/B2C)),64,0.15661,-0.2543
+Q9,Agree,CM03:Q9,C-SELLSTO-EXCLUSIVELY-BUSINESSES,Exclusively businesses (Company's own customers (B2B/B2C)),44,-0.26696,0.60274
+Q9,Agree,CM03:Q9,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade (Industry — 7 groups),33,0.51775,0.23955
+Q9,Agree,CM03:Q9,C-INDUSTRY7-SERVICES,Services (Industry — 7 groups),60,-0.25069,0.14815
+Q9,Agree,CM03:Q9,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications (Industry — 7 groups),29,-0.44214,0.16453
+Q9,Agree,CM03:Q9,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance (Industry — 7 groups),60,-0.01545,-0.27122
+Q9,Agree,CM03:Q9,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector (Industry — 7 groups),26,0.69283,0.41954
+Q9,Agree,CM03:Q9,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech (Industry — 7 groups),97,0.00314,-0.17426
+Q10,Agree,CM03:Q10,C-FUNCTION-ITDM,ITDM (Function (IT vs business)),160,-0.15297,-0.12476
+Q10,Agree,CM03:Q10,C-FUNCTION-BDM,BDM (Function (IT vs business)),159,0.22349,0.02568
+Q10,Agree,CM03:Q10,C-LEVEL-IT-C-LEVEL,C-level (Level — IT decision-makers),34,-0.94279,-0.48968
+Q10,Agree,CM03:Q10,C-LEVEL-IT-DIRECTOR,Director (Level — IT decision-makers),70,0.5956,-0.421
+Q10,Agree,CM03:Q10,C-LEVEL-IT-MANAGER,Manager (Level — IT decision-makers),44,-0.39823,0.82849
+Q10,Agree,CM03:Q10,C-LEVEL-BUS-VICE-PRESIDENT,Vice president (Level — business decision-makers),30,0.47219,0.18224
+Q10,Agree,CM03:Q10,C-LEVEL-BUS-DIRECTOR,Director (Level — business decision-makers),81,0.08977,-0.21559
+Q10,Agree,CM03:Q10,C-LEVEL-BUS-MANAGER,Manager (Level — business decision-makers),30,-0.09817,-0.19351
+Q10,Agree,CM03:Q10,C-LEVEL-C-LEVEL,C-level (Level — combined),52,-0.72615,-0.13388
+Q10,Agree,CM03:Q10,C-LEVEL-VICE-PRESIDENT,Vice president (Level — combined),42,0.63744,-0.02405
+Q10,Agree,CM03:Q10,C-LEVEL-DIRECTOR,Director (Level — combined),151,0.45655,-0.42355
+Q10,Agree,CM03:Q10,C-LEVEL-MANAGER,Manager (Level — combined),74,-0.38422,0.53564
+Q10,Agree,CM03:Q10,C-REVENUE-750-MILLION-TO-999-9-MILLION,$750 million to $999.9 million (Company revenue),31,-0.24842,0.32252
+Q10,Agree,CM03:Q10,C-REVENUE-1-BILLION-TO-4-9-BILLION,$1 billion to $4.9 billion (Company revenue),79,0.43574,0.11033
+Q10,Agree,CM03:Q10,C-REVENUE-5-BILLION-TO-9-9-BILLION,$5 billion to $9.9 billion (Company revenue),37,-0.02139,0.15701
+Q10,Agree,CM03:Q10,C-REVENUE-10-BILLION-OR-GREATER,$10 billion or greater (Company revenue),117,0.23664,-0.00475
+Q10,Agree,CM03:Q10,C-EMPLOYEES-1-0000-TO-4-999-EMPLOYEES,"1,0000 to 4,999 employees (Company employees)",96,-0.35015,-0.72721
+Q10,Agree,CM03:Q10,C-EMPLOYEES-5-000-TO-19-999-EMPLOYEES,"5,000 to 19,999 employees (Company employees)",94,-0.27823,-0.41573
+Q10,Agree,CM03:Q10,C-EMPLOYEES-20-000-EMPLOYEES,"20,000+ employees (Company employees)",129,0.63436,0.84781
+Q10,Agree,CM03:Q10,C-COUNTRY-FRANCE,France (Headquarters country),54,-1.31714,0.6144
+Q10,Agree,CM03:Q10,C-COUNTRY-GERMANY,Germany (Headquarters country),54,-0.06505,-0.42491
+Q10,Agree,CM03:Q10,C-COUNTRY-UNITED-KINGDOM,United Kingdom (Headquarters country),54,0.21274,-0.32086
+Q10,Agree,CM03:Q10,C-COUNTRY-UNITED-STATES,United States (Headquarters country),150,0.71965,-0.03527
+Q10,Agree,CM03:Q10,C-REGION-NORTH-AMERICA,North America (Headquarters region),157,0.78114,-0.05987
+Q10,Agree,CM03:Q10,C-REGION-EUROPE,Europe (Headquarters region),162,-0.70029,-0.03933
+Q10,Agree,CM03:Q10,C-CONTACTFREQ-BETWEEN-ONCE-A-QUARTER-OR-ON,Between once a quarter or once a month (Frequency of contact with salespeople),148,0.72831,0.22366
+Q10,Agree,CM03:Q10,C-CONTACTFREQ-BETWEEN-ONCE-A-MONTH-AND-ONC,Between once a month and once a week (Frequency of contact with salespeople),115,-0.36695,-0.77897
+Q10,Agree,CM03:Q10,C-CONTACTFREQ-ONCE-A-WEEK-OR-MORE-OFTEN,Once a week or more often (Frequency of contact with salespeople),56,-0.5157,0.55034
+Q10,Agree,CM03:Q10,C-SELLSTO-EXCLUSIVELY-CONSUMERS,Exclusively consumers (Company's own customers (B2B/B2C)),28,0.48041,0.26325
+Q10,Agree,CM03:Q10,C-SELLSTO-MOSTLY-CONSUMERS-BUT-SOME-BU,"Mostly consumers, but some businesses (Company's own customers (B2B/B2C))",71,0.24579,-0.11438
+Q10,Agree,CM03:Q10,C-SELLSTO-CONSUMERS-AND-BUSINESSES-ROU,Consumers and businesses roughly equally (Company's own customers (B2B/B2C)),112,-0.178,-0.37754
+Q10,Agree,CM03:Q10,C-SELLSTO-MOSTLY-BUSINESSES,Mostly businesses (Company's own customers (B2B/B2C)),64,-0.20705,-0.1673
+Q10,Agree,CM03:Q10,C-SELLSTO-EXCLUSIVELY-BUSINESSES,Exclusively businesses (Company's own customers (B2B/B2C)),44,0.04143,0.44812
+Q10,Agree,CM03:Q10,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade (Industry — 7 groups),33,-0.29744,-0.0741
+Q10,Agree,CM03:Q10,C-INDUSTRY7-SERVICES,Services (Industry — 7 groups),60,0.17402,0.31585
+Q10,Agree,CM03:Q10,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications (Industry — 7 groups),29,-0.57562,0.60338
+Q10,Agree,CM03:Q10,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance (Industry — 7 groups),60,-0.02733,-0.38146
+Q10,Agree,CM03:Q10,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector (Industry — 7 groups),26,0.67458,0.34049
+Q10,Agree,CM03:Q10,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech (Industry — 7 groups),97,0.01143,-0.4215
+Q11,Agree,CM03:Q11_1+Q11_2+Q11_3+Q11_4+Q11_5+Q11_6+Q11_7,C-FUNCTION-ITDM,ITDM (Function (IT vs business)),160,-1.27878,0.56493
+Q11,Agree,CM03:Q11_1+Q11_2+Q11_3+Q11_4+Q11_5+Q11_6+Q11_7,C-FUNCTION-BDM,BDM (Function (IT vs business)),159,1.22315,-0.55328
+Q11,Agree,CM03:Q11_1+Q11_2+Q11_3+Q11_4+Q11_5+Q11_6+Q11_7,C-LEVEL-IT-C-LEVEL,C-level (Level — IT decision-makers),34,-1.00016,0.08184
+Q11,Agree,CM03:Q11_1+Q11_2+Q11_3+Q11_4+Q11_5+Q11_6+Q11_7,C-LEVEL-IT-DIRECTOR,Director (Level — IT decision-makers),70,-0.05475,1.24595
+Q11,Agree,CM03:Q11_1+Q11_2+Q11_3+Q11_4+Q11_5+Q11_6+Q11_7,C-LEVEL-IT-MANAGER,Manager (Level — IT decision-makers),44,-1.33792,-0.09126
+Q11,Agree,CM03:Q11_1+Q11_2+Q11_3+Q11_4+Q11_5+Q11_6+Q11_7,C-LEVEL-BUS-VICE-PRESIDENT,Vice president (Level — business decision-makers),30,1.57574,1.04505
+Q11,Agree,CM03:Q11_1+Q11_2+Q11_3+Q11_4+Q11_5+Q11_6+Q11_7,C-LEVEL-BUS-DIRECTOR,Director (Level — business decision-makers),81,0.38431,-0.54003
+Q11,Agree,CM03:Q11_1+Q11_2+Q11_3+Q11_4+Q11_5+Q11_6+Q11_7,C-LEVEL-BUS-MANAGER,Manager (Level — business decision-makers),30,0.57377,-0.71183
+Q11,Agree,CM03:Q11_1+Q11_2+Q11_3+Q11_4+Q11_5+Q11_6+Q11_7,C-LEVEL-C-LEVEL,C-level (Level — combined),52,-0.8178,-0.47256
+Q11,Agree,CM03:Q11_1+Q11_2+Q11_3+Q11_4+Q11_5+Q11_6+Q11_7,C-LEVEL-VICE-PRESIDENT,Vice president (Level — combined),42,1.13196,0.40424
+Q11,Agree,CM03:Q11_1+Q11_2+Q11_3+Q11_4+Q11_5+Q11_6+Q11_7,C-LEVEL-DIRECTOR,Director (Level — combined),151,0.25676,0.44952
+Q11,Agree,CM03:Q11_1+Q11_2+Q11_3+Q11_4+Q11_5+Q11_6+Q11_7,C-LEVEL-MANAGER,Manager (Level — combined),74,-0.65381,-0.52607
+Q11,Agree,CM03:Q11_1+Q11_2+Q11_3+Q11_4+Q11_5+Q11_6+Q11_7,C-REVENUE-750-MILLION-TO-999-9-MILLION,$750 million to $999.9 million (Company revenue),31,-0.72928,0.29163
+Q11,Agree,CM03:Q11_1+Q11_2+Q11_3+Q11_4+Q11_5+Q11_6+Q11_7,C-REVENUE-1-BILLION-TO-4-9-BILLION,$1 billion to $4.9 billion (Company revenue),79,0.06135,0.01545
+Q11,Agree,CM03:Q11_1+Q11_2+Q11_3+Q11_4+Q11_5+Q11_6+Q11_7,C-REVENUE-5-BILLION-TO-9-9-BILLION,$5 billion to $9.9 billion (Company revenue),37,1.12336,-0.74211
+Q11,Agree,CM03:Q11_1+Q11_2+Q11_3+Q11_4+Q11_5+Q11_6+Q11_7,C-REVENUE-10-BILLION-OR-GREATER,$10 billion or greater (Company revenue),117,0.41198,0.33974
+Q11,Agree,CM03:Q11_1+Q11_2+Q11_3+Q11_4+Q11_5+Q11_6+Q11_7,C-EMPLOYEES-1-0000-TO-4-999-EMPLOYEES,"1,0000 to 4,999 employees (Company employees)",96,-0.4713,0.42046
+Q11,Agree,CM03:Q11_1+Q11_2+Q11_3+Q11_4+Q11_5+Q11_6+Q11_7,C-EMPLOYEES-5-000-TO-19-999-EMPLOYEES,"5,000 to 19,999 employees (Company employees)",94,0.20905,-0.97406
+Q11,Agree,CM03:Q11_1+Q11_2+Q11_3+Q11_4+Q11_5+Q11_6+Q11_7,C-EMPLOYEES-20-000-EMPLOYEES,"20,000+ employees (Company employees)",129,0.14717,0.48518
+Q11,Agree,CM03:Q11_1+Q11_2+Q11_3+Q11_4+Q11_5+Q11_6+Q11_7,C-COUNTRY-FRANCE,France (Headquarters country),54,-0.82416,-0.60555
+Q11,Agree,CM03:Q11_1+Q11_2+Q11_3+Q11_4+Q11_5+Q11_6+Q11_7,C-COUNTRY-GERMANY,Germany (Headquarters country),54,-0.93586,-0.34505
+Q11,Agree,CM03:Q11_1+Q11_2+Q11_3+Q11_4+Q11_5+Q11_6+Q11_7,C-COUNTRY-UNITED-KINGDOM,United Kingdom (Headquarters country),54,-0.05925,0.29878
+Q11,Agree,CM03:Q11_1+Q11_2+Q11_3+Q11_4+Q11_5+Q11_6+Q11_7,C-COUNTRY-UNITED-STATES,United States (Headquarters country),150,1.1053,0.34546
+Q11,Agree,CM03:Q11_1+Q11_2+Q11_3+Q11_4+Q11_5+Q11_6+Q11_7,C-REGION-NORTH-AMERICA,North America (Headquarters region),157,0.98518,0.40029
+Q11,Agree,CM03:Q11_1+Q11_2+Q11_3+Q11_4+Q11_5+Q11_6+Q11_7,C-REGION-EUROPE,Europe (Headquarters region),162,-1.02846,-0.38082
+Q11,Agree,CM03:Q11_1+Q11_2+Q11_3+Q11_4+Q11_5+Q11_6+Q11_7,C-CONTACTFREQ-BETWEEN-ONCE-A-QUARTER-OR-ON,Between once a quarter or once a month (Frequency of contact with salespeople),148,0.37652,-0.41738
+Q11,Agree,CM03:Q11_1+Q11_2+Q11_3+Q11_4+Q11_5+Q11_6+Q11_7,C-CONTACTFREQ-BETWEEN-ONCE-A-MONTH-AND-ONC,Between once a month and once a week (Frequency of contact with salespeople),115,-1.19587,0.8951
+Q11,Agree,CM03:Q11_1+Q11_2+Q11_3+Q11_4+Q11_5+Q11_6+Q11_7,C-CONTACTFREQ-ONCE-A-WEEK-OR-MORE-OFTEN,Once a week or more often (Frequency of contact with salespeople),56,0.97958,-0.57807
+Q11,Agree,CM03:Q11_1+Q11_2+Q11_3+Q11_4+Q11_5+Q11_6+Q11_7,C-SELLSTO-EXCLUSIVELY-CONSUMERS,Exclusively consumers (Company's own customers (B2B/B2C)),28,0.19502,-0.13319
+Q11,Agree,CM03:Q11_1+Q11_2+Q11_3+Q11_4+Q11_5+Q11_6+Q11_7,C-SELLSTO-MOSTLY-CONSUMERS-BUT-SOME-BU,"Mostly consumers, but some businesses (Company's own customers (B2B/B2C))",71,-1.09089,0.04363
+Q11,Agree,CM03:Q11_1+Q11_2+Q11_3+Q11_4+Q11_5+Q11_6+Q11_7,C-SELLSTO-CONSUMERS-AND-BUSINESSES-ROU,Consumers and businesses roughly equally (Company's own customers (B2B/B2C)),112,-0.6051,4e-05
+Q11,Agree,CM03:Q11_1+Q11_2+Q11_3+Q11_4+Q11_5+Q11_6+Q11_7,C-SELLSTO-MOSTLY-BUSINESSES,Mostly businesses (Company's own customers (B2B/B2C)),64,1.31374,-0.19058
+Q11,Agree,CM03:Q11_1+Q11_2+Q11_3+Q11_4+Q11_5+Q11_6+Q11_7,C-SELLSTO-EXCLUSIVELY-BUSINESSES,Exclusively businesses (Company's own customers (B2B/B2C)),44,0.4361,0.318
+Q11,Agree,CM03:Q11_1+Q11_2+Q11_3+Q11_4+Q11_5+Q11_6+Q11_7,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade (Industry — 7 groups),33,-0.7005,-0.3308
+Q11,Agree,CM03:Q11_1+Q11_2+Q11_3+Q11_4+Q11_5+Q11_6+Q11_7,C-INDUSTRY7-SERVICES,Services (Industry — 7 groups),60,0.00547,0.86846
+Q11,Agree,CM03:Q11_1+Q11_2+Q11_3+Q11_4+Q11_5+Q11_6+Q11_7,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications (Industry — 7 groups),29,-0.41185,-0.49562
+Q11,Agree,CM03:Q11_1+Q11_2+Q11_3+Q11_4+Q11_5+Q11_6+Q11_7,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance (Industry — 7 groups),60,-0.40071,-0.13502
+Q11,Agree,CM03:Q11_1+Q11_2+Q11_3+Q11_4+Q11_5+Q11_6+Q11_7,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector (Industry — 7 groups),26,0.54706,-0.29098
+Q11,Agree,CM03:Q11_1+Q11_2+Q11_3+Q11_4+Q11_5+Q11_6+Q11_7,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech (Industry — 7 groups),97,0.55386,0.00048
+Q12,Vision,CM03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9,C-FUNCTION-ITDM,ITDM (Function (IT vs business)),160,-1.25598,-0.07374
+Q12,Vision,CM03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9,C-FUNCTION-BDM,BDM (Function (IT vs business)),159,1.37365,0.19243
+Q12,Vision,CM03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9,C-LEVEL-IT-C-LEVEL,C-level (Level — IT decision-makers),34,-2.8623,-0.69277
+Q12,Vision,CM03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9,C-LEVEL-IT-DIRECTOR,Director (Level — IT decision-makers),70,0.35422,0.38838
+Q12,Vision,CM03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9,C-LEVEL-IT-MANAGER,Manager (Level — IT decision-makers),44,-1.0239,0.82076
+Q12,Vision,CM03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9,C-LEVEL-BUS-VICE-PRESIDENT,Vice president (Level — business decision-makers),30,1.90595,-0.45896
+Q12,Vision,CM03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9,C-LEVEL-BUS-DIRECTOR,Director (Level — business decision-makers),81,1.34041,0.48914
+Q12,Vision,CM03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9,C-LEVEL-BUS-MANAGER,Manager (Level — business decision-makers),30,-1.33772,0.35626
+Q12,Vision,CM03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9,C-LEVEL-C-LEVEL,C-level (Level — combined),52,-1.94727,-0.68451
+Q12,Vision,CM03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9,C-LEVEL-VICE-PRESIDENT,Vice president (Level — combined),42,2.40602,-1.16628
+Q12,Vision,CM03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9,C-LEVEL-DIRECTOR,Director (Level — combined),151,1.20001,0.59827
+Q12,Vision,CM03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9,C-LEVEL-MANAGER,Manager (Level — combined),74,-1.66416,0.83565
+Q12,Vision,CM03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9,C-REVENUE-750-MILLION-TO-999-9-MILLION,$750 million to $999.9 million (Company revenue),31,-1.07002,-0.42844
+Q12,Vision,CM03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9,C-REVENUE-1-BILLION-TO-4-9-BILLION,$1 billion to $4.9 billion (Company revenue),79,1.74927,-0.79594
+Q12,Vision,CM03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9,C-REVENUE-5-BILLION-TO-9-9-BILLION,$5 billion to $9.9 billion (Company revenue),37,0.36873,1.07062
+Q12,Vision,CM03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9,C-REVENUE-10-BILLION-OR-GREATER,$10 billion or greater (Company revenue),117,0.52111,0.43611
+Q12,Vision,CM03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9,C-EMPLOYEES-1-0000-TO-4-999-EMPLOYEES,"1,0000 to 4,999 employees (Company employees)",96,-1.12381,-0.55825
+Q12,Vision,CM03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9,C-EMPLOYEES-5-000-TO-19-999-EMPLOYEES,"5,000 to 19,999 employees (Company employees)",94,0.46669,-0.29512
+Q12,Vision,CM03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9,C-EMPLOYEES-20-000-EMPLOYEES,"20,000+ employees (Company employees)",129,0.72475,0.89379
+Q12,Vision,CM03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9,C-COUNTRY-FRANCE,France (Headquarters country),54,-1.59385,-1.39844
+Q12,Vision,CM03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9,C-COUNTRY-GERMANY,Germany (Headquarters country),54,-1.09459,0.0219
+Q12,Vision,CM03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9,C-COUNTRY-UNITED-KINGDOM,United Kingdom (Headquarters country),54,-0.39951,0.67746
+Q12,Vision,CM03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9,C-COUNTRY-UNITED-STATES,United States (Headquarters country),150,1.6279,0.55181
+Q12,Vision,CM03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9,C-REGION-NORTH-AMERICA,North America (Headquarters region),157,1.96836,0.57235
+Q12,Vision,CM03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9,C-REGION-EUROPE,Europe (Headquarters region),162,-1.8238,-0.44661
+Q12,Vision,CM03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9,C-CONTACTFREQ-BETWEEN-ONCE-A-QUARTER-OR-ON,Between once a quarter or once a month (Frequency of contact with salespeople),148,0.70534,1.14261
+Q12,Vision,CM03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9,C-CONTACTFREQ-BETWEEN-ONCE-A-MONTH-AND-ONC,Between once a month and once a week (Frequency of contact with salespeople),115,-0.60246,0.91753
+Q12,Vision,CM03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9,C-CONTACTFREQ-ONCE-A-WEEK-OR-MORE-OFTEN,Once a week or more often (Frequency of contact with salespeople),56,-0.05226,-2.93299
+Q12,Vision,CM03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9,C-SELLSTO-EXCLUSIVELY-CONSUMERS,Exclusively consumers (Company's own customers (B2B/B2C)),28,0.16636,-0.14784
+Q12,Vision,CM03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9,C-SELLSTO-MOSTLY-CONSUMERS-BUT-SOME-BU,"Mostly consumers, but some businesses (Company's own customers (B2B/B2C))",71,-0.4652,0.29495
+Q12,Vision,CM03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9,C-SELLSTO-CONSUMERS-AND-BUSINESSES-ROU,Consumers and businesses roughly equally (Company's own customers (B2B/B2C)),112,-1.28648,0.45167
+Q12,Vision,CM03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9,C-SELLSTO-MOSTLY-BUSINESSES,Mostly businesses (Company's own customers (B2B/B2C)),64,0.74553,0.70383
+Q12,Vision,CM03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9,C-SELLSTO-EXCLUSIVELY-BUSINESSES,Exclusively businesses (Company's own customers (B2B/B2C)),44,1.94645,-1.4783
+Q12,Vision,CM03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade (Industry — 7 groups),33,-0.93367,0.19812
+Q12,Vision,CM03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9,C-INDUSTRY7-SERVICES,Services (Industry — 7 groups),60,-0.55221,-0.60878
+Q12,Vision,CM03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications (Industry — 7 groups),29,-0.73749,0.55595
+Q12,Vision,CM03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance (Industry — 7 groups),60,-0.62214,0.72886
+Q12,Vision,CM03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector (Industry — 7 groups),26,1.1297,-0.46163
+Q12,Vision,CM03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech (Industry — 7 groups),97,1.74836,-0.26985
+Q13,Vision,CM03:Q13_1+Q13_2+Q13_3+Q13_4+Q13_5+Q13_6+Q13_7+Q13_8+Q13_9,C-FUNCTION-ITDM,ITDM (Function (IT vs business)),160,-1.6311,-0.18865
+Q13,Vision,CM03:Q13_1+Q13_2+Q13_3+Q13_4+Q13_5+Q13_6+Q13_7+Q13_8+Q13_9,C-FUNCTION-BDM,BDM (Function (IT vs business)),159,1.69601,0.18569
+Q13,Vision,CM03:Q13_1+Q13_2+Q13_3+Q13_4+Q13_5+Q13_6+Q13_7+Q13_8+Q13_9,C-LEVEL-IT-C-LEVEL,C-level (Level — IT decision-makers),34,-2.29193,-0.78897
+Q13,Vision,CM03:Q13_1+Q13_2+Q13_3+Q13_4+Q13_5+Q13_6+Q13_7+Q13_8+Q13_9,C-LEVEL-IT-DIRECTOR,Director (Level — IT decision-makers),70,-0.36747,0.04399
+Q13,Vision,CM03:Q13_1+Q13_2+Q13_3+Q13_4+Q13_5+Q13_6+Q13_7+Q13_8+Q13_9,C-LEVEL-IT-MANAGER,Manager (Level — IT decision-makers),44,0.09381,0.94199
+Q13,Vision,CM03:Q13_1+Q13_2+Q13_3+Q13_4+Q13_5+Q13_6+Q13_7+Q13_8+Q13_9,C-LEVEL-BUS-VICE-PRESIDENT,Vice president (Level — business decision-makers),30,0.50648,-0.19791
+Q13,Vision,CM03:Q13_1+Q13_2+Q13_3+Q13_4+Q13_5+Q13_6+Q13_7+Q13_8+Q13_9,C-LEVEL-BUS-DIRECTOR,Director (Level — business decision-makers),81,1.66685,-0.7012
+Q13,Vision,CM03:Q13_1+Q13_2+Q13_3+Q13_4+Q13_5+Q13_6+Q13_7+Q13_8+Q13_9,C-LEVEL-BUS-MANAGER,Manager (Level — business decision-makers),30,0.54369,-0.33705
+Q13,Vision,CM03:Q13_1+Q13_2+Q13_3+Q13_4+Q13_5+Q13_6+Q13_7+Q13_8+Q13_9,C-LEVEL-C-LEVEL,C-level (Level — combined),52,-1.72972,0.9649
+Q13,Vision,CM03:Q13_1+Q13_2+Q13_3+Q13_4+Q13_5+Q13_6+Q13_7+Q13_8+Q13_9,C-LEVEL-VICE-PRESIDENT,Vice president (Level — combined),42,-0.27426,-0.84935
+Q13,Vision,CM03:Q13_1+Q13_2+Q13_3+Q13_4+Q13_5+Q13_6+Q13_7+Q13_8+Q13_9,C-LEVEL-DIRECTOR,Director (Level — combined),151,0.95733,-0.48351
+Q13,Vision,CM03:Q13_1+Q13_2+Q13_3+Q13_4+Q13_5+Q13_6+Q13_7+Q13_8+Q13_9,C-LEVEL-MANAGER,Manager (Level — combined),74,0.4072,0.51263
+Q13,Vision,CM03:Q13_1+Q13_2+Q13_3+Q13_4+Q13_5+Q13_6+Q13_7+Q13_8+Q13_9,C-REVENUE-750-MILLION-TO-999-9-MILLION,$750 million to $999.9 million (Company revenue),31,-2.63919,-0.47929
+Q13,Vision,CM03:Q13_1+Q13_2+Q13_3+Q13_4+Q13_5+Q13_6+Q13_7+Q13_8+Q13_9,C-REVENUE-1-BILLION-TO-4-9-BILLION,$1 billion to $4.9 billion (Company revenue),79,-0.73595,-1.03514
+Q13,Vision,CM03:Q13_1+Q13_2+Q13_3+Q13_4+Q13_5+Q13_6+Q13_7+Q13_8+Q13_9,C-REVENUE-5-BILLION-TO-9-9-BILLION,$5 billion to $9.9 billion (Company revenue),37,0.78392,0.74712
+Q13,Vision,CM03:Q13_1+Q13_2+Q13_3+Q13_4+Q13_5+Q13_6+Q13_7+Q13_8+Q13_9,C-REVENUE-10-BILLION-OR-GREATER,$10 billion or greater (Company revenue),117,1.40225,-0.19863
+Q13,Vision,CM03:Q13_1+Q13_2+Q13_3+Q13_4+Q13_5+Q13_6+Q13_7+Q13_8+Q13_9,C-EMPLOYEES-1-0000-TO-4-999-EMPLOYEES,"1,0000 to 4,999 employees (Company employees)",96,-1.16777,-0.1525
+Q13,Vision,CM03:Q13_1+Q13_2+Q13_3+Q13_4+Q13_5+Q13_6+Q13_7+Q13_8+Q13_9,C-EMPLOYEES-5-000-TO-19-999-EMPLOYEES,"5,000 to 19,999 employees (Company employees)",94,-0.7297,-0.14615
+Q13,Vision,CM03:Q13_1+Q13_2+Q13_3+Q13_4+Q13_5+Q13_6+Q13_7+Q13_8+Q13_9,C-EMPLOYEES-20-000-EMPLOYEES,"20,000+ employees (Company employees)",129,1.7103,0.25063
+Q13,Vision,CM03:Q13_1+Q13_2+Q13_3+Q13_4+Q13_5+Q13_6+Q13_7+Q13_8+Q13_9,C-COUNTRY-FRANCE,France (Headquarters country),54,-0.15437,2.48375
+Q13,Vision,CM03:Q13_1+Q13_2+Q13_3+Q13_4+Q13_5+Q13_6+Q13_7+Q13_8+Q13_9,C-COUNTRY-GERMANY,Germany (Headquarters country),54,-1.39116,0.32378
+Q13,Vision,CM03:Q13_1+Q13_2+Q13_3+Q13_4+Q13_5+Q13_6+Q13_7+Q13_8+Q13_9,C-COUNTRY-UNITED-KINGDOM,United Kingdom (Headquarters country),54,0.19782,-1.40797
+Q13,Vision,CM03:Q13_1+Q13_2+Q13_3+Q13_4+Q13_5+Q13_6+Q13_7+Q13_8+Q13_9,C-COUNTRY-UNITED-STATES,United States (Headquarters country),150,0.98685,-0.50794
+Q13,Vision,CM03:Q13_1+Q13_2+Q13_3+Q13_4+Q13_5+Q13_6+Q13_7+Q13_8+Q13_9,C-REGION-NORTH-AMERICA,North America (Headquarters region),157,0.87172,-0.82741
+Q13,Vision,CM03:Q13_1+Q13_2+Q13_3+Q13_4+Q13_5+Q13_6+Q13_7+Q13_8+Q13_9,C-REGION-EUROPE,Europe (Headquarters region),162,-0.79921,0.80937
+Q13,Vision,CM03:Q13_1+Q13_2+Q13_3+Q13_4+Q13_5+Q13_6+Q13_7+Q13_8+Q13_9,C-CONTACTFREQ-BETWEEN-ONCE-A-QUARTER-OR-ON,Between once a quarter or once a month (Frequency of contact with salespeople),148,0.93394,-0.9059
+Q13,Vision,CM03:Q13_1+Q13_2+Q13_3+Q13_4+Q13_5+Q13_6+Q13_7+Q13_8+Q13_9,C-CONTACTFREQ-BETWEEN-ONCE-A-MONTH-AND-ONC,Between once a month and once a week (Frequency of contact with salespeople),115,-0.7796,0.63895
+Q13,Vision,CM03:Q13_1+Q13_2+Q13_3+Q13_4+Q13_5+Q13_6+Q13_7+Q13_8+Q13_9,C-CONTACTFREQ-ONCE-A-WEEK-OR-MORE-OFTEN,Once a week or more often (Frequency of contact with salespeople),56,-0.28128,0.54681
+Q13,Vision,CM03:Q13_1+Q13_2+Q13_3+Q13_4+Q13_5+Q13_6+Q13_7+Q13_8+Q13_9,C-SELLSTO-EXCLUSIVELY-CONSUMERS,Exclusively consumers (Company's own customers (B2B/B2C)),28,0.75854,0.2428
+Q13,Vision,CM03:Q13_1+Q13_2+Q13_3+Q13_4+Q13_5+Q13_6+Q13_7+Q13_8+Q13_9,C-SELLSTO-MOSTLY-CONSUMERS-BUT-SOME-BU,"Mostly consumers, but some businesses (Company's own customers (B2B/B2C))",71,0.24467,1.41979
+Q13,Vision,CM03:Q13_1+Q13_2+Q13_3+Q13_4+Q13_5+Q13_6+Q13_7+Q13_8+Q13_9,C-SELLSTO-CONSUMERS-AND-BUSINESSES-ROU,Consumers and businesses roughly equally (Company's own customers (B2B/B2C)),112,-1.53635,-1.00826
+Q13,Vision,CM03:Q13_1+Q13_2+Q13_3+Q13_4+Q13_5+Q13_6+Q13_7+Q13_8+Q13_9,C-SELLSTO-MOSTLY-BUSINESSES,Mostly businesses (Company's own customers (B2B/B2C)),64,0.7034,-0.26658
+Q13,Vision,CM03:Q13_1+Q13_2+Q13_3+Q13_4+Q13_5+Q13_6+Q13_7+Q13_8+Q13_9,C-SELLSTO-EXCLUSIVELY-BUSINESSES,Exclusively businesses (Company's own customers (B2B/B2C)),44,0.8624,-0.07963
+Q13,Vision,CM03:Q13_1+Q13_2+Q13_3+Q13_4+Q13_5+Q13_6+Q13_7+Q13_8+Q13_9,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade (Industry — 7 groups),33,0.6503,-0.2126
+Q13,Vision,CM03:Q13_1+Q13_2+Q13_3+Q13_4+Q13_5+Q13_6+Q13_7+Q13_8+Q13_9,C-INDUSTRY7-SERVICES,Services (Industry — 7 groups),60,-0.31018,1.22317
+Q13,Vision,CM03:Q13_1+Q13_2+Q13_3+Q13_4+Q13_5+Q13_6+Q13_7+Q13_8+Q13_9,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications (Industry — 7 groups),29,0.24996,-0.56695
+Q13,Vision,CM03:Q13_1+Q13_2+Q13_3+Q13_4+Q13_5+Q13_6+Q13_7+Q13_8+Q13_9,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance (Industry — 7 groups),60,-0.64625,-0.23158
+Q13,Vision,CM03:Q13_1+Q13_2+Q13_3+Q13_4+Q13_5+Q13_6+Q13_7+Q13_8+Q13_9,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector (Industry — 7 groups),26,0.80941,1.7209
+Q13,Vision,CM03:Q13_1+Q13_2+Q13_3+Q13_4+Q13_5+Q13_6+Q13_7+Q13_8+Q13_9,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech (Industry — 7 groups),97,0.42868,-1.48308
+Q14,Vision,CM03:Q14,C-FUNCTION-ITDM,ITDM (Function (IT vs business)),160,-0.03206,-0.29867
+Q14,Vision,CM03:Q14,C-FUNCTION-BDM,BDM (Function (IT vs business)),159,-0.0296,0.35325
+Q14,Vision,CM03:Q14,C-LEVEL-IT-C-LEVEL,C-level (Level — IT decision-makers),34,0.18064,-0.1887
+Q14,Vision,CM03:Q14,C-LEVEL-IT-DIRECTOR,Director (Level — IT decision-makers),70,0.16401,-0.00177
+Q14,Vision,CM03:Q14,C-LEVEL-IT-MANAGER,Manager (Level — IT decision-makers),44,-0.39712,-0.8516
+Q14,Vision,CM03:Q14,C-LEVEL-BUS-VICE-PRESIDENT,Vice president (Level — business decision-makers),30,0.44786,-0.37166
+Q14,Vision,CM03:Q14,C-LEVEL-BUS-DIRECTOR,Director (Level — business decision-makers),81,0.03775,0.05393
+Q14,Vision,CM03:Q14,C-LEVEL-BUS-MANAGER,Manager (Level — business decision-makers),30,-0.23419,0.44616
+Q14,Vision,CM03:Q14,C-LEVEL-C-LEVEL,C-level (Level — combined),52,-0.15329,0.37445
+Q14,Vision,CM03:Q14,C-LEVEL-VICE-PRESIDENT,Vice president (Level — combined),42,0.30306,0.18425
+Q14,Vision,CM03:Q14,C-LEVEL-DIRECTOR,Director (Level — combined),151,0.15193,0.0265
+Q14,Vision,CM03:Q14,C-LEVEL-MANAGER,Manager (Level — combined),74,-0.44241,-0.38347
+Q14,Vision,CM03:Q14,C-REVENUE-750-MILLION-TO-999-9-MILLION,$750 million to $999.9 million (Company revenue),31,-0.1657,-0.07989
+Q14,Vision,CM03:Q14,C-REVENUE-1-BILLION-TO-4-9-BILLION,$1 billion to $4.9 billion (Company revenue),79,0.28989,0.19462
+Q14,Vision,CM03:Q14,C-REVENUE-5-BILLION-TO-9-9-BILLION,$5 billion to $9.9 billion (Company revenue),37,0.34367,-0.4234
+Q14,Vision,CM03:Q14,C-REVENUE-10-BILLION-OR-GREATER,$10 billion or greater (Company revenue),117,-0.41302,0.29316
+Q14,Vision,CM03:Q14,C-EMPLOYEES-1-0000-TO-4-999-EMPLOYEES,"1,0000 to 4,999 employees (Company employees)",96,0.05011,-0.41626
+Q14,Vision,CM03:Q14,C-EMPLOYEES-5-000-TO-19-999-EMPLOYEES,"5,000 to 19,999 employees (Company employees)",94,-0.05286,0.44259
+Q14,Vision,CM03:Q14,C-EMPLOYEES-20-000-EMPLOYEES,"20,000+ employees (Company employees)",129,-0.08378,0.05497
+Q14,Vision,CM03:Q14,C-COUNTRY-FRANCE,France (Headquarters country),54,0.12865,-0.10475
+Q14,Vision,CM03:Q14,C-COUNTRY-GERMANY,Germany (Headquarters country),54,-0.24286,-0.01263
+Q14,Vision,CM03:Q14,C-COUNTRY-UNITED-KINGDOM,United Kingdom (Headquarters country),54,-0.80131,-0.18169
+Q14,Vision,CM03:Q14,C-COUNTRY-UNITED-STATES,United States (Headquarters country),150,0.54586,0.23319
+Q14,Vision,CM03:Q14,C-REGION-NORTH-AMERICA,North America (Headquarters region),157,0.45048,0.24978
+Q14,Vision,CM03:Q14,C-REGION-EUROPE,Europe (Headquarters region),162,-0.50547,-0.19225
+Q14,Vision,CM03:Q14,C-CONTACTFREQ-BETWEEN-ONCE-A-QUARTER-OR-ON,Between once a quarter or once a month (Frequency of contact with salespeople),148,-0.76028,-0.24435
+Q14,Vision,CM03:Q14,C-CONTACTFREQ-BETWEEN-ONCE-A-MONTH-AND-ONC,Between once a month and once a week (Frequency of contact with salespeople),115,-0.01259,0.05678
+Q14,Vision,CM03:Q14,C-CONTACTFREQ-ONCE-A-WEEK-OR-MORE-OFTEN,Once a week or more often (Frequency of contact with salespeople),56,1.12612,0.42407
+Q14,Vision,CM03:Q14,C-SELLSTO-EXCLUSIVELY-CONSUMERS,Exclusively consumers (Company's own customers (B2B/B2C)),28,-0.17737,0.08618
+Q14,Vision,CM03:Q14,C-SELLSTO-MOSTLY-CONSUMERS-BUT-SOME-BU,"Mostly consumers, but some businesses (Company's own customers (B2B/B2C))",71,0.56,0.23007
+Q14,Vision,CM03:Q14,C-SELLSTO-CONSUMERS-AND-BUSINESSES-ROU,Consumers and businesses roughly equally (Company's own customers (B2B/B2C)),112,-0.80641,-0.19422
+Q14,Vision,CM03:Q14,C-SELLSTO-MOSTLY-BUSINESSES,Mostly businesses (Company's own customers (B2B/B2C)),64,0.00732,0.09003
+Q14,Vision,CM03:Q14,C-SELLSTO-EXCLUSIVELY-BUSINESSES,Exclusively businesses (Company's own customers (B2B/B2C)),44,0.52336,-0.0013
+Q14,Vision,CM03:Q14,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade (Industry — 7 groups),33,-0.86672,0.70487
+Q14,Vision,CM03:Q14,C-INDUSTRY7-SERVICES,Services (Industry — 7 groups),60,0.79595,-0.46385
+Q14,Vision,CM03:Q14,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications (Industry — 7 groups),29,0.43526,-0.37954
+Q14,Vision,CM03:Q14,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance (Industry — 7 groups),60,-1.09453,0.21172
+Q14,Vision,CM03:Q14,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector (Industry — 7 groups),26,0.63434,0.00783
+Q14,Vision,CM03:Q14,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech (Industry — 7 groups),97,0.09534,0.07162
+Q15,Vision,CM03:Q15_1+Q15_2+Q15_3+Q15_4+Q15_5+Q15_6+Q15_7+Q15_8,C-FUNCTION-ITDM,ITDM (Function (IT vs business)),160,-0.96903,-0.35771
+Q15,Vision,CM03:Q15_1+Q15_2+Q15_3+Q15_4+Q15_5+Q15_6+Q15_7+Q15_8,C-FUNCTION-BDM,BDM (Function (IT vs business)),159,0.92001,0.34191
+Q15,Vision,CM03:Q15_1+Q15_2+Q15_3+Q15_4+Q15_5+Q15_6+Q15_7+Q15_8,C-LEVEL-IT-C-LEVEL,C-level (Level — IT decision-makers),34,0.1538,-0.17005
+Q15,Vision,CM03:Q15_1+Q15_2+Q15_3+Q15_4+Q15_5+Q15_6+Q15_7+Q15_8,C-LEVEL-IT-DIRECTOR,Director (Level — IT decision-makers),70,-0.22032,-0.21884
+Q15,Vision,CM03:Q15_1+Q15_2+Q15_3+Q15_4+Q15_5+Q15_6+Q15_7+Q15_8,C-LEVEL-IT-MANAGER,Manager (Level — IT decision-makers),44,-1.14236,-0.59268
+Q15,Vision,CM03:Q15_1+Q15_2+Q15_3+Q15_4+Q15_5+Q15_6+Q15_7+Q15_8,C-LEVEL-BUS-VICE-PRESIDENT,Vice president (Level — business decision-makers),30,1.17213,1.33456
+Q15,Vision,CM03:Q15_1+Q15_2+Q15_3+Q15_4+Q15_5+Q15_6+Q15_7+Q15_8,C-LEVEL-BUS-DIRECTOR,Director (Level — business decision-makers),81,0.62802,-0.61989
+Q15,Vision,CM03:Q15_1+Q15_2+Q15_3+Q15_4+Q15_5+Q15_6+Q15_7+Q15_8,C-LEVEL-BUS-MANAGER,Manager (Level — business decision-makers),30,-0.27036,-0.24471
+Q15,Vision,CM03:Q15_1+Q15_2+Q15_3+Q15_4+Q15_5+Q15_6+Q15_7+Q15_8,C-LEVEL-C-LEVEL,C-level (Level — combined),52,0.23367,0.39614
+Q15,Vision,CM03:Q15_1+Q15_2+Q15_3+Q15_4+Q15_5+Q15_6+Q15_7+Q15_8,C-LEVEL-VICE-PRESIDENT,Vice president (Level — combined),42,0.37764,1.46002
+Q15,Vision,CM03:Q15_1+Q15_2+Q15_3+Q15_4+Q15_5+Q15_6+Q15_7+Q15_8,C-LEVEL-DIRECTOR,Director (Level — combined),151,0.32069,-0.59892
+Q15,Vision,CM03:Q15_1+Q15_2+Q15_3+Q15_4+Q15_5+Q15_6+Q15_7+Q15_8,C-LEVEL-MANAGER,Manager (Level — combined),74,-1.04208,-0.60935
+Q15,Vision,CM03:Q15_1+Q15_2+Q15_3+Q15_4+Q15_5+Q15_6+Q15_7+Q15_8,C-REVENUE-750-MILLION-TO-999-9-MILLION,$750 million to $999.9 million (Company revenue),31,-0.9097,0.86544
+Q15,Vision,CM03:Q15_1+Q15_2+Q15_3+Q15_4+Q15_5+Q15_6+Q15_7+Q15_8,C-REVENUE-1-BILLION-TO-4-9-BILLION,$1 billion to $4.9 billion (Company revenue),79,-0.42252,-0.24466
+Q15,Vision,CM03:Q15_1+Q15_2+Q15_3+Q15_4+Q15_5+Q15_6+Q15_7+Q15_8,C-REVENUE-5-BILLION-TO-9-9-BILLION,$5 billion to $9.9 billion (Company revenue),37,0.47977,-0.30963
+Q15,Vision,CM03:Q15_1+Q15_2+Q15_3+Q15_4+Q15_5+Q15_6+Q15_7+Q15_8,C-REVENUE-10-BILLION-OR-GREATER,$10 billion or greater (Company revenue),117,0.71467,-0.18318
+Q15,Vision,CM03:Q15_1+Q15_2+Q15_3+Q15_4+Q15_5+Q15_6+Q15_7+Q15_8,C-EMPLOYEES-1-0000-TO-4-999-EMPLOYEES,"1,0000 to 4,999 employees (Company employees)",96,-0.25813,0.2879
+Q15,Vision,CM03:Q15_1+Q15_2+Q15_3+Q15_4+Q15_5+Q15_6+Q15_7+Q15_8,C-EMPLOYEES-5-000-TO-19-999-EMPLOYEES,"5,000 to 19,999 employees (Company employees)",94,-0.32498,-0.20056
+Q15,Vision,CM03:Q15_1+Q15_2+Q15_3+Q15_4+Q15_5+Q15_6+Q15_7+Q15_8,C-EMPLOYEES-20-000-EMPLOYEES,"20,000+ employees (Company employees)",129,0.42977,-0.1003
+Q15,Vision,CM03:Q15_1+Q15_2+Q15_3+Q15_4+Q15_5+Q15_6+Q15_7+Q15_8,C-COUNTRY-FRANCE,France (Headquarters country),54,0.53105,0.18795
+Q15,Vision,CM03:Q15_1+Q15_2+Q15_3+Q15_4+Q15_5+Q15_6+Q15_7+Q15_8,C-COUNTRY-GERMANY,Germany (Headquarters country),54,-0.68588,0.471
+Q15,Vision,CM03:Q15_1+Q15_2+Q15_3+Q15_4+Q15_5+Q15_6+Q15_7+Q15_8,C-COUNTRY-UNITED-KINGDOM,United Kingdom (Headquarters country),54,-0.95947,0.49394
+Q15,Vision,CM03:Q15_1+Q15_2+Q15_3+Q15_4+Q15_5+Q15_6+Q15_7+Q15_8,C-COUNTRY-UNITED-STATES,United States (Headquarters country),150,0.80827,-0.77852
+Q15,Vision,CM03:Q15_1+Q15_2+Q15_3+Q15_4+Q15_5+Q15_6+Q15_7+Q15_8,C-REGION-NORTH-AMERICA,North America (Headquarters region),157,0.58239,-0.69962
+Q15,Vision,CM03:Q15_1+Q15_2+Q15_3+Q15_4+Q15_5+Q15_6+Q15_7+Q15_8,C-REGION-EUROPE,Europe (Headquarters region),162,-0.62508,0.6711
+Q15,Vision,CM03:Q15_1+Q15_2+Q15_3+Q15_4+Q15_5+Q15_6+Q15_7+Q15_8,C-CONTACTFREQ-BETWEEN-ONCE-A-QUARTER-OR-ON,Between once a quarter or once a month (Frequency of contact with salespeople),148,-0.50557,0.45714
+Q15,Vision,CM03:Q15_1+Q15_2+Q15_3+Q15_4+Q15_5+Q15_6+Q15_7+Q15_8,C-CONTACTFREQ-BETWEEN-ONCE-A-MONTH-AND-ONC,Between once a month and once a week (Frequency of contact with salespeople),115,0.34942,-0.62314
+Q15,Vision,CM03:Q15_1+Q15_2+Q15_3+Q15_4+Q15_5+Q15_6+Q15_7+Q15_8,C-CONTACTFREQ-ONCE-A-WEEK-OR-MORE-OFTEN,Once a week or more often (Frequency of contact with salespeople),56,0.21462,0.1142
+Q15,Vision,CM03:Q15_1+Q15_2+Q15_3+Q15_4+Q15_5+Q15_6+Q15_7+Q15_8,C-SELLSTO-EXCLUSIVELY-CONSUMERS,Exclusively consumers (Company's own customers (B2B/B2C)),28,0.85893,0.13026
+Q15,Vision,CM03:Q15_1+Q15_2+Q15_3+Q15_4+Q15_5+Q15_6+Q15_7+Q15_8,C-SELLSTO-MOSTLY-CONSUMERS-BUT-SOME-BU,"Mostly consumers, but some businesses (Company's own customers (B2B/B2C))",71,-0.33356,-0.14835
+Q15,Vision,CM03:Q15_1+Q15_2+Q15_3+Q15_4+Q15_5+Q15_6+Q15_7+Q15_8,C-SELLSTO-CONSUMERS-AND-BUSINESSES-ROU,Consumers and businesses roughly equally (Company's own customers (B2B/B2C)),112,-0.91209,0.13581
+Q15,Vision,CM03:Q15_1+Q15_2+Q15_3+Q15_4+Q15_5+Q15_6+Q15_7+Q15_8,C-SELLSTO-MOSTLY-BUSINESSES,Mostly businesses (Company's own customers (B2B/B2C)),64,0.59676,-0.09836
+Q15,Vision,CM03:Q15_1+Q15_2+Q15_3+Q15_4+Q15_5+Q15_6+Q15_7+Q15_8,C-SELLSTO-EXCLUSIVELY-BUSINESSES,Exclusively businesses (Company's own customers (B2B/B2C)),44,0.32205,-0.06269
+Q15,Vision,CM03:Q15_1+Q15_2+Q15_3+Q15_4+Q15_5+Q15_6+Q15_7+Q15_8,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade (Industry — 7 groups),33,0.32399,0.40486
+Q15,Vision,CM03:Q15_1+Q15_2+Q15_3+Q15_4+Q15_5+Q15_6+Q15_7+Q15_8,C-INDUSTRY7-SERVICES,Services (Industry — 7 groups),60,-1.02263,-0.02823
+Q15,Vision,CM03:Q15_1+Q15_2+Q15_3+Q15_4+Q15_5+Q15_6+Q15_7+Q15_8,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications (Industry — 7 groups),29,-0.61212,0.11757
+Q15,Vision,CM03:Q15_1+Q15_2+Q15_3+Q15_4+Q15_5+Q15_6+Q15_7+Q15_8,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance (Industry — 7 groups),60,-0.19539,-0.42021
+Q15,Vision,CM03:Q15_1+Q15_2+Q15_3+Q15_4+Q15_5+Q15_6+Q15_7+Q15_8,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector (Industry — 7 groups),26,0.58013,-0.99386
+Q15,Vision,CM03:Q15_1+Q15_2+Q15_3+Q15_4+Q15_5+Q15_6+Q15_7+Q15_8,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech (Industry — 7 groups),97,0.81352,0.43368
+Q16,Vision,CM03:Q16,C-FUNCTION-ITDM,ITDM (Function (IT vs business)),160,-0.14203,0.38967
+Q16,Vision,CM03:Q16,C-FUNCTION-BDM,BDM (Function (IT vs business)),159,0.05264,-0.33799
+Q16,Vision,CM03:Q16,C-LEVEL-IT-C-LEVEL,C-level (Level — IT decision-makers),34,0.044,-0.19026
+Q16,Vision,CM03:Q16,C-LEVEL-IT-DIRECTOR,Director (Level — IT decision-makers),70,-0.16151,0.63593
+Q16,Vision,CM03:Q16,C-LEVEL-IT-MANAGER,Manager (Level — IT decision-makers),44,0.09907,0.5485
+Q16,Vision,CM03:Q16,C-LEVEL-BUS-VICE-PRESIDENT,Vice president (Level — business decision-makers),30,-0.74914,-0.38805
+Q16,Vision,CM03:Q16,C-LEVEL-BUS-DIRECTOR,Director (Level — business decision-makers),81,0.63762,-0.60705
+Q16,Vision,CM03:Q16,C-LEVEL-BUS-MANAGER,Manager (Level — business decision-makers),30,0.38818,0.4787
+Q16,Vision,CM03:Q16,C-LEVEL-C-LEVEL,C-level (Level — combined),52,-0.45122,-0.02323
+Q16,Vision,CM03:Q16,C-LEVEL-VICE-PRESIDENT,Vice president (Level — combined),42,-0.90854,-0.74021
+Q16,Vision,CM03:Q16,C-LEVEL-DIRECTOR,Director (Level — combined),151,0.37699,-0.02314
+Q16,Vision,CM03:Q16,C-LEVEL-MANAGER,Manager (Level — combined),74,0.34221,0.71685
+Q16,Vision,CM03:Q16,C-REVENUE-750-MILLION-TO-999-9-MILLION,$750 million to $999.9 million (Company revenue),31,-0.47691,-0.52931
+Q16,Vision,CM03:Q16,C-REVENUE-1-BILLION-TO-4-9-BILLION,$1 billion to $4.9 billion (Company revenue),79,0.16209,-0.39411
+Q16,Vision,CM03:Q16,C-REVENUE-5-BILLION-TO-9-9-BILLION,$5 billion to $9.9 billion (Company revenue),37,0.16673,0.51206
+Q16,Vision,CM03:Q16,C-REVENUE-10-BILLION-OR-GREATER,$10 billion or greater (Company revenue),117,0.00965,-0.18383
+Q16,Vision,CM03:Q16,C-EMPLOYEES-1-0000-TO-4-999-EMPLOYEES,"1,0000 to 4,999 employees (Company employees)",96,-0.3306,0.10908
+Q16,Vision,CM03:Q16,C-EMPLOYEES-5-000-TO-19-999-EMPLOYEES,"5,000 to 19,999 employees (Company employees)",94,0.49049,-0.0436
+Q16,Vision,CM03:Q16,C-EMPLOYEES-20-000-EMPLOYEES,"20,000+ employees (Company employees)",129,-0.25638,0.01649
+Q16,Vision,CM03:Q16,C-COUNTRY-FRANCE,France (Headquarters country),54,3.23133,0.05237
+Q16,Vision,CM03:Q16,C-COUNTRY-GERMANY,Germany (Headquarters country),54,-0.26392,-0.2779
+Q16,Vision,CM03:Q16,C-COUNTRY-UNITED-KINGDOM,United Kingdom (Headquarters country),54,-1.63281,0.46108
+Q16,Vision,CM03:Q16,C-COUNTRY-UNITED-STATES,United States (Headquarters country),150,-0.73047,-0.14399
+Q16,Vision,CM03:Q16,C-REGION-NORTH-AMERICA,North America (Headquarters region),157,-0.90744,-0.06478
+Q16,Vision,CM03:Q16,C-REGION-EUROPE,Europe (Headquarters region),162,0.80307,0.11618
+Q16,Vision,CM03:Q16,C-CONTACTFREQ-BETWEEN-ONCE-A-QUARTER-OR-ON,Between once a quarter or once a month (Frequency of contact with salespeople),148,-0.74119,-0.2171
+Q16,Vision,CM03:Q16,C-CONTACTFREQ-BETWEEN-ONCE-A-MONTH-AND-ONC,Between once a month and once a week (Frequency of contact with salespeople),115,-0.13588,0.31607
+Q16,Vision,CM03:Q16,C-CONTACTFREQ-ONCE-A-WEEK-OR-MORE-OFTEN,Once a week or more often (Frequency of contact with salespeople),56,1.21567,0.00941
+Q16,Vision,CM03:Q16,C-SELLSTO-EXCLUSIVELY-CONSUMERS,Exclusively consumers (Company's own customers (B2B/B2C)),28,0.23399,-0.10455
+Q16,Vision,CM03:Q16,C-SELLSTO-MOSTLY-CONSUMERS-BUT-SOME-BU,"Mostly consumers, but some businesses (Company's own customers (B2B/B2C))",71,-0.71816,0.23949
+Q16,Vision,CM03:Q16,C-SELLSTO-CONSUMERS-AND-BUSINESSES-ROU,Consumers and businesses roughly equally (Company's own customers (B2B/B2C)),112,0.4658,-0.37012
+Q16,Vision,CM03:Q16,C-SELLSTO-MOSTLY-BUSINESSES,Mostly businesses (Company's own customers (B2B/B2C)),64,-0.81556,0.68751
+Q16,Vision,CM03:Q16,C-SELLSTO-EXCLUSIVELY-BUSINESSES,Exclusively businesses (Company's own customers (B2B/B2C)),44,0.69976,-0.30253
+Q16,Vision,CM03:Q16,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade (Industry — 7 groups),33,0.15534,-0.12757
+Q16,Vision,CM03:Q16,C-INDUSTRY7-SERVICES,Services (Industry — 7 groups),60,0.11759,0.76413
+Q16,Vision,CM03:Q16,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications (Industry — 7 groups),29,-0.19577,-0.24561
+Q16,Vision,CM03:Q16,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance (Industry — 7 groups),60,0.0427,0.01642
+Q16,Vision,CM03:Q16,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector (Industry — 7 groups),26,-0.12827,-0.46465
+Q16,Vision,CM03:Q16,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech (Industry — 7 groups),97,0.01093,-0.29036
+Q17,Vision,CM03:Q17,C-FUNCTION-ITDM,ITDM (Function (IT vs business)),160,0.287,-0.11304
+Q17,Vision,CM03:Q17,C-FUNCTION-BDM,BDM (Function (IT vs business)),159,-0.22184,0.09964
+Q17,Vision,CM03:Q17,C-LEVEL-IT-C-LEVEL,C-level (Level — IT decision-makers),34,-0.97207,0.27888
+Q17,Vision,CM03:Q17,C-LEVEL-IT-DIRECTOR,Director (Level — IT decision-makers),70,0.33583,-0.53333
+Q17,Vision,CM03:Q17,C-LEVEL-IT-MANAGER,Manager (Level — IT decision-makers),44,1.10335,0.12238
+Q17,Vision,CM03:Q17,C-LEVEL-BUS-VICE-PRESIDENT,Vice president (Level — business decision-makers),30,0.51098,-0.11138
+Q17,Vision,CM03:Q17,C-LEVEL-BUS-DIRECTOR,Director (Level — business decision-makers),81,-0.09344,0.33039
+Q17,Vision,CM03:Q17,C-LEVEL-BUS-MANAGER,Manager (Level — business decision-makers),30,-0.25211,-0.34516
+Q17,Vision,CM03:Q17,C-LEVEL-C-LEVEL,C-level (Level — combined),52,-1.21448,0.32529
+Q17,Vision,CM03:Q17,C-LEVEL-VICE-PRESIDENT,Vice president (Level — combined),42,0.35216,-0.01237
+Q17,Vision,CM03:Q17,C-LEVEL-DIRECTOR,Director (Level — combined),151,0.14647,-0.11937
+Q17,Vision,CM03:Q17,C-LEVEL-MANAGER,Manager (Level — combined),74,0.67725,-0.12229
+Q17,Vision,CM03:Q17,C-REVENUE-750-MILLION-TO-999-9-MILLION,$750 million to $999.9 million (Company revenue),31,0.26141,0.03358
+Q17,Vision,CM03:Q17,C-REVENUE-1-BILLION-TO-4-9-BILLION,$1 billion to $4.9 billion (Company revenue),79,-0.77414,-0.34259
+Q17,Vision,CM03:Q17,C-REVENUE-5-BILLION-TO-9-9-BILLION,$5 billion to $9.9 billion (Company revenue),37,0.3239,-0.00405
+Q17,Vision,CM03:Q17,C-REVENUE-10-BILLION-OR-GREATER,$10 billion or greater (Company revenue),117,0.10221,0.30093
+Q17,Vision,CM03:Q17,C-EMPLOYEES-1-0000-TO-4-999-EMPLOYEES,"1,0000 to 4,999 employees (Company employees)",96,-0.64086,-0.83776
+Q17,Vision,CM03:Q17,C-EMPLOYEES-5-000-TO-19-999-EMPLOYEES,"5,000 to 19,999 employees (Company employees)",94,0.57425,0.16998
+Q17,Vision,CM03:Q17,C-EMPLOYEES-20-000-EMPLOYEES,"20,000+ employees (Company employees)",129,0.15327,0.55924
+Q17,Vision,CM03:Q17,C-COUNTRY-FRANCE,France (Headquarters country),54,-0.31616,0.52131
+Q17,Vision,CM03:Q17,C-COUNTRY-GERMANY,Germany (Headquarters country),54,-1.10371,0.05553
+Q17,Vision,CM03:Q17,C-COUNTRY-UNITED-KINGDOM,United Kingdom (Headquarters country),54,0.44553,-0.25195
+Q17,Vision,CM03:Q17,C-COUNTRY-UNITED-STATES,United States (Headquarters country),150,0.33597,-0.05349
+Q17,Vision,CM03:Q17,C-REGION-NORTH-AMERICA,North America (Headquarters region),157,0.66224,-0.21031
+Q17,Vision,CM03:Q17,C-REGION-EUROPE,Europe (Headquarters region),162,-0.58641,0.19213
+Q17,Vision,CM03:Q17,C-CONTACTFREQ-BETWEEN-ONCE-A-QUARTER-OR-ON,Between once a quarter or once a month (Frequency of contact with salespeople),148,-0.50742,-0.15936
+Q17,Vision,CM03:Q17,C-CONTACTFREQ-BETWEEN-ONCE-A-MONTH-AND-ONC,Between once a month and once a week (Frequency of contact with salespeople),115,0.47022,-0.57967
+Q17,Vision,CM03:Q17,C-CONTACTFREQ-ONCE-A-WEEK-OR-MORE-OFTEN,Once a week or more often (Frequency of contact with salespeople),56,0.28513,1.06233
+Q17,Vision,CM03:Q17,C-SELLSTO-EXCLUSIVELY-CONSUMERS,Exclusively consumers (Company's own customers (B2B/B2C)),28,-0.18035,0.25277
+Q17,Vision,CM03:Q17,C-SELLSTO-MOSTLY-CONSUMERS-BUT-SOME-BU,"Mostly consumers, but some businesses (Company's own customers (B2B/B2C))",71,-0.59693,0.17016
+Q17,Vision,CM03:Q17,C-SELLSTO-CONSUMERS-AND-BUSINESSES-ROU,Consumers and businesses roughly equally (Company's own customers (B2B/B2C)),112,0.7884,0.26917
+Q17,Vision,CM03:Q17,C-SELLSTO-MOSTLY-BUSINESSES,Mostly businesses (Company's own customers (B2B/B2C)),64,-0.38307,-0.2505
+Q17,Vision,CM03:Q17,C-SELLSTO-EXCLUSIVELY-BUSINESSES,Exclusively businesses (Company's own customers (B2B/B2C)),44,0.30059,-0.5862
+Q17,Vision,CM03:Q17,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade (Industry — 7 groups),33,-0.09012,-0.14141
+Q17,Vision,CM03:Q17,C-INDUSTRY7-SERVICES,Services (Industry — 7 groups),60,0.65152,-0.02265
+Q17,Vision,CM03:Q17,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications (Industry — 7 groups),29,-0.2374,-0.39164
+Q17,Vision,CM03:Q17,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance (Industry — 7 groups),60,-0.45309,-0.33267
+Q17,Vision,CM03:Q17,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector (Industry — 7 groups),26,-0.55694,0.2102
+Q17,Vision,CM03:Q17,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech (Industry — 7 groups),97,0.41284,0.56729
+Q18,Case,CM03:Q18,C-FUNCTION-ITDM,ITDM (Function (IT vs business)),160,-0.5056,0.24128
+Q18,Case,CM03:Q18,C-FUNCTION-BDM,BDM (Function (IT vs business)),159,0.4372,-0.26976
+Q18,Case,CM03:Q18,C-LEVEL-IT-C-LEVEL,C-level (Level — IT decision-makers),34,0.85163,1.21515
+Q18,Case,CM03:Q18,C-LEVEL-IT-DIRECTOR,Director (Level — IT decision-makers),70,-1.01477,0.02205
+Q18,Case,CM03:Q18,C-LEVEL-IT-MANAGER,Manager (Level — IT decision-makers),44,-0.67126,-0.64959
+Q18,Case,CM03:Q18,C-LEVEL-BUS-VICE-PRESIDENT,Vice president (Level — business decision-makers),30,-0.37668,-0.25022
+Q18,Case,CM03:Q18,C-LEVEL-BUS-DIRECTOR,Director (Level — business decision-makers),81,0.45176,-0.35152
+Q18,Case,CM03:Q18,C-LEVEL-BUS-MANAGER,Manager (Level — business decision-makers),30,-0.06861,0.15973
+Q18,Case,CM03:Q18,C-LEVEL-C-LEVEL,C-level (Level — combined),52,1.18424,1.00314
+Q18,Case,CM03:Q18,C-LEVEL-VICE-PRESIDENT,Vice president (Level — combined),42,-0.12387,-0.21596
+Q18,Case,CM03:Q18,C-LEVEL-DIRECTOR,Director (Level — combined),151,-0.34587,-0.23775
+Q18,Case,CM03:Q18,C-LEVEL-MANAGER,Manager (Level — combined),74,-0.5472,-0.39336
+Q18,Case,CM03:Q18,C-REVENUE-750-MILLION-TO-999-9-MILLION,$750 million to $999.9 million (Company revenue),31,0.05108,-0.10778
+Q18,Case,CM03:Q18,C-REVENUE-1-BILLION-TO-4-9-BILLION,$1 billion to $4.9 billion (Company revenue),79,-0.29806,0.13419
+Q18,Case,CM03:Q18,C-REVENUE-5-BILLION-TO-9-9-BILLION,$5 billion to $9.9 billion (Company revenue),37,0.653,-0.32998
+Q18,Case,CM03:Q18,C-REVENUE-10-BILLION-OR-GREATER,$10 billion or greater (Company revenue),117,0.24682,-0.24151
+Q18,Case,CM03:Q18,C-EMPLOYEES-1-0000-TO-4-999-EMPLOYEES,"1,0000 to 4,999 employees (Company employees)",96,-0.47532,0.17087
+Q18,Case,CM03:Q18,C-EMPLOYEES-5-000-TO-19-999-EMPLOYEES,"5,000 to 19,999 employees (Company employees)",94,-0.12692,0.08813
+Q18,Case,CM03:Q18,C-EMPLOYEES-20-000-EMPLOYEES,"20,000+ employees (Company employees)",129,0.42291,-0.25987
+Q18,Case,CM03:Q18,C-COUNTRY-FRANCE,France (Headquarters country),54,-0.57129,0.81983
+Q18,Case,CM03:Q18,C-COUNTRY-GERMANY,Germany (Headquarters country),54,0.31096,1.1326
+Q18,Case,CM03:Q18,C-COUNTRY-UNITED-KINGDOM,United Kingdom (Headquarters country),54,-1.19382,-0.72197
+Q18,Case,CM03:Q18,C-COUNTRY-UNITED-STATES,United States (Headquarters country),150,0.82282,-0.70244
+Q18,Case,CM03:Q18,C-REGION-NORTH-AMERICA,North America (Headquarters region),157,0.75478,-0.75956
+Q18,Case,CM03:Q18,C-REGION-EUROPE,Europe (Headquarters region),162,-0.81368,0.72055
+Q18,Case,CM03:Q18,C-CONTACTFREQ-BETWEEN-ONCE-A-QUARTER-OR-ON,Between once a quarter or once a month (Frequency of contact with salespeople),148,-0.66004,-0.15774
+Q18,Case,CM03:Q18,C-CONTACTFREQ-BETWEEN-ONCE-A-MONTH-AND-ONC,Between once a month and once a week (Frequency of contact with salespeople),115,-0.22266,0.58148
+Q18,Case,CM03:Q18,C-CONTACTFREQ-ONCE-A-WEEK-OR-MORE-OFTEN,Once a week or more often (Frequency of contact with salespeople),56,1.24806,-0.6332
+Q18,Case,CM03:Q18,C-SELLSTO-EXCLUSIVELY-CONSUMERS,Exclusively consumers (Company's own customers (B2B/B2C)),28,0.6607,-0.34195
+Q18,Case,CM03:Q18,C-SELLSTO-MOSTLY-CONSUMERS-BUT-SOME-BU,"Mostly consumers, but some businesses (Company's own customers (B2B/B2C))",71,-0.23536,-0.08614
+Q18,Case,CM03:Q18,C-SELLSTO-CONSUMERS-AND-BUSINESSES-ROU,Consumers and businesses roughly equally (Company's own customers (B2B/B2C)),112,-0.50019,0.45945
+Q18,Case,CM03:Q18,C-SELLSTO-MOSTLY-BUSINESSES,Mostly businesses (Company's own customers (B2B/B2C)),64,0.27415,-0.22248
+Q18,Case,CM03:Q18,C-SELLSTO-EXCLUSIVELY-BUSINESSES,Exclusively businesses (Company's own customers (B2B/B2C)),44,0.03191,-0.16148
+Q18,Case,CM03:Q18,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade (Industry — 7 groups),33,0.08242,0.57175
+Q18,Case,CM03:Q18,C-INDUSTRY7-SERVICES,Services (Industry — 7 groups),60,0.47595,0.33852
+Q18,Case,CM03:Q18,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications (Industry — 7 groups),29,-0.36423,-0.00305
+Q18,Case,CM03:Q18,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance (Industry — 7 groups),60,0.00553,0.07557
+Q18,Case,CM03:Q18,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector (Industry — 7 groups),26,0.55502,-0.29294
+Q18,Case,CM03:Q18,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech (Industry — 7 groups),97,-0.40553,-0.34404
+Q19,Case,CM03:Q19_1+Q19_2+Q19_3+Q19_5+Q19_6,C-FUNCTION-ITDM,ITDM (Function (IT vs business)),160,-0.19485,-1.09643
+Q19,Case,CM03:Q19_1+Q19_2+Q19_3+Q19_5+Q19_6,C-FUNCTION-BDM,BDM (Function (IT vs business)),159,0.26087,1.19959
+Q19,Case,CM03:Q19_1+Q19_2+Q19_3+Q19_5+Q19_6,C-LEVEL-IT-C-LEVEL,C-level (Level — IT decision-makers),34,-0.11195,-1.3463
+Q19,Case,CM03:Q19_1+Q19_2+Q19_3+Q19_5+Q19_6,C-LEVEL-IT-DIRECTOR,Director (Level — IT decision-makers),70,0.0732,0.6507
+Q19,Case,CM03:Q19_1+Q19_2+Q19_3+Q19_5+Q19_6,C-LEVEL-IT-MANAGER,Manager (Level — IT decision-makers),44,-0.22052,-1.24605
+Q19,Case,CM03:Q19_1+Q19_2+Q19_3+Q19_5+Q19_6,C-LEVEL-BUS-VICE-PRESIDENT,Vice president (Level — business decision-makers),30,-0.48972,0.51397
+Q19,Case,CM03:Q19_1+Q19_2+Q19_3+Q19_5+Q19_6,C-LEVEL-BUS-DIRECTOR,Director (Level — business decision-makers),81,0.62695,1.10958
+Q19,Case,CM03:Q19_1+Q19_2+Q19_3+Q19_5+Q19_6,C-LEVEL-BUS-MANAGER,Manager (Level — business decision-makers),30,0.64769,0.60092
+Q19,Case,CM03:Q19_1+Q19_2+Q19_3+Q19_5+Q19_6,C-LEVEL-C-LEVEL,C-level (Level — combined),52,-0.49896,-1.16252
+Q19,Case,CM03:Q19_1+Q19_2+Q19_3+Q19_5+Q19_6,C-LEVEL-VICE-PRESIDENT,Vice president (Level — combined),42,-0.51731,0.01151
+Q19,Case,CM03:Q19_1+Q19_2+Q19_3+Q19_5+Q19_6,C-LEVEL-DIRECTOR,Director (Level — combined),151,0.49511,1.23533
+Q19,Case,CM03:Q19_1+Q19_2+Q19_3+Q19_5+Q19_6,C-LEVEL-MANAGER,Manager (Level — combined),74,0.22907,-0.5987
+Q19,Case,CM03:Q19_1+Q19_2+Q19_3+Q19_5+Q19_6,C-REVENUE-750-MILLION-TO-999-9-MILLION,$750 million to $999.9 million (Company revenue),31,-1.94071,-0.48671
+Q19,Case,CM03:Q19_1+Q19_2+Q19_3+Q19_5+Q19_6,C-REVENUE-1-BILLION-TO-4-9-BILLION,$1 billion to $4.9 billion (Company revenue),79,0.63091,0.78216
+Q19,Case,CM03:Q19_1+Q19_2+Q19_3+Q19_5+Q19_6,C-REVENUE-5-BILLION-TO-9-9-BILLION,$5 billion to $9.9 billion (Company revenue),37,0.32148,-0.31414
+Q19,Case,CM03:Q19_1+Q19_2+Q19_3+Q19_5+Q19_6,C-REVENUE-10-BILLION-OR-GREATER,$10 billion or greater (Company revenue),117,-0.06608,-0.22807
+Q19,Case,CM03:Q19_1+Q19_2+Q19_3+Q19_5+Q19_6,C-EMPLOYEES-1-0000-TO-4-999-EMPLOYEES,"1,0000 to 4,999 employees (Company employees)",96,-0.53984,0.01369
+Q19,Case,CM03:Q19_1+Q19_2+Q19_3+Q19_5+Q19_6,C-EMPLOYEES-5-000-TO-19-999-EMPLOYEES,"5,000 to 19,999 employees (Company employees)",94,1.01843,-0.32685
+Q19,Case,CM03:Q19_1+Q19_2+Q19_3+Q19_5+Q19_6,C-EMPLOYEES-20-000-EMPLOYEES,"20,000+ employees (Company employees)",129,-0.31568,0.4012
+Q19,Case,CM03:Q19_1+Q19_2+Q19_3+Q19_5+Q19_6,C-COUNTRY-FRANCE,France (Headquarters country),54,-0.83211,-0.99935
+Q19,Case,CM03:Q19_1+Q19_2+Q19_3+Q19_5+Q19_6,C-COUNTRY-GERMANY,Germany (Headquarters country),54,-1.43494,1.02522
+Q19,Case,CM03:Q19_1+Q19_2+Q19_3+Q19_5+Q19_6,C-COUNTRY-UNITED-KINGDOM,United Kingdom (Headquarters country),54,-1.51475,0.07662
+Q19,Case,CM03:Q19_1+Q19_2+Q19_3+Q19_5+Q19_6,C-COUNTRY-UNITED-STATES,United States (Headquarters country),150,2.41795,-0.08678
+Q19,Case,CM03:Q19_1+Q19_2+Q19_3+Q19_5+Q19_6,C-REGION-NORTH-AMERICA,North America (Headquarters region),157,2.30804,0.07636
+Q19,Case,CM03:Q19_1+Q19_2+Q19_3+Q19_5+Q19_6,C-REGION-EUROPE,Europe (Headquarters region),162,-2.20819,0.0231
+Q19,Case,CM03:Q19_1+Q19_2+Q19_3+Q19_5+Q19_6,C-CONTACTFREQ-BETWEEN-ONCE-A-QUARTER-OR-ON,Between once a quarter or once a month (Frequency of contact with salespeople),148,-0.2273,0.5186
+Q19,Case,CM03:Q19_1+Q19_2+Q19_3+Q19_5+Q19_6,C-CONTACTFREQ-BETWEEN-ONCE-A-MONTH-AND-ONC,Between once a month and once a week (Frequency of contact with salespeople),115,-0.33288,0.74982
+Q19,Case,CM03:Q19_1+Q19_2+Q19_3+Q19_5+Q19_6,C-CONTACTFREQ-ONCE-A-WEEK-OR-MORE-OFTEN,Once a week or more often (Frequency of contact with salespeople),56,0.97706,-1.71541
+Q19,Case,CM03:Q19_1+Q19_2+Q19_3+Q19_5+Q19_6,C-SELLSTO-EXCLUSIVELY-CONSUMERS,Exclusively consumers (Company's own customers (B2B/B2C)),28,1.42239,-0.20391
+Q19,Case,CM03:Q19_1+Q19_2+Q19_3+Q19_5+Q19_6,C-SELLSTO-MOSTLY-CONSUMERS-BUT-SOME-BU,"Mostly consumers, but some businesses (Company's own customers (B2B/B2C))",71,-0.36736,0.21695
+Q19,Case,CM03:Q19_1+Q19_2+Q19_3+Q19_5+Q19_6,C-SELLSTO-CONSUMERS-AND-BUSINESSES-ROU,Consumers and businesses roughly equally (Company's own customers (B2B/B2C)),112,-0.10216,-0.46458
+Q19,Case,CM03:Q19_1+Q19_2+Q19_3+Q19_5+Q19_6,C-SELLSTO-MOSTLY-BUSINESSES,Mostly businesses (Company's own customers (B2B/B2C)),64,0.37404,0.28128
+Q19,Case,CM03:Q19_1+Q19_2+Q19_3+Q19_5+Q19_6,C-SELLSTO-EXCLUSIVELY-BUSINESSES,Exclusively businesses (Company's own customers (B2B/B2C)),44,-0.766,0.58005
+Q19,Case,CM03:Q19_1+Q19_2+Q19_3+Q19_5+Q19_6,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade (Industry — 7 groups),33,0.80939,0.88709
+Q19,Case,CM03:Q19_1+Q19_2+Q19_3+Q19_5+Q19_6,C-INDUSTRY7-SERVICES,Services (Industry — 7 groups),60,0.02875,-0.84863
+Q19,Case,CM03:Q19_1+Q19_2+Q19_3+Q19_5+Q19_6,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications (Industry — 7 groups),29,0.70868,-0.60433
+Q19,Case,CM03:Q19_1+Q19_2+Q19_3+Q19_5+Q19_6,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance (Industry — 7 groups),60,-0.54069,-0.48145
+Q19,Case,CM03:Q19_1+Q19_2+Q19_3+Q19_5+Q19_6,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector (Industry — 7 groups),26,0.81197,0.24768
+Q19,Case,CM03:Q19_1+Q19_2+Q19_3+Q19_5+Q19_6,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech (Industry — 7 groups),97,-0.93998,1.00879

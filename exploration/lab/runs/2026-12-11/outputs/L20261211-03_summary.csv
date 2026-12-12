@@ -1,0 +1,13 @@
+output_id,metric,value,note
+L20261211-03,all_median_rung,3,"I can quantify specific impacts, but not how they change for different environments. Significant customization necessary (fragile: False)"
+L20261211-03,all_ladder,rung 1 0.099; rung 2 0.303; rung 3 0.307; rung 4 0.240; rung 5 0.051,share of the 313 on the ladder
+L20261211-03,all_cumulative,≤1 0.099; ≤2 0.403; ≤3 0.709; ≤4 0.949,cumulative share of the ladder
+L20261211-03,all_outside_ladder,Other 0.003; Don't know 0.016,share of all 319
+L20261211-03,all_self_built_4_5,0.291,share of the ladder at rungs 4–5 ('most' or 'all of the business justification ourselves')
+L20261211-03,all_quantify_with_change_1_2,0.403,share of the ladder at rungs 1–2
+L20261211-03,groups_usable,39,"groups with n >= 25 in non-overlapping, tabulated dimensions"
+L20261211-03,median_rung_by_group,rung 2: 3; rung 3: 36,count of groups
+L20261211-03,groups_median_fragile,24,groups whose median rung is within sampling reach of the next rung
+L20261211-03,groups_median_not_3,"C-level (Level — IT decision-makers) (rung 2, fragile); C-level (Level — combined) (rung 2, fragile); Germany (Headquarters country) (rung 2, fragile)",groups whose median is not rung 3
+L20261211-03,self_built_range,0.209 to 0.480,min Consumers and businesses roughly equally (Company's own customers (B2B/B2C)); max Public Sector (Industry — 7 groups)
+L20261211-03,groups_rung1_below_0.15,35,groups where fewer than 15% find it 'a simple task'

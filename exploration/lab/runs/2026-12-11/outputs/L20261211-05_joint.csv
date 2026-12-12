@@ -1,0 +1,23 @@
+concept,concept_INFERRED,survey_items,codes,source,frame,polarity_counted,respondents,base_respondents,share,survey_item,survey_share_frequently,combo_id
+K1,the vendor's own products,Q8_1,B-PRODUCT-EXPERTISE,written,differentiator,+/-/none,17,289,0.0588,,,QL04:CODE:behaviour+Q8_1__topbox
+K1,the vendor's own products,Q8_1,B-PRODUCT-EXPERTISE,written,best,+,27,160,0.1688,,,QL04:CODE:behaviour+Q8_1__topbox
+K1,the vendor's own products,Q8_1,B-PRODUCT-EXPERTISE,written,worst,-,5,138,0.0362,,,QL04:CODE:behaviour+Q8_1__topbox
+K1,the vendor's own products,Q8_1,B-PRODUCT-EXPERTISE,survey,"received (Q8, all 319)",,,319,0.6238,Q8_1,0.6238,QL04:CODE:behaviour+Q8_1__topbox
+K2,the customer's business,Q8_2; Q8_3; Q8_4,B-KNOWS-BUSINESS,written,differentiator,+/-/none,71,289,0.2457,,,QL04:CODE:behaviour+Q8_2__topbox; QL04:CODE:behaviour+Q8_3__topbox; QL04:CODE:behaviour+Q8_4__topbox
+K2,the customer's business,Q8_2; Q8_3; Q8_4,B-KNOWS-BUSINESS,written,best,+,60,160,0.375,,,QL04:CODE:behaviour+Q8_2__topbox; QL04:CODE:behaviour+Q8_3__topbox; QL04:CODE:behaviour+Q8_4__topbox
+K2,the customer's business,Q8_2; Q8_3; Q8_4,B-KNOWS-BUSINESS,written,worst,-,29,138,0.2101,,,QL04:CODE:behaviour+Q8_2__topbox; QL04:CODE:behaviour+Q8_3__topbox; QL04:CODE:behaviour+Q8_4__topbox
+K2,the customer's business,Q8_2; Q8_3; Q8_4,B-KNOWS-BUSINESS,survey,"received (Q8, all 319)",,,319,0.4201,Q8_2,0.4201,QL04:CODE:behaviour+Q8_2__topbox
+K2,the customer's business,Q8_2; Q8_3; Q8_4,B-KNOWS-BUSINESS,survey,"received (Q8, all 319)",,,319,0.2445,Q8_3,0.2445,QL04:CODE:behaviour+Q8_3__topbox
+K2,the customer's business,Q8_2; Q8_3; Q8_4,B-KNOWS-BUSINESS,survey,"received (Q8, all 319)",,,319,0.232,Q8_4,0.232,QL04:CODE:behaviour+Q8_4__topbox
+K3,the customer's issues and where to help,Q8_5,B-SOLVES-PROBLEMS; B-LISTENS,written,differentiator,+/-/none,55,289,0.1903,,,QL04:CODE:behaviour+Q8_5__topbox
+K3,the customer's issues and where to help,Q8_5,B-SOLVES-PROBLEMS; B-LISTENS,written,best,+,32,160,0.2,,,QL04:CODE:behaviour+Q8_5__topbox
+K3,the customer's issues and where to help,Q8_5,B-SOLVES-PROBLEMS; B-LISTENS,written,worst,-,12,138,0.087,,,QL04:CODE:behaviour+Q8_5__topbox
+K3,the customer's issues and where to help,Q8_5,B-SOLVES-PROBLEMS; B-LISTENS,survey,"received (Q8, all 319)",,,319,0.2226,Q8_5,0.2226,QL04:CODE:behaviour+Q8_5__topbox
+K4,ready for the customer's questions,Q8_6,B-PREPARED,written,differentiator,+/-/none,9,289,0.0311,,,QL04:CODE:behaviour+Q8_6__topbox
+K4,ready for the customer's questions,Q8_6,B-PREPARED,written,best,+,9,160,0.0563,,,QL04:CODE:behaviour+Q8_6__topbox
+K4,ready for the customer's questions,Q8_6,B-PREPARED,written,worst,-,5,138,0.0362,,,QL04:CODE:behaviour+Q8_6__topbox
+K4,ready for the customer's questions,Q8_6,B-PREPARED,survey,"received (Q8, all 319)",,,319,0.3009,Q8_6,0.3009,QL04:CODE:behaviour+Q8_6__topbox
+K5,evidence from others (cases),Q8_7,B-PROVEN,written,differentiator,+/-/none,17,289,0.0588,,,QL04:CODE:behaviour+Q8_7__topbox
+K5,evidence from others (cases),Q8_7,B-PROVEN,written,best,+,7,160,0.0437,,,QL04:CODE:behaviour+Q8_7__topbox
+K5,evidence from others (cases),Q8_7,B-PROVEN,written,worst,-,1,138,0.0072,,,QL04:CODE:behaviour+Q8_7__topbox
+K5,evidence from others (cases),Q8_7,B-PROVEN,survey,"received (Q8, all 319)",,,319,0.2132,Q8_7,0.2132,QL04:CODE:behaviour+Q8_7__topbox

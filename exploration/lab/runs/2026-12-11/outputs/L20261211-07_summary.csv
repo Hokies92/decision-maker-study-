@@ -1,0 +1,18 @@
+output_id,metric,value,note
+L20261211-07,groups,39,usable groups of 11 non-overlapping dimensions
+L20261211-07,all_q14,1 0.207; 2 0.389; 3 0.257; 4 0.103; 5 0.044,all 319 (share of each option)
+L20261211-07,total_inertia,0.03206,"null band (groups redrawn from all 319) 0.0385–0.0609, median 0.0490"
+L20261211-07,inertia_ratio_to_null_median,0.655,above 1 = more spread between groups than sampling alone; overlapping groups make this approximate
+L20261211-07,beyond_null,False,observed total inertia above the null band's 97.5th percentile
+L20261211-07,total_inertia_vs_subsample_null,0.861,"ratio to the median when each group is drawn from the 319 without replacement; band 0.0298–0.0465, median 0.0372; beyond: False; below: False"
+L20261211-07,axis_shares,axis 1 0.439; axis 2 0.248; axis 3 0.166; axis 4 0.147,share of total inertia
+L20261211-07,axis1_positive_options,5 partnering for our success; 2 key word → pitch; 1 only our products,largest contributions
+L20261211-07,axis1_negative_options,"4 our challenges, even if not theirs; 3 how their product would work",largest contributions
+L20261211-07,axis1_positive_groups,Once a week or more often (Frequency of contact with salespeople); $5 billion to $9.9 billion (Company revenue); Vice president (Level — combined),largest contributions
+L20261211-07,axis1_negative_groups,Retail and Wholesale Trade (Industry — 7 groups); Between once a quarter or once a month (Frequency of contact with salespeople); United Kingdom (Headquarters country),largest contributions
+L20261211-07,axis2_positive_options,"5 partnering for our success; 4 our challenges, even if not theirs; 3 how their product would work",
+L20261211-07,axis2_negative_options,2 key word → pitch; 1 only our products,
+L20261211-07,axis1_contribution_by_dimension,Frequency of contact with salespeople 0.218; Industry — 7 groups 0.165; Company revenue 0.144; Level — combined 0.125,"sum of group contributions to axis 1, top four dimensions"
+L20261211-07,pitch_1_2_range,0.481 to 0.732,min United Kingdom (Headquarters country); max Once a week or more often (Frequency of contact with salespeople)
+L20261211-07,groups_pitch_majority,37,groups where options 1–2 (products / pitch) are more than half
+L20261211-07,customer_4_5_range,0.038 to 0.243,min Public Sector (Industry — 7 groups); max $5 billion to $9.9 billion (Company revenue)

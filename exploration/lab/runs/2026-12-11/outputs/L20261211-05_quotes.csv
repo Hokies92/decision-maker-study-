@@ -1,0 +1,11 @@
+concept,frame,code,polarity,answer_id,respid,item,text_VERBATIM
+K1,best,B-PRODUCT-EXPERTISE,+,Q24-R173,1518,Q24,EMC - Dedicated engineers
+K1,worst,B-PRODUCT-EXPERTISE,-,Q25-R124,1089,Q25,customer service representative who doesn’t really know the product
+K2,best,B-KNOWS-BUSINESS,+,Q22-R218,2055,Q22,Sabre really knows our area
+K2,worst,B-KNOWS-BUSINESS,-,Q23-R261,2362,Q23,annodata - didn't understand our business
+K3,best,B-SOLVES-PROBLEMS,+,Q24-R271,2553,Q24,Always there to help
+K3,worst,B-LISTENS,-,Q25-R018,227,Q25,Sales - doesn't listen
+K4,best,B-PREPARED,+,Q22-R199,1787,Q22,"Websense - Bright, innovative and came prepared."
+K4,worst,B-PREPARED,-,Q25-R002,79,Q25,product specialist - the least prepared
+K5,best,B-PROVEN,+,Q24-R059,658,Q24,consultant because usually has most experience
+K5,worst,B-PROVEN,-,Q23-R248,2234,Q23,wiprow - No experience IBM - No flexibility HCL - No experience

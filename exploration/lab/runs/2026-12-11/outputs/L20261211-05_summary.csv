@@ -1,0 +1,10 @@
+output_id,metric,value,note
+L20261211-05,bases,differentiator 289; best 160; worst 138,respondents with at least one codable answer in the frame
+L20261211-05,survey_q8_frequently,Q8_1 0.624; Q8_2 0.420; Q8_6 0.301; Q8_3 0.244; Q8_4 0.232; Q8_5 0.223; Q8_7 0.213,"share 'Frequently', all 319, high to low"
+L20261211-05,survey_q8_1_above_others_separated,6,"of 6 other Q8 items, Q8_1 above beyond the worst-case SE"
+L20261211-05,written_best_plus,K2 0.375; K3 0.200; K1 0.169; K4 0.056; K5 0.044,"share of best-frame respondents crediting the concept, high to low"
+L20261211-05,written_worst_minus,K2 0.210; K3 0.087; K1 0.036; K4 0.036; K5 0.007,"share of worst-frame respondents blaming its absence or failure, high to low"
+L20261211-05,written_differentiator,K1 0.059; K2 0.246; K3 0.190; K4 0.031; K5 0.059,share of Q21 respondents naming the concept (any polarity)
+L20261211-05,best_vs_worst_separated,K1 yes (0.169 vs 0.036); K2 yes (0.375 vs 0.210); K3 yes (0.200 vs 0.087); K4 no (0.056 vs 0.036); K5 no (0.044 vs 0.007),"best + vs worst −, beyond the worst-case SE for two frames"
+L20261211-05,k2_best_over_k1_best,K2 0.375 vs K1 0.169,"within the best frame (shown, not tested)"
+L20261211-05,concepts_INFERRED,K1: Q8_1 ↔ B-PRODUCT-EXPERTISE; K2: Q8_2/Q8_3/Q8_4 ↔ B-KNOWS-BUSINESS; K3: Q8_5 ↔ B-SOLVES-PROBLEMS/B-LISTENS; K4: Q8_6 ↔ B-PREPARED; K5: Q8_7 ↔ B-PROVEN,"authored concept links, for Scott"
