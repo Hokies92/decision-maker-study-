@@ -1,0 +1,12 @@
+output_id,metric,value,note
+L20261211-04,all_q7_2_q7_3,Q7_2 0.571; Q7_3 0.442,business problem minus IT problem +0.129; worst-case SE 0.056; separated True
+L20261211-04,itdm_q7_2_q7_3,Q7_2 0.525; Q7_3 0.594,business minus IT -0.069; separated False
+L20261211-04,bdm_q7_2_q7_3,Q7_2 0.616; Q7_3 0.289,business minus IT +0.327; separated True
+L20261211-04,function_q7_2,ITDM 0.525 vs BDM 0.616,z -1.65; p 0.0993; p_BH 0.1821
+L20261211-04,function_q7_3,ITDM 0.594 vs BDM 0.289,z 5.47; p 0.0000; p_BH 0.0000
+L20261211-04,q7_3_function_effect,phi 0.307; tau 0.094,"2 × 2 effect size from z (phi = |z|/sqrt(N)); for a 2 × 2 table Goodman–Kruskal tau = phi² (to set beside L20261210-07, whose largest tau was 0.079)"
+L20261211-04,tests,11,"function × 7 items; Director and Manager × Q7_2, Q7_3; every expected count >= 5: True"
+L20261211-04,significant_bh,4,"Function Q7_3 (IT 0.594 vs business 0.289, p_BH 0.0000); Function Q7_4 (IT 0.231 vs business 0.365, p_BH 0.0251); Director Q7_3 (IT 0.614 vs business 0.370, p_BH 0.0102); Manager Q7_3 (IT 0.545 vs business 0.167, p_BH 0.0058)"
+L20261211-04,level_pairs,Director Q7_2: IT 0.571 vs business 0.630 (p_BH 0.513); Director Q7_3: IT 0.614 vs business 0.370 (p_BH 0.010); Manager Q7_2: IT 0.477 vs business 0.533 (p_BH 0.636); Manager Q7_3: IT 0.545 vs business 0.167 (p_BH 0.006),"within a level, IT vs business"
+L20261211-04,groups_business_problem_first,All +0.129*; ITDM -0.069; BDM +0.327*; Director (IT) -0.043; Director (BUS) +0.259*; Manager (IT) -0.068; Manager (BUS) +0.367*; Vice president (IT) +0.167; Vice president (BUS) +0.367*; C-level (IT) -0.206; C-level (BUS) +0.500,Q7_2 minus Q7_3 in each group; * = beyond the worst-case SE (n >= 25 only)
+L20261211-04,shown_not_tested,"Vice president: IT n 12, business n 30; C-level: IT n 34, business n 18",a group below n = 25 on one side (R05)

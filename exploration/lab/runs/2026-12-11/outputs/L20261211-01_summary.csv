@@ -1,0 +1,16 @@
+output_id,metric,value,note
+L20261211-01,all_q13_3_differentiator,0.630,Wilson 95% 0.576–0.681; count 201 of 319
+L20261211-01,all_q13_2_differentiator,0.724,Wilson 95% 0.673–0.770
+L20261211-01,all_q13_2_vs_q13_3_separated,False,gap 0.094; worst-case SE 0.052
+L20261211-01,all_q8_frequently,Q8_1 0.624; Q8_3 0.244; Q8_5 0.223,Wilson 95%: Q8_1 0.570–0.675; Q8_3 0.201–0.294; Q8_5 0.180–0.271
+L20261211-01,groups_usable,39,"groups with n >= 25 in non-overlapping, tabulated dimensions"
+L20261211-01,groups_q13_3_lower_bound_ge_0.5,20,groups where even the lower Wilson bound of 'a differentiator' for Q13_3 is at least half
+L20261211-01,groups_q8_3_upper_bound_le_0.5,34,groups where even the upper Wilson bound of Q8_3 'Frequently' is at most half
+L20261211-01,groups_q8_5_upper_bound_le_0.5,38,groups where even the upper Wilson bound of Q8_5 'Frequently' is at most half
+L20261211-01,groups_q8_1_above_q8_3_separated,31,groups where Q8_1 'Frequently' exceeds Q8_3 beyond the worst-case SE (within Q8)
+L20261211-01,groups_q8_1_above_q8_5_separated,35,groups where Q8_1 'Frequently' exceeds Q8_5 beyond the worst-case SE (within Q8)
+L20261211-01,groups_q8_1_lower_bound_above_q8_3_upper,30,groups whose Wilson intervals for Q8_1 and Q8_3 do not overlap (stricter than needed)
+L20261211-01,groups_q13_2_above_q13_3_separated,1,groups where Q13_2 'well structured' is a differentiator more often than Q13_3 beyond the worst-case SE
+L20261211-01,q13_3_range,0.323 to 0.733,min $750 million to $999.9 million (Company revenue); max Vice president (Level — business decision-makers)
+L20261211-01,q8_3_range,0.077 to 0.412,min Public Sector (Industry — 7 groups); max C-level (Level — IT decision-makers)
+L20261211-01,concept_link_INFERRED,"the customer's business: Q13_3 (wanted, Vision) ↔ Q8_3 and Q8_5 (brought, Agree); Q8_1 = the vendor's own products (reference)","authored, for Scott's review"

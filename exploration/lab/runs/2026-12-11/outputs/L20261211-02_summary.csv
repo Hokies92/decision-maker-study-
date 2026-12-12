@@ -1,0 +1,18 @@
+output_id,metric,value,note
+L20261211-02,P1_all,Q13_8 0.386 vs Q13_9 0.445,"'Important, and a differentiator'; gap -0.059; worst-case SE 0.055; separated False"
+L20261211-02,P1_groups,outcome higher 29; vendor-act higher 9; equal 1,"of 39 groups; separated: outcome higher 0, vendor-act higher 0"
+L20261211-02,P2_all,Q13_8 0.893 vs Q13_9 0.947,important at all; gap -0.053; worst-case SE 0.030; separated False
+L20261211-02,P2_groups,outcome higher 35; vendor-act higher 3; equal 1,"of 39 groups; separated: outcome higher 3, vendor-act higher 0"
+L20261211-02,P3_all,Q13_5 0.483 vs Q13_9 0.445,"'Important, and a differentiator'; gap +0.038; worst-case SE 0.056; separated False"
+L20261211-02,P3_groups,outcome higher 9; vendor-act higher 29; equal 1,"of 39 groups; separated: outcome higher 0, vendor-act higher 0"
+L20261211-02,P4_all,Q13_5 0.931 vs Q13_9 0.947,important at all; gap -0.016; worst-case SE 0.027; separated False
+L20261211-02,P4_groups,outcome higher 24; vendor-act higher 11; equal 4,"of 39 groups; separated: outcome higher 0, vendor-act higher 0"
+L20261211-02,P5_all,Q11_4 0.492 vs Q11_1 0.542,chosen as a mark of a valuable meeting; gap -0.050; worst-case SE 0.056; separated False
+L20261211-02,P5_groups,outcome higher 27; vendor-act higher 11; equal 1,"of 39 groups; separated: outcome higher 0, vendor-act higher 0"
+L20261211-02,P6_all,Q11_4 0.492 vs Q11_3 0.614,chosen as a mark of a valuable meeting; gap -0.122; worst-case SE 0.055; separated True
+L20261211-02,P6_groups,outcome higher 35; vendor-act higher 4; equal 0,"of 39 groups; separated: outcome higher 6, vendor-act higher 0"
+L20261211-02,groups_usable,39,"groups with n >= 25 in non-overlapping, tabulated dimensions"
+L20261211-02,pairs,6,"P1–P4 within Q13 (Vision), P5–P6 within Q11 (Agree); Q13 and Q11 never compared"
+L20261211-02,looks_outcome_higher,159,of 234 pair × group looks
+L20261211-02,looks_separated,9,of 234 looks; outcome higher among them 9
+L20261211-02,wording_class_INFERRED,"vendor's act (teaches, changes my mind, shares insights) vs the decision-maker's problem or outcome","authored; lexicon L13, L28"

@@ -1,0 +1,12 @@
+output_id,metric,value,note
+L20261211-06,answers,709,codable answers to Q21–Q25 from 291 respondents; 177 wrote 2 or more
+L20261211-06,tau_question,valence 0.950; servqual 0.019; attribution 0.290; gate 0.225; meansend 0.044; behaviour 0.021,tau(code | Q21–Q25)
+L20261211-06,tau_best_worst,valence 0.918; servqual 0.012; attribution 0.001; gate 0.006; meansend 0.056; behaviour 0.016,"tau(code | best vs worst), Q22–Q25"
+L20261211-06,tau_team_person,valence 0.002; servqual 0.009; attribution 0.502; gate 0.296; meansend 0.002; behaviour 0.007,"tau(code | team vs person), Q22–Q25"
+L20261211-06,beyond_within_null_bh,13,valence | question τ 0.950; servqual | question τ 0.019; attribution | question τ 0.290; gate | question τ 0.225; meansend | question τ 0.044; behaviour | question τ 0.021; valence | best_worst τ 0.918; servqual | best_worst τ 0.012; meansend | best_worst τ 0.056; behaviour | best_worst τ 0.016; attribution | team_person τ 0.502; gate | team_person τ 0.296; behaviour | team_person τ 0.007
+L20261211-06,not_beyond_within_null_bh,5,attribution | best_worst τ 0.001 (p_BH 0.510); gate | best_worst τ 0.006 (p_BH 0.070); valence | team_person τ 0.002 (p_BH 0.408); servqual | team_person τ 0.009 (p_BH 0.085); meansend | team_person τ 0.002 (p_BH 0.540)
+L20261211-06,largest_non_valence,attribution | team_person,τ 0.502
+L20261211-06,attribution_by_team_person,"A-PRODUCT: team 0.020, person 0.009; A-SALESPERSON: team 0.144, person 0.867; A-VENDOR: team 0.837, person 0.124","share of answers, primary attribution"
+L20261211-06,meansend_by_question,"Q21: attribute 0.79, consequence 0.18, value 0.04; Q22: attribute 0.78, consequence 0.20, value 0.02; Q23: attribute 0.87, consequence 0.13, value 0.00; Q24: attribute 0.64, consequence 0.34, value 0.02; Q25: attribute 0.94, consequence 0.06, value 0.00",share of answers by the highest means-end rung reached
+L20261211-06,gate_by_question,"Q21: agree 0.25, vision 0.17, case 0.16, relationship 0.13, none 0.28; Q22: agree 0.30, vision 0.14, case 0.03, relationship 0.19, none 0.32; Q23: agree 0.43, vision 0.01, case 0.09, relationship 0.15, none 0.29; Q24: agree 0.01, vision 0.04, case 0.01, relationship 0.95, none 0.00; Q25: agree 0.04, vision 0.00, case 0.08, relationship 0.87, none 0.00","share of answers, primary gate"
+L20261211-06,sims,2000,seeded draws per cell (within-respondent and free shuffles)

@@ -1,0 +1,11 @@
+output_id,metric,value,note
+L20261211-08,questions,17,Q1 Baseline; Q2 Baseline; Q3 Access; Q4 Access; Q7 Access; Q8 Agree; Q9 Agree; Q10 Agree; Q11 Agree; Q12 Vision; Q13 Vision; Q14 Vision; Q15 Vision; Q16 Vision; Q17 Vision; Q18 Case; Q19 Case
+L20261211-08,pairs,136,"999 restricted permutations each (within dimension), BH across pairs"
+L20261211-08,map_variance_2axes,Q1 0.52; Q2 0.77; Q3 0.61; Q4 0.62; Q7 0.64; Q8 0.54; Q9 0.98; Q10 0.97; Q11 0.67; Q12 0.55; Q13 0.46; Q14 0.77; Q15 0.65; Q16 0.98; Q17 0.88; Q18 0.80; Q19 0.56,share of the scaled group variation the two-axis map keeps
+L20261211-08,concordant_bh_2axes,73,of 136 pairs; three axes: 82; both: 65
+L20261211-08,r_median_2axes,0.408,null medians: median 0.214; excess median 0.190
+L20261211-08,top_pairs_excess,"Q3–Q8 r 0.75 (null 0.22, p_BH 0.006); Q9–Q10 r 0.73 (null 0.23, p_BH 0.006); Q3–Q12 r 0.67 (null 0.21, p_BH 0.006); Q3–Q7 r 0.69 (null 0.25, p_BH 0.006); Q3–Q13 r 0.63 (null 0.21, p_BH 0.006); Q4–Q8 r 0.65 (null 0.24, p_BH 0.006)",largest excess over the null median
+L20261211-08,concordant_pairs_list,Q1–Q8; Q1–Q13; Q1–Q15; Q1–Q18; Q2–Q4; Q2–Q7; Q2–Q11; Q2–Q12; Q2–Q14; Q2–Q15; Q2–Q18; Q2–Q19; Q3–Q4; Q3–Q7; Q3–Q8; Q3–Q9; Q3–Q10; Q3–Q11; Q3–Q12; Q3–Q13; Q3–Q15; Q3–Q18; Q3–Q19; Q4–Q7; Q4–Q8; Q4–Q10; Q4–Q11; Q4–Q12; Q4–Q14; Q4–Q15; Q4–Q18; Q7–Q8; Q7–Q9; Q7–Q10; Q7–Q11; Q7–Q12; Q7–Q13; Q7–Q15; Q7–Q18; Q7–Q19; Q8–Q10; Q8–Q11; Q8–Q12; Q8–Q13; Q8–Q18; Q8–Q19; Q9–Q10; Q9–Q11; Q9–Q12; Q9–Q13; Q9–Q16; Q10–Q11; Q10–Q12; Q10–Q13; Q10–Q19; Q11–Q12; Q11–Q13; Q11–Q14; Q11–Q15; Q11–Q18; Q12–Q13; Q12–Q14; Q12–Q15; Q12–Q16; Q12–Q18; Q12–Q19; Q13–Q15; Q13–Q18; Q13–Q19; Q14–Q18; Q14–Q19; Q15–Q19; Q17–Q18,pairs beyond the restricted null after BH (two axes)
+L20261211-08,questions_by_concordant_links,Q12 14; Q7 12; Q11 12; Q3 11; Q13 11; Q18 11; Q4 10; Q8 10; Q10 9; Q15 9; Q19 9; Q2 8; Q9 7; Q14 6; Q1 4; Q16 2; Q17 1,how many concordant pairs each question takes part in
+L20261211-08,same_gate_vs_cross_gate_excess,same gate median 0.194 (26 pairs); cross gate median 0.190,excess of r over the null median
+L20261211-08,excess_vs_gate_distance_spearman,-0.070,"p 0.421 (descriptive; pairs share questions, not independent)"
