@@ -1,0 +1,4 @@
+frame,items,answers_with_behaviour_code,respondents,code_mentions,codes_per_answer,mean_words_per_answer,coverage,rarefied_to,q0_observed,q1_observed,q2_observed,q0_rarefied,q1_rarefied,q2_rarefied,q0_lo95,q1_lo95,q2_lo95,q0_hi95,q1_hi95,q2_hi95,q0_boot_bias,q1_boot_bias,q2_boot_bias,top3
+differentiator,Q21,289,289,509,1.761,6.99,1.0,342,29.0,22.157,17.742,28.712,21.831,17.527,26.557,20.257,15.284,29.557,23.383,19.727,-0.557,-0.557,-0.476,B-KNOWS-BUSINESS 0.139; B-SOLVES-PROBLEMS 0.084; B-PRICE 0.075
+best,Q22; Q24,226,159,477,2.111,14.14,0.9979,342,30.0,22.686,17.664,29.637,22.413,17.483,28.515,20.658,15.045,30.515,24.091,19.885,-0.515,-0.642,-0.505,B-KNOWS-BUSINESS 0.147; B-RESPONSIVE 0.071; B-SOLVES-PROBLEMS 0.069
+worst,Q23; Q25,193,138,342,1.772,12.52,0.9971,342,28.0,20.282,15.793,28.0,20.282,15.793,25.84,18.597,13.608,28.84,21.881,17.858,-0.84,-0.792,-0.539,B-CUSTOMER-FIRST 0.152; B-KNOWS-BUSINESS 0.091; B-COMMITTED 0.073

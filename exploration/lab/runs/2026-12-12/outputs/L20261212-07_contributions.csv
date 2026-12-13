@@ -1,0 +1,29 @@
+kind,id,name,groups,share_of_groups,share_of_axis1,share_of_axis2,combo_id
+dimension,D-FUNCTION,Function (IT vs business),2,0.0513,0.0577,0.043,
+dimension,D-LEVEL-IT,Level — IT decision-makers,3,0.0769,0.0717,0.164,
+dimension,D-LEVEL-BUS,Level — business decision-makers,3,0.0769,0.0609,0.0208,
+dimension,D-LEVEL,Level — combined,4,0.1026,0.0935,0.097,
+dimension,D-REVENUE,Company revenue,4,0.1026,0.0851,0.0217,
+dimension,D-EMPLOYEES,Company employees,3,0.0769,0.0521,0.0114,
+dimension,D-COUNTRY,Headquarters country,4,0.1026,0.2401,0.3314,
+dimension,D-REGION,Headquarters region,2,0.0513,0.2223,0.0013,
+dimension,D-CONTACTFREQ,Frequency of contact with salespeople,3,0.0769,0.0153,0.2537,
+dimension,D-SELLSTO,Company's own customers (B2B/B2C),5,0.1282,0.0662,0.0466,
+dimension,D-INDUSTRY7,Industry — 7 groups,6,0.1538,0.0352,0.0093,
+question,Q1,Q1 (Baseline),,,0.0369,0.0433,CM03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11
+question,Q2,Q2 (Baseline),,,0.0539,0.0501,CM03:Q2
+question,Q3,Q3 (Access),,,0.0876,0.0487,CM03:Q3_1+Q3_2+Q3_3+Q3_4+Q3_5+Q3_6
+question,Q4,Q4 (Access),,,0.0758,0.0541,CM03:Q4_1+Q4_2+Q4_3+Q4_4
+question,Q7,Q7 (Access),,,0.0905,0.0321,CM03:Q7_1+Q7_2+Q7_3+Q7_4+Q7_5+Q7_6+Q7_7+Q7_8
+question,Q8,Q8 (Agree),,,0.0854,0.0548,CM03:Q8_1+Q8_2+Q8_3+Q8_4+Q8_5+Q8_6+Q8_7
+question,Q9,Q9 (Agree),,,0.0532,0.0608,CM03:Q9
+question,Q10,Q10 (Agree),,,0.0667,0.0593,CM03:Q10
+question,Q11,Q11 (Agree),,,0.079,0.0323,CM03:Q11_1+Q11_2+Q11_3+Q11_4+Q11_5+Q11_6+Q11_7
+question,Q12,Q12 (Vision),,,0.0848,0.0487,CM03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9
+question,Q13,Q13 (Vision),,,0.0672,0.0682,CM03:Q13_1+Q13_2+Q13_3+Q13_4+Q13_5+Q13_6+Q13_7+Q13_8+Q13_9
+question,Q14,Q14 (Vision),,,0.0265,0.0568,CM03:Q14
+question,Q15,Q15 (Vision),,,0.0532,0.0631,CM03:Q15_1+Q15_2+Q15_3+Q15_4+Q15_5+Q15_6+Q15_7+Q15_8
+question,Q16,Q16 (Vision),,,0.0134,0.0877,CM03:Q16
+question,Q17,Q17 (Vision),,,0.0078,0.0687,CM03:Q17
+question,Q18,Q18 (Case),,,0.0544,0.1274,CM03:Q18
+question,Q19,Q19 (Case),,,0.0638,0.044,CM03:Q19_1+Q19_2+Q19_3+Q19_5+Q19_6

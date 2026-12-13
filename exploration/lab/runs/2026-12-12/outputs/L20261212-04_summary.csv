@@ -1,0 +1,12 @@
+output_id,metric,value,note
+L20261212-04,all_319_shares,Q15_1 0.473; Q15_2 0.423; Q15_3 0.273; Q15_4 0.257; Q15_5 0.238; Q15_6 0.119; Q15_7 0.047; Q15_8 0.028,share choosing each reason (several answers)
+L20261212-04,all_only_competitor_upper,0.4734,"at most this share gave the competitor reason alone (min(Q15_1, 1 − Q15_2 0.423))"
+L20261212-04,all_only_competitor_upper_of_q15_1,1,the same bound as a share of those who gave the competitor reason
+L20261212-04,all_some_other_reason_lower,0.4232,at least this share gave a reason other than a competitor (Q15_2)
+L20261212-04,all_q15_1_vs_q15_2,0.473 vs 0.423,gap +0.050; worst-case SE 0.056; separated False
+L20261212-04,groups_usable,39,
+L20261212-04,groups_largest_other_q15_2,37,groups where 'could not envision how the value would be delivered' is the largest non-competitor reason
+L20261212-04,groups_q15_1_separated_above_q15_2,0,groups where the competitor reason exceeds the value reason beyond the worst-case SE
+L20261212-04,groups_q15_2_ge_q15_1,8,groups where the value reason is as common as or more common than the competitor reason
+L20261212-04,only_competitor_upper_range,0.310 to 0.577,across the 39 groups
+L20261212-04,written_other,14 codable answers; gate Case 10,"Q15_Other, Phase 5 primary gate codes (colour only)"

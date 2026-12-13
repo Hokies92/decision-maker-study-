@@ -1,0 +1,12 @@
+output_id,metric,value,note
+L20261212-01,groups_usable,39,"39 groups, n >= 25, 11 non-overlapping dimensions"
+L20261212-01,all_319,Q8_3 0.244; Q8_1 0.624; Q13_3 0.630,"share 'Frequently' (Q8); 'Important, and a differentiator' (Q13)"
+L20261212-01,rho_q8_3_q13_3,-0.414,Spearman across 39 groups; restricted-permutation 95% band -0.314 to 0.336
+L20261212-01,p_q8_3_q13_3,0.0112,"two-sided, restricted permutation (9999 draws); one-sided (negative) 0.0046"
+L20261212-01,rho_q8_1_q13_3,0.5047,contrast pair; band -0.258 to 0.433
+L20261212-01,p_q8_1_q13_3,0.0084,two-sided; one-sided (negative) 0.9918
+L20261212-01,dimensions_negative,7 of 9,dimensions with >= 3 usable groups whose own Spearman (Q8_3 × Q13_3) is below zero
+L20261212-01,two_group_dimensions_opposite,1 of 2,two-group dimensions where the group higher on Q8_3 is lower on Q13_3
+L20261212-01,top_q8_3_groups,C-level (Level — IT decision-makers) Q8_3 0.412 / Q13_3 0.353; Services (Industry — 7 groups) Q8_3 0.383 / Q13_3 0.600; Germany (Headquarters country) Q8_3 0.370 / Q13_3 0.518,three groups whose salespeople most often arrive knowing the business
+L20261212-01,range_q8_3,0.077 to 0.412,
+L20261212-01,range_q13_3,0.323 to 0.733,

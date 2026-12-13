@@ -1,0 +1,22 @@
+item,gate,cut,wording_VERBATIM,level,it_group,business_group,n_it,n_business,share_it,share_business,k_it,k_business,p_it_gt_business,diff_median,diff_lo95,diff_hi95,reading
+Q7_2,Access,chosen,The vendor addressed a business problem that I currently have.,All levels,C-FUNCTION-ITDM,C-FUNCTION-BDM,160,159,0.525,0.6164,84,98,0.0501,-0.0904,-0.1963,0.0174,no direction
+Q7_2,Access,chosen,The vendor addressed a business problem that I currently have.,Director,C-LEVEL-IT-DIRECTOR,C-LEVEL-BUS-DIRECTOR,70,81,0.5714,0.6296,40,51,0.2339,-0.0572,-0.2108,0.0967,no direction
+Q7_2,Access,chosen,The vendor addressed a business problem that I currently have.,Manager,C-LEVEL-IT-MANAGER,C-LEVEL-BUS-MANAGER,44,30,0.4773,0.5333,21,16,0.3205,-0.0536,-0.2727,0.1692,no direction
+Q7_3,Access,chosen,The vendor addressed an IT problem that I currently have.,All levels,C-FUNCTION-ITDM,C-FUNCTION-BDM,160,159,0.5938,0.2893,95,46,1.0,0.3011,0.196,0.4018,IT higher
+Q7_3,Access,chosen,The vendor addressed an IT problem that I currently have.,Director,C-LEVEL-IT-DIRECTOR,C-LEVEL-BUS-DIRECTOR,70,81,0.6143,0.3704,43,30,0.9986,0.2387,0.0819,0.3866,IT higher
+Q7_3,Access,chosen,The vendor addressed an IT problem that I currently have.,Manager,C-LEVEL-IT-MANAGER,C-LEVEL-BUS-MANAGER,44,30,0.5455,0.1667,24,5,0.9995,0.359,0.1524,0.5416,IT higher
+Q11_1,Agree,chosen,The meeting helps me think about how to solve a business problem.,All levels,C-FUNCTION-ITDM,C-FUNCTION-BDM,160,159,0.5,0.5849,80,93,0.0646,-0.084,-0.1914,0.0249,no direction
+Q11_1,Agree,chosen,The meeting helps me think about how to solve a business problem.,Director,C-LEVEL-IT-DIRECTOR,C-LEVEL-BUS-DIRECTOR,70,81,0.6,0.5556,42,45,0.7071,0.0433,-0.1116,0.1962,no direction
+Q11_1,Agree,chosen,The meeting helps me think about how to solve a business problem.,Manager,C-LEVEL-IT-MANAGER,C-LEVEL-BUS-MANAGER,44,30,0.3636,0.6667,16,20,0.0055,-0.2896,-0.4922,-0.0674,business higher
+Q11_3,Agree,chosen,The sales person clearly shows they understand my business issues and can clearly articulate to me how to solve them.,All levels,C-FUNCTION-ITDM,C-FUNCTION-BDM,160,159,0.5437,0.6855,87,109,0.0047,-0.1402,-0.2443,-0.035,business higher
+Q11_3,Agree,chosen,The sales person clearly shows they understand my business issues and can clearly articulate to me how to solve them.,Director,C-LEVEL-IT-DIRECTOR,C-LEVEL-BUS-DIRECTOR,70,81,0.5571,0.6667,39,54,0.085,-0.1074,-0.2585,0.0458,no direction
+Q11_3,Agree,chosen,The sales person clearly shows they understand my business issues and can clearly articulate to me how to solve them.,Manager,C-LEVEL-IT-MANAGER,C-LEVEL-BUS-MANAGER,44,30,0.5455,0.7,24,21,0.095,-0.1455,-0.3508,0.0745,no direction
+Q13_3,Vision,"Important, and a differentiator","Addresses not only their product, but my business problems.",All levels,C-FUNCTION-ITDM,C-FUNCTION-BDM,160,159,0.575,0.6855,92,109,0.0207,-0.1096,-0.2133,-0.0042,business higher
+Q13_3,Vision,"Important, and a differentiator","Addresses not only their product, but my business problems.",Director,C-LEVEL-IT-DIRECTOR,C-LEVEL-BUS-DIRECTOR,70,81,0.6143,0.679,43,55,0.2038,-0.0638,-0.213,0.0863,no direction
+Q13_3,Vision,"Important, and a differentiator","Addresses not only their product, but my business problems.",Manager,C-LEVEL-IT-MANAGER,C-LEVEL-BUS-MANAGER,44,30,0.6818,0.6667,30,20,0.5617,0.016,-0.1905,0.2294,no direction
+Q8_3,Agree,Frequently,Knowledgeable about my specific business,All levels,C-FUNCTION-ITDM,C-FUNCTION-BDM,160,159,0.2062,0.283,33,45,0.0561,-0.076,-0.17,0.0181,no direction
+Q8_3,Agree,Frequently,Knowledgeable about my specific business,Director,C-LEVEL-IT-DIRECTOR,C-LEVEL-BUS-DIRECTOR,70,81,0.0857,0.3086,6,25,0.0003,-0.2159,-0.3362,-0.0951,business higher
+Q8_3,Agree,Frequently,Knowledgeable about my specific business,Manager,C-LEVEL-IT-MANAGER,C-LEVEL-BUS-MANAGER,44,30,0.25,0.3,11,9,0.3113,-0.0505,-0.2562,0.1481,no direction
+Q8_1,Agree,Frequently,Knowledgeable about their company and products,All levels,C-FUNCTION-ITDM,C-FUNCTION-BDM,160,159,0.55,0.6981,88,111,0.0032,-0.1463,-0.2496,-0.0415,business higher
+Q8_1,Agree,Frequently,Knowledgeable about their company and products,Director,C-LEVEL-IT-DIRECTOR,C-LEVEL-BUS-DIRECTOR,70,81,0.6429,0.7407,45,60,0.0975,-0.0959,-0.241,0.049,no direction
+Q8_1,Agree,Frequently,Knowledgeable about their company and products,Manager,C-LEVEL-IT-MANAGER,C-LEVEL-BUS-MANAGER,44,30,0.5,0.6333,22,19,0.133,-0.1268,-0.3384,0.0959,no direction

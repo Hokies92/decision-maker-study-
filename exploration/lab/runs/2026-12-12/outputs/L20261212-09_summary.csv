@@ -1,0 +1,9 @@
+output_id,metric,value,note
+L20261212-09,cells,330,"30 items (CY01 combinations, Agree and Vision) × non-overlapping dimensions with >= 2 usable groups"
+L20261212-09,median_between_share,0.01466,max 0.0782 (Q16 by Headquarters country)
+L20261212-09,median_within_share,0.9853,share of the answer variety lying within groups (median cell)
+L20261212-09,null_medians,subsample 0.01329; independent 0.01334,median over cells; independent / subsample median ratio 0.987
+L20261212-09,above_p95,subsample 51; independent 50,cells above each null's 95th percentile (5% of 330 = 16.5 by chance)
+L20261212-09,holding_after_bh,subsample 0; independent 0,none under the subsample null
+L20261212-09,by_dimension_top3,"Headquarters country: median excess +0.0070, above p95 9 of 30; Level — IT decision-makers: median excess +0.0055, above p95 7 of 30; Frequency of contact with salespeople: median excess +0.0048, above p95 4 of 30",ranked by median excess over the subsample null
+L20261212-09,by_dimension_bottom2,"Level — business decision-makers: median excess -0.0017, above p95 3 of 30; Company revenue: median excess -0.0019, above p95 5 of 30",

@@ -1,0 +1,8 @@
+output_id,metric,value,note
+L20261212-08,respondents,best 158; worst 137,with behaviour codes in the abstract (Q21) and in that frame
+L20261212-08,same_code_best,0.4557,"null median 0.272, 95th 0.323; p 0.0010; 1.67 × null"
+L20261212-08,same_code_worst,0.3358,"null median 0.219, 95th 0.270; p 0.0010; 1.53 × null"
+L20261212-08,pairs_tested,160,abstract → remembered pairs seen in >= 3 respondents (both sides)
+L20261212-08,pairs_holding_after_bh,0,none
+L20261212-08,same_code_pairs_top,best: B-QUANTIFIES-VALUE lift 23.70 (3; p 0.001); best: B-HONEST lift 10.53 (3; p 0.004); best: B-PREPARED lift 9.48 (3; p 0.002); worst: B-HONEST lift 4.57 (3; p 0.022); best: B-COMPETENT lift 4.23 (3; p 0.009),same code in the abstract and the remembered account
+L20261212-08,top_cross_pairs,best: B-PRICE → B-SUPPORT lift 4.88 (5; p 0.001); best: B-KNOWS-BUSINESS → B-COMMITTED lift 2.19 (12; p 0.001); worst: B-FIT → B-SUPPORT lift 8.39 (3; p 0.002); worst: B-LISTENS → B-RESPECT lift 3.66 (5; p 0.006),lowest p among different-code pairs

@@ -1,0 +1,10 @@
+output_id,metric,value,note
+L20261212-07,questions,17,Q1 Baseline; Q2 Baseline; Q3 Access; Q4 Access; Q7 Access; Q8 Agree; Q9 Agree; Q10 Agree; Q11 Agree; Q12 Vision; Q13 Vision; Q14 Vision; Q15 Vision; Q16 Vision; Q17 Vision; Q18 Case; Q19 Case
+L20261212-07,axis1_share,0.2357,"null (within-dimension relabelling per question, 999 draws): median 0.1007, 95th 0.1152; p 0.0010"
+L20261212-07,axes12_share,0.3434,"null median 0.1850, 95th 0.2006; p 0.0010"
+L20261212-07,axis1_by_dimension,Headquarters country 0.240 (groups 0.103); Headquarters region 0.222 (groups 0.051); Level — combined 0.093 (groups 0.103); Company revenue 0.085 (groups 0.103); Level — IT decision-makers 0.072 (groups 0.077); Company's own customers (B2B/B2C) 0.066 (groups 0.128); Level — business decision-makers 0.061 (groups 0.077); Function (IT vs business) 0.058 (groups 0.051); Company employees 0.052 (groups 0.077); Industry — 7 groups 0.035 (groups 0.154); Frequency of contact with salespeople 0.015 (groups 0.077),share of axis 1 vs share of the 39 groups
+L20261212-07,axis2_by_dimension_top3,Headquarters country 0.331; Frequency of contact with salespeople 0.254; Level — IT decision-makers 0.164,
+L20261212-07,axis1_by_question_top5,Q7 (Access) 0.090; Q3 (Access) 0.088; Q8 (Agree) 0.085; Q12 (Vision) 0.085; Q11 (Agree) 0.079,share of axis 1 loadings (each question weighted to first singular value 1)
+L20261212-07,axis1_by_question_bottom3,Q14 (Vision) 0.026; Q16 (Vision) 0.013; Q17 (Vision) 0.008,
+L20261212-07,axis1_ends,low: Europe (Headquarters region); France (Headquarters country); C-level (Level — IT decision-makers) | high: Vice president (Level — business decision-makers); North America (Headquarters region); United States (Headquarters country),groups at the two ends of axis 1
+L20261212-07,without_geography,Procrustes r 0.950,"full map vs map without region and country groups, on the 33 groups both contain; axis 1 share without geography 0.1979; largest axis-1 dimension then: Function (IT vs business) 0.159"

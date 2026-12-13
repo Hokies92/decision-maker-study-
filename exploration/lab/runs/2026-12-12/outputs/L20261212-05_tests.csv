@@ -1,0 +1,23 @@
+dimension,dimension_name,test,groups,n,chi2,df,p,min_expected,expected_ok_R15,cramers_v,detectable_w_80pct,combo_id,p_bh,status
+D-FUNCTION,Function (IT vs business),A limit vs no limit,2,306,0.1099,1,0.74025,71.552,True,0.019,0.1602,IS04:Q20_PurchaseLimit,0.79719,no difference shown
+D-FUNCTION,Function (IT vs business),B willing vs not willing to share (given a limit),2,161,2.0061,1,0.15667,11.143,True,0.1116,0.2208,IS04:Q20_PurchaseLimit,0.33001,no difference shown
+D-LEVEL-IT,Level — IT decision-makers,A limit vs no limit,3,140,6.8195,2,0.03305,15.086,True,0.2207,0.2623,IS04:Q20_PurchaseLimit,0.23134,no difference shown
+D-LEVEL-IT,Level — IT decision-makers,B willing vs not willing to share (given a limit),3,74,2.2081,2,0.33152,1.189,False,0.1727,0.3608,IS04:Q20_PurchaseLimit,,not testable (R15)
+D-LEVEL-BUS,Level — business decision-makers,A limit vs no limit,3,137,3.8773,2,0.1439,12.701,True,0.1682,0.2652,IS04:Q20_PurchaseLimit,0.33001,no difference shown
+D-LEVEL-BUS,Level — business decision-makers,B willing vs not willing to share (given a limit),3,77,3.6408,2,0.16196,2.195,False,0.2174,0.3537,IS04:Q20_PurchaseLimit,,not testable (R15)
+D-LEVEL,Level — combined,A limit vs no limit,4,306,11.9288,3,0.00763,18.954,True,0.1974,0.1888,IS04:Q20_PurchaseLimit,0.10683,no difference shown
+D-LEVEL,Level — combined,B willing vs not willing to share (given a limit),4,161,6.7211,3,0.08134,2.429,False,0.2043,0.2602,IS04:Q20_PurchaseLimit,,not testable (R15)
+D-REVENUE,Company revenue,A limit vs no limit,4,252,1.3629,3,0.71425,12.544,True,0.0735,0.208,IS04:Q20_PurchaseLimit,0.79719,no difference shown
+D-REVENUE,Company revenue,B willing vs not willing to share (given a limit),4,143,3.4675,3,0.325,1.762,False,0.1557,0.2761,IS04:Q20_PurchaseLimit,,not testable (R15)
+D-EMPLOYEES,Company employees,A limit vs no limit,3,306,1.8032,2,0.40592,42.173,True,0.0768,0.1774,IS04:Q20_PurchaseLimit,0.56828,no difference shown
+D-EMPLOYEES,Company employees,B willing vs not willing to share (given a limit),3,161,2.0439,2,0.35989,6.286,True,0.1127,0.2446,IS04:Q20_PurchaseLimit,0.55983,no difference shown
+D-COUNTRY,Headquarters country,A limit vs no limit,4,300,2.6416,3,0.45025,24.613,True,0.0938,0.1906,IS04:Q20_PurchaseLimit,0.57304,no difference shown
+D-COUNTRY,Headquarters country,B willing vs not willing to share (given a limit),4,158,2.7979,3,0.42385,3.494,False,0.1331,0.2627,IS04:Q20_PurchaseLimit,,not testable (R15)
+D-REGION,Headquarters region,A limit vs no limit,2,306,2.2886,1,0.13033,70.605,True,0.0865,0.1602,IS04:Q20_PurchaseLimit,0.33001,no difference shown
+D-REGION,Headquarters region,B willing vs not willing to share (given a limit),2,161,0.0042,1,0.94861,10.857,True,0.0051,0.2208,IS04:Q20_PurchaseLimit,0.94861,no difference shown
+D-CONTACTFREQ,Frequency of contact with salespeople,A limit vs no limit,3,306,5.0596,2,0.07967,26.062,True,0.1286,0.1774,IS04:Q20_PurchaseLimit,0.33001,no difference shown
+D-CONTACTFREQ,Frequency of contact with salespeople,B willing vs not willing to share (given a limit),3,161,2.5961,2,0.27306,3.143,False,0.127,0.2446,IS04:Q20_PurchaseLimit,,not testable (R15)
+D-SELLSTO,Company's own customers (B2B/B2C),A limit vs no limit,5,306,6.4966,4,0.16501,12.794,True,0.1457,0.1975,IS04:Q20_PurchaseLimit,0.33001,no difference shown
+D-SELLSTO,Company's own customers (B2B/B2C),B willing vs not willing to share (given a limit),5,161,5.2656,4,0.26112,2.143,False,0.1808,0.2723,IS04:Q20_PurchaseLimit,,not testable (R15)
+D-INDUSTRY7,Industry — 7 groups,A limit vs no limit,6,292,7.4075,5,0.19205,12.466,True,0.1593,0.2096,IS04:Q20_PurchaseLimit,0.33609,no difference shown
+D-INDUSTRY7,Industry — 7 groups,B willing vs not willing to share (given a limit),6,152,3.8731,5,0.56782,1.737,False,0.1596,0.2905,IS04:Q20_PurchaseLimit,,not testable (R15)
