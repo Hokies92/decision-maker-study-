@@ -1,0 +1,8 @@
+output_id,metric,value,note
+L20261212-02,comparisons,21,7 items × 3 IT–business pairs (all levels; Director; Manager)
+L20261212-02,function_readings,Q7_2 no direction (P 0.050); Q7_3 IT higher (P 1.000); Q11_1 no direction (P 0.065); Q11_3 business higher (P 0.005); Q13_3 business higher (P 0.021); Q8_3 no direction (P 0.056); Q8_1 business higher (P 0.003),"P(ITDM share > BDM share), all levels"
+L20261212-02,function_shares,Q7_2 ITDM 0.525 / BDM 0.616; Q7_3 ITDM 0.594 / BDM 0.289; Q11_1 ITDM 0.500 / BDM 0.585; Q11_3 ITDM 0.544 / BDM 0.685; Q13_3 ITDM 0.575 / BDM 0.685; Q8_3 ITDM 0.206 / BDM 0.283; Q8_1 ITDM 0.550 / BDM 0.698,
+L20261212-02,business_items_no_direction,2,"of 4 items about the business (Q7_2, Q11_1, Q11_3, Q13_3)"
+L20261212-02,q8_items,Q8_3 no direction (P 0.056); Q8_1 business higher (P 0.003),"preparation received, by function"
+L20261212-02,within_levels,Director Q7_3 IT higher (P 0.999); Manager Q7_3 IT higher (P 1.000); Manager Q11_1 business higher (P 0.005); Director Q8_3 business higher (P 0.000),Director and Manager pairs; Vice president IT (12) and C-level business (18) not compared (R05)
+L20261212-02,q7_3_function,+0.301 (+0.196 to +0.402),"ITDM minus BDM, posterior median and 95% interval (reference: yesterday's finding)"

@@ -1,0 +1,23 @@
+pair,combo_id,dimension,dimension_name,groups,spearman
+Q8_3 × Q13_3,CM04:Q8_3__topbox+Q13_3__differentiator,D-FUNCTION,Function (IT vs business),2,two groups: same direction
+Q8_3 × Q13_3,CM04:Q8_3__topbox+Q13_3__differentiator,D-LEVEL-IT,Level — IT decision-makers,3,-0.5
+Q8_3 × Q13_3,CM04:Q8_3__topbox+Q13_3__differentiator,D-LEVEL-BUS,Level — business decision-makers,3,-0.5
+Q8_3 × Q13_3,CM04:Q8_3__topbox+Q13_3__differentiator,D-LEVEL,Level — combined,4,-0.8
+Q8_3 × Q13_3,CM04:Q8_3__topbox+Q13_3__differentiator,D-REVENUE,Company revenue,4,0.0
+Q8_3 × Q13_3,CM04:Q8_3__topbox+Q13_3__differentiator,D-EMPLOYEES,Company employees,3,-1.0
+Q8_3 × Q13_3,CM04:Q8_3__topbox+Q13_3__differentiator,D-COUNTRY,Headquarters country,4,-0.8
+Q8_3 × Q13_3,CM04:Q8_3__topbox+Q13_3__differentiator,D-REGION,Headquarters region,2,two groups: opposite direction
+Q8_3 × Q13_3,CM04:Q8_3__topbox+Q13_3__differentiator,D-CONTACTFREQ,Frequency of contact with salespeople,3,-0.5
+Q8_3 × Q13_3,CM04:Q8_3__topbox+Q13_3__differentiator,D-SELLSTO,Company's own customers (B2B/B2C),5,0.2
+Q8_3 × Q13_3,CM04:Q8_3__topbox+Q13_3__differentiator,D-INDUSTRY7,Industry — 7 groups,6,-0.3143
+Q8_1 × Q13_3,CM04:Q8_1__topbox+Q13_3__differentiator,D-FUNCTION,Function (IT vs business),2,two groups: same direction
+Q8_1 × Q13_3,CM04:Q8_1__topbox+Q13_3__differentiator,D-LEVEL-IT,Level — IT decision-makers,3,0.0
+Q8_1 × Q13_3,CM04:Q8_1__topbox+Q13_3__differentiator,D-LEVEL-BUS,Level — business decision-makers,3,0.5
+Q8_1 × Q13_3,CM04:Q8_1__topbox+Q13_3__differentiator,D-LEVEL,Level — combined,4,0.0
+Q8_1 × Q13_3,CM04:Q8_1__topbox+Q13_3__differentiator,D-REVENUE,Company revenue,4,1.0
+Q8_1 × Q13_3,CM04:Q8_1__topbox+Q13_3__differentiator,D-EMPLOYEES,Company employees,3,1.0
+Q8_1 × Q13_3,CM04:Q8_1__topbox+Q13_3__differentiator,D-COUNTRY,Headquarters country,4,0.4
+Q8_1 × Q13_3,CM04:Q8_1__topbox+Q13_3__differentiator,D-REGION,Headquarters region,2,two groups: same direction
+Q8_1 × Q13_3,CM04:Q8_1__topbox+Q13_3__differentiator,D-CONTACTFREQ,Frequency of contact with salespeople,3,-0.5
+Q8_1 × Q13_3,CM04:Q8_1__topbox+Q13_3__differentiator,D-SELLSTO,Company's own customers (B2B/B2C),5,0.9
+Q8_1 × Q13_3,CM04:Q8_1__topbox+Q13_3__differentiator,D-INDUSTRY7,Industry — 7 groups,6,0.3143
