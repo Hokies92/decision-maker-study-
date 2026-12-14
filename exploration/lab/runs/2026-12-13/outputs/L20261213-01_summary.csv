@@ -1,0 +1,15 @@
+output_id,metric,value,note
+L20261213-01,pairs,63,7 Q8 items × 9 Q13 items; 39 groups; one restricted permutation shared by all pairs
+L20261213-01,negative_pairs,35 of 63,pairs whose Spearman across groups is below zero
+L20261213-01,holding_after_bh,2,Q8_1 × Q13_2 +0.588 (BH p 0.0252); Q8_4 × Q13_3 -0.589 (BH p 0.0189)
+L20261213-01,matched_pairs,Q8_2 × Q13_4 -0.023 (p 0.8883; one-sided negative 0.5099; BH 0.9535); Q8_3 × Q13_3 -0.414 (p 0.0125; one-sided negative 0.0052; BH 0.1125); Q8_5 × Q13_3 -0.359 (p 0.0333; one-sided negative 0.0115; BH 0.1769); Q8_6 × Q13_7 -0.072 (p 0.6140; one-sided negative 0.4059; BH 0.8791),"concept-matched pairs (INFERRED, authored before results)"
+L20261213-01,new_matched_negative,3 of 3,the three matched pairs not seen before
+L20261213-01,new_matched_p_negative_below_05,1 of 3,"one-sided (negative) restricted permutation p < 0.05, uncorrected"
+L20261213-01,mean_rho_matched,-0.217,unmatched (Q8_2–Q8_7 rows) mean -0.0102; Q8_1 row mean 0.1177
+L20261213-01,matched_minus_unmatched,-0.2067,restricted-permutation one-sided p (matched lower) 0.0100
+L20261213-01,q8_1_row,Q13_1 +0.25; Q13_2 +0.59; Q13_3 +0.50; Q13_4 -0.08; Q13_5 -0.17; Q13_6 -0.17; Q13_7 +0.32; Q13_8 -0.12; Q13_9 -0.06,the contrast row: their own company and products
+L20261213-01,q13_3_column,Q8_1 +0.505 (p 0.0085); Q8_2 -0.260 (p 0.1263); Q8_3 -0.414 (p 0.0125); Q8_4 -0.589 (p 0.0003); Q8_5 -0.359 (p 0.0333); Q8_6 -0.480 (p 0.0048); Q8_7 -0.381 (p 0.0295),every Q8 item against Q13_3 'addresses … my business problems' (differentiator)
+L20261213-01,q13_3_column_negative,6 of 6,Q8_2–Q8_7 (preparation on the customer) against Q13_3
+L20261213-01,row_means,Q8_1 +0.118; Q8_2 -0.133; Q8_3 -0.005; Q8_4 -0.031; Q8_5 -0.052; Q8_6 -0.053; Q8_7 +0.121,mean Spearman of each Q8 item across the nine Q13 items
+L20261213-01,most_negative,Q8_4 × Q13_3 -0.589; Q8_6 × Q13_3 -0.480; Q8_3 × Q13_3 -0.414; Q8_7 × Q13_3 -0.381,
+L20261213-01,most_positive,Q8_1 × Q13_2 +0.588; Q8_1 × Q13_3 +0.505; Q8_7 × Q13_8 +0.470; Q8_4 × Q13_1 +0.424,

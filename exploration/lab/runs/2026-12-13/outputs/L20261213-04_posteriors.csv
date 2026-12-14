@@ -1,0 +1,41 @@
+combo_id,cohort,group,dimension,n,vendor_centred_k,vendor_centred_share,vendor_post_mean,vendor_lo,vendor_hi,p_majority_vendor_centred,reading,customer_centred_k,customer_centred_share,customer_lo,customer_hi,p_customer_centred_over_one_in_five
+BY01:Q14,C-L-ALL-RESPONDENTS,All respondents,ALL,319,190,0.5956,0.595,0.5409,0.648,0.9997,majority,47,0.1473,0.1127,0.1905,0.0088
+BY01:Q14,C-FUNCTION-ITDM,ITDM (Function (IT vs business)),Function (IT vs business),160,94,0.5875,0.5864,0.5099,0.6609,0.9865,majority,23,0.1437,0.0979,0.2066,0.0393
+BY01:Q14,C-FUNCTION-BDM,BDM (Function (IT vs business)),Function (IT vs business),159,96,0.6038,0.6025,0.526,0.6765,0.9956,majority,24,0.1509,0.1037,0.2149,0.0655
+BY01:Q14,C-LEVEL-IT-C-LEVEL,C-level (Level — IT decision-makers),Level — IT decision-makers,34,19,0.5588,0.5556,0.3935,0.7117,0.7502,unsettled,8,0.2353,0.1249,0.4014,0.745
+BY01:Q14,C-LEVEL-IT-DIRECTOR,Director (Level — IT decision-makers),Level — IT decision-makers,70,44,0.6286,0.625,0.511,0.7324,0.984,majority,8,0.1143,0.0596,0.21,0.039
+BY01:Q14,C-LEVEL-IT-MANAGER,Manager (Level — IT decision-makers),Level — IT decision-makers,44,23,0.5227,0.5217,0.3787,0.663,0.617,unsettled,5,0.1136,0.0505,0.2405,0.0902
+BY01:Q14,C-LEVEL-BUS-VICE-PRESIDENT,Vice president (Level — business decision-makers),Level — business decision-makers,30,18,0.6,0.5938,0.4219,0.7545,0.8595,unsettled,5,0.1667,0.0745,0.3373,0.3931
+BY01:Q14,C-LEVEL-BUS-DIRECTOR,Director (Level — business decision-makers),Level — business decision-makers,81,49,0.6049,0.6024,0.4957,0.7044,0.9701,unsettled,12,0.1481,0.0872,0.2417,0.1394
+BY01:Q14,C-LEVEL-BUS-MANAGER,Manager (Level — business decision-makers),Level — business decision-makers,30,18,0.6,0.5938,0.4219,0.7545,0.8595,unsettled,5,0.1667,0.0745,0.3373,0.3931
+BY01:Q14,C-LEVEL-C-LEVEL,C-level (Level — combined),Level — combined,52,30,0.5769,0.5741,0.4413,0.7016,0.8642,unsettled,10,0.1923,0.1084,0.3197,0.5002
+BY01:Q14,C-LEVEL-VICE-PRESIDENT,Vice president (Level — combined),Level — combined,42,26,0.619,0.6136,0.4673,0.7502,0.9369,unsettled,7,0.1667,0.0839,0.307,0.3497
+BY01:Q14,C-LEVEL-DIRECTOR,Director (Level — combined),Level — combined,151,93,0.6159,0.6144,0.5362,0.6897,0.9978,majority,20,0.1325,0.0876,0.1959,0.0187
+BY01:Q14,C-LEVEL-MANAGER,Manager (Level — combined),Level — combined,74,41,0.5541,0.5526,0.4406,0.6621,0.8222,unsettled,10,0.1351,0.0756,0.2316,0.0928
+BY01:Q14,C-REVENUE-750-MILLION-TO-999-9-MILLION,$750 million to $999.9 million (Company revenue),Company revenue,31,18,0.5806,0.5758,0.4064,0.7364,0.8115,unsettled,5,0.1613,0.0721,0.3279,0.3602
+BY01:Q14,C-REVENUE-1-BILLION-TO-4-9-BILLION,$1 billion to $4.9 billion (Company revenue),Company revenue,79,51,0.6456,0.642,0.5352,0.7421,0.9952,majority,11,0.1392,0.08,0.2327,0.1006
+BY01:Q14,C-REVENUE-5-BILLION-TO-9-9-BILLION,$5 billion to $9.9 billion (Company revenue),Company revenue,37,20,0.5405,0.5385,0.383,0.6902,0.6864,unsettled,9,0.2432,0.134,0.4024,0.7845
+BY01:Q14,C-REVENUE-10-BILLION-OR-GREATER,$10 billion or greater (Company revenue),Company revenue,117,68,0.5812,0.5798,0.4904,0.6667,0.9601,unsettled,15,0.1282,0.0795,0.201,0.0265
+BY01:Q14,C-EMPLOYEES-1-0000-TO-4-999-EMPLOYEES,"1,0000 to 4,999 employees (Company employees)",Company employees,96,57,0.5938,0.5918,0.4935,0.6867,0.9665,unsettled,12,0.125,0.0733,0.2061,0.0346
+BY01:Q14,C-EMPLOYEES-5-000-TO-19-999-EMPLOYEES,"5,000 to 19,999 employees (Company employees)",Company employees,94,58,0.617,0.6146,0.5157,0.7089,0.9883,majority,13,0.1383,0.083,0.2226,0.0747
+BY01:Q14,C-EMPLOYEES-20-000-EMPLOYEES,"20,000+ employees (Company employees)",Company employees,129,75,0.5814,0.5802,0.4949,0.663,0.9675,unsettled,22,0.1705,0.1156,0.2449,0.2241
+BY01:Q14,C-COUNTRY-FRANCE,France (Headquarters country),Headquarters country,54,32,0.5926,0.5893,0.4591,0.7135,0.9115,unsettled,9,0.1667,0.0908,0.288,0.3159
+BY01:Q14,C-COUNTRY-GERMANY,Germany (Headquarters country),Headquarters country,54,31,0.5741,0.5714,0.4411,0.697,0.8597,unsettled,8,0.1481,0.0777,0.2666,0.2025
+BY01:Q14,C-COUNTRY-UNITED-KINGDOM,United Kingdom (Headquarters country),Headquarters country,54,26,0.4815,0.4821,0.3535,0.612,0.3939,unsettled,12,0.2222,0.1323,0.3501,0.7021
+BY01:Q14,C-COUNTRY-UNITED-STATES,United States (Headquarters country),Headquarters country,150,97,0.6467,0.6447,0.5672,0.7186,0.9998,majority,18,0.12,0.0775,0.1818,0.0062
+BY01:Q14,C-REGION-NORTH-AMERICA,North America (Headquarters region),Headquarters region,157,101,0.6433,0.6415,0.5656,0.714,0.9998,majority,18,0.1146,0.074,0.1741,0.003
+BY01:Q14,C-REGION-EUROPE,Europe (Headquarters region),Headquarters region,162,89,0.5494,0.5488,0.4724,0.624,0.895,unsettled,29,0.179,0.1278,0.2454,0.2761
+BY01:Q14,C-CONTACTFREQ-BETWEEN-ONCE-A-QUARTER-OR-ON,Between once a quarter or once a month (Frequency of contact with salespeople),Frequency of contact with salespeople,148,82,0.5541,0.5533,0.4735,0.6318,0.9051,unsettled,20,0.1351,0.0894,0.1997,0.0244
+BY01:Q14,C-CONTACTFREQ-BETWEEN-ONCE-A-MONTH-AND-ONC,Between once a month and once a week (Frequency of contact with salespeople),Frequency of contact with salespeople,115,67,0.5826,0.5812,0.491,0.6687,0.9614,unsettled,20,0.1739,0.1157,0.2536,0.2702
+BY01:Q14,C-CONTACTFREQ-ONCE-A-WEEK-OR-MORE-OFTEN,Once a week or more often (Frequency of contact with salespeople),Frequency of contact with salespeople,56,41,0.7321,0.7241,0.6034,0.8303,0.9998,majority,7,0.125,0.0626,0.2368,0.0934
+BY01:Q14,C-SELLSTO-EXCLUSIVELY-CONSUMERS,Exclusively consumers (Company's own customers (B2B/B2C)),Company's own customers (B2B/B2C),28,16,0.5714,0.5667,0.3894,0.7355,0.7709,unsettled,4,0.1429,0.0585,0.3166,0.2839
+BY01:Q14,C-SELLSTO-MOSTLY-CONSUMERS-BUT-SOME-BU,"Mostly consumers, but some businesses (Company's own customers (B2B/B2C))",Company's own customers (B2B/B2C),71,47,0.662,0.6575,0.5457,0.7612,0.9968,majority,11,0.1549,0.0892,0.2569,0.1986
+BY01:Q14,C-SELLSTO-CONSUMERS-AND-BUSINESSES-ROU,Consumers and businesses roughly equally (Company's own customers (B2B/B2C)),Company's own customers (B2B/B2C),112,59,0.5268,0.5263,0.4348,0.617,0.7137,unsettled,18,0.1607,0.1044,0.24,0.1677
+BY01:Q14,C-SELLSTO-MOSTLY-BUSINESSES,Mostly businesses (Company's own customers (B2B/B2C)),Company's own customers (B2B/B2C),64,39,0.6094,0.6061,0.4864,0.7196,0.9592,unsettled,8,0.125,0.0653,0.2282,0.0759
+BY01:Q14,C-SELLSTO-EXCLUSIVELY-BUSINESSES,Exclusively businesses (Company's own customers (B2B/B2C)),Company's own customers (B2B/B2C),44,29,0.6591,0.6522,0.5105,0.7813,0.9822,majority,6,0.1364,0.0649,0.2679,0.1768
+BY01:Q14,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade (Industry — 7 groups),Industry — 7 groups,33,18,0.5455,0.5429,0.3789,0.7022,0.6962,unsettled,6,0.1818,0.087,0.3453,0.4661
+BY01:Q14,C-INDUSTRY7-SERVICES,Services (Industry — 7 groups),Industry — 7 groups,60,40,0.6667,0.6613,0.54,0.7727,0.9951,majority,6,0.1,0.0474,0.2019,0.0271
+BY01:Q14,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications (Industry — 7 groups),Industry — 7 groups,29,18,0.6207,0.6129,0.4386,0.7734,0.8998,unsettled,5,0.1724,0.0771,0.3472,0.4275
+BY01:Q14,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance (Industry — 7 groups),Industry — 7 groups,60,29,0.4833,0.4839,0.3614,0.6073,0.3991,unsettled,11,0.1833,0.106,0.2998,0.4236
+BY01:Q14,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector (Industry — 7 groups),Industry — 7 groups,26,19,0.7308,0.7143,0.5372,0.8625,0.9904,majority,1,0.0385,0.0091,0.1897,0.0187
+BY01:Q14,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech (Industry — 7 groups),Industry — 7 groups,97,58,0.5979,0.596,0.4982,0.6901,0.9728,unsettled,15,0.1546,0.0963,0.2399,0.1496

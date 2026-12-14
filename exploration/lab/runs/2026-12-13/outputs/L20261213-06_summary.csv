@@ -1,0 +1,8 @@
+output_id,metric,value,note
+L20261213-06,pairs,570,10 questions × group pairs within 11 non-overlapping dimensions (n >= 25); 499 null draws each
+L20261213-06,below_null_p05,35 of 570,expected by chance about 28.5
+L20261213-06,holding_after_bh,0,none
+L20261213-06,median_rbo_all,0.8907,null median 0.8780 (1 = same order)
+L20261213-06,by_question,Q1 (Baseline) RBO 0.734 / null 0.765; below p05 9 of 57; Q3 (Access) RBO 1.000 / null 0.957; below p05 1 of 57; Q4 (Access) RBO 1.000 / null 0.957; below p05 0 of 57; Q7 (Access) RBO 0.904 / null 0.890; below p05 6 of 57; Q8 (Agree) RBO 0.915 / null 0.904; below p05 9 of 57; Q11 (Agree) RBO 0.877 / null 0.877; below p05 4 of 57; Q12 (Vision) RBO 0.742 / null 0.712; below p05 1 of 57; Q13 (Vision) RBO 0.880 / null 0.857; below p05 4 of 57; Q15 (Vision) RBO 0.932 / null 0.915; below p05 1 of 57; Q19 (Case) RBO 0.720 / null 0.732; below p05 0 of 57,
+L20261213-06,by_dimension_below_p05,Headquarters country 19 of 60; Company revenue 8 of 60; Industry — 7 groups 4 of 150; Level — combined 3 of 60; Level — IT decision-makers 1 of 30; Company's own customers (B2B/B2C) 0 of 100; Company employees 0 of 30; Headquarters region 0 of 10; Function (IT vs business) 0 of 10; Frequency of contact with salespeople 0 of 30; Level — business decision-makers 0 of 30,
+L20261213-06,most_reordered,Q12 Vice president vs Manager RBO 0.486 (p 0.074); tops Q12_1; Q12_2; Q12_4 | Q12_4; Q12_3; Q12_2; Q13 Germany vs United Kingdom RBO 0.492 (p 0.002); tops Q13_2; Q13_5; Q13_6 | Q13_3; Q13_2; Q13_8; Q7 France vs United Kingdom RBO 0.513 (p 0.002); tops Q7_5; Q7_3; Q7_1 | Q7_2; Q7_1; Q7_4; Q7 France vs United States RBO 0.513 (p 0.002); tops Q7_5; Q7_3; Q7_1 | Q7_1; Q7_2; Q7_6,

@@ -1,0 +1,10 @@
+output_id,metric,value,note
+L20261213-09,cells,1950,50 items × 39 groups
+L20261213-09,above_p95,independent 131; subsample 251,cells above each null's 95th percentile; about 98 expected by chance
+L20261213-09,holding_after_bh,independent 0; subsample 49,"BH over all cells, for each null"
+L20261213-09,null_ratio_by_size,< 15% of 319 0.93; 15–30% 0.83; > 30% 0.59,median subsample-null median / independent-null median (about 1 − n/319)
+L20261213-09,above_by_size,< 15% of 319: indep 46 / subsample 68 of 600; 15–30%: indep 55 / subsample 83 of 700; > 30%: indep 30 / subsample 100 of 650,
+L20261213-09,by_gate,Baseline 39: above indep 2 / subsample 6 (exp 2.0); BH 0 / 0; Access 468: above indep 66 / subsample 99 (exp 23.4); BH 0 / 38; Agree 351: above indep 21 / subsample 55 (exp 17.6); BH 0 / 2; Vision 819: above indep 31 / subsample 67 (exp 41.0); BH 0 / 5; Case 273: above indep 11 / subsample 24 (exp 13.6); BH 0 / 4,
+L20261213-09,holding_only_under_subsample,49,"Q12_6 North America (Headquarters region); Q12_7 Once a week or more often (Frequency of contact with salespeople); Q13_3 C-level (Level — IT decision-makers); Q13_3 $750 million to $999.9 million (Company revenue); Q16 France (Headquarters country); Q18 C-level (Level — combined); Q19_1 United States (Headquarters country); Q19_1 North America (Headquarters region); Q19_1 Europe (Headquarters region); Q3_1 C-level (Level — IT decision-makers); Q3_1 20,000+ employees (Company employees); Q3_4 C-level (Level — IT decision-makers)"
+L20261213-09,by_dimension_holding_subsample,Headquarters region 13; Headquarters country 11; Level — combined 7; Level — IT decision-makers 6; Frequency of contact with salespeople 4; Company revenue 3; Company employees 2; Company's own customers (B2B/B2C) 1; Industry — 7 groups 1; Level — business decision-makers 1,
+L20261213-09,largest_kl,Q6 $750 million to $999.9 million (Company revenue) 0.486 bits; Q6 C-level (Level — IT decision-makers) 0.480 bits; Q16 France (Headquarters country) 0.439 bits; Q6 Once a week or more often (Frequency of contact with salespeople) 0.433 bits; Q3_5 $750 million to $999.9 million (Company revenue) 0.362 bits,
