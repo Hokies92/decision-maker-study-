@@ -1,0 +1,11 @@
+output_id,metric,value,note
+L20261213-05,answers,1281,Q21–Q25 written answers (non-answers and refusals removed)
+L20261213-05,tokens,answers 5543; instrument 786,content words of 3+ letters after the stop list
+L20261213-05,words_tested,112,combined frequency >= 10
+L20261213-05,key_answers,4,account (129 vs 0); manager (127 vs 0); ibm (121 vs 0); product (116 vs 2)
+L20261213-05,key_instrument,13,vendor (5 vs 22); purchase (0 vs 13); materials (0 vs 10); often (3 vs 11); important (3 vs 10); interested (3 vs 10); reasons (2 vs 8); meeting (6 vs 10); mind (6 vs 10); situation (3 vs 8); talking (4 vs 8); think (8 vs 9); person (14 vs 11)
+L20261213-05,key_answers_absent_from_instrument,3,account; manager; ibm
+L20261213-05,instrument_words_never_used_back,17 of 71,instrument content words used 3+ times in the questionnaire that no answer uses: applicable; calculators; challenging; collateral; considering; different; futher; inform; initially; initiative; justification; limit; materials; pulled; purchase; referral; sheets
+L20261213-05,shared_words,68,tested words used on both sides
+L20261213-05,top_answers_by_log_ratio,account +5.20; manager +5.18; ibm +5.11; product +2.72,log2 ratio of relative frequencies
+L20261213-05,top_instrument_by_log_ratio,purchase -7.57; materials -7.21; vendor -4.85; reasons -4.58; often -4.53; important -4.40; interested -4.40; situation -4.10,

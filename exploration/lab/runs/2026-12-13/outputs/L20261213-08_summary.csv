@@ -1,0 +1,12 @@
+output_id,metric,value,note
+L20261213-08,patterns_in_network,34,patterns with at least one SUPPORTS or ROBUSTNESS cell naming a question (of 38)
+L20261213-08,ties,123,pattern–question ties from 142 evidence cells; 17 cells name the whole instrument and give no tie
+L20261213-08,within_gate_share,0.3491,share of projected weight between questions of the same gate; null median 0.1732 (95% 0.1496 to 0.1995); p(lower) 1.0000; p(higher) 0.0010
+L20261213-08,within_gate_share_structured,0.2,"same, among Q1–Q20 only (written questions removed); null median 0.1980 (95% 0.1650 to 0.2350); p(lower) 0.5550; p(higher) 0.4710"
+L20261213-08,patterns_tying_written_and_structured,0 of 34,patterns with evidence ties to both a written question (Q21–Q25) and a structured one
+L20261213-08,questions_most_patterns,Q22 (Written) 10; Q23 (Written) 10; Q24 (Written) 9; Q25 (Written) 9; Q8 (Agree) 8; Q13 (Vision) 8,patterns tied to each question
+L20261213-08,questions_highest_betweenness,Q1 0.001; Q3 0.001; Q4 0.001; Q6 0.001,bridges between groups of questions
+L20261213-08,islands,0 of 25,none
+L20261213-08,communities,2,"C1: Q1 (Bas), Q3 (Acc), Q4 (Acc), Q5 (Acc), Q6 (Acc), Q7 (Acc), Q8 (Agr), Q9 (Agr), Q10 (Agr), Q11 (Agr), Q12 (Vis), Q13 (Vis), Q14 (Vis), Q15 (Vis), Q16 (Vis), Q17 (Vis), Q18 (Cas), Q19 (Cas), Q20 (Cas) | C2: Q21 (Wri), Q22 (Wri), Q23 (Wri), Q24 (Wri), Q25 (Wri)"
+L20261213-08,communities_crossing_gates,1 of 2,communities whose questions come from more than one gate
+L20261213-08,by_gate_patterns,Baseline 4; Access 20; Agree 22; Vision 25; Case 10; Written 42,pattern ties per gate (sum over its questions)

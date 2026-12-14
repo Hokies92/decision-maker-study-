@@ -1,0 +1,74 @@
+#!/usr/bin/env python3
+"""run_all.py — run the 2026-12-13 lab run in order (catalogue, L01–L10, report and page), then do it all again and check
+that every output is byte-identical. Also checks that each declared output exists (analyses.csv), that every inventory
+combination run is in 06_visualization/inventory/valid.csv, and that the inputs snapshotted from earlier run branches still
+match the checksums recorded when they were copied. Scripts run with -I (isolated) and -B (no bytecode files).
+Structure carried from the 2026-12-12 run (commit a468777).
+Usage (from the repository root): python3 -I -B exploration/lab/runs/2026-12-13/scripts/run_all.py
+Exit 0 only if every check passes.
+"""
+import csv
+import hashlib
+import subprocess
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+RUN = HERE.parent
+ROOT = HERE.parents[4]
+sys.path.insert(0, str(HERE))
+# Every inventory combination today's analyses run (checked against 06_visualization/inventory/valid.csv)
+ENGINE_COMBOS = ([f"CM04:Q8_{i}__topbox+Q13_{j}__differentiator" for i in range(1, 8) for j in range(1, 10)]          # L01
+                 + [f"IS03:{i}" for i in [f"Q12_{k}" for k in range(1, 10)] + [f"Q13_{k}" for k in range(1, 10)] + ["Q14", "Q16", "Q17", "Q18"]
+                    + [f"Q19_{k}" for k in (1, 2, 3, 5, 6)]]                                                                  # L02 (IS06 over IS03)
+                 + [f"IS04:{i}" for i in [f"Q12_{k}" for k in range(1, 10)] + ["Q14", "Q17", "Q18"] + [f"Q19_{k}" for k in (1, 2, 3, 5, 6)]]  # L03 proxies (LM16)
+                 + ["BY01:Q14"]                                                                                                 # L04
+                 + [f"QL03:Q{k}" for k in range(21, 26)])                                                                       # L05
+# L06 (DS06), L07 (BY03), L09 (IN02) declare their combinations in their data files; L08 (LM09) and L10 (LM04) are cross-run.
+DECLARED = {"outputs/L20261213-06_pairs.csv": "ds06_combo", "outputs/L20261213-07_cells.csv": "by03_combo", "outputs/L20261213-09_cells.csv": "combo_id"}
+
+
+def run_once():
+    scripts = [HERE / "write_analyses.py"] + sorted(HERE.glob("L*.py")) + [HERE / "build_report.py"]
+    for s in scripts:
+        r = subprocess.run([sys.executable, "-I", "-B", str(s)], cwd=ROOT, capture_output=True, text=True)
+        if r.returncode:
+            print(f"FAIL {s.name}\n{r.stderr}", file=sys.stderr)
+            sys.exit(1)
+    files = (sorted((RUN / "outputs").glob("*")) + [ROOT / "exploration/lab/patterns.csv", ROOT / "exploration/lab/method_candidates.csv",
+                                                     RUN / "analyses.csv", RUN / "report.md", RUN / "index.html"])
+    return {str(f.relative_to(ROOT)): hashlib.sha256(f.read_bytes()).hexdigest() for f in files}
+
+
+def main():
+    a = run_once()
+    b = run_once()
+    diff = [k for k in a if a[k] != b.get(k)] + [k for k in b if k not in a]
+    missing = []
+    with open(RUN / "analyses.csv", newline="", encoding="utf-8") as fh:
+        for row in csv.DictReader(fh):
+            for p in filter(None, (x.strip() for x in row["outputs"].split(";"))):
+                if not (ROOT / p).exists():
+                    missing.append(p)
+    with open(ROOT / "06_visualization/inventory/valid.csv", newline="", encoding="utf-8") as fh:
+        valid = {r["combo_id"] for r in csv.DictReader(fh)}
+    declared = []
+    for f, col in DECLARED.items():
+        with open(RUN / f, newline="", encoding="utf-8") as fh:
+            declared += sorted({r[col] for r in csv.DictReader(fh) if r[col]})
+    combos = ENGINE_COMBOS + declared
+    not_valid = [c for c in combos if c not in valid]
+    bad_inputs = []
+    with open(RUN / "inputs/inputs_manifest.csv", newline="", encoding="utf-8") as fh:
+        for row in csv.DictReader(fh):
+            if hashlib.sha256((ROOT / row["path"]).read_bytes()).hexdigest() != row["sha256"]:
+                bad_inputs.append(row["path"])
+    print(f"engine_combos={len(combos)} in_valid_csv={len(combos) - len(not_valid)}" + (f" NOT VALID: {not_valid}" if not_valid else ""))
+    print(f"files={len(a)} rerun_identical={'yes' if not diff else 'NO: ' + ', '.join(diff)} declared_missing={len(missing)} inputs_changed={len(bad_inputs)}")
+    for m in missing + bad_inputs:
+        print("PROBLEM", m)
+    return 0 if not diff and not missing and not not_valid and not bad_inputs else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())
