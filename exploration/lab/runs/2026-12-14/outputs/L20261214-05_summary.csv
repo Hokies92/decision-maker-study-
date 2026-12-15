@@ -1,0 +1,12 @@
+output_id,metric,value,note
+L20261214-05,bases,Q22 115; Q23 87; Q24 112; Q25 106,respondents with at least one codable answer
+L20261214-05,behaviours,30,
+L20261214-05,team_satisfiers,6,Brings insight and ideas 18%/6%; Solves my problem 17%/1%; Product quality 15%/3%; Partners with us 12%/2%; Knows the product 10%/1%; Professional 5%/0% (best/worst)
+L20261214-05,team_dissatisfiers,2,Puts my needs before their sale 4%/26%; Treats me with respect 2%/11%
+L20261214-05,person_satisfiers,3,Continuity and long relationship 20%/3%; Brings the vendor's organisation 15%/2%; Solves my problem 12%/2%
+L20261214-05,person_dissatisfiers,3,Puts my needs before their sale 4%/27%; Competent people 4%/15%; Treats me with respect 0%/8%
+L20261214-05,non_rare_behaviours,18,classed other than rare in at least one of the two
+L20261214-05,same_class,6,of 18 non-rare behaviours
+L20261214-05,moved,12,"Brings the vendor's organisation (team rare, person satisfier); Competent people (team both sides, person dissatisfier); Fits our environment (team both sides, person rare); Flexible (team both sides, person rare); Keeps promises; delivers (team both sides, person rare); Brings insight and ideas (team satisfier, person rare); Partners with us (team satisfier, person rare); Price and value for money (team both sides, person rare); Knows the product (team satisfier, person both sides); Product quality (team satisfier, person rare); Professional (team satisfier, person rare); Continuity and long relationship (team rare, person satisfier)"
+L20261214-05,opposite_class,0,"satisfier on one side, dissatisfier on the other"
+L20261214-05,crosstab,team satisfier × person satisfier: 1; team satisfier × person both sides: 1; team satisfier × person rare: 4; team both sides × person both sides: 3; team both sides × person dissatisfier: 1; team both sides × person rare: 4; team dissatisfier × person dissatisfier: 2; team rare × person satisfier: 2; team rare × person rare: 12,

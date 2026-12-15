@@ -1,0 +1,29 @@
+concept_id,gate_group,concept,vendor_term,structured_item_cited,gap_recorded,written_answers_coded,written_respondents,lab_outputs_citing,lab_outputs_citing_before_today,lab_outputs_citing_today,written_rank,lab_rank
+L01,Target,Who the right people are,ideal customer profile; persona; target account,True,False,0,0,21,18,3,23,1
+L02,Target,Message fit,messaging; personalization; relevance,True,True,6,6,6,6,0,16,3
+L03,Baseline,What makes a vendor worth it,value proposition; differentiation,True,False,290,289,4,4,0,1,7
+L04,Baseline,Spending concentrates with strategic vendors,share of wallet; account expansion,True,False,0,0,2,2,0,23,18
+L05,Access,Being contacted,prospecting; outbound; cadence; touches,True,True,7,7,3,2,1,14,11
+L06,Access,Being screened,getting past the gatekeeper,True,False,0,0,1,1,0,23,21
+L07,Access,Introductions,warm intro; referral,True,False,0,0,4,4,0,23,7
+L08,Access,The moment of need,intent signal; in-market; buying window,True,False,5,5,0,0,0,17,25
+L09,Access,Meeting granted,meeting set; appointment booked; qualified lead,True,False,2,2,3,3,0,21,11
+L10,Agree,The first meeting,discovery call; first call,True,True,3,3,2,2,0,20,18
+L11,Agree,Preparation,account research; call prep,True,False,36,29,6,4,2,4,3
+L12,Agree,Being presented to,pitch; demo; presentation,True,False,30,27,3,3,0,6,11
+L13,Agree,Being taught something,insight selling; thought leadership,True,False,8,8,3,3,0,11,11
+L14,Agree,Being helped,consultative selling; partnership,True,False,31,29,1,1,0,5,21
+L15,Vision,Seeing the path to value,solution; value proposition; vision selling,True,False,41,38,3,3,0,3,11
+L16,Vision,Vendor material,collateral; content; enablement assets,True,True,7,7,3,3,0,14,11
+L17,Vision,Carrying the idea inside the company,champion; internal advocate; multithreading,True,True,4,4,0,0,0,18,25
+L18,Vision,The agreement network widens,buying committee; stakeholder mapping,True,True,1,1,0,0,0,22,25
+L19,Vision,Who will carry it out,implementation handoff; onboarding,True,False,8,8,2,2,0,11,18
+L20,Case,Building the case,business case; ROI calculator; value engineering,True,False,24,19,6,6,0,7,3
+L21,Case,Risk,objection handling; risk mitigation,True,False,8,8,0,0,0,11,25
+L22,Case,Authority,economic buyer; signing authority,True,False,4,4,6,4,2,18,3
+L23,Not yes,Not yes,stalled; no decision; closed-lost,True,False,14,14,4,4,0,9,7
+L24,Not yes,Another vendor earned the yes,lost to competitor,True,False,0,0,1,1,0,23,21
+L25,Relationship,Who carries the relationship,account manager; customer success,True,False,212,135,4,2,2,2,7
+L26,Relationship,Judging sales teams,win/loss analysis; sales effectiveness,True,False,0,0,9,8,1,23,2
+L27,Vision,Selling inside the vendor on the customer's behalf,internal advocacy; account orchestration; mobilising resources; deal desk,False,True,17,16,1,0,1,8,21
+L28,Agree,Being condescended to,educating the customer; challenging the customer; thought leadership,False,True,10,9,3,3,0,10,11

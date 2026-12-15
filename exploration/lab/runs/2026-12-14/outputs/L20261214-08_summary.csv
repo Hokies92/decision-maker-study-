@@ -1,0 +1,12 @@
+output_id,metric,value,note
+L20261214-08,concepts,28,asymmetry lexicon L01–L28
+L20261214-08,outputs,120,lab outputs 2026-12-03 to today; 73 cite at least one concept in their vendor view
+L20261214-08,ties,101,output × concept
+L20261214-08,spearman_written_vs_lab,+0.123,p 0.5313 (descriptive; 28 concepts)
+L20261214-08,top_lab_attention,L01 Who the right people are 21 outputs / 0 answers; L26 Judging sales teams 9 outputs / 0 answers; L11 Preparation 6 outputs / 36 answers; L02 Message fit 6 outputs / 6 answers; L20 Building the case 6 outputs / 24 answers,
+L20261214-08,top_written_attention,L03 What makes a vendor worth it 290 answers / 4 outputs; L25 Who carries the relationship 212 answers / 4 outputs; L15 Seeing the path to value 41 answers / 3 outputs; L11 Preparation 36 answers / 6 outputs; L14 Being helped 31 answers / 1 outputs,
+L20261214-08,written_not_examined,2,L14 Being helped (31 answers; 1 outputs before today); L27 Selling inside the vendor on the customer's behalf (17 answers; 0 outputs before today)
+L20261214-08,examined_not_written,4,L01 Who the right people are (18 outputs; 0 answers); L26 Judging sales teams (8 outputs; 0 answers); L07 Introductions (4 outputs; 0 answers); L22 Authority (4 outputs; 4 answers)
+L20261214-08,never_examined_before_today,5,L08 The moment of need; L17 Carrying the idea inside the company; L18 The agreement network widens; L21 Risk; L27 Selling inside the vendor on the customer's behalf
+L20261214-08,examined_today,7,L01; L05; L11; L22; L25; L26; L27
+L20261214-08,co_examined_pairs,18,L01+L02 5; L16+L20 3; L13+L28 3; L01+L22 3; L15+L19 2

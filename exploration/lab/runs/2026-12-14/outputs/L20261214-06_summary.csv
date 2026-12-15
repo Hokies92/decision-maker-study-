@@ -1,0 +1,12 @@
+output_id,metric,value,note
+L20261214-06,questions,20,with a CM02 combination; S5 (Target) included
+L20261214-06,pairs,190,
+L20261214-06,median_ari_k3,0.0401,null median of medians -0.0069
+L20261214-06,p_below_05_k3,60,of 190; about 10 expected by chance
+L20261214-06,concordant_bh_k3,20,Q3–Q5 0.257; Q3–Q7 0.132; Q3–Q8 0.197; Q3–Q11 0.152; Q3–Q12 0.169; Q3–Q19 0.163; Q4–Q8 0.260; Q4–Q12 0.177; Q5–Q12 0.179; Q6–Q13 0.105; Q7–Q10 0.258; Q7–Q12 0.222; Q7–Q13 0.242; Q8–Q9 0.222; Q8–Q10 0.249; Q8–Q11 0.227; Q8–Q12 0.301; Q10–Q11 0.163; Q10–Q12 0.300; Q11–Q12 0.297
+L20261214-06,concordant_bh_k4,28,"robustness, k = 4"
+L20261214-06,p_below_05_k4,60,of 190
+L20261214-06,within_vs_across_gate,within +0.0749 (33 pairs); across +0.0589 (157 pairs),"mean ARI above the null median, k = 3"
+L20261214-06,by_gate_distance,"0: 33 pairs, mean excess +0.0749, p<0.05 13; 1: 68 pairs, mean excess +0.0742, p<0.05 24; 2: 51 pairs, mean excess +0.0566, p<0.05 16; 3: 26 pairs, mean excess +0.0482, p<0.05 7; 4: 10 pairs, mean excess +0.0132, p<0.05 0; 5: 2 pairs, mean excess -0.0339, p<0.05 0",
+L20261214-06,target_s5_pairs,1 of 19 below 0.05,mean excess +0.0103
+L20261214-06,most_concordant,"Q10–Q12 0.300 (null median -0.005, p 0.001); Q8–Q12 0.301 (null median 0.005, p 0.001); Q11–Q12 0.297 (null median 0.004, p 0.001); Q4–Q8 0.260 (null median 0.003, p 0.001); Q8–Q10 0.249 (null median -0.006, p 0.002)",

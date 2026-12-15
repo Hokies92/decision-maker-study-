@@ -1,0 +1,18 @@
+output_id,metric,value,note
+L20261214-01,pairs,60,"level pairs × 5 stages within combined, IT and business levels (usable groups only)"
+L20261214-01,credible_pairs,15,D-LEVEL S5_1 C-level>Director 1.000; D-LEVEL S5_5 C-level>Director 0.989; D-LEVEL S5_1 C-level>Manager 1.000; D-LEVEL S5_4 C-level>Manager 0.993; D-LEVEL S5_5 C-level>Manager 1.000; D-LEVEL S5_1 Vice president>Director 0.992; D-LEVEL S5_1 Vice president>Manager 0.999; D-LEVEL S5_5 Vice president>Manager 0.990; D-LEVEL S5_4 Director>Manager 0.993; D-LEVEL-IT S5_1 C-level>Director 0.999; D-LEVEL-IT S5_5 C-level>Director 0.988; D-LEVEL-IT S5_1 C-level>Manager 1.000; D-LEVEL-IT S5_4 C-level>Manager 0.982; D-LEVEL-IT S5_5 C-level>Manager 0.999; D-LEVEL-BUS S5_5 Vice president>Manager 0.991
+L20261214-01,credible_pairs_combined,9,of 30 in the combined level dimension
+L20261214-01,authorizers,207,published base of 'Authorizing purchases'; level counts reconstructed sum to 207
+L20261214-01,authorizers_by_level,C-level 38; Vice president 28; Director 103; Manager 38,counts reconstructed as round(share × n)
+L20261214-01,authorizers_c_level_share,0.1836,"Beta(1,1) posterior 95%: 0.137 to 0.242"
+L20261214-01,authorizers_below_c_level,169,of 207: 0.816
+L20261214-01,authorizing_by_level,C-level 0.731; Vice president 0.667; Director 0.682; Manager 0.514,S5_4 'Authorizing purchases'
+L20261214-01,budgets_by_level,C-level 0.981; Vice president 0.929; Director 0.762; Manager 0.676,S5_1 'Setting or managing budgets'
+L20261214-01,choosing_by_level,C-level 0.808; Vice president 0.810; Director 0.828; Manager 0.743,S5_3 'Choosing/recommending vendors'
+L20261214-01,requirements_by_level,C-level 0.692; Vice president 0.690; Director 0.722; Manager 0.703,S5_2 'Requirements definition'
+L20261214-01,rfp_by_level,C-level 0.635; Vice president 0.548; Director 0.450; Manager 0.324,S5_5 'RFP management'
+L20261214-01,c_vs_director_authorizing,C-level 0.731 vs Director 0.682: P(higher) 0.729,
+L20261214-01,director_vs_manager_authorizing,Director 0.682 vs Manager 0.513: P(higher) 0.993,
+L20261214-01,c_vs_director_budgets,C-level 0.981 vs Director 0.762: P(higher) 1.000,
+L20261214-01,c_vs_director_choosing,C-level 0.808 vs Director 0.828: P(higher) 0.343,
+L20261214-01,not_compared,IT Vice president (12); business C-level (18),"shown, never compared (R05)"
