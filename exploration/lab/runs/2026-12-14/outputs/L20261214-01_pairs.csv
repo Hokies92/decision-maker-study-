@@ -1,0 +1,61 @@
+combo_id,dimension,higher_level,lower_level,item,share_higher_level,share_lower_level,p_higher_level_greater,credible
+BY02:S5_1,D-LEVEL,C-level,Vice president,S5_1,0.9808,0.9286,0.8772,unsettled
+BY02:S5_2,D-LEVEL,C-level,Vice president,S5_2,0.6923,0.6905,0.5122,unsettled
+BY02:S5_3,D-LEVEL,C-level,Vice president,S5_3,0.8077,0.8095,0.5001,unsettled
+BY02:S5_4,D-LEVEL,C-level,Vice president,S5_4,0.7308,0.6667,0.7506,unsettled
+BY02:S5_5,D-LEVEL,C-level,Vice president,S5_5,0.6346,0.5476,0.802,unsettled
+BY02:S5_1,D-LEVEL,C-level,Director,S5_1,0.9808,0.7616,0.9999,higher level more
+BY02:S5_2,D-LEVEL,C-level,Director,S5_2,0.6923,0.7219,0.3269,unsettled
+BY02:S5_3,D-LEVEL,C-level,Director,S5_3,0.8077,0.8278,0.3427,unsettled
+BY02:S5_4,D-LEVEL,C-level,Director,S5_4,0.7308,0.6821,0.7294,unsettled
+BY02:S5_5,D-LEVEL,C-level,Director,S5_5,0.6346,0.4503,0.9888,higher level more
+BY02:S5_1,D-LEVEL,C-level,Manager,S5_1,0.9808,0.6757,1.0,higher level more
+BY02:S5_2,D-LEVEL,C-level,Manager,S5_2,0.6923,0.7027,0.4438,unsettled
+BY02:S5_3,D-LEVEL,C-level,Manager,S5_3,0.8077,0.7432,0.7914,unsettled
+BY02:S5_4,D-LEVEL,C-level,Manager,S5_4,0.7308,0.5135,0.9928,higher level more
+BY02:S5_5,D-LEVEL,C-level,Manager,S5_5,0.6346,0.3243,0.9997,higher level more
+BY02:S5_1,D-LEVEL,Vice president,Director,S5_1,0.9286,0.7616,0.9924,higher level more
+BY02:S5_2,D-LEVEL,Vice president,Director,S5_2,0.6905,0.7219,0.3259,unsettled
+BY02:S5_3,D-LEVEL,Vice president,Director,S5_3,0.8095,0.8278,0.3538,unsettled
+BY02:S5_4,D-LEVEL,Vice president,Director,S5_4,0.6667,0.6821,0.4068,unsettled
+BY02:S5_5,D-LEVEL,Vice president,Director,S5_5,0.5476,0.4503,0.8668,unsettled
+BY02:S5_1,D-LEVEL,Vice president,Manager,S5_1,0.9286,0.6757,0.9993,higher level more
+BY02:S5_2,D-LEVEL,Vice president,Manager,S5_2,0.6905,0.7027,0.4343,unsettled
+BY02:S5_3,D-LEVEL,Vice president,Manager,S5_3,0.8095,0.7432,0.7765,unsettled
+BY02:S5_4,D-LEVEL,Vice president,Manager,S5_4,0.6667,0.5135,0.9433,unsettled
+BY02:S5_5,D-LEVEL,Vice president,Manager,S5_5,0.5476,0.3243,0.9902,higher level more
+BY02:S5_1,D-LEVEL,Director,Manager,S5_1,0.7616,0.6757,0.9158,unsettled
+BY02:S5_2,D-LEVEL,Director,Manager,S5_2,0.7219,0.7027,0.6279,unsettled
+BY02:S5_3,D-LEVEL,Director,Manager,S5_3,0.8278,0.7432,0.933,unsettled
+BY02:S5_4,D-LEVEL,Director,Manager,S5_4,0.6821,0.5135,0.9927,higher level more
+BY02:S5_5,D-LEVEL,Director,Manager,S5_5,0.4503,0.3243,0.9637,unsettled
+BY02:S5_1,D-LEVEL-IT,C-level,Director,S5_1,0.9706,0.7286,0.9989,higher level more
+BY02:S5_2,D-LEVEL-IT,C-level,Director,S5_2,0.7353,0.7714,0.3264,unsettled
+BY02:S5_3,D-LEVEL-IT,C-level,Director,S5_3,0.8824,0.8714,0.5192,unsettled
+BY02:S5_4,D-LEVEL-IT,C-level,Director,S5_4,0.7353,0.6429,0.8162,unsettled
+BY02:S5_5,D-LEVEL-IT,C-level,Director,S5_5,0.7353,0.5,0.9883,higher level more
+BY02:S5_1,D-LEVEL-IT,C-level,Manager,S5_1,0.9706,0.6136,0.9999,higher level more
+BY02:S5_2,D-LEVEL-IT,C-level,Manager,S5_2,0.7353,0.7045,0.6085,unsettled
+BY02:S5_3,D-LEVEL-IT,C-level,Manager,S5_3,0.8824,0.7727,0.8841,unsettled
+BY02:S5_4,D-LEVEL-IT,C-level,Manager,S5_4,0.7353,0.5,0.9815,higher level more
+BY02:S5_5,D-LEVEL-IT,C-level,Manager,S5_5,0.7353,0.3864,0.9989,higher level more
+BY02:S5_1,D-LEVEL-IT,Director,Manager,S5_1,0.7286,0.6136,0.9004,unsettled
+BY02:S5_2,D-LEVEL-IT,Director,Manager,S5_2,0.7714,0.7045,0.7918,unsettled
+BY02:S5_3,D-LEVEL-IT,Director,Manager,S5_3,0.8714,0.7727,0.9155,unsettled
+BY02:S5_4,D-LEVEL-IT,Director,Manager,S5_4,0.6429,0.5,0.9331,unsettled
+BY02:S5_5,D-LEVEL-IT,Director,Manager,S5_5,0.5,0.3864,0.8793,unsettled
+BY02:S5_1,D-LEVEL-BUS,Vice president,Director,S5_1,0.9333,0.7901,0.9572,unsettled
+BY02:S5_2,D-LEVEL-BUS,Vice president,Director,S5_2,0.7,0.679,0.5626,unsettled
+BY02:S5_3,D-LEVEL-BUS,Vice president,Director,S5_3,0.7667,0.7901,0.3652,unsettled
+BY02:S5_4,D-LEVEL-BUS,Vice president,Director,S5_4,0.6333,0.716,0.1925,unsettled
+BY02:S5_5,D-LEVEL-BUS,Vice president,Director,S5_5,0.5333,0.4074,0.8811,unsettled
+BY02:S5_1,D-LEVEL-BUS,Vice president,Manager,S5_1,0.9333,0.7667,0.9597,unsettled
+BY02:S5_2,D-LEVEL-BUS,Vice president,Manager,S5_2,0.7,0.7,0.5,unsettled
+BY02:S5_3,D-LEVEL-BUS,Vice president,Manager,S5_3,0.7667,0.7,0.715,unsettled
+BY02:S5_4,D-LEVEL-BUS,Vice president,Manager,S5_4,0.6333,0.5333,0.7798,unsettled
+BY02:S5_5,D-LEVEL-BUS,Vice president,Manager,S5_5,0.5333,0.2333,0.991,higher level more
+BY02:S5_1,D-LEVEL-BUS,Director,Manager,S5_1,0.7901,0.7667,0.6348,unsettled
+BY02:S5_2,D-LEVEL-BUS,Director,Manager,S5_2,0.679,0.7,0.4374,unsettled
+BY02:S5_3,D-LEVEL-BUS,Director,Manager,S5_3,0.7901,0.7,0.8495,unsettled
+BY02:S5_4,D-LEVEL-BUS,Director,Manager,S5_4,0.716,0.5333,0.9642,unsettled
+BY02:S5_5,D-LEVEL-BUS,Director,Manager,S5_5,0.4074,0.2333,0.952,unsettled

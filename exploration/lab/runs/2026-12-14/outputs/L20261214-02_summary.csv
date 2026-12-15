@@ -1,0 +1,11 @@
+output_id,metric,value,note
+L20261214-02,pairs,2,the two CM04 combinations the engine holds for Q11 × Q8
+L20261214-02,groups,39,"n >= 25, 11 non-overlapping dimensions"
+L20261214-02,issues,-0.129,Q11_3 × Q8_5: one-sided p (negative) 0.0949; two-sided 0.4705; BH 0.8378; null 95% -0.229 to +0.372
+L20261214-02,role,-0.039,Q11_5 × Q8_4: one-sided p (negative) 0.3682; two-sided 0.8378; BH 0.8378; null 95% -0.316 to +0.394
+L20261214-02,both_negative,True,
+L20261214-02,one_sided_below_05,0,of 2
+L20261214-02,range_valued_issues,0.441 to 0.767,"Q11_3 selected, across groups"
+L20261214-02,range_received_issues,0.100 to 0.370,"Q8_5 'Frequently', across groups"
+L20261214-02,range_valued_role,0.229 to 0.444,Q11_5 selected
+L20261214-02,range_received_role,0.077 to 0.407,Q8_4 'Frequently'

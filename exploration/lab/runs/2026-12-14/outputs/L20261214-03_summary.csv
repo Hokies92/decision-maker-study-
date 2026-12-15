@@ -1,0 +1,10 @@
+output_id,metric,value,note
+L20261214-03,items,20,"Q8_1–Q8_7, Q9 (Agree); Q12_1–Q12_9, Q14, Q17 (Vision); Q18 (Case)"
+L20261214-03,vp_all,53 of 60 lean worse,merged p: 2×mean 0.3523; e×GM 0.1576; Bonferroni 0.0246; Cauchy (sensitivity) 0.0064
+L20261214-03,vp_valid_merged_p,0.0246,smallest valid merger; × 3 for having chosen the smallest = 0.0738
+L20261214-03,vp_by_partner,"vs C-level 19/20, e×GM 0.0786; vs Director 17/20, e×GM 0.3578; vs Manager 17/20, e×GM 0.139",
+L20261214-03,vp_by_gate,"gate Agree 21/24, e×GM 0.1691; gate Vision 30/33, e×GM 0.1422; gate Case 2/3, e×GM 0.2764",
+L20261214-03,bus_vp_all,31 of 40 lean worse,merged p: 2×mean 0.5081; e×GM 0.3074; Bonferroni 0.0308
+L20261214-03,control_levels,C-level 10/60 (valid merged p 1.0); Vice president 53/60 (valid merged p 0.0246); Director 34/60 (valid merged p 0.0438); Manager 23/60 (valid merged p 0.156),each level as focal group against the rest of the combined dimension
+L20261214-03,control_it,IT C-level 3/40 (valid merged p 1.0); IT director 32/40 (valid merged p 0.0012); IT manager 25/40 (valid merged p 0.1752),IT vice presidents (12) not compared
+L20261214-03,vp_lowest_item_p,Q12_7 vs Manager 0.0004; Q12_6 vs Manager 0.0004; Q12_6 vs C-level 0.0006; Q12_7 vs C-level 0.0014,"one-sided, worse direction"

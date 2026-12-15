@@ -1,0 +1,12 @@
+output_id,metric,value,note
+L20261214-04,items,20,received 8; done 12
+L20261214-04,all_319_received,Q8_1 0.314 (P 0.000); Q8_2 0.464 (P 0.799); Q8_3 0.552 (P 1.000); Q8_4 0.552 (P 1.000); Q8_5 0.630 (P 1.000); Q8_6 0.558 (P 1.000); Q8_7 0.571 (P 1.000); Q9 0.611 (P 1.000),share 'Occasionally' (P it is the largest answer)
+L20261214-04,all_319_done,Q3_1 0.360 (P 0.256); Q3_2 0.395 (P 0.978); Q3_3 0.335 (P 0.000); Q3_4 0.254 (P 0.003); Q3_5 0.116 (P 0.000); Q3_6 0.370 (P 0.963); Q4_1 0.596 (P 1.000); Q4_2 0.586 (P 1.000); Q4_3 0.589 (P 1.000); Q4_4 0.461 (P 0.454); Q10 0.649 (P 1.000); Q16 0.586 (P 1.000),
+L20261214-04,all_319_received_credibly_modal,6,of 8
+L20261214-04,all_319_done_credibly_modal,6,of 12
+L20261214-04,groups_received,172 of 312 item × group cells credibly modal; 24 credibly not; 116 unsettled,39 groups
+L20261214-04,groups_done,164 of 468 item × group cells credibly modal; 79 credibly not; 225 unsettled,39 groups
+L20261214-04,received_not_modal_cells,"Q8_1 ITDM (Frequently); Q8_1 BDM (Frequently); Q8_1 Director (Frequently); Q8_1 Vice president (Frequently); Q8_1 Director (Frequently); Q8_1 Director (Frequently); Q8_1 $5 billion to $9.9 billion (Frequently); Q8_1 $10 billion or greater (Frequently); Q8_1 20,000+ employees (Frequently); Q8_1 France (Frequently); Q8_1 United States (Frequently); Q8_1 North America (Frequently); Q8_1 Europe (Frequently); Q8_1 Between once a quarter or once a month (Frequently); Q8_1 Between once a month and once a week (Frequently); Q8_1 Once a week or more often (Frequently); Q8_1 Exclusively consumers (Frequently); Q8_1 Mostly consumers, but some businesses (Frequently); Q8_1 Mostly businesses (Frequently); Q8_1 Exclusively businesses (Frequently); Q8_1 Retail and Wholesale Trade (Frequently); Q8_1 Finance and Insurance (Frequently); Q8_1 Manufacturing and HighTech (Frequently); Q8_2 Germany (Frequently)",
+L20261214-04,items_modal_in_every_group,none,
+L20261214-04,items_modal_in_no_group,Q3_1; Q3_3; Q3_4; Q3_5; Q8_1,
+L20261214-04,frequently_modal_all_319,Q8_1 (P 1.000); Q3_1 (P 0.744); Q3_3 (P 1.000); Q4_4 (P 0.546),items where 'Frequently' is more likely than not the largest answer

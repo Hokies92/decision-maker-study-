@@ -1,0 +1,410 @@
+concept_id,extent_size,intent_size,extent,intent,emerging_in_extent
+K01,46,0,PT01; PT02; PT03; PT04; PT05; PT07; PT08; PT09; PT10; PT11; PT12; PT13; PT14; PT15; PT16; PT17; PT18; PT19; PT20; PT21; PT22; PT23; PT24; PT25; PT26; PT27; PT28; PT29; PT30; PT31; PT32; PT33; PT34; PT35; PT36; PT37; PT38; PT39; PT40; PT41; PT42; PT43; PT44; PT45; PT46; PT47,,13
+K02,32,1,PT01; PT02; PT03; PT04; PT05; PT07; PT10; PT11; PT12; PT13; PT15; PT16; PT18; PT19; PT21; PT23; PT24; PT26; PT28; PT29; PT30; PT31; PT32; PT34; PT35; PT36; PT37; PT39; PT41; PT42; PT43; PT45,form:structured,13
+K03,31,1,PT01; PT02; PT03; PT05; PT07; PT08; PT09; PT10; PT11; PT13; PT14; PT16; PT17; PT18; PT19; PT22; PT23; PT26; PT28; PT29; PT30; PT31; PT32; PT34; PT37; PT40; PT41; PT42; PT44; PT46; PT47,op:inversion,9
+K04,31,1,PT01; PT02; PT04; PT05; PT07; PT10; PT11; PT12; PT13; PT16; PT17; PT18; PT19; PT20; PT21; PT23; PT24; PT25; PT26; PT28; PT29; PT30; PT31; PT32; PT33; PT34; PT35; PT36; PT43; PT44; PT45,op:rotation,11
+K05,30,1,PT01; PT02; PT04; PT05; PT07; PT10; PT11; PT12; PT13; PT15; PT16; PT17; PT18; PT19; PT20; PT21; PT23; PT24; PT25; PT26; PT29; PT30; PT32; PT34; PT35; PT36; PT39; PT42; PT43; PT45,line:cohort,12
+K06,27,2,PT01; PT02; PT04; PT05; PT07; PT10; PT11; PT12; PT13; PT15; PT16; PT18; PT19; PT21; PT23; PT24; PT26; PT29; PT30; PT32; PT34; PT35; PT36; PT39; PT42; PT43; PT45,form:structured; line:cohort,12
+K07,27,2,PT01; PT02; PT04; PT05; PT07; PT10; PT11; PT12; PT13; PT16; PT17; PT18; PT19; PT20; PT21; PT23; PT24; PT25; PT26; PT29; PT30; PT32; PT34; PT35; PT36; PT43; PT45,op:rotation; line:cohort,11
+K08,26,2,PT01; PT02; PT04; PT05; PT07; PT10; PT11; PT12; PT13; PT16; PT18; PT19; PT21; PT23; PT24; PT26; PT28; PT29; PT30; PT31; PT32; PT34; PT35; PT36; PT43; PT45,op:rotation; form:structured,11
+K09,24,3,PT01; PT02; PT04; PT05; PT07; PT10; PT11; PT12; PT13; PT16; PT18; PT19; PT21; PT23; PT24; PT26; PT29; PT30; PT32; PT34; PT35; PT36; PT43; PT45,op:rotation; form:structured; line:cohort,11
+K10,24,1,PT01; PT02; PT05; PT07; PT08; PT09; PT10; PT11; PT13; PT16; PT17; PT18; PT19; PT20; PT22; PT23; PT25; PT28; PT31; PT37; PT41; PT44; PT46; PT47,line:vendor-vs-decision-maker,7
+K11,23,1,PT01; PT02; PT03; PT05; PT07; PT08; PT10; PT12; PT13; PT15; PT17; PT18; PT21; PT29; PT30; PT32; PT34; PT35; PT36; PT39; PT41; PT43; PT45,line:gates,10
+K12,23,1,PT01; PT02; PT03; PT04; PT07; PT08; PT10; PT12; PT13; PT14; PT15; PT17; PT18; PT20; PT29; PT30; PT32; PT34; PT39; PT41; PT42; PT43; PT45,op:translation,10
+K13,22,2,PT01; PT02; PT03; PT04; PT07; PT11; PT12; PT13; PT15; PT26; PT28; PT29; PT30; PT31; PT34; PT35; PT36; PT37; PT39; PT41; PT43; PT45,form:structured; gate:Vision,11
+K14,22,2,PT01; PT02; PT03; PT05; PT07; PT10; PT11; PT13; PT16; PT18; PT19; PT23; PT26; PT28; PT29; PT30; PT31; PT32; PT34; PT37; PT41; PT42,op:inversion; form:structured,9
+K15,22,2,PT01; PT02; PT05; PT07; PT08; PT09; PT10; PT11; PT13; PT16; PT17; PT18; PT19; PT22; PT23; PT28; PT31; PT37; PT41; PT44; PT46; PT47,op:inversion; line:vendor-vs-decision-maker,7
+K16,22,1,PT01; PT02; PT03; PT05; PT07; PT08; PT11; PT12; PT14; PT17; PT20; PT21; PT24; PT25; PT26; PT27; PT29; PT32; PT35; PT38; PT44; PT46,op:mirror,8
+K17,21,2,PT01; PT02; PT03; PT05; PT07; PT10; PT12; PT13; PT15; PT18; PT21; PT29; PT30; PT32; PT34; PT35; PT36; PT39; PT41; PT43; PT45,form:structured; line:gates,10
+K18,20,2,PT01; PT02; PT05; PT07; PT10; PT12; PT13; PT15; PT17; PT18; PT21; PT29; PT30; PT32; PT34; PT35; PT36; PT39; PT43; PT45,line:cohort; line:gates,9
+K19,20,2,PT01; PT02; PT05; PT07; PT10; PT11; PT13; PT16; PT17; PT18; PT19; PT23; PT26; PT28; PT29; PT30; PT31; PT32; PT34; PT44,op:inversion; op:rotation,8
+K20,19,3,PT01; PT02; PT05; PT07; PT10; PT12; PT13; PT15; PT18; PT21; PT29; PT30; PT32; PT34; PT35; PT36; PT39; PT43; PT45,form:structured; line:cohort; line:gates,9
+K21,19,2,PT01; PT02; PT07; PT10; PT11; PT12; PT13; PT15; PT23; PT28; PT29; PT30; PT31; PT34; PT35; PT36; PT41; PT43; PT45,form:structured; gate:Agree,11
+K22,19,2,PT01; PT02; PT03; PT04; PT07; PT10; PT12; PT13; PT15; PT18; PT29; PT30; PT32; PT34; PT39; PT41; PT42; PT43; PT45,op:translation; form:structured,10
+K23,19,2,PT01; PT02; PT04; PT07; PT10; PT12; PT13; PT15; PT17; PT18; PT20; PT29; PT30; PT32; PT34; PT39; PT42; PT43; PT45,op:translation; line:cohort,9
+K24,19,2,PT01; PT02; PT03; PT07; PT08; PT10; PT12; PT13; PT15; PT17; PT18; PT29; PT30; PT32; PT34; PT39; PT41; PT43; PT45,op:translation; line:gates,9
+K25,18,3,PT01; PT02; PT05; PT07; PT10; PT11; PT13; PT16; PT18; PT19; PT23; PT26; PT28; PT29; PT30; PT31; PT32; PT34,op:inversion; op:rotation; form:structured,8
+K26,18,3,PT01; PT02; PT05; PT07; PT10; PT12; PT13; PT17; PT18; PT21; PT29; PT30; PT32; PT34; PT35; PT36; PT43; PT45,op:rotation; line:cohort; line:gates,8
+K27,18,2,PT01; PT02; PT05; PT07; PT10; PT11; PT13; PT16; PT17; PT18; PT19; PT23; PT26; PT29; PT30; PT32; PT34; PT42,op:inversion; line:cohort,8
+K28,17,4,PT01; PT02; PT05; PT07; PT10; PT12; PT13; PT18; PT21; PT29; PT30; PT32; PT34; PT35; PT36; PT43; PT45,op:rotation; form:structured; line:cohort; line:gates,8
+K29,17,3,PT01; PT02; PT07; PT11; PT12; PT13; PT15; PT28; PT29; PT30; PT31; PT34; PT35; PT36; PT41; PT43; PT45,form:structured; gate:Agree; gate:Vision,9
+K30,17,3,PT01; PT02; PT04; PT07; PT11; PT12; PT13; PT15; PT26; PT29; PT30; PT34; PT35; PT36; PT39; PT43; PT45,form:structured; gate:Vision; line:cohort,10
+K31,17,3,PT01; PT02; PT05; PT07; PT10; PT11; PT13; PT16; PT18; PT19; PT23; PT26; PT29; PT30; PT32; PT34; PT42,op:inversion; form:structured; line:cohort,8
+K32,17,3,PT01; PT02; PT05; PT07; PT10; PT11; PT13; PT16; PT17; PT18; PT19; PT23; PT26; PT29; PT30; PT32; PT34,op:inversion; op:rotation; line:cohort,8
+K33,17,3,PT01; PT02; PT07; PT10; PT11; PT12; PT13; PT23; PT28; PT29; PT30; PT31; PT34; PT35; PT36; PT43; PT45,op:rotation; form:structured; gate:Agree,10
+K34,17,3,PT01; PT02; PT04; PT07; PT11; PT12; PT13; PT26; PT28; PT29; PT30; PT31; PT34; PT35; PT36; PT43; PT45,op:rotation; form:structured; gate:Vision,9
+K35,17,3,PT01; PT02; PT04; PT07; PT10; PT12; PT13; PT15; PT18; PT29; PT30; PT32; PT34; PT39; PT42; PT43; PT45,op:translation; form:structured; line:cohort,9
+K36,17,3,PT01; PT02; PT03; PT07; PT10; PT12; PT13; PT15; PT18; PT29; PT30; PT32; PT34; PT39; PT41; PT43; PT45,op:translation; form:structured; line:gates,9
+K37,17,2,PT01; PT02; PT05; PT07; PT10; PT11; PT13; PT16; PT17; PT18; PT19; PT20; PT23; PT25; PT28; PT31; PT44,op:rotation; line:vendor-vs-decision-maker,7
+K38,16,4,PT01; PT02; PT05; PT07; PT10; PT11; PT13; PT16; PT18; PT19; PT23; PT26; PT29; PT30; PT32; PT34,op:inversion; op:rotation; form:structured; line:cohort,8
+K39,16,3,PT01; PT02; PT07; PT10; PT11; PT12; PT13; PT15; PT23; PT29; PT30; PT34; PT35; PT36; PT43; PT45,form:structured; gate:Agree; line:cohort,11
+K40,16,3,PT01; PT02; PT03; PT07; PT12; PT13; PT15; PT29; PT30; PT34; PT35; PT36; PT39; PT41; PT43; PT45,form:structured; gate:Vision; line:gates,9
+K41,16,3,PT01; PT02; PT04; PT07; PT10; PT12; PT13; PT17; PT18; PT20; PT29; PT30; PT32; PT34; PT43; PT45,op:rotation; op:translation; line:cohort,8
+K42,16,3,PT01; PT02; PT07; PT10; PT12; PT13; PT15; PT17; PT18; PT29; PT30; PT32; PT34; PT39; PT43; PT45,op:translation; line:cohort; line:gates,8
+K43,16,2,PT01; PT02; PT03; PT07; PT08; PT10; PT13; PT14; PT17; PT18; PT29; PT30; PT32; PT34; PT41; PT42,op:inversion; op:translation,7
+K44,16,2,PT01; PT02; PT05; PT07; PT11; PT12; PT17; PT20; PT21; PT24; PT25; PT26; PT29; PT32; PT35; PT44,op:mirror; op:rotation,7
+K45,16,1,PT08; PT09; PT14; PT17; PT20; PT22; PT25; PT27; PT33; PT34; PT38; PT40; PT41; PT44; PT46; PT47,gate:written,0
+K46,15,4,PT01; PT02; PT07; PT11; PT12; PT13; PT28; PT29; PT30; PT31; PT34; PT35; PT36; PT43; PT45,op:rotation; form:structured; gate:Agree; gate:Vision,8
+K47,15,4,PT01; PT02; PT07; PT10; PT11; PT12; PT13; PT23; PT29; PT30; PT34; PT35; PT36; PT43; PT45,op:rotation; form:structured; gate:Agree; line:cohort,10
+K48,15,4,PT01; PT02; PT04; PT07; PT11; PT12; PT13; PT26; PT29; PT30; PT34; PT35; PT36; PT43; PT45,op:rotation; form:structured; gate:Vision; line:cohort,9
+K49,15,4,PT01; PT02; PT07; PT10; PT12; PT13; PT15; PT18; PT29; PT30; PT32; PT34; PT39; PT43; PT45,op:translation; form:structured; line:cohort; line:gates,8
+K50,15,3,PT01; PT02; PT07; PT10; PT12; PT13; PT15; PT29; PT30; PT34; PT35; PT36; PT41; PT43; PT45,form:structured; gate:Agree; line:gates,9
+K51,15,3,PT01; PT02; PT05; PT07; PT10; PT11; PT13; PT16; PT18; PT19; PT23; PT28; PT31; PT37; PT41,op:inversion; form:structured; line:vendor-vs-decision-maker,7
+K52,15,3,PT01; PT02; PT05; PT07; PT10; PT11; PT13; PT16; PT17; PT18; PT19; PT23; PT28; PT31; PT44,op:inversion; op:rotation; line:vendor-vs-decision-maker,7
+K53,15,3,PT01; PT02; PT05; PT07; PT11; PT12; PT17; PT20; PT21; PT24; PT25; PT26; PT29; PT32; PT35,op:mirror; op:rotation; line:cohort,7
+K54,15,3,PT01; PT02; PT03; PT04; PT07; PT12; PT13; PT15; PT29; PT30; PT34; PT39; PT41; PT43; PT45,op:translation; form:structured; gate:Vision,9
+K55,15,2,PT02; PT05; PT07; PT10; PT12; PT13; PT19; PT23; PT24; PT28; PT30; PT32; PT34; PT41; PT45,form:structured; gate:Access,6
+K56,15,2,PT01; PT02; PT03; PT05; PT07; PT08; PT10; PT13; PT17; PT18; PT29; PT30; PT32; PT34; PT41,op:inversion; line:gates,7
+K57,14,4,PT01; PT02; PT07; PT11; PT12; PT13; PT15; PT29; PT30; PT34; PT35; PT36; PT43; PT45,form:structured; gate:Agree; gate:Vision; line:cohort,9
+K58,14,4,PT01; PT02; PT07; PT12; PT13; PT15; PT29; PT30; PT34; PT35; PT36; PT41; PT43; PT45,form:structured; gate:Agree; gate:Vision; line:gates,8
+K59,14,4,PT01; PT02; PT07; PT10; PT12; PT13; PT15; PT29; PT30; PT34; PT35; PT36; PT43; PT45,form:structured; gate:Agree; line:cohort; line:gates,9
+K60,14,4,PT01; PT02; PT07; PT12; PT13; PT15; PT29; PT30; PT34; PT35; PT36; PT39; PT43; PT45,form:structured; gate:Vision; line:cohort; line:gates,8
+K61,14,4,PT01; PT02; PT04; PT07; PT10; PT12; PT13; PT18; PT29; PT30; PT32; PT34; PT43; PT45,op:rotation; op:translation; form:structured; line:cohort,8
+K62,14,4,PT01; PT02; PT07; PT10; PT12; PT13; PT17; PT18; PT29; PT30; PT32; PT34; PT43; PT45,op:rotation; op:translation; line:cohort; line:gates,7
+K63,14,4,PT01; PT02; PT03; PT07; PT12; PT13; PT15; PT29; PT30; PT34; PT39; PT41; PT43; PT45,op:translation; form:structured; gate:Vision; line:gates,8
+K64,14,3,PT01; PT02; PT03; PT07; PT11; PT13; PT26; PT28; PT29; PT30; PT31; PT34; PT37; PT41,op:inversion; form:structured; gate:Vision,7
+K65,14,3,PT01; PT02; PT03; PT07; PT08; PT10; PT13; PT17; PT18; PT29; PT30; PT32; PT34; PT41,op:inversion; op:translation; line:gates,7
+K66,14,3,PT02; PT05; PT07; PT10; PT12; PT13; PT19; PT23; PT24; PT28; PT30; PT32; PT34; PT45,op:rotation; form:structured; gate:Access,6
+K67,14,3,PT01; PT02; PT05; PT07; PT10; PT11; PT13; PT16; PT17; PT18; PT19; PT20; PT23; PT25,op:rotation; line:cohort; line:vendor-vs-decision-maker,7
+K68,14,2,PT02; PT03; PT04; PT07; PT15; PT16; PT21; PT28; PT30; PT34; PT39; PT41; PT43; PT45,form:structured; gate:Case,5
+K69,14,2,PT08; PT09; PT14; PT17; PT20; PT22; PT25; PT27; PT33; PT38; PT40; PT44; PT46; PT47,form:written; gate:written,0
+K70,14,2,PT01; PT02; PT03; PT05; PT07; PT08; PT11; PT14; PT17; PT26; PT29; PT32; PT44; PT46,op:inversion; op:mirror,6
+K71,13,5,PT01; PT02; PT07; PT12; PT13; PT15; PT29; PT30; PT34; PT35; PT36; PT43; PT45,form:structured; gate:Agree; gate:Vision; line:cohort; line:gates,8
+K72,13,5,PT01; PT02; PT07; PT11; PT12; PT13; PT29; PT30; PT34; PT35; PT36; PT43; PT45,op:rotation; form:structured; gate:Agree; gate:Vision; line:cohort,8
+K73,13,5,PT01; PT02; PT07; PT10; PT12; PT13; PT29; PT30; PT34; PT35; PT36; PT43; PT45,op:rotation; form:structured; gate:Agree; line:cohort; line:gates,8
+K74,13,5,PT01; PT02; PT07; PT10; PT12; PT13; PT18; PT29; PT30; PT32; PT34; PT43; PT45,op:rotation; op:translation; form:structured; line:cohort; line:gates,7
+K75,13,4,PT01; PT02; PT05; PT07; PT10; PT11; PT13; PT16; PT18; PT19; PT23; PT28; PT31,op:inversion; op:rotation; form:structured; line:vendor-vs-decision-maker,7
+K76,13,4,PT02; PT05; PT07; PT10; PT12; PT13; PT19; PT23; PT24; PT30; PT32; PT34; PT45,op:rotation; form:structured; gate:Access; line:cohort,6
+K77,13,4,PT01; PT02; PT07; PT10; PT12; PT13; PT15; PT29; PT30; PT34; PT41; PT43; PT45,op:translation; form:structured; gate:Agree; line:gates,8
+K78,13,4,PT01; PT02; PT04; PT07; PT12; PT13; PT15; PT29; PT30; PT34; PT39; PT43; PT45,op:translation; form:structured; gate:Vision; line:cohort,8
+K79,13,3,PT01; PT02; PT07; PT10; PT11; PT13; PT23; PT28; PT29; PT30; PT31; PT34; PT41,op:inversion; form:structured; gate:Agree,8
+K80,13,3,PT01; PT02; PT03; PT05; PT07; PT10; PT13; PT18; PT29; PT30; PT32; PT34; PT41,op:inversion; form:structured; line:gates,7
+K81,13,3,PT01; PT02; PT03; PT07; PT10; PT13; PT18; PT29; PT30; PT32; PT34; PT41; PT42,op:inversion; op:translation; form:structured,7
+K82,13,2,PT01; PT02; PT03; PT05; PT07; PT11; PT12; PT21; PT24; PT26; PT29; PT32; PT35,op:mirror; form:structured,8
+K83,12,6,PT01; PT02; PT07; PT12; PT13; PT29; PT30; PT34; PT35; PT36; PT43; PT45,op:rotation; form:structured; gate:Agree; gate:Vision; line:cohort; line:gates,7
+K84,12,5,PT01; PT02; PT07; PT12; PT13; PT15; PT29; PT30; PT34; PT41; PT43; PT45,op:translation; form:structured; gate:Agree; gate:Vision; line:gates,7
+K85,12,5,PT01; PT02; PT07; PT10; PT12; PT13; PT15; PT29; PT30; PT34; PT43; PT45,op:translation; form:structured; gate:Agree; line:cohort; line:gates,8
+K86,12,5,PT01; PT02; PT07; PT12; PT13; PT15; PT29; PT30; PT34; PT39; PT43; PT45,op:translation; form:structured; gate:Vision; line:cohort; line:gates,7
+K87,12,4,PT01; PT02; PT07; PT10; PT11; PT13; PT23; PT28; PT29; PT30; PT31; PT34,op:inversion; op:rotation; form:structured; gate:Agree,8
+K88,12,4,PT01; PT02; PT05; PT07; PT10; PT13; PT17; PT18; PT29; PT30; PT32; PT34,op:inversion; op:rotation; line:cohort; line:gates,6
+K89,12,4,PT01; PT02; PT05; PT07; PT10; PT11; PT13; PT16; PT17; PT18; PT19; PT23,op:inversion; op:rotation; line:cohort; line:vendor-vs-decision-maker,7
+K90,12,4,PT01; PT02; PT03; PT07; PT10; PT13; PT18; PT29; PT30; PT32; PT34; PT41,op:inversion; op:translation; form:structured; line:gates,7
+K91,12,4,PT01; PT02; PT05; PT07; PT11; PT12; PT21; PT24; PT26; PT29; PT32; PT35,op:mirror; op:rotation; form:structured; line:cohort,7
+K92,12,3,PT02; PT03; PT04; PT07; PT15; PT28; PT30; PT34; PT39; PT41; PT43; PT45,form:structured; gate:Vision; gate:Case,5
+K93,12,3,PT02; PT05; PT07; PT10; PT13; PT19; PT23; PT28; PT30; PT32; PT34; PT41,op:inversion; form:structured; gate:Access,5
+K94,12,3,PT01; PT02; PT07; PT10; PT13; PT17; PT18; PT29; PT30; PT32; PT34; PT42,op:inversion; op:translation; line:cohort,6
+K95,12,2,PT01; PT02; PT03; PT05; PT07; PT08; PT12; PT17; PT21; PT29; PT32; PT35,op:mirror; line:gates,7
+K96,11,6,PT01; PT02; PT07; PT10; PT12; PT13; PT29; PT30; PT34; PT43; PT45,op:rotation; op:translation; form:structured; gate:Agree; line:cohort; line:gates,7
+K97,11,6,PT01; PT02; PT07; PT12; PT13; PT15; PT29; PT30; PT34; PT43; PT45,op:translation; form:structured; gate:Agree; gate:Vision; line:cohort; line:gates,7
+K98,11,5,PT01; PT02; PT05; PT07; PT10; PT13; PT18; PT29; PT30; PT32; PT34,op:inversion; op:rotation; form:structured; line:cohort; line:gates,6
+K99,11,5,PT01; PT02; PT05; PT07; PT10; PT11; PT13; PT16; PT18; PT19; PT23,op:inversion; op:rotation; form:structured; line:cohort; line:vendor-vs-decision-maker,7
+K100,11,5,PT01; PT02; PT07; PT10; PT13; PT17; PT18; PT29; PT30; PT32; PT34,op:inversion; op:rotation; op:translation; line:cohort; line:gates,6
+K101,11,5,PT01; PT02; PT04; PT07; PT12; PT13; PT29; PT30; PT34; PT43; PT45,op:rotation; op:translation; form:structured; gate:Vision; line:cohort,7
+K102,11,4,PT01; PT02; PT07; PT11; PT13; PT28; PT29; PT30; PT31; PT34; PT41,op:inversion; form:structured; gate:Agree; gate:Vision,6
+K103,11,4,PT02; PT05; PT07; PT10; PT13; PT19; PT23; PT28; PT30; PT32; PT34,op:inversion; op:rotation; form:structured; gate:Access,5
+K104,11,4,PT01; PT02; PT07; PT11; PT13; PT26; PT28; PT29; PT30; PT31; PT34,op:inversion; op:rotation; form:structured; gate:Vision,6
+K105,11,4,PT01; PT02; PT07; PT10; PT13; PT18; PT29; PT30; PT32; PT34; PT42,op:inversion; op:translation; form:structured; line:cohort,6
+K106,11,4,PT02; PT03; PT04; PT07; PT15; PT30; PT34; PT39; PT41; PT43; PT45,op:translation; form:structured; gate:Vision; gate:Case,5
+K107,11,3,PT02; PT07; PT10; PT12; PT13; PT23; PT28; PT30; PT34; PT41; PT45,form:structured; gate:Access; gate:Agree,6
+K108,11,3,PT02; PT05; PT07; PT10; PT12; PT13; PT30; PT32; PT34; PT41; PT45,form:structured; gate:Access; line:gates,5
+K109,11,3,PT02; PT04; PT07; PT15; PT16; PT21; PT30; PT34; PT39; PT43; PT45,form:structured; gate:Case; line:cohort,4
+K110,11,3,PT02; PT03; PT07; PT15; PT21; PT30; PT34; PT39; PT41; PT43; PT45,form:structured; gate:Case; line:gates,4
+K111,11,2,PT01; PT02; PT03; PT04; PT07; PT10; PT12; PT13; PT16; PT18; PT19,op:identity; form:structured,8
+K112,11,2,PT08; PT09; PT14; PT17; PT22; PT34; PT40; PT41; PT44; PT46; PT47,op:inversion; gate:written,0
+K113,11,2,PT01; PT02; PT05; PT07; PT08; PT11; PT17; PT20; PT25; PT44; PT46,op:mirror; line:vendor-vs-decision-maker,4
+K114,11,2,PT01; PT02; PT03; PT07; PT08; PT12; PT14; PT17; PT20; PT29; PT32,op:mirror; op:translation,6
+K115,10,7,PT01; PT02; PT07; PT12; PT13; PT29; PT30; PT34; PT43; PT45,op:rotation; op:translation; form:structured; gate:Agree; gate:Vision; line:cohort; line:gates,6
+K116,10,6,PT01; PT02; PT07; PT10; PT13; PT18; PT29; PT30; PT32; PT34,op:inversion; op:rotation; op:translation; form:structured; line:cohort; line:gates,6
+K117,10,5,PT02; PT05; PT07; PT10; PT13; PT19; PT23; PT30; PT32; PT34,op:inversion; op:rotation; form:structured; gate:Access; line:cohort,5
+K118,10,5,PT01; PT02; PT07; PT11; PT13; PT28; PT29; PT30; PT31; PT34,op:inversion; op:rotation; form:structured; gate:Agree; gate:Vision,6
+K119,10,5,PT01; PT02; PT07; PT10; PT11; PT13; PT23; PT29; PT30; PT34,op:inversion; op:rotation; form:structured; gate:Agree; line:cohort,8
+K120,10,5,PT02; PT05; PT07; PT10; PT12; PT13; PT30; PT32; PT34; PT45,op:rotation; form:structured; gate:Access; line:cohort; line:gates,5
+K121,10,5,PT02; PT03; PT07; PT15; PT30; PT34; PT39; PT41; PT43; PT45,op:translation; form:structured; gate:Vision; gate:Case; line:gates,4
+K122,10,4,PT01; PT02; PT04; PT07; PT10; PT12; PT13; PT16; PT18; PT19,op:identity; op:rotation; form:structured; line:cohort,7
+K123,10,4,PT01; PT02; PT07; PT10; PT11; PT13; PT23; PT28; PT31; PT41,op:inversion; form:structured; gate:Agree; line:vendor-vs-decision-maker,7
+K124,10,4,PT01; PT02; PT05; PT07; PT12; PT17; PT21; PT29; PT32; PT35,op:mirror; op:rotation; line:cohort; line:gates,6
+K125,10,4,PT02; PT07; PT10; PT12; PT13; PT23; PT28; PT30; PT34; PT45,op:rotation; form:structured; gate:Access; gate:Agree,6
+K126,10,4,PT02; PT07; PT10; PT12; PT13; PT30; PT32; PT34; PT41; PT45,op:translation; form:structured; gate:Access; line:gates,5
+K127,10,3,PT01; PT02; PT05; PT07; PT08; PT10; PT13; PT17; PT18; PT41,op:inversion; line:vendor-vs-decision-maker; line:gates,5
+K128,10,3,PT01; PT02; PT05; PT07; PT11; PT17; PT26; PT29; PT32; PT44,op:inversion; op:mirror; op:rotation,5
+K129,10,3,PT01; PT02; PT03; PT05; PT07; PT12; PT21; PT29; PT32; PT35,op:mirror; form:structured; line:gates,7
+K130,10,3,PT02; PT04; PT07; PT16; PT21; PT28; PT30; PT34; PT43; PT45,op:rotation; form:structured; gate:Case,3
+K131,10,2,PT08; PT09; PT17; PT20; PT22; PT25; PT41; PT44; PT46; PT47,gate:written; line:vendor-vs-decision-maker,0
+K132,10,2,PT01; PT02; PT07; PT08; PT10; PT13; PT17; PT18; PT20; PT41,op:translation; line:vendor-vs-decision-maker,5
+K133,10,1,PT03; PT08; PT14; PT17; PT20; PT25; PT27; PT33; PT44; PT46,line:best-worst,1
+K134,9,6,PT02; PT07; PT10; PT12; PT13; PT30; PT32; PT34; PT45,op:rotation; op:translation; form:structured; gate:Access; line:cohort; line:gates,5
+K135,9,5,PT01; PT02; PT07; PT10; PT11; PT13; PT23; PT28; PT31,op:inversion; op:rotation; form:structured; gate:Agree; line:vendor-vs-decision-maker,7
+K136,9,5,PT01; PT02; PT07; PT11; PT13; PT26; PT29; PT30; PT34,op:inversion; op:rotation; form:structured; gate:Vision; line:cohort,6
+K137,9,5,PT01; PT02; PT07; PT10; PT13; PT29; PT30; PT34; PT41,op:inversion; op:translation; form:structured; gate:Agree; line:gates,6
+K138,9,5,PT01; PT02; PT03; PT07; PT13; PT29; PT30; PT34; PT41,op:inversion; op:translation; form:structured; gate:Vision; line:gates,6
+K139,9,5,PT01; PT02; PT05; PT07; PT12; PT21; PT29; PT32; PT35,op:mirror; op:rotation; form:structured; line:cohort; line:gates,6
+K140,9,5,PT02; PT07; PT10; PT12; PT13; PT23; PT30; PT34; PT45,op:rotation; form:structured; gate:Access; gate:Agree; line:cohort,6
+K141,9,5,PT02; PT07; PT10; PT12; PT13; PT30; PT34; PT41; PT45,op:translation; form:structured; gate:Access; gate:Agree; line:gates,5
+K142,9,5,PT02; PT04; PT07; PT15; PT30; PT34; PT39; PT43; PT45,op:translation; form:structured; gate:Vision; gate:Case; line:cohort,4
+K143,9,4,PT02; PT07; PT12; PT13; PT28; PT30; PT34; PT41; PT45,form:structured; gate:Access; gate:Agree; gate:Vision,4
+K144,9,4,PT02; PT07; PT15; PT28; PT30; PT34; PT41; PT43; PT45,form:structured; gate:Agree; gate:Vision; gate:Case,3
+K145,9,4,PT02; PT07; PT15; PT21; PT30; PT34; PT39; PT43; PT45,form:structured; gate:Case; line:cohort; line:gates,3
+K146,9,4,PT02; PT07; PT10; PT13; PT23; PT28; PT30; PT34; PT41,op:inversion; form:structured; gate:Access; gate:Agree,5
+K147,9,4,PT02; PT05; PT07; PT10; PT13; PT30; PT32; PT34; PT41,op:inversion; form:structured; gate:Access; line:gates,4
+K148,9,4,PT02; PT05; PT07; PT10; PT13; PT19; PT23; PT28; PT41,op:inversion; form:structured; gate:Access; line:vendor-vs-decision-maker,5
+K149,9,4,PT01; PT02; PT07; PT11; PT13; PT28; PT31; PT37; PT41,op:inversion; form:structured; gate:Vision; line:vendor-vs-decision-maker,5
+K150,9,4,PT01; PT02; PT05; PT07; PT11; PT17; PT26; PT29; PT32,op:inversion; op:mirror; op:rotation; line:cohort,5
+K151,9,4,PT01; PT02; PT07; PT08; PT10; PT13; PT17; PT18; PT41,op:inversion; op:translation; line:vendor-vs-decision-maker; line:gates,5
+K152,9,4,PT02; PT04; PT07; PT16; PT21; PT30; PT34; PT43; PT45,op:rotation; form:structured; gate:Case; line:cohort,3
+K153,9,3,PT08; PT14; PT17; PT20; PT25; PT27; PT33; PT44; PT46,form:written; gate:written; line:best-worst,0
+K154,9,3,PT08; PT09; PT17; PT20; PT22; PT25; PT44; PT46; PT47,form:written; gate:written; line:vendor-vs-decision-maker,0
+K155,9,3,PT01; PT02; PT03; PT07; PT10; PT13; PT16; PT18; PT19,op:identity; op:inversion; form:structured,6
+K156,9,3,PT01; PT02; PT03; PT04; PT07; PT10; PT12; PT13; PT18,op:identity; op:translation; form:structured,8
+K157,9,3,PT08; PT09; PT14; PT17; PT22; PT40; PT44; PT46; PT47,op:inversion; form:written; gate:written,0
+K158,9,3,PT01; PT02; PT03; PT05; PT07; PT11; PT26; PT29; PT32,op:inversion; op:mirror; form:structured,6
+K159,9,3,PT01; PT02; PT03; PT05; PT07; PT08; PT17; PT29; PT32,op:inversion; op:mirror; line:gates,5
+K160,9,3,PT01; PT02; PT05; PT07; PT08; PT11; PT17; PT44; PT46,op:inversion; op:mirror; line:vendor-vs-decision-maker,4
+K161,9,3,PT01; PT02; PT03; PT07; PT08; PT14; PT17; PT29; PT32,op:inversion; op:mirror; op:translation,5
+K162,9,3,PT01; PT02; PT03; PT07; PT11; PT12; PT26; PT29; PT35,op:mirror; form:structured; gate:Vision,8
+K163,9,3,PT08; PT14; PT17; PT20; PT25; PT27; PT38; PT44; PT46,op:mirror; form:written; gate:written,0
+K164,9,3,PT01; PT02; PT05; PT07; PT11; PT17; PT20; PT25; PT44,op:mirror; op:rotation; line:vendor-vs-decision-maker,4
+K165,9,3,PT01; PT02; PT03; PT07; PT08; PT12; PT17; PT29; PT32,op:mirror; op:translation; line:gates,6
+K166,9,2,PT02; PT07; PT18; PT28; PT29; PT30; PT34; PT41; PT45,form:structured; gate:Baseline,3
+K167,9,2,PT03; PT08; PT14; PT17; PT20; PT25; PT27; PT44; PT46,op:mirror; line:best-worst,1
+K168,9,1,PT01; PT04; PT11; PT20; PT21; PT26; PT27; PT29; PT37,colour:written,4
+K169,8,7,PT01; PT02; PT07; PT10; PT13; PT29; PT30; PT34,op:inversion; op:rotation; op:translation; form:structured; gate:Agree; line:cohort; line:gates,6
+K170,8,7,PT02; PT07; PT10; PT12; PT13; PT30; PT34; PT45,op:rotation; op:translation; form:structured; gate:Access; gate:Agree; line:cohort; line:gates,5
+K171,8,6,PT01; PT02; PT07; PT10; PT13; PT16; PT18; PT19,op:identity; op:inversion; op:rotation; form:structured; line:cohort; line:vendor-vs-decision-maker,5
+K172,8,6,PT02; PT05; PT07; PT10; PT13; PT30; PT32; PT34,op:inversion; op:rotation; form:structured; gate:Access; line:cohort; line:gates,4
+K173,8,6,PT01; PT02; PT07; PT11; PT13; PT29; PT30; PT34,op:inversion; op:rotation; form:structured; gate:Agree; gate:Vision; line:cohort,6
+K174,8,6,PT01; PT02; PT07; PT13; PT29; PT30; PT34; PT41,op:inversion; op:translation; form:structured; gate:Agree; gate:Vision; line:gates,5
+K175,8,6,PT02; PT07; PT12; PT13; PT30; PT34; PT41; PT45,op:translation; form:structured; gate:Access; gate:Agree; gate:Vision; line:gates,4
+K176,8,6,PT02; PT07; PT15; PT30; PT34; PT41; PT43; PT45,op:translation; form:structured; gate:Agree; gate:Vision; gate:Case; line:gates,3
+K177,8,6,PT02; PT07; PT15; PT30; PT34; PT39; PT43; PT45,op:translation; form:structured; gate:Vision; gate:Case; line:cohort; line:gates,3
+K178,8,5,PT01; PT02; PT04; PT07; PT10; PT12; PT13; PT18,op:identity; op:rotation; op:translation; form:structured; line:cohort,7
+K179,8,5,PT01; PT02; PT07; PT11; PT13; PT28; PT31; PT41,op:inversion; form:structured; gate:Agree; gate:Vision; line:vendor-vs-decision-maker,5
+K180,8,5,PT01; PT02; PT05; PT07; PT11; PT26; PT29; PT32,op:inversion; op:mirror; op:rotation; form:structured; line:cohort,5
+K181,8,5,PT02; PT07; PT10; PT13; PT23; PT28; PT30; PT34,op:inversion; op:rotation; form:structured; gate:Access; gate:Agree,5
+K182,8,5,PT02; PT05; PT07; PT10; PT13; PT19; PT23; PT28,op:inversion; op:rotation; form:structured; gate:Access; line:vendor-vs-decision-maker,5
+K183,8,5,PT01; PT02; PT05; PT07; PT10; PT13; PT17; PT18,op:inversion; op:rotation; line:cohort; line:vendor-vs-decision-maker; line:gates,5
+K184,8,5,PT02; PT07; PT10; PT13; PT30; PT32; PT34; PT41,op:inversion; op:translation; form:structured; gate:Access; line:gates,4
+K185,8,5,PT01; PT02; PT07; PT11; PT12; PT26; PT29; PT35,op:mirror; op:rotation; form:structured; gate:Vision; line:cohort,7
+K186,8,5,PT01; PT02; PT07; PT11; PT21; PT26; PT29; PT35,op:mirror; op:rotation; form:structured; line:cohort; line:valued-received,6
+K187,8,5,PT02; PT07; PT12; PT13; PT28; PT30; PT34; PT45,op:rotation; form:structured; gate:Access; gate:Agree; gate:Vision,4
+K188,8,4,PT02; PT07; PT28; PT29; PT30; PT34; PT41; PT45,form:structured; gate:Baseline; gate:Agree; gate:Vision,3
+K189,8,4,PT01; PT02; PT03; PT07; PT10; PT12; PT13; PT18,op:identity; op:translation; form:structured; line:gates,7
+K190,8,4,PT01; PT02; PT05; PT07; PT10; PT13; PT18; PT41,op:inversion; form:structured; line:vendor-vs-decision-maker; line:gates,5
+K191,8,4,PT01; PT02; PT03; PT07; PT08; PT17; PT29; PT32,op:inversion; op:mirror; op:translation; line:gates,5
+K192,8,4,PT08; PT14; PT17; PT20; PT25; PT27; PT44; PT46,op:mirror; form:written; gate:written; line:best-worst,0
+K193,8,4,PT01; PT02; PT05; PT07; PT11; PT17; PT20; PT25,op:mirror; op:rotation; line:cohort; line:vendor-vs-decision-maker,4
+K194,8,4,PT01; PT02; PT07; PT12; PT17; PT20; PT29; PT32,op:mirror; op:rotation; op:translation; line:cohort,5
+K195,8,4,PT02; PT04; PT07; PT28; PT30; PT34; PT43; PT45,op:rotation; form:structured; gate:Vision; gate:Case,3
+K196,8,4,PT01; PT02; PT07; PT10; PT13; PT17; PT18; PT20,op:rotation; op:translation; line:cohort; line:vendor-vs-decision-maker,5
+K197,8,4,PT02; PT07; PT18; PT29; PT30; PT34; PT41; PT45,op:translation; form:structured; gate:Baseline; line:gates,3
+K198,8,3,PT02; PT07; PT18; PT28; PT29; PT30; PT34; PT41,op:inversion; form:structured; gate:Baseline,3
+K199,8,3,PT02; PT03; PT07; PT16; PT28; PT30; PT34; PT41,op:inversion; form:structured; gate:Case,3
+K200,8,3,PT08; PT09; PT17; PT22; PT41; PT44; PT46; PT47,op:inversion; gate:written; line:vendor-vs-decision-maker,0
+K201,8,3,PT02; PT07; PT18; PT28; PT29; PT30; PT34; PT45,op:rotation; form:structured; gate:Baseline,3
+K202,7,8,PT01; PT02; PT07; PT13; PT29; PT30; PT34,op:inversion; op:rotation; op:translation; form:structured; gate:Agree; gate:Vision; line:cohort; line:gates,5
+K203,7,8,PT02; PT07; PT12; PT13; PT30; PT34; PT45,op:rotation; op:translation; form:structured; gate:Access; gate:Agree; gate:Vision; line:cohort; line:gates,4
+K204,7,7,PT02; PT07; PT10; PT13; PT30; PT32; PT34,op:inversion; op:rotation; op:translation; form:structured; gate:Access; line:cohort; line:gates,4
+K205,7,7,PT02; PT07; PT15; PT30; PT34; PT43; PT45,op:translation; form:structured; gate:Agree; gate:Vision; gate:Case; line:cohort; line:gates,3
+K206,7,6,PT02; PT07; PT28; PT30; PT34; PT41; PT45,form:structured; gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case,2
+K207,7,6,PT01; PT02; PT07; PT10; PT12; PT13; PT18,op:identity; op:rotation; op:translation; form:structured; line:cohort; line:gates,6
+K208,7,6,PT02; PT07; PT10; PT13; PT23; PT30; PT34,op:inversion; op:rotation; form:structured; gate:Access; gate:Agree; line:cohort,5
+K209,7,6,PT02; PT05; PT07; PT10; PT13; PT19; PT23,op:inversion; op:rotation; form:structured; gate:Access; line:cohort; line:vendor-vs-decision-maker,5
+K210,7,6,PT01; PT02; PT07; PT11; PT13; PT28; PT31,op:inversion; op:rotation; form:structured; gate:Agree; gate:Vision; line:vendor-vs-decision-maker,5
+K211,7,6,PT01; PT02; PT07; PT10; PT11; PT13; PT23,op:inversion; op:rotation; form:structured; gate:Agree; line:cohort; line:vendor-vs-decision-maker,7
+K212,7,6,PT01; PT02; PT05; PT07; PT10; PT13; PT18,op:inversion; op:rotation; form:structured; line:cohort; line:vendor-vs-decision-maker; line:gates,5
+K213,7,6,PT01; PT02; PT07; PT10; PT13; PT17; PT18,op:inversion; op:rotation; op:translation; line:cohort; line:vendor-vs-decision-maker; line:gates,5
+K214,7,6,PT02; PT07; PT10; PT13; PT30; PT34; PT41,op:inversion; op:translation; form:structured; gate:Access; gate:Agree; line:gates,4
+K215,7,6,PT01; PT02; PT07; PT11; PT12; PT29; PT35,op:mirror; op:rotation; form:structured; gate:Agree; gate:Vision; line:cohort,7
+K216,7,6,PT01; PT02; PT07; PT11; PT26; PT29; PT35,op:mirror; op:rotation; form:structured; gate:Vision; line:cohort; line:valued-received,6
+K217,7,6,PT02; PT07; PT18; PT29; PT30; PT34; PT45,op:rotation; op:translation; form:structured; gate:Baseline; line:cohort; line:gates,3
+K218,7,6,PT02; PT04; PT07; PT30; PT34; PT43; PT45,op:rotation; op:translation; form:structured; gate:Vision; gate:Case; line:cohort,3
+K219,7,6,PT02; PT07; PT29; PT30; PT34; PT41; PT45,op:translation; form:structured; gate:Baseline; gate:Agree; gate:Vision; line:gates,3
+K220,7,5,PT01; PT02; PT03; PT07; PT10; PT13; PT18,op:identity; op:inversion; op:translation; form:structured; line:gates,6
+K221,7,5,PT02; PT07; PT13; PT28; PT30; PT34; PT41,op:inversion; form:structured; gate:Access; gate:Agree; gate:Vision,3
+K222,7,5,PT02; PT07; PT10; PT13; PT23; PT28; PT41,op:inversion; form:structured; gate:Access; gate:Agree; line:vendor-vs-decision-maker,5
+K223,7,5,PT02; PT07; PT28; PT29; PT30; PT34; PT41,op:inversion; form:structured; gate:Baseline; gate:Agree; gate:Vision,3
+K224,7,5,PT01; PT02; PT05; PT07; PT17; PT29; PT32,op:inversion; op:mirror; op:rotation; line:cohort; line:gates,4
+K225,7,5,PT02; PT07; PT18; PT29; PT30; PT34; PT41,op:inversion; op:translation; form:structured; gate:Baseline; line:gates,3
+K226,7,5,PT01; PT02; PT07; PT10; PT13; PT18; PT41,op:inversion; op:translation; form:structured; line:vendor-vs-decision-maker; line:gates,5
+K227,7,5,PT01; PT02; PT07; PT12; PT17; PT29; PT32,op:mirror; op:rotation; op:translation; line:cohort; line:gates,5
+K228,7,5,PT02; PT07; PT28; PT30; PT34; PT43; PT45,op:rotation; form:structured; gate:Agree; gate:Vision; gate:Case,2
+K229,7,5,PT02; PT07; PT28; PT29; PT30; PT34; PT45,op:rotation; form:structured; gate:Baseline; gate:Agree; gate:Vision,3
+K230,7,5,PT02; PT07; PT21; PT30; PT34; PT43; PT45,op:rotation; form:structured; gate:Case; line:cohort; line:gates,2
+K231,7,4,PT01; PT02; PT03; PT04; PT07; PT12; PT13,op:identity; op:translation; form:structured; gate:Vision,7
+K232,7,4,PT02; PT03; PT07; PT28; PT30; PT34; PT41,op:inversion; form:structured; gate:Vision; gate:Case,3
+K233,7,4,PT08; PT09; PT17; PT22; PT44; PT46; PT47,op:inversion; form:written; gate:written; line:vendor-vs-decision-maker,0
+K234,7,4,PT01; PT02; PT03; PT07; PT11; PT26; PT29,op:inversion; op:mirror; form:structured; gate:Vision,6
+K235,7,4,PT01; PT02; PT03; PT05; PT07; PT29; PT32,op:inversion; op:mirror; form:structured; line:gates,5
+K236,7,4,PT01; PT02; PT05; PT07; PT11; PT17; PT44,op:inversion; op:mirror; op:rotation; line:vendor-vs-decision-maker,4
+K237,7,4,PT02; PT07; PT18; PT28; PT29; PT30; PT34,op:inversion; op:rotation; form:structured; gate:Baseline,3
+K238,7,4,PT01; PT02; PT03; PT07; PT12; PT29; PT35,op:mirror; form:structured; gate:Vision; line:gates,7
+K239,7,4,PT01; PT02; PT03; PT07; PT12; PT29; PT32,op:mirror; op:translation; form:structured; line:gates,6
+K240,7,3,PT08; PT14; PT17; PT20; PT27; PT33; PT38,form:written; gate:written; line:abstract-remembered,0
+K241,7,3,PT01; PT04; PT11; PT20; PT21; PT26; PT29,op:rotation; colour:written; line:cohort,4
+K242,7,2,PT01; PT04; PT11; PT21; PT26; PT29; PT37,form:structured; colour:written,4
+K243,7,2,PT01; PT11; PT20; PT21; PT26; PT27; PT29,op:mirror; colour:written,3
+K244,6,8,PT01; PT02; PT07; PT10; PT13; PT18,op:identity; op:inversion; op:rotation; op:translation; form:structured; line:cohort; line:vendor-vs-decision-maker; line:gates,5
+K245,6,8,PT02; PT07; PT10; PT13; PT30; PT34,op:inversion; op:rotation; op:translation; form:structured; gate:Access; gate:Agree; line:cohort; line:gates,4
+K246,6,8,PT02; PT07; PT30; PT34; PT43; PT45,op:rotation; op:translation; form:structured; gate:Agree; gate:Vision; gate:Case; line:cohort; line:gates,2
+K247,6,8,PT02; PT07; PT29; PT30; PT34; PT45,op:rotation; op:translation; form:structured; gate:Baseline; gate:Agree; gate:Vision; line:cohort; line:gates,3
+K248,6,8,PT02; PT07; PT30; PT34; PT41; PT45,op:translation; form:structured; gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; line:gates,2
+K249,6,7,PT01; PT02; PT07; PT10; PT12; PT13,op:identity; op:rotation; op:translation; form:structured; gate:Agree; line:cohort; line:gates,6
+K250,6,7,PT02; PT07; PT28; PT30; PT34; PT41,op:inversion; form:structured; gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case,2
+K251,6,7,PT01; PT02; PT07; PT11; PT26; PT29,op:inversion; op:mirror; op:rotation; form:structured; gate:Vision; line:cohort; line:valued-received,5
+K252,6,7,PT02; PT07; PT18; PT29; PT30; PT34,op:inversion; op:rotation; op:translation; form:structured; gate:Baseline; line:cohort; line:gates,3
+K253,6,7,PT02; PT07; PT13; PT30; PT34; PT41,op:inversion; op:translation; form:structured; gate:Access; gate:Agree; gate:Vision; line:gates,3
+K254,6,7,PT02; PT07; PT29; PT30; PT34; PT41,op:inversion; op:translation; form:structured; gate:Baseline; gate:Agree; gate:Vision; line:gates,3
+K255,6,7,PT01; PT02; PT07; PT12; PT29; PT35,op:mirror; op:rotation; form:structured; gate:Agree; gate:Vision; line:cohort; line:gates,6
+K256,6,7,PT01; PT02; PT07; PT11; PT29; PT35,op:mirror; op:rotation; form:structured; gate:Agree; gate:Vision; line:cohort; line:valued-received,6
+K257,6,7,PT02; PT07; PT28; PT30; PT34; PT45,op:rotation; form:structured; gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case,2
+K258,6,6,PT01; PT02; PT04; PT07; PT12; PT13,op:identity; op:rotation; op:translation; form:structured; gate:Vision; line:cohort,6
+K259,6,6,PT01; PT02; PT05; PT07; PT29; PT32,op:inversion; op:mirror; op:rotation; form:structured; line:cohort; line:gates,4
+K260,6,6,PT01; PT02; PT07; PT17; PT29; PT32,op:inversion; op:mirror; op:rotation; op:translation; line:cohort; line:gates,4
+K261,6,6,PT02; PT07; PT13; PT28; PT30; PT34,op:inversion; op:rotation; form:structured; gate:Access; gate:Agree; gate:Vision,3
+K262,6,6,PT02; PT07; PT10; PT13; PT23; PT28,op:inversion; op:rotation; form:structured; gate:Access; gate:Agree; line:vendor-vs-decision-maker,5
+K263,6,6,PT02; PT07; PT28; PT29; PT30; PT34,op:inversion; op:rotation; form:structured; gate:Baseline; gate:Agree; gate:Vision,3
+K264,6,6,PT01; PT02; PT07; PT10; PT13; PT41,op:inversion; op:translation; form:structured; gate:Agree; line:vendor-vs-decision-maker; line:gates,5
+K265,6,6,PT02; PT03; PT07; PT30; PT34; PT41,op:inversion; op:translation; form:structured; gate:Vision; gate:Case; line:gates,3
+K266,6,6,PT01; PT02; PT07; PT21; PT29; PT35,op:mirror; op:rotation; form:structured; line:cohort; line:valued-received; line:gates,5
+K267,6,6,PT01; PT02; PT07; PT12; PT29; PT32,op:mirror; op:rotation; op:translation; form:structured; line:cohort; line:gates,5
+K268,6,5,PT02; PT07; PT10; PT12; PT13; PT19,op:identity; op:rotation; form:structured; gate:Access; line:cohort,5
+K269,6,5,PT01; PT02; PT03; PT07; PT12; PT13,op:identity; op:translation; form:structured; gate:Vision; line:gates,6
+K270,6,5,PT02; PT05; PT07; PT10; PT13; PT41,op:inversion; form:structured; gate:Access; line:vendor-vs-decision-maker; line:gates,4
+K271,6,5,PT01; PT02; PT05; PT07; PT11; PT17,op:inversion; op:mirror; op:rotation; line:cohort; line:vendor-vs-decision-maker,4
+K272,6,5,PT01; PT02; PT03; PT07; PT29; PT32,op:inversion; op:mirror; op:translation; form:structured; line:gates,5
+K273,6,5,PT08; PT17; PT20; PT25; PT44; PT46,op:mirror; form:written; gate:written; line:best-worst; line:vendor-vs-decision-maker,0
+K274,6,5,PT02; PT05; PT07; PT12; PT24; PT32,op:mirror; op:rotation; form:structured; gate:Access; line:cohort,3
+K275,6,5,PT01; PT02; PT03; PT07; PT12; PT29,op:mirror; op:translation; form:structured; gate:Vision; line:gates,6
+K276,6,4,PT08; PT14; PT17; PT20; PT27; PT33,form:written; gate:written; line:best-worst; line:abstract-remembered,0
+K277,6,4,PT01; PT02; PT05; PT07; PT08; PT17,op:inversion; op:mirror; line:vendor-vs-decision-maker; line:gates,3
+K278,6,4,PT02; PT07; PT16; PT28; PT30; PT34,op:inversion; op:rotation; form:structured; gate:Case,2
+K279,6,4,PT08; PT14; PT17; PT20; PT27; PT38,op:mirror; form:written; gate:written; line:abstract-remembered,0
+K280,6,4,PT01; PT11; PT20; PT21; PT26; PT29,op:mirror; op:rotation; colour:written; line:cohort,3
+K281,6,4,PT01; PT04; PT11; PT21; PT26; PT29,op:rotation; form:structured; colour:written; line:cohort,4
+K282,6,3,PT01; PT04; PT11; PT26; PT29; PT37,form:structured; colour:written; gate:Vision,4
+K283,6,3,PT03; PT08; PT14; PT17; PT44; PT46,op:inversion; op:mirror; line:best-worst,1
+K284,6,3,PT01; PT02; PT07; PT08; PT17; PT20,op:mirror; op:translation; line:vendor-vs-decision-maker,3
+K285,6,2,PT17; PT20; PT25; PT33; PT34; PT44,op:rotation; gate:written,0
+K286,6,2,PT08; PT14; PT17; PT20; PT34; PT41,op:translation; gate:written,0
+K287,5,10,PT02; PT07; PT30; PT34; PT45,op:rotation; op:translation; form:structured; gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; line:cohort; line:gates,2
+K288,5,9,PT01; PT02; PT07; PT10; PT13,op:identity; op:inversion; op:rotation; op:translation; form:structured; gate:Agree; line:cohort; line:vendor-vs-decision-maker; line:gates,5
+K289,5,9,PT02; PT07; PT13; PT30; PT34,op:inversion; op:rotation; op:translation; form:structured; gate:Access; gate:Agree; gate:Vision; line:cohort; line:gates,3
+K290,5,9,PT02; PT07; PT29; PT30; PT34,op:inversion; op:rotation; op:translation; form:structured; gate:Baseline; gate:Agree; gate:Vision; line:cohort; line:gates,3
+K291,5,9,PT02; PT07; PT30; PT34; PT41,op:inversion; op:translation; form:structured; gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; line:gates,2
+K292,5,8,PT02; PT07; PT10; PT12; PT13,op:identity; op:rotation; op:translation; form:structured; gate:Access; gate:Agree; line:cohort; line:gates,5
+K293,5,8,PT01; PT02; PT07; PT12; PT13,op:identity; op:rotation; op:translation; form:structured; gate:Agree; gate:Vision; line:cohort; line:gates,5
+K294,5,8,PT01; PT02; PT07; PT11; PT29,op:inversion; op:mirror; op:rotation; form:structured; gate:Agree; gate:Vision; line:cohort; line:valued-received,5
+K295,5,8,PT02; PT07; PT28; PT30; PT34,op:inversion; op:rotation; form:structured; gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case,2
+K296,5,8,PT01; PT02; PT07; PT29; PT35,op:mirror; op:rotation; form:structured; gate:Agree; gate:Vision; line:cohort; line:valued-received; line:gates,5
+K297,5,8,PT01; PT02; PT07; PT12; PT29,op:mirror; op:rotation; op:translation; form:structured; gate:Agree; gate:Vision; line:cohort; line:gates,5
+K298,5,7,PT02; PT07; PT10; PT13; PT19,op:identity; op:inversion; op:rotation; form:structured; gate:Access; line:cohort; line:vendor-vs-decision-maker,4
+K299,5,7,PT01; PT02; PT07; PT29; PT32,op:inversion; op:mirror; op:rotation; op:translation; form:structured; line:cohort; line:gates,4
+K300,5,7,PT02; PT07; PT10; PT13; PT23,op:inversion; op:rotation; form:structured; gate:Access; gate:Agree; line:cohort; line:vendor-vs-decision-maker,5
+K301,5,7,PT02; PT05; PT07; PT10; PT13,op:inversion; op:rotation; form:structured; gate:Access; line:cohort; line:vendor-vs-decision-maker; line:gates,4
+K302,5,7,PT01; PT02; PT07; PT11; PT13,op:inversion; op:rotation; form:structured; gate:Agree; gate:Vision; line:cohort; line:vendor-vs-decision-maker,5
+K303,5,7,PT02; PT07; PT10; PT13; PT41,op:inversion; op:translation; form:structured; gate:Access; gate:Agree; line:vendor-vs-decision-maker; line:gates,4
+K304,5,7,PT01; PT02; PT07; PT13; PT41,op:inversion; op:translation; form:structured; gate:Agree; gate:Vision; line:vendor-vs-decision-maker; line:gates,4
+K305,5,6,PT01; PT02; PT03; PT07; PT13,op:identity; op:inversion; op:translation; form:structured; gate:Vision; line:gates,5
+K306,5,6,PT01; PT02; PT03; PT07; PT12,op:identity; op:mirror; op:translation; form:structured; gate:Vision; line:gates,5
+K307,5,6,PT02; PT07; PT13; PT28; PT41,op:inversion; form:structured; gate:Access; gate:Agree; gate:Vision; line:vendor-vs-decision-maker,3
+K308,5,6,PT01; PT02; PT05; PT07; PT11,op:inversion; op:mirror; op:rotation; form:structured; line:cohort; line:vendor-vs-decision-maker,4
+K309,5,6,PT01; PT02; PT05; PT07; PT17,op:inversion; op:mirror; op:rotation; line:cohort; line:vendor-vs-decision-maker; line:gates,3
+K310,5,6,PT01; PT02; PT03; PT07; PT29,op:inversion; op:mirror; op:translation; form:structured; gate:Vision; line:gates,5
+K311,5,6,PT01; PT11; PT21; PT26; PT29,op:mirror; op:rotation; form:structured; colour:written; line:cohort; line:valued-received,3
+K312,5,6,PT02; PT05; PT07; PT12; PT32,op:mirror; op:rotation; form:structured; gate:Access; line:cohort; line:gates,3
+K313,5,5,PT08; PT14; PT17; PT44; PT46,op:inversion; op:mirror; form:written; gate:written; line:best-worst,0
+K314,5,5,PT01; PT02; PT07; PT08; PT17,op:inversion; op:mirror; op:translation; line:vendor-vs-decision-maker; line:gates,3
+K315,5,5,PT02; PT07; PT16; PT30; PT34,op:inversion; op:rotation; form:structured; gate:Case; line:cohort,2
+K316,5,5,PT08; PT14; PT17; PT20; PT27,op:mirror; form:written; gate:written; line:best-worst; line:abstract-remembered,0
+K317,5,5,PT01; PT02; PT07; PT17; PT20,op:mirror; op:rotation; op:translation; line:cohort; line:vendor-vs-decision-maker,3
+K318,5,5,PT01; PT04; PT11; PT26; PT29,op:rotation; form:structured; colour:written; gate:Vision; line:cohort,4
+K319,5,4,PT01; PT11; PT26; PT29; PT37,op:inversion; form:structured; colour:written; gate:Vision,3
+K320,5,4,PT02; PT07; PT18; PT28; PT41,op:inversion; form:structured; gate:Baseline; line:vendor-vs-decision-maker,2
+K321,5,4,PT02; PT07; PT16; PT28; PT41,op:inversion; form:structured; gate:Case; line:vendor-vs-decision-maker,2
+K322,5,4,PT17; PT20; PT25; PT33; PT44,op:rotation; form:written; gate:written; line:best-worst,0
+K323,5,3,PT02; PT03; PT04; PT07; PT16,op:identity; form:structured; gate:Case,4
+K324,5,3,PT08; PT14; PT17; PT34; PT41,op:inversion; op:translation; gate:written,0
+K325,5,3,PT03; PT08; PT14; PT17; PT20,op:mirror; op:translation; line:best-worst,1
+K326,4,11,PT02; PT07; PT30; PT34,op:inversion; op:rotation; op:translation; form:structured; gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; line:cohort; line:gates,2
+K327,4,10,PT02; PT07; PT10; PT13,op:identity; op:inversion; op:rotation; op:translation; form:structured; gate:Access; gate:Agree; line:cohort; line:vendor-vs-decision-maker; line:gates,4
+K328,4,10,PT01; PT02; PT07; PT13,op:identity; op:inversion; op:rotation; op:translation; form:structured; gate:Agree; gate:Vision; line:cohort; line:vendor-vs-decision-maker; line:gates,4
+K329,4,10,PT01; PT02; PT07; PT29,op:inversion; op:mirror; op:rotation; op:translation; form:structured; gate:Agree; gate:Vision; line:cohort; line:valued-received; line:gates,4
+K330,4,9,PT01; PT02; PT07; PT12,op:identity; op:mirror; op:rotation; op:translation; form:structured; gate:Agree; gate:Vision; line:cohort; line:gates,4
+K331,4,9,PT02; PT07; PT12; PT13,op:identity; op:rotation; op:translation; form:structured; gate:Access; gate:Agree; gate:Vision; line:cohort; line:gates,4
+K332,4,9,PT01; PT02; PT07; PT11,op:inversion; op:mirror; op:rotation; form:structured; gate:Agree; gate:Vision; line:cohort; line:valued-received; line:vendor-vs-decision-maker,4
+K333,4,8,PT02; PT07; PT28; PT41,op:inversion; form:structured; gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; line:vendor-vs-decision-maker,2
+K334,4,8,PT01; PT11; PT26; PT29,op:inversion; op:mirror; op:rotation; form:structured; colour:written; gate:Vision; line:cohort; line:valued-received,3
+K335,4,8,PT02; PT07; PT13; PT41,op:inversion; op:translation; form:structured; gate:Access; gate:Agree; gate:Vision; line:vendor-vs-decision-maker; line:gates,3
+K336,4,7,PT01; PT02; PT03; PT07,op:identity; op:inversion; op:mirror; op:translation; form:structured; gate:Vision; line:gates,4
+K337,4,7,PT02; PT05; PT07; PT32,op:inversion; op:mirror; op:rotation; form:structured; gate:Access; line:cohort; line:gates,2
+K338,4,7,PT01; PT02; PT05; PT07,op:inversion; op:mirror; op:rotation; form:structured; line:cohort; line:vendor-vs-decision-maker; line:gates,3
+K339,4,7,PT01; PT02; PT07; PT17,op:inversion; op:mirror; op:rotation; op:translation; line:cohort; line:vendor-vs-decision-maker; line:gates,3
+K340,4,7,PT02; PT07; PT13; PT28,op:inversion; op:rotation; form:structured; gate:Access; gate:Agree; gate:Vision; line:vendor-vs-decision-maker,3
+K341,4,7,PT02; PT07; PT12; PT32,op:mirror; op:rotation; op:translation; form:structured; gate:Access; line:cohort; line:gates,3
+K342,4,6,PT08; PT17; PT44; PT46,op:inversion; op:mirror; form:written; gate:written; line:best-worst; line:vendor-vs-decision-maker,0
+K343,4,6,PT02; PT07; PT18; PT41,op:inversion; op:translation; form:structured; gate:Baseline; line:vendor-vs-decision-maker; line:gates,2
+K344,4,6,PT17; PT20; PT25; PT44,op:mirror; op:rotation; form:written; gate:written; line:best-worst; line:vendor-vs-decision-maker,0
+K345,4,6,PT08; PT14; PT17; PT20,op:mirror; op:translation; form:written; gate:written; line:best-worst; line:abstract-remembered,0
+K346,4,5,PT02; PT04; PT07; PT16,op:identity; op:rotation; form:structured; gate:Case; line:cohort,3
+K347,4,5,PT02; PT03; PT04; PT07,op:identity; op:translation; form:structured; gate:Vision; gate:Case,4
+K348,4,5,PT02; PT07; PT18; PT28,op:inversion; op:rotation; form:structured; gate:Baseline; line:vendor-vs-decision-maker,2
+K349,4,5,PT02; PT07; PT16; PT28,op:inversion; op:rotation; form:structured; gate:Case; line:vendor-vs-decision-maker,2
+K350,4,4,PT02; PT03; PT07; PT16,op:identity; op:inversion; form:structured; gate:Case,3
+K351,4,4,PT03; PT08; PT14; PT17,op:inversion; op:mirror; op:translation; line:best-worst,1
+K352,4,4,PT08; PT17; PT34; PT41,op:inversion; op:translation; gate:written; line:gates,0
+K353,4,4,PT02; PT03; PT07; PT21,op:mirror; form:structured; gate:Case; line:gates,3
+K354,4,4,PT01; PT04; PT20; PT29,op:rotation; op:translation; colour:written; line:cohort,3
+K355,4,3,PT17; PT20; PT25; PT34,op:rotation; gate:written; line:cohort,0
+K356,4,3,PT08; PT17; PT20; PT41,op:translation; gate:written; line:vendor-vs-decision-maker,0
+K357,4,2,PT01; PT11; PT20; PT37,colour:written; line:vendor-vs-decision-maker,2
+K358,3,12,PT01; PT02; PT07,op:identity; op:inversion; op:mirror; op:rotation; op:translation; form:structured; gate:Agree; gate:Vision; line:cohort; line:valued-received; line:vendor-vs-decision-maker; line:gates,3
+K359,3,11,PT02; PT07; PT13,op:identity; op:inversion; op:rotation; op:translation; form:structured; gate:Access; gate:Agree; gate:Vision; line:cohort; line:vendor-vs-decision-maker; line:gates,3
+K360,3,11,PT02; PT07; PT29,op:inversion; op:mirror; op:rotation; op:translation; form:structured; gate:Baseline; gate:Agree; gate:Vision; line:cohort; line:valued-received; line:gates,3
+K361,3,10,PT02; PT07; PT12,op:identity; op:mirror; op:rotation; op:translation; form:structured; gate:Access; gate:Agree; gate:Vision; line:cohort; line:gates,3
+K362,3,10,PT02; PT07; PT41,op:inversion; op:translation; form:structured; gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; line:vendor-vs-decision-maker; line:gates,2
+K363,3,9,PT02; PT07; PT18,op:identity; op:inversion; op:rotation; op:translation; form:structured; gate:Baseline; line:cohort; line:vendor-vs-decision-maker; line:gates,2
+K364,3,9,PT01; PT11; PT29,op:inversion; op:mirror; op:rotation; form:structured; colour:written; gate:Agree; gate:Vision; line:cohort; line:valued-received,3
+K365,3,9,PT02; PT07; PT28,op:inversion; op:rotation; form:structured; gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; line:vendor-vs-decision-maker,2
+K366,3,8,PT02; PT03; PT07,op:identity; op:inversion; op:mirror; op:translation; form:structured; gate:Vision; gate:Case; line:gates,3
+K367,3,8,PT02; PT05; PT07,op:inversion; op:mirror; op:rotation; form:structured; gate:Access; line:cohort; line:vendor-vs-decision-maker; line:gates,2
+K368,3,8,PT02; PT07; PT32,op:inversion; op:mirror; op:rotation; op:translation; form:structured; gate:Access; line:cohort; line:gates,2
+K369,3,7,PT02; PT07; PT16,op:identity; op:inversion; op:rotation; form:structured; gate:Case; line:cohort; line:vendor-vs-decision-maker,2
+K370,3,7,PT02; PT04; PT07,op:identity; op:rotation; op:translation; form:structured; gate:Vision; gate:Case; line:cohort,3
+K371,3,7,PT08; PT14; PT17,op:inversion; op:mirror; op:translation; form:written; gate:written; line:best-worst; line:abstract-remembered,0
+K372,3,7,PT01; PT21; PT29,op:mirror; op:rotation; form:structured; colour:written; line:cohort; line:valued-received; line:gates,2
+K373,3,7,PT02; PT07; PT21,op:mirror; op:rotation; form:structured; gate:Case; line:cohort; line:valued-received; line:gates,2
+K374,3,7,PT17; PT20; PT25,op:mirror; op:rotation; form:written; gate:written; line:cohort; line:best-worst; line:vendor-vs-decision-maker,0
+K375,3,7,PT08; PT17; PT20,op:mirror; op:translation; form:written; gate:written; line:best-worst; line:abstract-remembered; line:vendor-vs-decision-maker,0
+K376,3,6,PT01; PT04; PT29,op:rotation; op:translation; form:structured; colour:written; gate:Vision; line:cohort,3
+K377,3,5,PT01; PT11; PT37,op:inversion; form:structured; colour:written; gate:Vision; line:vendor-vs-decision-maker,2
+K378,3,5,PT03; PT08; PT17,op:inversion; op:mirror; op:translation; line:best-worst; line:gates,1
+K379,3,5,PT08; PT17; PT41,op:inversion; op:translation; gate:written; line:vendor-vs-decision-maker; line:gates,0
+K380,3,5,PT01; PT11; PT20,op:mirror; op:rotation; colour:written; line:cohort; line:vendor-vs-decision-maker,2
+K381,3,5,PT01; PT20; PT29,op:mirror; op:rotation; op:translation; colour:written; line:cohort,2
+K382,3,5,PT17; PT20; PT33,op:rotation; form:written; gate:written; line:best-worst; line:abstract-remembered,0
+K383,3,4,PT17; PT20; PT34,op:rotation; op:translation; gate:written; line:cohort,0
+K384,3,3,PT17; PT34; PT44,op:inversion; op:rotation; gate:written,0
+K385,2,15,PT02; PT07,op:identity; op:inversion; op:mirror; op:rotation; op:translation; form:structured; gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; line:cohort; line:valued-received; line:vendor-vs-decision-maker; line:gates,2
+K386,2,11,PT01; PT29,op:inversion; op:mirror; op:rotation; op:translation; form:structured; colour:written; gate:Agree; gate:Vision; line:cohort; line:valued-received; line:gates,2
+K387,2,10,PT01; PT11,op:inversion; op:mirror; op:rotation; form:structured; colour:written; gate:Agree; gate:Vision; line:cohort; line:valued-received; line:vendor-vs-decision-maker,2
+K388,2,10,PT34; PT41,op:inversion; op:translation; form:structured; gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; gate:written; line:gates,0
+K389,2,9,PT08; PT17,op:inversion; op:mirror; op:translation; form:written; gate:written; line:best-worst; line:abstract-remembered; line:vendor-vs-decision-maker; line:gates,0
+K390,2,9,PT17; PT20,op:mirror; op:rotation; op:translation; form:written; gate:written; line:cohort; line:best-worst; line:abstract-remembered; line:vendor-vs-decision-maker,0
+K391,2,7,PT01; PT04,op:identity; op:rotation; op:translation; form:structured; colour:written; gate:Vision; line:cohort,2
+K392,2,7,PT17; PT44,op:inversion; op:mirror; op:rotation; form:written; gate:written; line:best-worst; line:vendor-vs-decision-maker,0
+K393,2,6,PT17; PT34,op:inversion; op:rotation; op:translation; gate:written; line:cohort; line:gates,0
+K394,2,6,PT20; PT27,op:mirror; form:written; colour:written; gate:written; line:best-worst; line:abstract-remembered,0
+K395,2,6,PT01; PT20,op:mirror; op:rotation; op:translation; colour:written; line:cohort; line:vendor-vs-decision-maker,1
+K396,2,5,PT04; PT21,op:rotation; form:structured; colour:written; gate:Case; line:cohort,1
+K397,2,4,PT42; PT45,op:translation; form:structured; gate:Target; line:cohort,0
+K398,1,13,PT01,op:identity; op:inversion; op:mirror; op:rotation; op:translation; form:structured; colour:written; gate:Agree; gate:Vision; line:cohort; line:valued-received; line:vendor-vs-decision-maker; line:gates,1
+K399,1,12,PT29,op:inversion; op:mirror; op:rotation; op:translation; form:structured; colour:written; gate:Baseline; gate:Agree; gate:Vision; line:cohort; line:valued-received; line:gates,1
+K400,1,12,PT34,op:inversion; op:rotation; op:translation; form:structured; gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; gate:written; line:cohort; line:gates,0
+K401,1,11,PT17,op:inversion; op:mirror; op:rotation; op:translation; form:written; gate:written; line:cohort; line:best-worst; line:abstract-remembered; line:vendor-vs-decision-maker; line:gates,0
+K402,1,11,PT41,op:inversion; op:translation; form:structured; gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; gate:written; line:vendor-vs-decision-maker; line:gates,0
+K403,1,11,PT45,op:rotation; op:translation; form:structured; gate:Target; gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; line:cohort; line:gates,0
+K404,1,10,PT20,op:mirror; op:rotation; op:translation; form:written; colour:written; gate:written; line:cohort; line:best-worst; line:abstract-remembered; line:vendor-vs-decision-maker,0
+K405,1,9,PT03,op:identity; op:inversion; op:mirror; op:translation; form:structured; gate:Vision; gate:Case; line:best-worst; line:gates,1
+K406,1,8,PT04,op:identity; op:rotation; op:translation; form:structured; colour:written; gate:Vision; gate:Case; line:cohort,1
+K407,1,8,PT21,op:mirror; op:rotation; form:structured; colour:written; gate:Case; line:cohort; line:valued-received; line:gates,0
+K408,1,5,PT42,op:inversion; op:translation; form:structured; gate:Target; line:cohort,0
+K409,0,21,,op:identity; op:inversion; op:mirror; op:rotation; op:translation; form:structured; form:written; colour:written; gate:Target; gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; gate:written; line:cohort; line:best-worst; line:abstract-remembered; line:valued-received; line:vendor-vs-decision-maker; line:gates,0
