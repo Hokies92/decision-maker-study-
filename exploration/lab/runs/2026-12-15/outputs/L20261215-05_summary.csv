@@ -1,0 +1,11 @@
+output_id,metric,value,note
+L20261215-05,answers,Q22 115; Q23 87; Q24 112; Q25 106,codable answers per question
+L20261215-05,who_mix,Q22: vendor organisation 87; salesperson 11; product + vendor organisation 9; salesperson + vendor organisation 5; product 2; product + salesperson + vendor organisation 1 | Q23: vendor organisation 69; salesperson 15; salesperson + vendor organisation 2; product + vendor organisation 1 | Q24: salesperson 101; vendor organisation 11 | Q25: salesperson 88; vendor organisation 16; product 2,attribution codes per answer
+L20261215-05,team_best_cross,salesperson at Target or Access 1; salesperson at Agree (meeting) 5; salesperson at Vision or Case 2; salesperson at Relationship 2; salesperson at no gate named 1; vendor organisation at Target or Access 1; vendor organisation at Agree (meeting) 28; vendor organisation at Vision or Case 14; vendor organisation at Relationship 17; vendor organisation at no gate named 27,"answers attributed to exactly one of salesperson / organisation, by gate"
+L20261215-05,team_worst_cross,salesperson at Target or Access 1; salesperson at Agree (meeting) 10; salesperson at Relationship 2; salesperson at no gate named 2; vendor organisation at Target or Access 2; vendor organisation at Agree (meeting) 27; vendor organisation at Vision or Case 8; vendor organisation at Relationship 9; vendor organisation at no gate named 23,
+L20261215-05,test_best,"Fisher exact, Agree vs other gates (2 × 4 failed R15: min expected 1.67): p 0.3046","odds ratio (salesperson vs organisation, at the meeting) 2.071"
+L20261215-05,test_worst,"Fisher exact, Agree vs other gates (2 × 4 failed R15: min expected 1.38): p 0.04202","odds ratio (salesperson vs organisation, at the meeting) 3.704"
+L20261215-05,salesperson_at_meeting,best 7/17 (0.412); worst 10/17 (0.588),worst-case SE 0.2387; separated False
+L20261215-05,organisation_at_relationship,best 19/102 (0.186); worst 11/72 (0.153),worst-case SE 0.0809; separated False
+L20261215-05,worst_salesperson_meeting_behaviours,B-KNOWS-BUSINESS 5; B-COMMUNICATES 5; B-CUSTOMER-FIRST 3; B-LISTENS 2; B-PREPARED 2,behaviour codes in the worst team answers blamed on the salesperson at the meeting
+L20261215-05,contact_gate_relationship,Q24 0.946; Q25 0.868,contact questions: the gate is set by the question

@@ -1,0 +1,421 @@
+answer_id,item,frame,who,single_who,gate,behaviours
+Q22-R002,Q22,most effective sales team,vendor organisation,vendor organisation,Relationship,B-FIT
+Q22-R004,Q22,most effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-INSIGHT; B-KNOWS-BUSINESS; B-PREPARED
+Q22-R009,Q22,most effective sales team,vendor organisation,vendor organisation,no gate named,B-KNOWS-BUSINESS; B-STABILITY
+Q22-R015,Q22,most effective sales team,salesperson,salesperson,Relationship,B-FOLLOW-THROUGH; B-SOLVES-PROBLEMS
+Q22-R016,Q22,most effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-CUSTOMER-FIRST; B-INSIGHT; B-SOLVES-PROBLEMS
+Q22-R018,Q22,most effective sales team,vendor organisation,vendor organisation,Vision or Case,B-FOLLOW-THROUGH; B-PREPARED; B-STABILITY
+Q22-R019,Q22,most effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-INSIGHT; B-PRODUCT-EXPERTISE
+Q22-R024,Q22,most effective sales team,vendor organisation,vendor organisation,Relationship,B-RESPONSIVE; B-SOLVES-PROBLEMS
+Q22-R025,Q22,most effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-KNOWS-BUSINESS; B-PRODUCT-QUALITY; B-PROFESSIONAL; B-RESPONSIVE
+Q22-R026,Q22,most effective sales team,product,product,Relationship,B-FOLLOW-THROUGH; B-PRODUCT-QUALITY
+Q22-R027,Q22,most effective sales team,vendor organisation,vendor organisation,Vision or Case,B-KNOWS-BUSINESS; B-PARTNERSHIP; B-PRICE; B-RESPONSIVE
+Q22-R031,Q22,most effective sales team,vendor organisation,vendor organisation,Relationship,B-FIT; B-PARTNERSHIP
+Q22-R032,Q22,most effective sales team,vendor organisation,vendor organisation,no gate named,B-COMPETENT; B-FIT; B-FOLLOW-THROUGH; B-PRICE
+Q22-R034,Q22,most effective sales team,product + salesperson + vendor organisation,both,Agree (meeting),B-COMPETENT; B-KNOWS-BUSINESS; B-PARTNERSHIP; B-PRODUCT-QUALITY; B-QUANTIFIES-VALUE
+Q22-R035,Q22,most effective sales team,salesperson,salesperson,Vision or Case,B-INSIGHT; B-RESPONSIVE; B-SOLVES-PROBLEMS
+Q22-R037,Q22,most effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-KNOWS-BUSINESS
+Q22-R046,Q22,most effective sales team,salesperson,salesperson,Agree (meeting),B-KNOWS-BUSINESS; B-LISTENS; B-PREPARED; B-SOLVES-PROBLEMS
+Q22-R048,Q22,most effective sales team,vendor organisation,vendor organisation,no gate named,B-KNOWS-BUSINESS; B-PRICE; B-RESPONSIVE
+Q22-R051,Q22,most effective sales team,vendor organisation,vendor organisation,Relationship,B-PRODUCT-EXPERTISE; B-RELATIONSHIP
+Q22-R053,Q22,most effective sales team,vendor organisation,vendor organisation,no gate named,B-FIT
+Q22-R060,Q22,most effective sales team,vendor organisation,vendor organisation,no gate named,B-COMPETENT; B-INSIGHT; B-PRICE; B-PRODUCT-EXPERTISE
+Q22-R063,Q22,most effective sales team,vendor organisation,vendor organisation,no gate named,B-FLEXIBLE; B-INSIGHT; B-PRODUCT-QUALITY; B-RELATIONSHIP
+Q22-R071,Q22,most effective sales team,vendor organisation,vendor organisation,Relationship,B-RELATIONSHIP
+Q22-R073,Q22,most effective sales team,vendor organisation,vendor organisation,no gate named,B-FOLLOW-THROUGH; B-HONEST; B-PRICE; B-PRODUCT-EXPERTISE
+Q22-R078,Q22,most effective sales team,vendor organisation,vendor organisation,Relationship,B-CUSTOMER-FIRST; B-PARTNERSHIP; B-RELATIONSHIP
+Q22-R080,Q22,most effective sales team,vendor organisation,vendor organisation,no gate named,B-ACCESS-TO-RESOURCES; B-STABILITY
+Q22-R083,Q22,most effective sales team,vendor organisation,vendor organisation,Vision or Case,B-FOLLOW-THROUGH; B-PRICE; B-SOLVES-PROBLEMS
+Q22-R086,Q22,most effective sales team,product + vendor organisation,product+vendor organisation,no gate named,B-PRODUCT-QUALITY; B-STABILITY
+Q22-R087,Q22,most effective sales team,product + vendor organisation,product+vendor organisation,no gate named,B-COMPETENT; B-PRODUCT-QUALITY
+Q22-R088,Q22,most effective sales team,vendor organisation,vendor organisation,Vision or Case,B-FIT; B-INSIGHT; B-KNOWS-BUSINESS
+Q22-R089,Q22,most effective sales team,product + vendor organisation,product+vendor organisation,Relationship,B-PRODUCT-QUALITY; B-SUPPORT
+Q22-R091,Q22,most effective sales team,vendor organisation,vendor organisation,no gate named,B-SOLVES-PROBLEMS
+Q22-R094,Q22,most effective sales team,vendor organisation,vendor organisation,Relationship,B-COMMITTED; B-FLEXIBLE; B-FOLLOW-THROUGH
+Q22-R095,Q22,most effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-KNOWS-BUSINESS; B-PREPARED; B-RELATIONSHIP
+Q22-R096,Q22,most effective sales team,vendor organisation,vendor organisation,Target or Access,B-FLEXIBLE; B-PRICE
+Q22-R097,Q22,most effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-KNOWS-BUSINESS; B-PROFESSIONAL; B-RESPECT
+Q22-R103,Q22,most effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-COMMUNICATES
+Q22-R104,Q22,most effective sales team,vendor organisation,vendor organisation,no gate named,B-ACCESS-TO-RESOURCES; B-INSIGHT
+Q22-R116,Q22,most effective sales team,salesperson + vendor organisation,both,no gate named,B-COMPETENT; B-PERSONAL; B-PRODUCT-QUALITY
+Q22-R119,Q22,most effective sales team,vendor organisation,vendor organisation,Vision or Case,B-COMMUNICATES; B-INSIGHT; B-PRICE; B-SUPPORT
+Q22-R123,Q22,most effective sales team,vendor organisation,vendor organisation,no gate named,B-KNOWS-BUSINESS; B-PRODUCT-EXPERTISE; B-PRODUCT-QUALITY
+Q22-R128,Q22,most effective sales team,vendor organisation,vendor organisation,Vision or Case,B-INSIGHT
+Q22-R129,Q22,most effective sales team,vendor organisation,vendor organisation,no gate named,B-PERSONAL; B-PRICE; B-RESPONSIVE
+Q22-R130,Q22,most effective sales team,vendor organisation,vendor organisation,no gate named,B-RESPONSIVE
+Q22-R135,Q22,most effective sales team,salesperson,salesperson,no gate named,B-COMMUNICATES
+Q22-R137,Q22,most effective sales team,product + vendor organisation,product+vendor organisation,no gate named,B-INSIGHT; B-PRICE; B-PRODUCT-QUALITY
+Q22-R144,Q22,most effective sales team,salesperson + vendor organisation,both,Agree (meeting),B-COMPETENT; B-INSIGHT; B-KNOWS-BUSINESS
+Q22-R145,Q22,most effective sales team,vendor organisation,vendor organisation,Relationship,B-STABILITY; B-SUPPORT
+Q22-R146,Q22,most effective sales team,vendor organisation,vendor organisation,Relationship,B-RESPONSIVE; B-SOLVES-PROBLEMS; B-SUPPORT
+Q22-R150,Q22,most effective sales team,vendor organisation,vendor organisation,no gate named,B-COMMITTED
+Q22-R152,Q22,most effective sales team,vendor organisation,vendor organisation,Vision or Case,B-LISTENS; B-SOLVES-PROBLEMS
+Q22-R153,Q22,most effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-KNOWS-BUSINESS; B-SOLVES-PROBLEMS
+Q22-R155,Q22,most effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-KNOWS-BUSINESS; B-PARTNERSHIP
+Q22-R156,Q22,most effective sales team,salesperson,salesperson,Agree (meeting),B-KNOWS-BUSINESS; B-PERSONAL
+Q22-R158,Q22,most effective sales team,vendor organisation,vendor organisation,no gate named,B-KNOWS-BUSINESS; B-SOLVES-PROBLEMS
+Q22-R167,Q22,most effective sales team,vendor organisation,vendor organisation,no gate named,B-RESPONSIVE
+Q22-R170,Q22,most effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-INSIGHT; B-PREPARED
+Q22-R178,Q22,most effective sales team,salesperson,salesperson,Target or Access,B-COMMITTED; B-RESPECT
+Q22-R179,Q22,most effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-KNOWS-BUSINESS; B-PARTNERSHIP
+Q22-R183,Q22,most effective sales team,salesperson,salesperson,Agree (meeting),B-COMMITTED; B-KNOWS-BUSINESS
+Q22-R184,Q22,most effective sales team,vendor organisation,vendor organisation,Relationship,B-PARTNERSHIP; B-PRICE
+Q22-R185,Q22,most effective sales team,vendor organisation,vendor organisation,no gate named,B-PRICE; B-PRODUCT-EXPERTISE; B-RESPONSIVE
+Q22-R190,Q22,most effective sales team,vendor organisation,vendor organisation,no gate named,B-EASY; B-RESPONSIVE
+Q22-R191,Q22,most effective sales team,vendor organisation,vendor organisation,Vision or Case,B-INSIGHT; B-PRODUCT-EXPERTISE
+Q22-R192,Q22,most effective sales team,vendor organisation,vendor organisation,Vision or Case,B-PARTNERSHIP; B-SOLVES-PROBLEMS
+Q22-R194,Q22,most effective sales team,vendor organisation,vendor organisation,no gate named,B-PRODUCT-EXPERTISE
+Q22-R195,Q22,most effective sales team,product + vendor organisation,product+vendor organisation,Vision or Case,B-FIT; B-FLEXIBLE; B-KNOWS-BUSINESS; B-RELATIONSHIP
+Q22-R196,Q22,most effective sales team,vendor organisation,vendor organisation,no gate named,B-COMMITTED; B-FOLLOW-THROUGH; B-PROFESSIONAL
+Q22-R198,Q22,most effective sales team,salesperson + vendor organisation,both,Vision or Case,B-EMPOWERED; B-KNOWS-BUSINESS; B-PARTNERSHIP; B-PRODUCT-QUALITY; B-SOLVES-PROBLEMS
+Q22-R199,Q22,most effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-COMPETENT; B-INSIGHT; B-PREPARED
+Q22-R202,Q22,most effective sales team,vendor organisation,vendor organisation,Relationship,B-PROVEN
+Q22-R204,Q22,most effective sales team,salesperson,salesperson,Agree (meeting),B-PRODUCT-EXPERTISE
+Q22-R205,Q22,most effective sales team,vendor organisation,vendor organisation,no gate named,B-HONEST; B-INSIGHT; B-SOLVES-PROBLEMS
+Q22-R207,Q22,most effective sales team,product + vendor organisation,product+vendor organisation,no gate named,B-INSIGHT; B-PRODUCT-QUALITY; B-STABILITY; B-SUPPORT
+Q22-R211,Q22,most effective sales team,salesperson,salesperson,Vision or Case,B-COMPETENT; B-INSIGHT; B-PARTNERSHIP; B-RESPONSIVE; B-SOLVES-PROBLEMS
+Q22-R212,Q22,most effective sales team,salesperson + vendor organisation,both,Relationship,B-PARTNERSHIP; B-PROFESSIONAL; B-PROVEN; B-RELATIONSHIP; B-STABILITY
+Q22-R218,Q22,most effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-KNOWS-BUSINESS
+Q22-R223,Q22,most effective sales team,vendor organisation,vendor organisation,Vision or Case,B-INSIGHT
+Q22-R226,Q22,most effective sales team,product + vendor organisation,product+vendor organisation,no gate named,B-PRODUCT-QUALITY; B-STABILITY
+Q22-R227,Q22,most effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-KNOWS-BUSINESS; B-PROVEN
+Q22-R228,Q22,most effective sales team,vendor organisation,vendor organisation,no gate named,B-COMPETENT; B-SOLVES-PROBLEMS
+Q22-R231,Q22,most effective sales team,salesperson,salesperson,Agree (meeting),B-KNOWS-BUSINESS; B-PREPARED
+Q22-R233,Q22,most effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-FLEXIBLE; B-PERSONAL; B-PREPARED; B-PROFESSIONAL
+Q22-R235,Q22,most effective sales team,salesperson,salesperson,Relationship,B-PERSONAL; B-RELATIONSHIP
+Q22-R242,Q22,most effective sales team,vendor organisation,vendor organisation,Relationship,B-COMMITTED; B-PARTNERSHIP; B-RELATIONSHIP
+Q22-R244,Q22,most effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-COMMUNICATES; B-FIT; B-KNOWS-BUSINESS
+Q22-R245,Q22,most effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-KNOWS-BUSINESS
+Q22-R246,Q22,most effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-CUSTOMER-FIRST; B-KNOWS-BUSINESS
+Q22-R248,Q22,most effective sales team,vendor organisation,vendor organisation,Vision or Case,B-FOLLOW-THROUGH; B-PRICE
+Q22-R252,Q22,most effective sales team,product,product,Vision or Case,B-FIT; B-PRODUCT-QUALITY
+Q22-R253,Q22,most effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-KNOWS-BUSINESS; B-PERSONAL
+Q22-R255,Q22,most effective sales team,vendor organisation,vendor organisation,Vision or Case,B-FIT; B-FLEXIBLE
+Q22-R260,Q22,most effective sales team,product + vendor organisation,product+vendor organisation,no gate named,B-PRODUCT-QUALITY; B-RESPONSIVE; B-STABILITY
+Q22-R261,Q22,most effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-KNOWS-BUSINESS
+Q22-R262,Q22,most effective sales team,vendor organisation,vendor organisation,Relationship,B-COMMITTED
+Q22-R265,Q22,most effective sales team,vendor organisation,vendor organisation,no gate named,B-FOLLOW-THROUGH; B-STABILITY
+Q22-R268,Q22,most effective sales team,vendor organisation,vendor organisation,no gate named,B-FLEXIBLE; B-PRODUCT-QUALITY; B-RESPONSIVE
+Q22-R269,Q22,most effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-COMMUNICATES; B-EASY; B-SOLVES-PROBLEMS
+Q22-R271,Q22,most effective sales team,vendor organisation,vendor organisation,Relationship,B-EASY; B-SUPPORT
+Q22-R274,Q22,most effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-INSIGHT; B-KNOWS-BUSINESS; B-PRODUCT-EXPERTISE
+Q22-R276,Q22,most effective sales team,vendor organisation,vendor organisation,Vision or Case,B-FIT; B-PARTNERSHIP; B-SOLVES-PROBLEMS
+Q22-R281,Q22,most effective sales team,product + vendor organisation,product+vendor organisation,no gate named,B-PRODUCT-EXPERTISE; B-PRODUCT-QUALITY; B-RESPONSIVE
+Q22-R282,Q22,most effective sales team,vendor organisation,vendor organisation,Vision or Case,B-PROVEN; B-SOLVES-PROBLEMS
+Q22-R287,Q22,most effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-COMPETENT
+Q22-R288,Q22,most effective sales team,vendor organisation,vendor organisation,no gate named,
+Q22-R290,Q22,most effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-CUSTOMER-FIRST; B-KNOWS-BUSINESS; B-PREPARED
+Q22-R291,Q22,most effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-LISTENS; B-PREPARED; B-SOLVES-PROBLEMS
+Q22-R292,Q22,most effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-COMMITTED; B-CUSTOMER-FIRST; B-FIT; B-KNOWS-BUSINESS
+Q22-R295,Q22,most effective sales team,salesperson + vendor organisation,both,no gate named,B-COMPETENT; B-PRICE; B-RESPONSIVE
+Q22-R299,Q22,most effective sales team,vendor organisation,vendor organisation,Relationship,B-KNOWS-BUSINESS; B-PARTNERSHIP
+Q22-R303,Q22,most effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-KNOWS-BUSINESS; B-PRODUCT-EXPERTISE
+Q22-R313,Q22,most effective sales team,vendor organisation,vendor organisation,Relationship,B-FOLLOW-THROUGH; B-PRICE; B-PROFESSIONAL; B-SUPPORT
+Q22-R315,Q22,most effective sales team,vendor organisation,vendor organisation,no gate named,B-COMPETENT
+Q22-R317,Q22,most effective sales team,vendor organisation,vendor organisation,Relationship,B-RESPONSIVE
+Q22-R318,Q22,most effective sales team,vendor organisation,vendor organisation,no gate named,B-COMPETENT; B-FOLLOW-THROUGH; B-INSIGHT; B-KNOWS-BUSINESS; B-PRICE; B-RELATIONSHIP; B-RESPONSIVE
+Q23-R004,Q23,least effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-INSIGHT; B-KNOWS-BUSINESS; B-RESPECT
+Q23-R006,Q23,least effective sales team,vendor organisation,vendor organisation,no gate named,B-CUSTOMER-FIRST; B-FOLLOW-THROUGH; B-HONEST
+Q23-R016,Q23,least effective sales team,salesperson,salesperson,Relationship,B-FOLLOW-THROUGH; B-HONEST; B-SUPPORT
+Q23-R018,Q23,least effective sales team,vendor organisation,vendor organisation,Vision or Case,B-CUSTOMER-FIRST; B-FIT; B-QUANTIFIES-VALUE
+Q23-R019,Q23,least effective sales team,vendor organisation,vendor organisation,Relationship,B-FIT; B-FOLLOW-THROUGH; B-RESPONSIVE
+Q23-R023,Q23,least effective sales team,vendor organisation,vendor organisation,no gate named,B-EASY; B-HONEST
+Q23-R024,Q23,least effective sales team,vendor organisation,vendor organisation,Relationship,B-HONEST
+Q23-R026,Q23,least effective sales team,vendor organisation,vendor organisation,Vision or Case,B-STABILITY
+Q23-R030,Q23,least effective sales team,salesperson,salesperson,Target or Access,B-CUSTOMER-FIRST; B-RESPECT
+Q23-R034,Q23,least effective sales team,salesperson,salesperson,Agree (meeting),B-CUSTOMER-FIRST; B-SUPPORT
+Q23-R035,Q23,least effective sales team,salesperson,salesperson,Agree (meeting),B-CUSTOMER-FIRST; B-KNOWS-BUSINESS
+Q23-R037,Q23,least effective sales team,salesperson,salesperson,no gate named,B-COMPETENT
+Q23-R047,Q23,least effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-FLEXIBLE; B-INSIGHT; B-LISTENS; B-PRICE
+Q23-R051,Q23,least effective sales team,vendor organisation,vendor organisation,no gate named,B-COMPETENT; B-INSIGHT; B-PARTNERSHIP
+Q23-R053,Q23,least effective sales team,vendor organisation,vendor organisation,Vision or Case,B-FLEXIBLE; B-PRICE
+Q23-R060,Q23,least effective sales team,vendor organisation,vendor organisation,no gate named,B-FIT
+Q23-R063,Q23,least effective sales team,vendor organisation,vendor organisation,no gate named,B-FLEXIBLE; B-PRICE
+Q23-R071,Q23,least effective sales team,salesperson,salesperson,Agree (meeting),B-RESPECT
+Q23-R073,Q23,least effective sales team,vendor organisation,vendor organisation,Relationship,B-RELATIONSHIP
+Q23-R078,Q23,least effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-CUSTOMER-FIRST; B-FLEXIBLE
+Q23-R080,Q23,least effective sales team,vendor organisation,vendor organisation,no gate named,B-ACCESS-TO-RESOURCES; B-COMPETENT
+Q23-R083,Q23,least effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-CUSTOMER-FIRST; B-FLEXIBLE; B-QUANTIFIES-VALUE
+Q23-R087,Q23,least effective sales team,vendor organisation,vendor organisation,no gate named,B-EASY; B-INSIGHT; B-PRICE
+Q23-R088,Q23,least effective sales team,vendor organisation,vendor organisation,no gate named,B-RESPONSIVE
+Q23-R093,Q23,least effective sales team,vendor organisation,vendor organisation,no gate named,B-COMPETENT
+Q23-R096,Q23,least effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-CUSTOMER-FIRST; B-PRODUCT-QUALITY
+Q23-R097,Q23,least effective sales team,vendor organisation,vendor organisation,Relationship,B-FOLLOW-THROUGH; B-PRICE; B-RESPONSIVE
+Q23-R099,Q23,least effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-FLEXIBLE; B-HONEST; B-INSIGHT
+Q23-R104,Q23,least effective sales team,vendor organisation,vendor organisation,no gate named,B-COMMITTED
+Q23-R107,Q23,least effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-CUSTOMER-FIRST; B-KNOWS-BUSINESS
+Q23-R119,Q23,least effective sales team,vendor organisation,vendor organisation,Target or Access,B-ACCESS-TO-RESOURCES; B-EASY
+Q23-R123,Q23,least effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-KNOWS-BUSINESS; B-PERSONAL; B-RESPECT
+Q23-R128,Q23,least effective sales team,vendor organisation,vendor organisation,Relationship,B-FOLLOW-THROUGH; B-HONEST
+Q23-R131,Q23,least effective sales team,vendor organisation,vendor organisation,Vision or Case,B-PRICE
+Q23-R137,Q23,least effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-CUSTOMER-FIRST; B-FLEXIBLE; B-HONEST
+Q23-R144,Q23,least effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-CUSTOMER-FIRST; B-PRODUCT-EXPERTISE
+Q23-R146,Q23,least effective sales team,vendor organisation,vendor organisation,no gate named,B-COMMITTED; B-RESPONSIVE
+Q23-R152,Q23,least effective sales team,vendor organisation,vendor organisation,Vision or Case,B-CUSTOMER-FIRST; B-FIT
+Q23-R153,Q23,least effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-CUSTOMER-FIRST; B-FLEXIBLE; B-KNOWS-BUSINESS
+Q23-R155,Q23,least effective sales team,salesperson,salesperson,no gate named,B-KNOWS-BUSINESS; B-RESPONSIVE
+Q23-R156,Q23,least effective sales team,salesperson,salesperson,Agree (meeting),B-COMMUNICATES
+Q23-R158,Q23,least effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-CUSTOMER-FIRST
+Q23-R178,Q23,least effective sales team,salesperson,salesperson,Agree (meeting),B-COMMUNICATES; B-KNOWS-BUSINESS; B-LISTENS
+Q23-R179,Q23,least effective sales team,vendor organisation,vendor organisation,Relationship,B-CUSTOMER-FIRST; B-FOLLOW-THROUGH
+Q23-R185,Q23,least effective sales team,vendor organisation,vendor organisation,no gate named,B-PRICE; B-RESPONSIVE
+Q23-R191,Q23,least effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-COMMITTED; B-COMMUNICATES
+Q23-R195,Q23,least effective sales team,vendor organisation,vendor organisation,Relationship,B-FLEXIBLE; B-LISTENS; B-RESPONSIVE
+Q23-R196,Q23,least effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-LISTENS; B-RESPECT
+Q23-R198,Q23,least effective sales team,salesperson,salesperson,Agree (meeting),B-CUSTOMER-FIRST; B-SOLVES-PROBLEMS
+Q23-R199,Q23,least effective sales team,vendor organisation,vendor organisation,Target or Access,B-CUSTOMER-FIRST
+Q23-R202,Q23,least effective sales team,vendor organisation,vendor organisation,Relationship,B-EASY; B-FOLLOW-THROUGH
+Q23-R204,Q23,least effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-FLEXIBLE
+Q23-R205,Q23,least effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-CUSTOMER-FIRST; B-HONEST; B-PARTNERSHIP
+Q23-R207,Q23,least effective sales team,product + vendor organisation,product+vendor organisation,Relationship,B-ACCESS-TO-RESOURCES; B-PRICE; B-PRODUCT-QUALITY; B-SUPPORT
+Q23-R212,Q23,least effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-KNOWS-BUSINESS; B-LISTENS
+Q23-R226,Q23,least effective sales team,vendor organisation,vendor organisation,Vision or Case,B-PRICE; B-RESPECT
+Q23-R228,Q23,least effective sales team,salesperson,salesperson,Relationship,B-CUSTOMER-FIRST; B-RELATIONSHIP; B-SUPPORT
+Q23-R231,Q23,least effective sales team,salesperson,salesperson,Agree (meeting),B-COMMUNICATES; B-KNOWS-BUSINESS; B-PREPARED
+Q23-R233,Q23,least effective sales team,vendor organisation,vendor organisation,no gate named,B-FLEXIBLE; B-RESPECT; B-STABILITY
+Q23-R235,Q23,least effective sales team,vendor organisation,vendor organisation,no gate named,B-PERSONAL; B-RESPONSIVE
+Q23-R242,Q23,least effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-CUSTOMER-FIRST; B-RESPECT
+Q23-R244,Q23,least effective sales team,salesperson,salesperson,Agree (meeting),B-COMMITTED; B-COMMUNICATES; B-FLEXIBLE
+Q23-R248,Q23,least effective sales team,vendor organisation,vendor organisation,no gate named,B-FLEXIBLE; B-PROVEN
+Q23-R252,Q23,least effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-CUSTOMER-FIRST
+Q23-R253,Q23,least effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-RESPECT
+Q23-R256,Q23,least effective sales team,salesperson + vendor organisation,both,Relationship,B-COMPETENT; B-EASY; B-FOLLOW-THROUGH; B-PRICE; B-PRODUCT-QUALITY
+Q23-R258,Q23,least effective sales team,vendor organisation,vendor organisation,Relationship,B-RELATIONSHIP
+Q23-R260,Q23,least effective sales team,vendor organisation,vendor organisation,Vision or Case,B-PRICE; B-RESPECT
+Q23-R261,Q23,least effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-KNOWS-BUSINESS
+Q23-R262,Q23,least effective sales team,vendor organisation,vendor organisation,no gate named,B-COMMITTED; B-EASY
+Q23-R265,Q23,least effective sales team,vendor organisation,vendor organisation,no gate named,B-FOLLOW-THROUGH; B-PRICE
+Q23-R268,Q23,least effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-FIT; B-FOLLOW-THROUGH; B-LISTENS
+Q23-R269,Q23,least effective sales team,vendor organisation,vendor organisation,no gate named,B-EASY; B-RESPONSIVE
+Q23-R271,Q23,least effective sales team,vendor organisation,vendor organisation,no gate named,B-RESPONSIVE
+Q23-R274,Q23,least effective sales team,salesperson,salesperson,Agree (meeting),B-COMMUNICATES; B-KNOWS-BUSINESS
+Q23-R276,Q23,least effective sales team,vendor organisation,vendor organisation,no gate named,B-EASY; B-RESPONSIVE
+Q23-R282,Q23,least effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-COMMUNICATES
+Q23-R287,Q23,least effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-COMMUNICATES
+Q23-R290,Q23,least effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-ACCESS-TO-RESOURCES; B-COMMUNICATES; B-KNOWS-BUSINESS
+Q23-R291,Q23,least effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-CUSTOMER-FIRST; B-FLEXIBLE
+Q23-R293,Q23,least effective sales team,vendor organisation,vendor organisation,no gate named,B-RESPONSIVE
+Q23-R299,Q23,least effective sales team,vendor organisation,vendor organisation,no gate named,B-COMMITTED; B-EASY
+Q23-R306,Q23,least effective sales team,salesperson,salesperson,Agree (meeting),B-KNOWS-BUSINESS; B-LISTENS; B-PREPARED
+Q23-R313,Q23,least effective sales team,salesperson + vendor organisation,both,Vision or Case,B-COMPETENT; B-CUSTOMER-FIRST; B-HONEST; B-PRICE
+Q23-R315,Q23,least effective sales team,vendor organisation,vendor organisation,Agree (meeting),B-COMMITTED; B-COMMUNICATES; B-PREPARED
+Q23-R317,Q23,least effective sales team,vendor organisation,vendor organisation,no gate named,B-COMMITTED; B-FLEXIBLE
+Q23-R318,Q23,least effective sales team,vendor organisation,vendor organisation,Vision or Case,B-KNOWS-BUSINESS; B-PRICE
+Q24-R003,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-RESPONSIVE; B-SOLVES-PROBLEMS
+Q24-R004,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-FOLLOW-THROUGH; B-RELATIONSHIP
+Q24-R009,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-ACCESS-TO-RESOURCES; B-KNOWS-BUSINESS
+Q24-R013,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-COMMUNICATES; B-COMPETENT; B-FOLLOW-THROUGH
+Q24-R014,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-KNOWS-BUSINESS
+Q24-R015,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-FIT; B-KNOWS-BUSINESS; B-SOLVES-PROBLEMS
+Q24-R016,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-KNOWS-BUSINESS; B-PERSONAL
+Q24-R017,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-ACCESS-TO-RESOURCES; B-COMPETENT; B-EMPOWERED
+Q24-R018,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-ACCESS-TO-RESOURCES; B-LISTENS
+Q24-R019,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-ACCESS-TO-RESOURCES; B-RESPONSIVE
+Q24-R020,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-COMMITTED; B-KNOWS-BUSINESS
+Q24-R023,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-ACCESS-TO-RESOURCES
+Q24-R024,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-CUSTOMER-FIRST; B-FIT; B-SOLVES-PROBLEMS
+Q24-R025,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-KNOWS-BUSINESS; B-PERSONAL
+Q24-R026,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-KNOWS-BUSINESS
+Q24-R027,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-EMPOWERED; B-SOLVES-PROBLEMS
+Q24-R028,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-KNOWS-BUSINESS
+Q24-R031,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-COMMUNICATES; B-PRODUCT-EXPERTISE
+Q24-R035,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-ACCESS-TO-RESOURCES
+Q24-R037,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-COMMITTED; B-KNOWS-BUSINESS
+Q24-R040,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-HONEST; B-PRODUCT-EXPERTISE
+Q24-R043,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-COMMITTED; B-RELATIONSHIP
+Q24-R044,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-RELATIONSHIP
+Q24-R048,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-EMPOWERED; B-RESPONSIVE
+Q24-R051,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-ACCESS-TO-RESOURCES; B-COMMITTED; B-KNOWS-BUSINESS
+Q24-R053,Q24,best relationship: contact,vendor organisation,vendor organisation,Relationship,B-PARTNERSHIP
+Q24-R057,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-ACCESS-TO-RESOURCES; B-SUPPORT
+Q24-R059,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-PROVEN
+Q24-R060,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-KNOWS-BUSINESS; B-RELATIONSHIP
+Q24-R067,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-RESPONSIVE
+Q24-R072,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-COMMITTED
+Q24-R080,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-KNOWS-BUSINESS
+Q24-R083,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-ACCESS-TO-RESOURCES
+Q24-R086,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-KNOWS-BUSINESS; B-PRODUCT-EXPERTISE
+Q24-R088,Q24,best relationship: contact,vendor organisation,vendor organisation,Relationship,B-FOLLOW-THROUGH; B-KNOWS-BUSINESS
+Q24-R093,Q24,best relationship: contact,vendor organisation,vendor organisation,Relationship,B-EASY; B-HONEST
+Q24-R094,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-COMMITTED; B-RESPONSIVE
+Q24-R096,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-FLEXIBLE
+Q24-R097,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-PRODUCT-EXPERTISE
+Q24-R098,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-COMPETENT
+Q24-R099,Q24,best relationship: contact,vendor organisation,vendor organisation,Relationship,B-CUSTOMER-FIRST; B-INSIGHT; B-PARTNERSHIP; B-SOLVES-PROBLEMS
+Q24-R106,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-INSIGHT
+Q24-R111,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-PRODUCT-EXPERTISE
+Q24-R112,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-KNOWS-BUSINESS
+Q24-R114,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-COMMITTED; B-KNOWS-BUSINESS
+Q24-R116,Q24,best relationship: contact,vendor organisation,vendor organisation,Relationship,B-CUSTOMER-FIRST; B-EASY; B-PRICE; B-RESPONSIVE
+Q24-R118,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-KNOWS-BUSINESS; B-RELATIONSHIP; B-RESPONSIVE; B-SOLVES-PROBLEMS
+Q24-R119,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-KNOWS-BUSINESS; B-PERSONAL; B-RELATIONSHIP
+Q24-R122,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-RELATIONSHIP
+Q24-R124,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-PRODUCT-EXPERTISE; B-RESPONSIVE
+Q24-R125,Q24,best relationship: contact,vendor organisation,vendor organisation,Relationship,B-CUSTOMER-FIRST; B-FOLLOW-THROUGH; B-KNOWS-BUSINESS; B-PARTNERSHIP
+Q24-R127,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-PRODUCT-EXPERTISE
+Q24-R130,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-EMPOWERED
+Q24-R137,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-ACCESS-TO-RESOURCES; B-PRODUCT-EXPERTISE
+Q24-R140,Q24,best relationship: contact,salesperson,salesperson,Vision or Case,B-KNOWS-BUSINESS; B-QUANTIFIES-VALUE
+Q24-R144,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-ACCESS-TO-RESOURCES
+Q24-R145,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-RESPONSIVE; B-SOLVES-PROBLEMS
+Q24-R147,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-KNOWS-BUSINESS
+Q24-R151,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-KNOWS-BUSINESS
+Q24-R152,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-KNOWS-BUSINESS; B-LISTENS
+Q24-R158,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-EMPOWERED
+Q24-R170,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-RELATIONSHIP
+Q24-R173,Q24,best relationship: contact,vendor organisation,vendor organisation,Relationship,B-COMMITTED; B-PRODUCT-EXPERTISE
+Q24-R174,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-PERSONAL; B-RELATIONSHIP
+Q24-R175,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-COMMUNICATES; B-PRODUCT-EXPERTISE
+Q24-R178,Q24,best relationship: contact,salesperson,salesperson,Agree (meeting),B-FLEXIBLE; B-LISTENS; B-QUANTIFIES-VALUE
+Q24-R179,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-KNOWS-BUSINESS
+Q24-R182,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-RELATIONSHIP
+Q24-R183,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-KNOWS-BUSINESS; B-RELATIONSHIP
+Q24-R184,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-EMPOWERED
+Q24-R185,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-PROFESSIONAL
+Q24-R188,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-CUSTOMER-FIRST; B-SOLVES-PROBLEMS
+Q24-R189,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-EMPOWERED; B-SOLVES-PROBLEMS
+Q24-R192,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-ACCESS-TO-RESOURCES
+Q24-R195,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-ACCESS-TO-RESOURCES
+Q24-R196,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-ACCESS-TO-RESOURCES; B-RESPONSIVE
+Q24-R197,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-KNOWS-BUSINESS; B-SOLVES-PROBLEMS
+Q24-R198,Q24,best relationship: contact,salesperson,salesperson,Vision or Case,B-FIT; B-KNOWS-BUSINESS; B-PRODUCT-EXPERTISE
+Q24-R199,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-RELATIONSHIP
+Q24-R205,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-HONEST; B-PRODUCT-EXPERTISE; B-SOLVES-PROBLEMS
+Q24-R211,Q24,best relationship: contact,salesperson,salesperson,Vision or Case,B-FIT; B-PRODUCT-EXPERTISE
+Q24-R215,Q24,best relationship: contact,vendor organisation,vendor organisation,Relationship,B-PROVEN
+Q24-R226,Q24,best relationship: contact,vendor organisation,vendor organisation,Relationship,B-RELATIONSHIP
+Q24-R233,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-EMPOWERED
+Q24-R234,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-PRODUCT-EXPERTISE; B-SOLVES-PROBLEMS
+Q24-R235,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-KNOWS-BUSINESS
+Q24-R238,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-FLEXIBLE; B-RELATIONSHIP
+Q24-R243,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-KNOWS-BUSINESS; B-PRODUCT-EXPERTISE
+Q24-R244,Q24,best relationship: contact,salesperson,salesperson,Vision or Case,B-COMMUNICATES; B-KNOWS-BUSINESS; B-QUANTIFIES-VALUE
+Q24-R245,Q24,best relationship: contact,salesperson,salesperson,Vision or Case,B-HELPS-SELL-INTERNALLY; B-KNOWS-BUSINESS
+Q24-R248,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-SUPPORT
+Q24-R253,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-COMMITTED; B-PARTNERSHIP
+Q24-R259,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-ACCESS-TO-RESOURCES; B-RELATIONSHIP; B-RESPONSIVE
+Q24-R261,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-EMPOWERED
+Q24-R269,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-RELATIONSHIP
+Q24-R271,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-RESPONSIVE; B-SOLVES-PROBLEMS
+Q24-R274,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-PERSONAL; B-RELATIONSHIP
+Q24-R276,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-KNOWS-BUSINESS
+Q24-R279,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-RELATIONSHIP
+Q24-R280,Q24,best relationship: contact,vendor organisation,vendor organisation,Relationship,B-PRICE
+Q24-R282,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-ACCESS-TO-RESOURCES; B-EMPOWERED
+Q24-R287,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-EMPOWERED
+Q24-R290,Q24,best relationship: contact,vendor organisation,vendor organisation,Relationship,B-ACCESS-TO-RESOURCES
+Q24-R291,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-RELATIONSHIP
+Q24-R292,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-RELATIONSHIP
+Q24-R295,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-KNOWS-BUSINESS
+Q24-R299,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-RESPONSIVE
+Q24-R306,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-RELATIONSHIP
+Q24-R309,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-HONEST; B-PROVEN; B-RELATIONSHIP
+Q24-R313,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-COMMITTED; B-RESPONSIVE; B-SUPPORT
+Q24-R315,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-KNOWS-BUSINESS; B-RESPONSIVE
+Q24-R318,Q24,best relationship: contact,salesperson,salesperson,Relationship,B-COMPETENT; B-KNOWS-BUSINESS; B-RESPONSIVE
+Q25-R002,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-PREPARED
+Q25-R004,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-CUSTOMER-FIRST; B-KNOWS-BUSINESS
+Q25-R010,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-FIT; B-INSIGHT
+Q25-R013,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-COMPETENT
+Q25-R014,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-CUSTOMER-FIRST; B-KNOWS-BUSINESS
+Q25-R015,Q25,worst relationship: contact,salesperson,salesperson,Agree (meeting),B-CUSTOMER-FIRST; B-KNOWS-BUSINESS
+Q25-R016,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-PRODUCT-EXPERTISE
+Q25-R017,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-CUSTOMER-FIRST
+Q25-R018,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-LISTENS
+Q25-R019,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-COMMITTED; B-CUSTOMER-FIRST; B-RESPONSIVE
+Q25-R020,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-COMMITTED
+Q25-R024,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-HONEST; B-PARTNERSHIP; B-SUPPORT
+Q25-R026,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-COMPETENT; B-LISTENS
+Q25-R027,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-EMPOWERED
+Q25-R028,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-CUSTOMER-FIRST
+Q25-R031,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-RESPECT
+Q25-R035,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-RESPONSIVE
+Q25-R037,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-CUSTOMER-FIRST
+Q25-R040,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-COMPETENT
+Q25-R043,Q25,worst relationship: contact,vendor organisation,vendor organisation,Relationship,B-PERSONAL; B-RELATIONSHIP
+Q25-R044,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-CUSTOMER-FIRST
+Q25-R048,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-CUSTOMER-FIRST
+Q25-R051,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-CUSTOMER-FIRST
+Q25-R053,Q25,worst relationship: contact,vendor organisation,vendor organisation,Relationship,B-EASY
+Q25-R059,Q25,worst relationship: contact,salesperson,salesperson,Agree (meeting),B-CUSTOMER-FIRST; B-HONEST
+Q25-R060,Q25,worst relationship: contact,salesperson,salesperson,Target or Access,B-PREPARED
+Q25-R063,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-COMMITTED; B-KNOWS-BUSINESS
+Q25-R067,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-KNOWS-BUSINESS
+Q25-R072,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-COMMITTED
+Q25-R080,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-ACCESS-TO-RESOURCES
+Q25-R083,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-CUSTOMER-FIRST
+Q25-R084,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-COMPETENT
+Q25-R086,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-CUSTOMER-FIRST; B-SOLVES-PROBLEMS
+Q25-R088,Q25,worst relationship: contact,vendor organisation,vendor organisation,Relationship,B-RESPONSIVE
+Q25-R090,Q25,worst relationship: contact,vendor organisation,vendor organisation,Target or Access,B-CUSTOMER-FIRST
+Q25-R091,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-SUPPORT
+Q25-R093,Q25,worst relationship: contact,vendor organisation,vendor organisation,Relationship,B-COMPETENT
+Q25-R094,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-COMMITTED; B-KNOWS-BUSINESS; B-SOLVES-PROBLEMS
+Q25-R096,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-CUSTOMER-FIRST
+Q25-R097,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-COMMITTED
+Q25-R099,Q25,worst relationship: contact,vendor organisation,vendor organisation,Relationship,B-CUSTOMER-FIRST; B-FOLLOW-THROUGH; B-RESPECT
+Q25-R102,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-COMMITTED
+Q25-R114,Q25,worst relationship: contact,salesperson,salesperson,Vision or Case,B-CUSTOMER-FIRST
+Q25-R116,Q25,worst relationship: contact,vendor organisation,vendor organisation,Relationship,B-RESPECT; B-RESPONSIVE; B-SUPPORT
+Q25-R118,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-COMPETENT
+Q25-R119,Q25,worst relationship: contact,vendor organisation,vendor organisation,Relationship,B-EASY; B-PERSONAL; B-RESPONSIVE
+Q25-R122,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-COMPETENT; B-RESPECT
+Q25-R123,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-EMPOWERED
+Q25-R124,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-PRODUCT-EXPERTISE
+Q25-R127,Q25,worst relationship: contact,salesperson,salesperson,Vision or Case,B-CUSTOMER-FIRST
+Q25-R136,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-RELATIONSHIP
+Q25-R137,Q25,worst relationship: contact,salesperson,salesperson,Agree (meeting),B-CUSTOMER-FIRST
+Q25-R144,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-COMMITTED; B-FOLLOW-THROUGH
+Q25-R147,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-FIT; B-INSIGHT
+Q25-R152,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-COMMITTED; B-CUSTOMER-FIRST
+Q25-R156,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-COMPETENT
+Q25-R158,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-CUSTOMER-FIRST
+Q25-R166,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-CUSTOMER-FIRST; B-KNOWS-BUSINESS; B-PRODUCT-EXPERTISE
+Q25-R168,Q25,worst relationship: contact,product,product,Vision or Case,B-PRICE
+Q25-R170,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-INSIGHT; B-KNOWS-BUSINESS
+Q25-R173,Q25,worst relationship: contact,vendor organisation,vendor organisation,Relationship,B-COMPETENT
+Q25-R174,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-RESPECT
+Q25-R178,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-LISTENS
+Q25-R179,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-CUSTOMER-FIRST
+Q25-R184,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-EMPOWERED
+Q25-R185,Q25,worst relationship: contact,vendor organisation,vendor organisation,Relationship,B-EASY
+Q25-R188,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-CUSTOMER-FIRST
+Q25-R195,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-FIT; B-KNOWS-BUSINESS
+Q25-R196,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-COMPETENT
+Q25-R198,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-CUSTOMER-FIRST; B-FIT; B-LISTENS
+Q25-R199,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-COMMITTED; B-RESPONSIVE
+Q25-R205,Q25,worst relationship: contact,salesperson,salesperson,Agree (meeting),B-HONEST; B-KNOWS-BUSINESS; B-PRODUCT-EXPERTISE
+Q25-R206,Q25,worst relationship: contact,vendor organisation,vendor organisation,Relationship,B-COMMITTED
+Q25-R211,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-FIT; B-KNOWS-BUSINESS
+Q25-R212,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-COMMITTED
+Q25-R215,Q25,worst relationship: contact,vendor organisation,vendor organisation,Vision or Case,B-COMPETENT; B-PRICE
+Q25-R223,Q25,worst relationship: contact,vendor organisation,vendor organisation,Relationship,B-PARTNERSHIP
+Q25-R226,Q25,worst relationship: contact,vendor organisation,vendor organisation,Vision or Case,B-PRICE
+Q25-R228,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-COMPETENT
+Q25-R231,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-COMMITTED
+Q25-R233,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-COMMUNICATES; B-PERSONAL
+Q25-R234,Q25,worst relationship: contact,salesperson,salesperson,Vision or Case,B-CUSTOMER-FIRST
+Q25-R235,Q25,worst relationship: contact,vendor organisation,vendor organisation,Relationship,B-PERSONAL
+Q25-R238,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-FLEXIBLE; B-KNOWS-BUSINESS
+Q25-R244,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-FIT; B-FLEXIBLE; B-PRODUCT-EXPERTISE
+Q25-R248,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-COMPETENT
+Q25-R249,Q25,worst relationship: contact,product,product,Vision or Case,B-PRICE
+Q25-R252,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-KNOWS-BUSINESS
+Q25-R253,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-COMPETENT; B-KNOWS-BUSINESS; B-RESPECT
+Q25-R259,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-FLEXIBLE; B-RESPECT; B-RESPONSIVE
+Q25-R262,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-COMMITTED
+Q25-R271,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-RESPONSIVE
+Q25-R272,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-EASY
+Q25-R279,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-INSIGHT
+Q25-R282,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-KNOWS-BUSINESS
+Q25-R283,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-COMPETENT
+Q25-R287,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-PERSONAL
+Q25-R291,Q25,worst relationship: contact,vendor organisation,vendor organisation,Relationship,B-PERSONAL; B-RELATIONSHIP
+Q25-R295,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-COMMITTED; B-KNOWS-BUSINESS
+Q25-R299,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-ACCESS-TO-RESOURCES; B-EMPOWERED
+Q25-R306,Q25,worst relationship: contact,salesperson,salesperson,Vision or Case,B-COMMITTED; B-CUSTOMER-FIRST; B-RESPECT
+Q25-R309,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-CUSTOMER-FIRST
+Q25-R313,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-COMMITTED; B-CUSTOMER-FIRST
+Q25-R315,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-COMPETENT
+Q25-R317,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-RESPONSIVE
+Q25-R318,Q25,worst relationship: contact,salesperson,salesperson,Relationship,B-KNOWS-BUSINESS; B-PRODUCT-EXPERTISE
