@@ -1,0 +1,10 @@
+output_id,metric,value,note
+L20261215-03,all_no_limit,0.4739,of 306 substantive answers (Wilson 0.4186–0.5298); unwilling to say among those with a limit 0.8571
+L20261215-03,no_limit_by_level,"C-level 0.66 (0.5215–0.7756, n 50); Vice president 0.575 (0.4219–0.7149, n 40); Director 0.4082 (0.332–0.489, n 147); Manager 0.4203 (0.3111–0.5379, n 69)","combined levels, share of substantive answers"
+L20261215-03,unwilling_by_level,C-level 0.7647 (of 17); Vice president 1.0 (of 17); Director 0.8161 (of 87); Manager 0.925 (of 40),"share unwilling to say, among those with a limit"
+L20261215-03,q20_tests,"Level — combined: chi2 11.929, df 3.0, p 0.007631 (no limit vs a limit; V 0.1974); Level — IT: chi2 6.82, df 2.0, p 0.033049 (no limit vs a limit; V 0.2207); Level — business: chi2 3.877, df 2.0, p 0.1439 (no limit vs a limit; V 0.1682)",R15 fallback where stated
+L20261215-03,authorizers_no_limit,0.49,those who authorize purchases (n 207; Wilson 0.4216–0.5588); unwilling to say among those with a limit 0.8529 (of 102)
+L20261215-03,stage_groups_no_limit,Setting or managing budgets 0.5041; Requirements definition 0.4537; Choosing/recommending vendors 0.4553; Authorizing purchases 0.49; RFP management 0.4895,"overlapping groups: shown, never tested"
+L20261215-03,s6_by_business_level,"S6_1: C-level 0.8333, Vice president 0.4667, Director 0.4321, Manager 0.3333; S6_2: C-level 0.8333, Vice president 0.5, Director 0.5309, Manager 0.3; S6_3: C-level 0.7778, Vice president 0.5667, Director 0.6049, Manager 0.5333; S6_4: C-level 0.7778, Vice president 0.4333, Director 0.4198, Manager 0.5667; S6_5: C-level 0.2778, Vice president 0.3, Director 0.6049, Manager 0.4",business C-level (18) shown only
+L20261215-03,s6_tests,15,p < 0.05: 2; BH < 0.05: 0; R15 ok in 15
+L20261215-03,s6_lowest_p,S6_5 Vice president vs Director 0.00428 (BH 0.0643); S6_2 Director vs Manager 0.0304 (BH 0.228); S6_5 Director vs Manager 0.0539 (BH 0.27),

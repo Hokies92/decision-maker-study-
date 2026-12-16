@@ -1,0 +1,8 @@
+output_id,metric,value,note
+L20261215-07,pairs,154,compared 154; Target × later 133; Target × Target 21
+L20261215-07,objects_by_question,S2 20; S3 19; S5 39; S6 25; S7 35; S10 36; S11 34,groups kept per Target question (definitional dimensions and n < 25 removed)
+L20261215-07,target_vs_later,"S10: 4/19 p<0.05, BH 0, mean excess +0.044; S11: 8/19 p<0.05, BH 0, mean excess +0.072; S2: 3/19 p<0.05, BH 0, mean excess +0.087; S3: 4/19 p<0.05, BH 0, mean excess +0.109; S5: 2/19 p<0.05, BH 0, mean excess +0.010; S6: 6/19 p<0.05, BH 0, mean excess +0.085; S7: 2/19 p<0.05, BH 0, mean excess +0.030",k = 3
+L20261215-07,target_vs_later_p05_total,29,of 133; about 7 expected by chance; BH 0; k = 4: p<0.05 28
+L20261215-07,target_vs_target,S2–S3 +0.115 (p 0.097); S2–S5 -0.007 (p 0.715); S2–S6 +0.115 (p 0.173); S2–S7 +0.091 (p 0.232); S2–S10 -0.043 (p 0.743); S2–S11 +0.069 (p 0.132); S3–S5 +0.132 (p 0.040); S3–S6 +0.667 (p 0.010); S3–S7 +0.334 (p 0.127); S3–S10 +0.103 (p 0.247); S3–S11 +0.103 (p 0.240); S5–S6 +0.022 (p 0.343); S5–S7 -0.057 (p 1.000); S5–S10 +0.012 (p 0.436); S5–S11 -0.005 (p 0.489); S6–S7 +0.597 (p 0.027); S6–S10 -0.022 (p 0.654); S6–S11 +0.116 (p 0.158); S7–S10 +0.017 (p 0.131); S7–S11 +0.052 (p 0.226); S10–S11 -0.043 (p 0.910),
+L20261215-07,most_concordant,"S3–S6 0.667 (null 0.193, p 0.010, BH 0.127); S2–Q3 0.332 (null -0.030, p 0.001, BH 0.077); S6–Q5 0.368 (null 0.024, p 0.002, BH 0.077); S3–Q5 0.387 (null 0.043, p 0.005, BH 0.110); S3–Q6 0.532 (null 0.196, p 0.014, BH 0.127); S2–Q13 0.308 (null -0.022, p 0.012, BH 0.127)",
+L20261215-07,s5_today,2 of 19 p<0.05,S5 again under today's design (2026-12-14: no match beyond chance)

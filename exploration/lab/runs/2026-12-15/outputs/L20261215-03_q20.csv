@@ -1,0 +1,19 @@
+family,cohort,group,base,usable_n25,dont_know_na,share_1_No purchase limit,count_1,"share_2_Limit, willing to share",count_2,"share_3_Limit, not willing to share",count_3,substantive_n,no_limit_share_of_substantive,no_limit_wilson_lo,no_limit_wilson_hi,with_limit_n,unwilling_share_of_limit,unwilling_wilson_lo,unwilling_wilson_hi
+Level — combined,C-LEVEL-C-LEVEL,C-level,52,True,2,0.6346,33,0.0769,4,0.25,13,50,0.66,0.5215,0.7756,17,0.7647,0.5274,0.9045
+Level — combined,C-LEVEL-VICE-PRESIDENT,Vice president,42,True,2,0.5476,23,0.0,0,0.4048,17,40,0.575,0.4219,0.7149,17,1.0,0.8157,1.0
+Level — combined,C-LEVEL-DIRECTOR,Director,151,True,4,0.3974,60,0.106,16,0.4702,71,147,0.4082,0.332,0.489,87,0.8161,0.7219,0.8835
+Level — combined,C-LEVEL-MANAGER,Manager,74,True,5,0.3919,29,0.0405,3,0.5,37,69,0.4203,0.3111,0.5379,40,0.925,0.8014,0.9742
+Level — IT,C-LEVEL-IT-C-LEVEL,C-level,34,True,2,0.6176,21,0.0588,2,0.2647,9,32,0.6562,0.4831,0.7959,11,0.8182,0.523,0.9486
+Level — IT,C-LEVEL-IT-VICE-PRESIDENT,Vice president,12,False,1,0.5833,7,0.0,0,0.3333,4,11,0.6364,0.3538,0.8483,4,1.0,0.5101,1.0
+Level — IT,C-LEVEL-IT-DIRECTOR,Director,70,True,2,0.4429,31,0.0714,5,0.4571,32,68,0.4559,0.343,0.5734,37,0.8649,0.7202,0.9409
+Level — IT,C-LEVEL-IT-MANAGER,Manager,44,True,4,0.3182,14,0.0227,1,0.5682,25,40,0.35,0.2213,0.5049,26,0.9615,0.8111,0.9932
+Level — business,C-LEVEL-BUS-C-LEVEL,C-level,18,False,0,0.6667,12,0.1111,2,0.2222,4,18,0.6667,0.4375,0.8372,6,0.6667,0.3,0.9032
+Level — business,C-LEVEL-BUS-VICE-PRESIDENT,Vice president,30,True,1,0.5333,16,0.0,0,0.4333,13,29,0.5517,0.3755,0.7159,13,1.0,0.7719,1.0
+Level — business,C-LEVEL-BUS-DIRECTOR,Director,81,True,2,0.358,29,0.1358,11,0.4815,39,79,0.3671,0.2693,0.4772,50,0.78,0.6476,0.8725
+Level — business,C-LEVEL-BUS-MANAGER,Manager,30,True,1,0.5,15,0.0667,2,0.4,12,29,0.5172,0.3443,0.6861,14,0.8571,0.6006,0.9599
+Decision stage (overlapping; shown only),C-STAGE-SETTING-OR-MANAGING-BUDGETS,Setting or managing budgets,255,True,9,0.4863,124,0.0706,18,0.4078,104,246,0.5041,0.442,0.566,122,0.8525,0.7788,0.9046
+Decision stage (overlapping; shown only),C-STAGE-REQUIREMENTS-DEFINITION,Requirements definition,226,True,10,0.4336,98,0.0885,20,0.4336,98,216,0.4537,0.3887,0.5203,118,0.8305,0.7527,0.8875
+Decision stage (overlapping; shown only),C-STAGE-CHOOSING-RECOMMENDING-VENDOR,Choosing/recommending vendors,256,True,10,0.4375,112,0.082,21,0.4414,113,246,0.4553,0.3942,0.5177,134,0.8433,0.7723,0.8952
+Decision stage (overlapping; shown only),C-STAGE-AUTHORIZING-PURCHASES,Authorizing purchases,207,True,7,0.4734,98,0.0725,15,0.4203,87,200,0.49,0.4216,0.5588,102,0.8529,0.7715,0.9088
+Decision stage (overlapping; shown only),C-STAGE-RFP-MANAGEMENT,RFP management,148,True,5,0.473,70,0.0743,11,0.4189,62,143,0.4895,0.4089,0.5706,73,0.8493,0.75,0.9137
+All,C-L-ALL-RESPONDENTS,All 319,319,True,13,0.4545,145,0.0721,23,0.4326,138,306,0.4739,0.4186,0.5298,161,0.8571,0.7948,0.9029

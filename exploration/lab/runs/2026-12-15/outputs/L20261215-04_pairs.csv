@@ -1,0 +1,57 @@
+comparison,view_a,view_b,gate,gate_label,share_a,share_b,difference,worst_case_se,separated_beyond_1_96_se
+abstract vs remembered best,Abstract — what sets a vendor apart (Q21),Remembered best (Q22 + Q24),G-TARGET,Target,0.0035,0.0,0.0035,0.0035,False
+abstract vs remembered best,Abstract — what sets a vendor apart (Q21),Remembered best (Q22 + Q24),G-ACCESS,Access,0.0035,0.0125,-0.009,0.0122,False
+abstract vs remembered best,Abstract — what sets a vendor apart (Q21),Remembered best (Q22 + Q24),G-AGREE,Agree (the meeting),0.2561,0.225,0.0311,0.0587,False
+abstract vs remembered best,Abstract — what sets a vendor apart (Q21),Remembered best (Q22 + Q24),G-VISION,Vision,0.2007,0.1188,0.0819,0.0491,False
+abstract vs remembered best,Abstract — what sets a vendor apart (Q21),Remembered best (Q22 + Q24),G-CASE,Case,0.173,0.0312,0.1418,0.036,True
+abstract vs remembered best,Abstract — what sets a vendor apart (Q21),Remembered best (Q22 + Q24),G-RELATIONSHIP,Relationship (after the sale),0.1557,0.7625,-0.6068,0.055,True
+abstract vs remembered best,Abstract — what sets a vendor apart (Q21),Remembered best (Q22 + Q24),G-NONE,no gate named,0.2768,0.2312,0.0456,0.0597,False
+abstract vs remembered worst,Abstract — what sets a vendor apart (Q21),Remembered worst (Q23 + Q25),G-TARGET,Target,0.0035,0.0145,-0.011,0.0136,False
+abstract vs remembered worst,Abstract — what sets a vendor apart (Q21),Remembered worst (Q23 + Q25),G-ACCESS,Access,0.0035,0.0217,-0.0183,0.0159,False
+abstract vs remembered worst,Abstract — what sets a vendor apart (Q21),Remembered worst (Q23 + Q25),G-AGREE,Agree (the meeting),0.2561,0.2826,-0.0266,0.064,False
+abstract vs remembered worst,Abstract — what sets a vendor apart (Q21),Remembered worst (Q23 + Q25),G-VISION,Vision,0.2007,0.0072,0.1934,0.0308,True
+abstract vs remembered worst,Abstract — what sets a vendor apart (Q21),Remembered worst (Q23 + Q25),G-CASE,Case,0.173,0.1087,0.0643,0.0487,False
+abstract vs remembered worst,Abstract — what sets a vendor apart (Q21),Remembered worst (Q23 + Q25),G-RELATIONSHIP,Relationship (after the sale),0.1557,0.7174,-0.5617,0.0597,True
+abstract vs remembered worst,Abstract — what sets a vendor apart (Q21),Remembered worst (Q23 + Q25),G-NONE,no gate named,0.2768,0.1812,0.0957,0.0591,False
+best vs worst,Remembered best (Q22 + Q24),Remembered worst (Q23 + Q25),G-TARGET,Target,0.0,0.0145,-0.0145,0.0102,False
+best vs worst,Remembered best (Q22 + Q24),Remembered worst (Q23 + Q25),G-ACCESS,Access,0.0125,0.0217,-0.0092,0.0212,False
+best vs worst,Remembered best (Q22 + Q24),Remembered worst (Q23 + Q25),G-AGREE,Agree (the meeting),0.225,0.2826,-0.0576,0.0713,False
+best vs worst,Remembered best (Q22 + Q24),Remembered worst (Q23 + Q25),G-VISION,Vision,0.1188,0.0072,0.1115,0.0328,True
+best vs worst,Remembered best (Q22 + Q24),Remembered worst (Q23 + Q25),G-CASE,Case,0.0312,0.1087,-0.0774,0.0403,False
+best vs worst,Remembered best (Q22 + Q24),Remembered worst (Q23 + Q25),G-RELATIONSHIP,Relationship (after the sale),0.7625,0.7174,0.0451,0.072,False
+best vs worst,Remembered best (Q22 + Q24),Remembered worst (Q23 + Q25),G-NONE,no gate named,0.2312,0.1812,0.0501,0.0661,False
+best: team vs contact,Best — sales team (Q22),Best — primary contact (Q24),G-TARGET,Target,0.0,0.0,0.0,0.0,False
+best: team vs contact,Best — sales team (Q22),Best — primary contact (Q24),G-ACCESS,Access,0.0174,0.0,0.0174,0.0122,False
+best: team vs contact,Best — sales team (Q22),Best — primary contact (Q24),G-AGREE,Agree (the meeting),0.3043,0.0089,0.2954,0.0518,True
+best: team vs contact,Best — sales team (Q22),Best — primary contact (Q24),G-VISION,Vision,0.1478,0.0357,0.1121,0.0506,True
+best: team vs contact,Best — sales team (Q22),Best — primary contact (Q24),G-CASE,Case,0.0348,0.0089,0.0259,0.026,False
+best: team vs contact,Best — sales team (Q22),Best — primary contact (Q24),G-RELATIONSHIP,Relationship (after the sale),0.1913,1.0,-0.8087,0.0367,True
+best: team vs contact,Best — sales team (Q22),Best — primary contact (Q24),G-NONE,no gate named,0.3217,0.0,0.3217,0.0436,True
+worst: team vs contact,Worst — sales team (Q23),Worst — primary contact (Q25),G-TARGET,Target,0.023,0.0,0.023,0.0161,False
+worst: team vs contact,Worst — sales team (Q23),Worst — primary contact (Q25),G-ACCESS,Access,0.0115,0.0189,-0.0074,0.0246,False
+worst: team vs contact,Worst — sales team (Q23),Worst — primary contact (Q25),G-AGREE,Agree (the meeting),0.4253,0.0377,0.3876,0.0715,True
+worst: team vs contact,Worst — sales team (Q23),Worst — primary contact (Q25),G-VISION,Vision,0.0115,0.0,0.0115,0.0114,False
+worst: team vs contact,Worst — sales team (Q23),Worst — primary contact (Q25),G-CASE,Case,0.092,0.0755,0.0165,0.0566,False
+worst: team vs contact,Worst — sales team (Q23),Worst — primary contact (Q25),G-RELATIONSHIP,Relationship (after the sale),0.1609,0.8679,-0.707,0.0723,True
+worst: team vs contact,Worst — sales team (Q23),Worst — primary contact (Q25),G-NONE,no gate named,0.2874,0.0,0.2874,0.0485,True
+abstract vs best team,Abstract — what sets a vendor apart (Q21),Best — sales team (Q22),G-TARGET,Target,0.0035,0.0,0.0035,0.0035,False
+abstract vs best team,Abstract — what sets a vendor apart (Q21),Best — sales team (Q22),G-ACCESS,Access,0.0035,0.0174,-0.0139,0.0156,False
+abstract vs best team,Abstract — what sets a vendor apart (Q21),Best — sales team (Q22),G-AGREE,Agree (the meeting),0.2561,0.3043,-0.0483,0.0686,False
+abstract vs best team,Abstract — what sets a vendor apart (Q21),Best — sales team (Q22),G-VISION,Vision,0.2007,0.1478,0.0529,0.0567,False
+abstract vs best team,Abstract — what sets a vendor apart (Q21),Best — sales team (Q22),G-CASE,Case,0.173,0.0348,0.1382,0.0393,True
+abstract vs best team,Abstract — what sets a vendor apart (Q21),Best — sales team (Q22),G-RELATIONSHIP,Relationship (after the sale),0.1557,0.1913,-0.0356,0.058,False
+abstract vs best team,Abstract — what sets a vendor apart (Q21),Best — sales team (Q22),G-NONE,no gate named,0.2768,0.3217,-0.0449,0.0699,False
+abstract vs worst team,Abstract — what sets a vendor apart (Q21),Worst — sales team (Q23),G-TARGET,Target,0.0035,0.023,-0.0195,0.0195,False
+abstract vs worst team,Abstract — what sets a vendor apart (Q21),Worst — sales team (Q23),G-ACCESS,Access,0.0035,0.0115,-0.008,0.0149,False
+abstract vs worst team,Abstract — what sets a vendor apart (Q21),Worst — sales team (Q23),G-AGREE,Agree (the meeting),0.2561,0.4253,-0.1692,0.0787,True
+abstract vs worst team,Abstract — what sets a vendor apart (Q21),Worst — sales team (Q23),G-VISION,Vision,0.2007,0.0115,0.1892,0.035,True
+abstract vs worst team,Abstract — what sets a vendor apart (Q21),Worst — sales team (Q23),G-CASE,Case,0.173,0.092,0.0811,0.0532,False
+abstract vs worst team,Abstract — what sets a vendor apart (Q21),Worst — sales team (Q23),G-RELATIONSHIP,Relationship (after the sale),0.1557,0.1609,-0.0052,0.0607,False
+abstract vs worst team,Abstract — what sets a vendor apart (Q21),Worst — sales team (Q23),G-NONE,no gate named,0.2768,0.2874,-0.0105,0.0748,False
+team: best vs worst,Best — sales team (Q22),Worst — sales team (Q23),G-TARGET,Target,0.0,0.023,-0.023,0.0161,False
+team: best vs worst,Best — sales team (Q22),Worst — sales team (Q23),G-ACCESS,Access,0.0174,0.0115,0.0059,0.0236,False
+team: best vs worst,Best — sales team (Q22),Worst — sales team (Q23),G-AGREE,Agree (the meeting),0.3043,0.4253,-0.1209,0.0959,False
+team: best vs worst,Best — sales team (Q22),Worst — sales team (Q23),G-VISION,Vision,0.1478,0.0115,0.1363,0.0445,True
+team: best vs worst,Best — sales team (Q22),Worst — sales team (Q23),G-CASE,Case,0.0348,0.092,-0.0572,0.0481,False
+team: best vs worst,Best — sales team (Q22),Worst — sales team (Q23),G-RELATIONSHIP,Relationship (after the sale),0.1913,0.1609,0.0304,0.0761,False
+team: best vs worst,Best — sales team (Q22),Worst — sales team (Q23),G-NONE,no gate named,0.3217,0.2874,0.0344,0.0921,False

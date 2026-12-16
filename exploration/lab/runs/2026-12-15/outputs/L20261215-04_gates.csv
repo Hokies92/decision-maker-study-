@@ -1,0 +1,50 @@
+view,items,base_respondents,gate,gate_label,respondents,share,wilson_lo,wilson_hi
+Abstract — what sets a vendor apart (Q21),Q21,289,G-TARGET,Target,1,0.0035,0.0006,0.0193
+Abstract — what sets a vendor apart (Q21),Q21,289,G-ACCESS,Access,1,0.0035,0.0006,0.0193
+Abstract — what sets a vendor apart (Q21),Q21,289,G-AGREE,Agree (the meeting),74,0.2561,0.2092,0.3093
+Abstract — what sets a vendor apart (Q21),Q21,289,G-VISION,Vision,58,0.2007,0.1586,0.2507
+Abstract — what sets a vendor apart (Q21),Q21,289,G-CASE,Case,50,0.173,0.1338,0.2208
+Abstract — what sets a vendor apart (Q21),Q21,289,G-RELATIONSHIP,Relationship (after the sale),45,0.1557,0.1185,0.202
+Abstract — what sets a vendor apart (Q21),Q21,289,G-NONE,no gate named,80,0.2768,0.2284,0.3311
+Best — sales team (Q22),Q22,115,G-TARGET,Target,0,0.0,0.0,0.0323
+Best — sales team (Q22),Q22,115,G-ACCESS,Access,2,0.0174,0.0048,0.0612
+Best — sales team (Q22),Q22,115,G-AGREE,Agree (the meeting),35,0.3043,0.2277,0.3936
+Best — sales team (Q22),Q22,115,G-VISION,Vision,17,0.1478,0.0944,0.224
+Best — sales team (Q22),Q22,115,G-CASE,Case,4,0.0348,0.0136,0.086
+Best — sales team (Q22),Q22,115,G-RELATIONSHIP,Relationship (after the sale),22,0.1913,0.1299,0.2727
+Best — sales team (Q22),Q22,115,G-NONE,no gate named,37,0.3217,0.2433,0.4117
+Best — primary contact (Q24),Q24,112,G-TARGET,Target,0,0.0,0.0,0.0332
+Best — primary contact (Q24),Q24,112,G-ACCESS,Access,0,0.0,0.0,0.0332
+Best — primary contact (Q24),Q24,112,G-AGREE,Agree (the meeting),1,0.0089,0.0016,0.0488
+Best — primary contact (Q24),Q24,112,G-VISION,Vision,4,0.0357,0.014,0.0882
+Best — primary contact (Q24),Q24,112,G-CASE,Case,1,0.0089,0.0016,0.0488
+Best — primary contact (Q24),Q24,112,G-RELATIONSHIP,Relationship (after the sale),112,1.0,0.9668,1.0
+Best — primary contact (Q24),Q24,112,G-NONE,no gate named,0,0.0,0.0,0.0332
+Worst — sales team (Q23),Q23,87,G-TARGET,Target,2,0.023,0.0063,0.08
+Worst — sales team (Q23),Q23,87,G-ACCESS,Access,1,0.0115,0.002,0.0623
+Worst — sales team (Q23),Q23,87,G-AGREE,Agree (the meeting),37,0.4253,0.3267,0.5302
+Worst — sales team (Q23),Q23,87,G-VISION,Vision,1,0.0115,0.002,0.0623
+Worst — sales team (Q23),Q23,87,G-CASE,Case,8,0.092,0.0473,0.1711
+Worst — sales team (Q23),Q23,87,G-RELATIONSHIP,Relationship (after the sale),14,0.1609,0.0983,0.2522
+Worst — sales team (Q23),Q23,87,G-NONE,no gate named,25,0.2874,0.2029,0.3898
+Worst — primary contact (Q25),Q25,106,G-TARGET,Target,0,0.0,0.0,0.035
+Worst — primary contact (Q25),Q25,106,G-ACCESS,Access,2,0.0189,0.0052,0.0662
+Worst — primary contact (Q25),Q25,106,G-AGREE,Agree (the meeting),4,0.0377,0.0148,0.093
+Worst — primary contact (Q25),Q25,106,G-VISION,Vision,0,0.0,0.0,0.035
+Worst — primary contact (Q25),Q25,106,G-CASE,Case,8,0.0755,0.0387,0.1419
+Worst — primary contact (Q25),Q25,106,G-RELATIONSHIP,Relationship (after the sale),92,0.8679,0.7904,0.9197
+Worst — primary contact (Q25),Q25,106,G-NONE,no gate named,0,0.0,0.0,0.035
+Remembered best (Q22 + Q24),Q22+Q24,160,G-TARGET,Target,0,0.0,0.0,0.0234
+Remembered best (Q22 + Q24),Q22+Q24,160,G-ACCESS,Access,2,0.0125,0.0034,0.0444
+Remembered best (Q22 + Q24),Q22+Q24,160,G-AGREE,Agree (the meeting),36,0.225,0.1672,0.2957
+Remembered best (Q22 + Q24),Q22+Q24,160,G-VISION,Vision,19,0.1187,0.0774,0.178
+Remembered best (Q22 + Q24),Q22+Q24,160,G-CASE,Case,5,0.0312,0.0134,0.0711
+Remembered best (Q22 + Q24),Q22+Q24,160,G-RELATIONSHIP,Relationship (after the sale),122,0.7625,0.6909,0.8218
+Remembered best (Q22 + Q24),Q22+Q24,160,G-NONE,no gate named,37,0.2313,0.1727,0.3024
+Remembered worst (Q23 + Q25),Q23+Q25,138,G-TARGET,Target,2,0.0145,0.004,0.0513
+Remembered worst (Q23 + Q25),Q23+Q25,138,G-ACCESS,Access,3,0.0217,0.0074,0.062
+Remembered worst (Q23 + Q25),Q23+Q25,138,G-AGREE,Agree (the meeting),39,0.2826,0.2142,0.3628
+Remembered worst (Q23 + Q25),Q23+Q25,138,G-VISION,Vision,1,0.0072,0.0013,0.0399
+Remembered worst (Q23 + Q25),Q23+Q25,138,G-CASE,Case,15,0.1087,0.067,0.1716
+Remembered worst (Q23 + Q25),Q23+Q25,138,G-RELATIONSHIP,Relationship (after the sale),99,0.7174,0.6372,0.7858
+Remembered worst (Q23 + Q25),Q23+Q25,138,G-NONE,no gate named,25,0.1812,0.1258,0.2538

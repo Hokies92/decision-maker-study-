@@ -1,0 +1,5 @@
+frame,item,answers_tested,table,test,stat,df,p,min_expected,effect
+most effective sales team,Q22,96,"salesperson: Agree (meeting) 5, Vision or Case 2, Relationship 2, no gate named 1 | vendor organisation: Agree (meeting) 28, Vision or Case 14, Relationship 17, no gate named 27","Fisher exact, Agree vs other gates (2 × 4 failed R15: min expected 1.67)",,,0.3046,,"odds ratio (salesperson vs organisation, at the meeting) 2.071"
+least effective sales team,Q23,81,"salesperson: Agree (meeting) 10, Vision or Case 0, Relationship 2, no gate named 2 | vendor organisation: Agree (meeting) 27, Vision or Case 8, Relationship 9, no gate named 23","Fisher exact, Agree vs other gates (2 × 4 failed R15: min expected 1.38)",,,0.04202,,"odds ratio (salesperson vs organisation, at the meeting) 3.704"
+best vs worst (team),Q22 vs Q23,34,"salesperson-attributed answers at the meeting: best 7/17, worst 10/17",worst-case SE separation,-0.1765,,,,worst-case SE 0.2387; separated False
+best vs worst (team),Q22 vs Q23,174,"organisation-attributed answers at Relationship: best 19/102, worst 11/72",worst-case SE separation,0.0335,,,,worst-case SE 0.0809; separated False
