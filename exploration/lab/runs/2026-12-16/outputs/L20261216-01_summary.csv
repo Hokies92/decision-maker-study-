@@ -1,0 +1,11 @@
+output_id,metric,value,note
+L20261216-01,tests,84,IS03 pairs within one level dimension; R15 ok in 83; Q7_8 'Other' not tested
+L20261216-01,bh_below_05,0,none
+L20261216-01,unadjusted_below_05,7,Level — combined: Q7_3 C-level 0.54 vs Vice president 0.26 (p 0.00682; BH 0.433); Level — combined: Q7_3 Vice president 0.26 vs Director 0.48 (p 0.0104; BH 0.433); Level — combined: Q7_7 Director 0.24 vs Manager 0.11 (p 0.0159; BH 0.439); Level — business: Q7_5 Vice president 0.20 vs Director 0.42 (p 0.0322; BH 0.477); Level — combined: Q7_4 C-level 0.38 vs Manager 0.22 (p 0.0394; BH 0.477); Level — combined: Q7_5 Vice president 0.19 vs Director 0.36 (p 0.0402; BH 0.477); Level — business: Q7_3 Director 0.37 vs Manager 0.17 (p 0.0402; BH 0.477)
+L20261216-01,c_level_vs_all,Q7_1 C-level 0.62 vs all 0.63; Q7_2 C-level 0.58 vs all 0.57; Q7_3 C-level 0.54 vs all 0.44; Q7_4 C-level 0.38 vs all 0.30; Q7_5 C-level 0.37 vs all 0.34; Q7_6 C-level 0.42 vs all 0.41; Q7_7 C-level 0.15 vs all 0.19,combined level; shares of decision-makers giving each reason
+L20261216-01,c_level_rank_among_levels,Q7_1 3; Q7_2 2; Q7_3 1; Q7_4 1; Q7_5 1; Q7_6 2; Q7_7 3,1 = highest share of the four levels
+L20261216-01,own_need_c_level_rank,3; 2; 1,"Q7_1, Q7_2, Q7_3"
+L20261216-01,vendor_approach_c_level_rank,1; 1; 2; 3,Q7_4–Q7_7
+L20261216-01,q20_no_limit_by_level,"C-level 0.66 (0.52–0.78, n 50); Vice president 0.57 (0.42–0.71, n 40); Director 0.41 (0.33–0.49, n 147); Manager 0.42 (0.31–0.54, n 69); All 319 0.47 (0.42–0.53, n 306)","share of substantive answers; beside, never joined"
+L20261216-01,it_level_q7_3,C-level 0.68; Vice president 0.42; Director 0.61; Manager 0.55,the IT problem within IT (Vice president 12 shown only)
+L20261216-01,bus_level_q7_2,C-level 0.78; Vice president 0.57; Director 0.63; Manager 0.53,the business problem within business (C-level 18 shown only)

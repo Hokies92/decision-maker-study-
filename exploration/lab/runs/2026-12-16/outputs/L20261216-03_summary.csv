@@ -1,0 +1,13 @@
+output_id,metric,value,note
+L20261216-03,case_answers,85,"Abstract (Q21) 50; Best (Q22, Q24) 5; Worst (Q23, Q25) 16; 'Please specify' (Q15/Q18/Q19) 14"
+L20261216-03,share_of_answers_at_case,abstract 0.173; best 0.022; worst 0.083,"answers with a Case gate code among answers with any gate code, Q21–Q25: abstract 289; best 227; worst 193"
+L20261216-03,behaviours_named,27,classes: satisfier 15; critical 9; dissatisfier 3
+L20261216-03,top_abstract,Price and value for money 37 (0.74); Product quality 10 (0.20); Quantifies the value 7 (0.14); Solves my problem 7 (0.14); Fits our environment 6 (0.12),answers of the abstract Case answers naming the behaviour
+L20261216-03,top_worst,Price and value for money 10; Puts my needs before their sale 6; Treats me with respect 3; Competent people 2,of 16 worst Case answers
+L20261216-03,price,abstract 37/50; best 3/5; worst 10/16; specify 4/14,"credited 40, found wanting 14"
+L20261216-03,abstract_only,11,Product quality 10; Proven track record 3; Easy to deal with 2; Listens 2; Responsive 2; Helps me sell it internally 1; Brings insight and ideas 1; Personal attention 1; Knows the product 1; Continuity and long relationship 1; Support after the sale 1
+L20261216-03,remembered_only,5,Puts my needs before their sale (worst 6); Treats me with respect (worst 3); Communicates clearly (best 1); Honest and trustworthy (worst 1); Prepared (best 1)
+L20261216-03,dissatisfiers,Puts my needs before their sale; Treats me with respect; Honest and trustworthy,only found wanting at the Case gate
+L20261216-03,critical,"Price and value for money; Quantifies the value; Keeps promises; delivers; Fits our environment; Flexible; Knows my business; Committed to us; Competent people; A stable, established vendor",both credited and found wanting
+L20261216-03,tests,10,Price and value for money 37/50 vs 13/21 (p 0.395; BH 0.843); Quantifies the value 7/50 vs 2/21 (p 0.716; BH 0.895); Product quality 10/50 vs 0/21 (p 0.0278; BH 0.139); Keeps promises; delivers 4/50 vs 3/21 (p 0.415; BH 0.843); Solves my problem 7/50 vs 1/21 (p 0.421; BH 0.843); Fits our environment 6/50 vs 1/21 (p 0.665; BH 0.895); Puts my needs before their sale 0/50 vs 6/21 (p 0.000379; BH 0.00379); Flexible 5/50 vs 1/21 (p 0.662; BH 0.895); Knows my business 4/50 vs 2/21 (p 1; BH 1); Committed to us 4/50 vs 1/21 (p 1; BH 1)
+L20261216-03,quantifies_value,abstract 7; best 1; worst 1; specify 4,the vendor's ROI work in the decision-maker's words

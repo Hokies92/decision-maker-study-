@@ -1,0 +1,10 @@
+output_id,metric,value,note
+L20261216-05,industry_tested,50,"of 50 items; full table 0, modal vs rest 50; BH < 0.05: 0; unadjusted p < 0.05: 5; median V 0.116; median detectable w 0.205"
+L20261216-05,level_tested,50,"of 50 items; full table 1, modal vs rest 49; BH < 0.05: 1; unadjusted p < 0.05: 9; median V 0.110; median detectable w 0.185"
+L20261216-05,function_tested,50,"of 50 items; full table 16, modal vs rest 34; BH < 0.05: 0; unadjusted p < 0.05: 5; median V 0.054; median detectable w 0.157"
+L20261216-05,headquarters_tested,50,"of 50 items; full table 16, modal vs rest 34; BH < 0.05: 10; unadjusted p < 0.05: 14; median V 0.075; median detectable w 0.157"
+L20261216-05,industry_bh,0,none
+L20261216-05,industry_unadjusted,5,Q8_3 (Agree) V 0.21 p 0.0197; Q14 (Vision) V 0.20 p 0.0312; Q6 (Access) V 0.20 p 0.0316; Q12_4 (Vision) V 0.20 p 0.0356; Q3_5 (Access) V 0.20 p 0.0393
+L20261216-05,industry_by_gate,"Baseline 1 tested, 0 p<0.05; Access 12 tested, 2 p<0.05; Agree 9 tested, 1 p<0.05; Vision 21 tested, 2 p<0.05; Case 7 tested, 0 p<0.05",
+L20261216-05,industry_groups,"Retail and Wholesale Trade 33; Services 60; Media, Entertainment, and Leisure 14; Utilities and Telecommunications 29; Finance and Insurance 60; Public Sector 26; Manufacturing and HighTech 97","Media, Entertainment, and Leisure (14) shown only"
+L20261216-05,expected_false_positives,2.5,"unadjusted tests at 0.05 expected by chance alone, industry"

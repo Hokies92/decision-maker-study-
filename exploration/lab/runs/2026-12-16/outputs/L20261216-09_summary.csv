@@ -1,0 +1,7 @@
+output_id,metric,value,note
+L20261216-09,cells,253,SUPPORTS 84; ROBUSTNESS 113; CONTRASTS 56; outputs 109 (through 2026-12-15)
+L20261216-09,overall_contrasts_share,0.2213,share of kept cells that are CONTRASTS
+L20261216-09,contrasts_by_operation,identity 0.000 vs 0.244 (p 0.003; BH 0.016; 24 cells); inversion 0.181 vs 0.238 (p 0.316; BH 0.395; 72 cells); mirror 0.233 vs 0.217 (p 0.778; BH 0.778; 73 cells); rotation 0.259 vs 0.175 (p 0.104; BH 0.259; 139 cells); translation 0.267 vs 0.189 (p 0.155; BH 0.259; 105 cells),share CONTRASTS among cells of outputs with the operation vs without
+L20261216-09,supports_by_operation,identity 0.292 vs 0.336 (p 0.629); inversion 0.417 vs 0.298 (p 0.061); mirror 0.343 vs 0.328 (p 0.817); rotation 0.259 vs 0.421 (p 0.003); translation 0.267 vs 0.378 (p 0.062),share SUPPORTS
+L20261216-09,identity_outputs,12,of which identity only: 3; identity cells by role: ROBUSTNESS 17; SUPPORTS 7
+L20261216-09,bh_below_05,2,identity; rotation

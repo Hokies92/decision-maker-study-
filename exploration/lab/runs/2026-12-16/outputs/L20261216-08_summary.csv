@@ -1,0 +1,11 @@
+output_id,metric,value,note
+L20261216-08,sets,23,"CM03 question sets (full answer profiles), Target → Case; level- and function-defining sets excluded"
+L20261216-08,lean_function,11,sets where R² by function exceeds its chance expectation by more than R² by level tier exceeds its own: S11; S7; Q3; Q6; Q7; Q10; Q11; Q12; Q13; Q17; Q19
+L20261216-08,lean_level,12,S10; S5; Q1; Q2; Q4; Q5; Q8; Q9; Q14; Q15; Q16; Q18
+L20261216-08,median_r2,function 0.176; level tier 0.297,chance expectation with 6 groups: function 1/5 = 0.200; level tier 2/5 = 0.400 (df / (n − 1))
+L20261216-08,above_chance,function 10; level tier 10,"of 23 sets, R² above its chance expectation"
+L20261216-08,function_at_floor,4,S11 R² 0.73 p 0.100; Q7 R² 0.58 p 0.100; Q13 R² 0.38 p 0.100; Q19 R² 0.44 p 0.100
+L20261216-08,level_at_floor,2,S5 R² 0.75 p 0.067; Q1 R² 0.59 p 0.067
+L20261216-08,pc1_splits_function,2,sets whose first component puts the three IT groups on one side and the three business groups on the other
+L20261216-08,joint_map,PC1 0.367; PC2 0.244,"all sets, each scaled to equal weight; R² function 0.226 (exact p 0.300); R² level tier 0.366 (exact p 0.933)"
+L20261216-08,joint_coords,"IT C-level (+2.41, +0.78); IT director (-0.27, -0.34); IT manager (-0.34, -1.41); Bus. vice president (-1.53, +1.58); Bus. director (-0.34, +0.02); Bus. manager (+0.07, -0.63)","PC1, PC2"

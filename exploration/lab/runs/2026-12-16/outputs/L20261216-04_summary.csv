@@ -1,0 +1,8 @@
+output_id,metric,value,note
+L20261216-04,answers,709,case 71 (426 tokens); reference 638 (3975 tokens)
+L20261216-04,keywords_case,5,price 25/3 (G² 98.3; LR +6.09; in 24 of 71 answers); value 14/10 (G² 34.8; LR +3.69; in 13 of 71 answers); cost 8/2 (G² 27.8; LR +4.99; in 8 of 71 answers); costs 3/0 (G² 14.0; LR +6.03; in 3 of 71 answers); money 4/2 (G² 11.5; LR +4.07; in 4 of 71 answers)
+L20261216-04,keywords_not_definitional,2,value; money (the rest are words the coding frame uses to place an answer at the Case gate)
+L20261216-04,negative_keywords,0,none
+L20261216-04,vendor_terms_found,3,"business case (L20) case 4, reference 0; roi (L20) case 3, reference 1; calculator (L20) case 1, reference 0"
+L20261216-04,vendor_terms_searched,12,business case; roi; return on investment; calculator; value engineering; objection; risk mitigation; mitigate; economic buyer; signing authority; sign off; authority
+L20261216-04,price_cost_words,price 25/3; pricing 2/4; cost 8/2; costs 3/0; value 14/10; quality 5/20; budget 0/0; money 4/2; cheaper 0/0; expensive 4/4,case / reference token counts
