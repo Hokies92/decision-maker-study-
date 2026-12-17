@@ -1,0 +1,20 @@
+output_id,metric,value,note
+L20261216-02,function_fields_tested,66,of 77 fields (every stratum expected count >= 5)
+L20261216-02,function_crude_bh,1,Q7_3 crude OR 3.59 (strata pooled 3.10) → MH 3.37
+L20261216-02,function_mh_bh,1,Q7_3 crude OR 3.59 (strata pooled 3.10) → MH 3.37
+L20261216-02,function_lost_after_stratifying,0,none
+L20261216-02,function_gained_after_stratifying,0,none
+L20261216-02,function_heterogeneity_bh,0,none
+L20261216-02,function_heterogeneity_unadjusted,2,Q11_1 (The meeting helps me think about how to…) BD p 0.0155; stratum ORs Director 1.20 / Manager 0.29; Q11_5 (It's clear that the sales person unders…) BD p 0.0133; stratum ORs Director 0.37 / Manager 1.73
+L20261216-02,function_change_in_estimate_over_10pct,1,MH vs the crude OR of the same people (strata pooled); median |log pooled − log MH| 0.035; whole groups vs the stratified subset: median |log| shift 0.120
+L20261216-02,function_direction_reversed,0,none
+L20261216-02,level_fields_tested,68,of 77 fields (every stratum expected count >= 5)
+L20261216-02,level_crude_bh,0,none
+L20261216-02,level_mh_bh,0,none
+L20261216-02,level_lost_after_stratifying,0,none
+L20261216-02,level_gained_after_stratifying,0,none
+L20261216-02,level_heterogeneity_bh,0,none
+L20261216-02,level_heterogeneity_unadjusted,3,Q4_3 (Referral from a subordinate) BD p 0.0213; stratum ORs IT 3.42 / business 0.53; Q11_1 (The meeting helps me think about how to…) BD p 0.0155; stratum ORs IT 2.62 / business 0.62; Q11_5 (It's clear that the sales person unders…) BD p 0.0133; stratum ORs IT 0.47 / business 2.20
+L20261216-02,level_change_in_estimate_over_10pct,2,MH vs the crude OR of the same people (strata pooled); median |log pooled − log MH| 0.038; whole groups vs the stratified subset: median |log| shift 0.000
+L20261216-02,level_direction_reversed,0,none
+L20261216-02,composition_c_level_it_share,0.6538,IT decision-makers among the C-level (34 of 52) vs among all 319 (160 of 319 = 0.502); vice presidents: 0.286 IT

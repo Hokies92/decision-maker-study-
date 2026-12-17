@@ -1,0 +1,85 @@
+dimension,item,group_a,group_b,share_a,share_b,diff,z,p,min_expected,r15_ok,p_bh
+Level — combined,Q7_1,C-level,Vice president,0.6154,0.6429,-0.0275,-0.274,0.784144,15.64,True,0.924807
+Level — combined,Q7_1,C-level,Director,0.6154,0.6689,-0.0535,-0.7,0.483993,17.93,True,0.746627
+Level — combined,Q7_1,C-level,Manager,0.6154,0.5405,0.0749,0.836,0.403273,22.29,True,0.730903
+Level — combined,Q7_1,Vice president,Director,0.6429,0.6689,-0.026,-0.316,0.752333,14.15,True,0.918289
+Level — combined,Q7_1,Vice president,Manager,0.6429,0.5405,0.1024,1.072,0.283625,17.74,True,0.672856
+Level — combined,Q7_1,Director,Manager,0.6689,0.5405,0.1284,1.87,0.0615165,27.63,True,0.508092
+Level — combined,Q7_2,C-level,Vice president,0.5769,0.5714,0.0055,0.054,0.957281,17.87,True,0.957281
+Level — combined,Q7_2,C-level,Director,0.5769,0.6026,-0.0257,-0.326,0.744372,21.0,True,0.918289
+Level — combined,Q7_2,C-level,Manager,0.5769,0.5,0.0769,0.852,0.394262,24.35,True,0.730903
+Level — combined,Q7_2,Vice president,Director,0.5714,0.6026,-0.0312,-0.365,0.715336,16.97,True,0.918289
+Level — combined,Q7_2,Vice president,Manager,0.5714,0.5,0.0714,0.74,0.459028,19.91,True,0.745942
+Level — combined,Q7_2,Director,Manager,0.6026,0.5,0.1026,1.461,0.144099,31.9,True,0.621241
+Level — combined,Q7_3,C-level,Vice president,0.5385,0.2619,0.2766,2.706,0.00681846,17.43,True,0.432559
+Level — combined,Q7_3,C-level,Director,0.5385,0.4834,0.0551,0.684,0.493752,25.87,True,0.746627
+Level — combined,Q7_3,C-level,Manager,0.5385,0.3919,0.1466,1.627,0.10366,23.52,True,0.542856
+Level — combined,Q7_3,Vice president,Director,0.2619,0.4834,-0.2215,-2.561,0.0104231,18.28,True,0.432559
+Level — combined,Q7_3,Vice president,Manager,0.2619,0.3919,-0.13,-1.416,0.1569,14.48,True,0.621241
+Level — combined,Q7_3,Director,Manager,0.4834,0.3919,0.0915,1.296,0.19497,33.55,True,0.624357
+Level — combined,Q7_4,C-level,Vice president,0.3846,0.3095,0.0751,0.758,0.448252,14.74,True,0.745942
+Level — combined,Q7_4,C-level,Director,0.3846,0.3046,0.08,1.062,0.288279,16.91,True,0.672856
+Level — combined,Q7_4,C-level,Manager,0.3846,0.2162,0.1684,2.06,0.0393972,14.86,True,0.47714
+Level — combined,Q7_4,Vice president,Director,0.3095,0.3046,0.0049,0.061,0.951502,12.84,True,0.957281
+Level — combined,Q7_4,Vice president,Manager,0.3095,0.2162,0.0933,1.115,0.264682,10.5,True,0.672856
+Level — combined,Q7_4,Director,Manager,0.3046,0.2162,0.0884,1.395,0.163132,20.39,True,0.621241
+Level — combined,Q7_5,C-level,Vice president,0.3654,0.1905,0.1749,1.863,0.0624207,12.06,True,0.508092
+Level — combined,Q7_5,C-level,Director,0.3654,0.3576,0.0078,0.101,0.919802,18.7,True,0.957281
+Level — combined,Q7_5,C-level,Manager,0.3654,0.3514,0.014,0.162,0.871424,18.57,True,0.957281
+Level — combined,Q7_5,Vice president,Director,0.1905,0.3576,-0.1671,-2.052,0.0401869,13.49,True,0.47714
+Level — combined,Q7_5,Vice president,Manager,0.1905,0.3514,-0.1609,-1.829,0.0673375,12.31,True,0.508092
+Level — combined,Q7_5,Director,Manager,0.3576,0.3514,0.0062,0.092,0.926518,26.31,True,0.957281
+Level — combined,Q7_6,C-level,Vice president,0.4231,0.3333,0.0898,0.89,0.373534,16.09,True,0.730903
+Level — combined,Q7_6,C-level,Director,0.4231,0.4437,-0.0206,-0.259,0.795945,22.8,True,0.924807
+Level — combined,Q7_6,C-level,Manager,0.4231,0.3919,0.0312,0.351,0.725512,21.05,True,0.918289
+Level — combined,Q7_6,Vice president,Director,0.3333,0.4437,-0.1104,-1.282,0.199818,17.63,True,0.624357
+Level — combined,Q7_6,Vice president,Manager,0.3333,0.3919,-0.0586,-0.628,0.530284,15.57,True,0.7672
+Level — combined,Q7_6,Director,Manager,0.4437,0.3919,0.0518,0.738,0.46033,31.57,True,0.745942
+Level — combined,Q7_7,C-level,Vice president,0.1538,0.2143,-0.0605,-0.757,0.449106,7.6,True,0.745942
+Level — combined,Q7_7,C-level,Director,0.1538,0.245,-0.0912,-1.365,0.172151,11.53,True,0.621241
+Level — combined,Q7_7,C-level,Manager,0.1538,0.1081,0.0457,0.759,0.447767,6.6,True,0.745942
+Level — combined,Q7_7,Vice president,Director,0.2143,0.245,-0.0307,-0.414,0.67911,10.01,True,0.918289
+Level — combined,Q7_7,Vice president,Manager,0.2143,0.1081,0.1062,1.554,0.120176,6.16,True,0.586742
+Level — combined,Q7_7,Director,Manager,0.245,0.1081,0.1369,2.412,0.0158511,14.8,True,0.438547
+Level — IT,Q7_1,C-level,Director,0.6176,0.6429,-0.0253,-0.25,0.802242,12.42,True,0.924807
+Level — IT,Q7_1,C-level,Manager,0.6176,0.5227,0.0949,0.838,0.401857,14.82,True,0.730903
+Level — IT,Q7_1,Director,Manager,0.6429,0.5227,0.1202,1.273,0.203104,17.75,True,0.624357
+Level — IT,Q7_2,C-level,Director,0.4706,0.5714,-0.1008,-0.968,0.333212,15.69,True,0.709143
+Level — IT,Q7_2,C-level,Manager,0.4706,0.4773,-0.0067,-0.059,0.95325,16.13,True,0.957281
+Level — IT,Q7_2,Director,Manager,0.5714,0.4773,0.0941,0.981,0.326478,20.46,True,0.709143
+Level — IT,Q7_3,C-level,Director,0.6765,0.6143,0.0622,0.618,0.536728,12.42,True,0.7672
+Level — IT,Q7_3,C-level,Manager,0.6765,0.5455,0.131,1.172,0.241002,13.51,True,0.672856
+Level — IT,Q7_3,Director,Manager,0.6143,0.5455,0.0688,0.727,0.467337,18.14,True,0.745942
+Level — IT,Q7_4,C-level,Director,0.3529,0.2143,0.1386,1.513,0.130301,8.83,True,0.600832
+Level — IT,Q7_4,C-level,Manager,0.3529,0.1818,0.1711,1.716,0.0861077,8.72,True,0.525247
+Level — IT,Q7_4,Director,Manager,0.2143,0.1818,0.0325,0.421,0.674102,8.88,True,0.918289
+Level — IT,Q7_5,C-level,Director,0.4118,0.2857,0.1261,1.285,0.198629,11.12,True,0.624357
+Level — IT,Q7_5,C-level,Manager,0.4118,0.2955,0.1163,1.071,0.284309,11.77,True,0.672856
+Level — IT,Q7_5,Director,Manager,0.2857,0.2955,-0.0098,-0.112,0.911113,12.74,True,0.957281
+Level — IT,Q7_6,C-level,Director,0.4412,0.3714,0.0698,0.683,0.494753,13.4,True,0.746627
+Level — IT,Q7_6,C-level,Manager,0.4412,0.3409,0.1003,0.903,0.366742,13.08,True,0.730903
+Level — IT,Q7_6,Director,Manager,0.3714,0.3409,0.0305,0.331,0.740976,15.82,True,0.918289
+Level — IT,Q7_7,C-level,Director,0.1765,0.1857,-0.0092,-0.114,0.908892,6.21,True,0.957281
+Level — IT,Q7_7,C-level,Manager,0.1765,0.0909,0.0856,1.121,0.262363,4.36,False,
+Level — IT,Q7_7,Director,Manager,0.1857,0.0909,0.0948,1.383,0.16654,6.56,True,0.621241
+Level — business,Q7_1,Vice president,Director,0.7,0.6914,0.0086,0.088,0.9301,9.19,True,0.957281
+Level — business,Q7_1,Vice president,Manager,0.7,0.5667,0.1333,1.072,0.2839,11.0,True,0.672856
+Level — business,Q7_1,Director,Manager,0.6914,0.5667,0.1247,1.23,0.218864,10.27,True,0.648775
+Level — business,Q7_2,Vice president,Director,0.5667,0.6296,-0.0629,-0.605,0.545359,11.62,True,0.7672
+Level — business,Q7_2,Vice president,Manager,0.5667,0.5333,0.0334,0.259,0.79525,13.5,True,0.924807
+Level — business,Q7_2,Director,Manager,0.6296,0.5333,0.0963,0.921,0.356994,11.89,True,0.730903
+Level — business,Q7_3,Vice president,Director,0.2,0.3704,-0.1704,-1.703,0.0885958,9.73,True,0.525247
+Level — business,Q7_3,Vice president,Manager,0.2,0.1667,0.0333,0.334,0.738649,5.5,True,0.918289
+Level — business,Q7_3,Director,Manager,0.3704,0.1667,0.2037,2.051,0.0402407,9.46,True,0.47714
+Level — business,Q7_4,Vice president,Director,0.3667,0.3827,-0.016,-0.155,0.87695,11.35,True,0.957281
+Level — business,Q7_4,Vice president,Manager,0.3667,0.2667,0.1,0.833,0.405079,9.5,True,0.730903
+Level — business,Q7_4,Director,Manager,0.3827,0.2667,0.116,1.137,0.255376,10.54,True,0.672856
+Level — business,Q7_5,Vice president,Director,0.2,0.4198,-0.2198,-2.142,0.0322249,10.81,True,0.47714
+Level — business,Q7_5,Vice president,Manager,0.2,0.4333,-0.2333,-1.943,0.0520529,9.5,True,0.508092
+Level — business,Q7_5,Director,Manager,0.4198,0.4333,-0.0135,-0.129,0.897676,12.7,True,0.957281
+Level — business,Q7_6,Vice president,Director,0.3333,0.5062,-0.1729,-1.623,0.104647,13.78,True,0.542856
+Level — business,Q7_6,Vice president,Manager,0.3333,0.4667,-0.1334,-1.054,0.291841,12.0,True,0.672856
+Level — business,Q7_6,Director,Manager,0.5062,0.4667,0.0395,0.37,0.711603,14.86,True,0.918289
+Level — business,Q7_7,Vice president,Director,0.2333,0.2963,-0.063,-0.657,0.511416,8.38,True,0.757992
+Level — business,Q7_7,Vice president,Manager,0.2333,0.1333,0.1,1.001,0.316862,5.5,True,0.709143
+Level — business,Q7_7,Director,Manager,0.2963,0.1333,0.163,1.756,0.0791499,7.57,True,0.525247
