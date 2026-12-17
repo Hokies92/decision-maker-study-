@@ -1,0 +1,11 @@
+output_id,metric,value,note
+L20261215-09,cells,3003,77 fields × up to 39 groups
+L20261215-09,spearman_gap_vs_surprise,0.8724,rank agreement between the size of the gap and the surprise
+L20261215-09,top5_overlap,60,of 151 top-5% surprise cells and 152 top-5% gap cells
+L20261215-09,top5_surprise_by_gate,Target 15 of 195; Baseline 20 of 390; Access 50 of 663; Agree 31 of 585; Vision 27 of 975; Case 8 of 195,tallies of separate cells
+L20261215-09,top5_surprise_by_dimension,industry 6 of 462; sells to 4 of 385; level 17 of 308; revenue 10 of 308; country 38 of 308; IT level 12 of 231; bus. level 6 of 231; employees 5 of 231; contact 11 of 231; function 12 of 154; region 30 of 154,
+L20261215-09,top5_gap_median_n,34,median group size of the biggest gaps; of the most surprising cells 97
+L20261215-09,big_gap_not_surprising,Q1_2 Manager · bus. level gap +0.22 (n 30); Q8_1 $750 million to $999.9… gap -0.20 (n 31); Q12_6 Vice president · bus. l… gap -0.20 (n 30); Q8_2 Utilities and Telecommu… gap +0.20 (n 29); Q13_7 Public Sector · industry gap +0.20 (n 26),biggest gaps outside the top-5% surprise
+L20261215-09,surprising_small_gap,Q3_6 North America · region gap -0.12 (n 157); Q3_6 Europe · region gap +0.11 (n 162); Q3_6 United States · country gap -0.11 (n 150); Q4_4 United States · country gap +0.13 (n 150); Q19_1 North America · region gap +0.11 (n 157),top-5% surprise with a gap outside the top 5%
+L20261215-09,most_surprising,Q7_3 BDM · function 0.29 vs 0.44 (1.000 bits); Q7_3 ITDM · function 0.59 vs 0.44 (1.000 bits); Q3_6 North America · region 0.11 vs 0.23 (1.000 bits); Q1_6 Germany · country 0.07 vs 0.37 (1.000 bits); Q3_6 Europe · region 0.35 vs 0.23 (1.000 bits); Q16 France · country 0.61 vs 0.25 (1.000 bits); Q3_6 United States · country 0.12 vs 0.23 (1.000 bits); Q7_5 France · country 0.59 vs 0.34 (1.000 bits),
+L20261215-09,positive_share_of_top,0.556,share of top-5% surprise cells where the group answers above all 319
