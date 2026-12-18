@@ -1,0 +1,12 @@
+dimension,dimension_name,cells,more_uniform,more_diverse,median_excess,share_more_uniform
+D-FUNCTION,Function (IT vs business),100,8,8,0.0012,0.08
+D-LEVEL-IT,Level — IT decision-makers,150,11,10,-0.0116,0.0733
+D-LEVEL-BUS,Level — business decision-makers,150,10,8,0.0008,0.0667
+D-LEVEL,Level — combined,200,21,17,0.0003,0.105
+D-REVENUE,Company revenue,200,15,12,0.0093,0.075
+D-EMPLOYEES,Company employees,150,14,9,0.0029,0.0933
+D-COUNTRY,Headquarters country,200,24,15,-0.0065,0.12
+D-REGION,Headquarters region,100,14,6,-0.0065,0.14
+D-CONTACTFREQ,Frequency of contact with salespeople,150,16,19,-0.0034,0.1067
+D-SELLSTO,Company's own customers (B2B/B2C),250,14,16,-0.0001,0.056
+D-INDUSTRY7,Industry — 7 groups,300,17,17,0.0017,0.0567

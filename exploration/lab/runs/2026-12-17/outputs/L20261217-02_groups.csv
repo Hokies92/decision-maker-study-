@@ -1,0 +1,49 @@
+dimension,dimension_name,cohort,group,n,usable,share_significantly_more,share_significantly_or_moderately_more,k_reconstructed,post_mean,post_lo,post_hi
+All,All,C-L-ALL-RESPONDENTS,All 319,319,True,0.2665,0.5706,85,0.2679,0.221,0.3176
+D-FUNCTION,Function (IT vs business),C-FUNCTION-ITDM,ITDM,160,True,0.3063,0.6126,49,0.3086,0.2401,0.3817
+D-FUNCTION,Function (IT vs business),C-FUNCTION-BDM,BDM,159,True,0.2264,0.5283,36,0.2298,0.1683,0.2976
+D-LEVEL,Level — combined,C-LEVEL-MANAGER,Manager,74,True,0.2027,0.5811,15,0.2105,0.1271,0.3083
+D-LEVEL,Level — combined,C-LEVEL-DIRECTOR,Director,151,True,0.2649,0.6026,40,0.268,0.201,0.3407
+D-LEVEL,Level — combined,C-LEVEL-VICE-PRESIDENT,Vice president,42,True,0.3333,0.5,14,0.3409,0.2101,0.4854
+D-LEVEL,Level — combined,C-LEVEL-C-LEVEL,C-level,52,True,0.3077,0.5192,16,0.3148,0.1992,0.4434
+D-LEVEL-IT,Level — IT decision-makers,C-LEVEL-IT-C-LEVEL,C-level,34,True,0.3529,0.5,12,0.3611,0.2147,0.5221
+D-LEVEL-IT,Level — IT decision-makers,C-LEVEL-IT-VICE-PRESIDENT,Vice president,12,False,0.4167,0.5,5,0.4286,0.1922,0.6842
+D-LEVEL-IT,Level — IT decision-makers,C-LEVEL-IT-DIRECTOR,Director,70,True,0.3143,0.6714,22,0.3194,0.2176,0.4308
+D-LEVEL-IT,Level — IT decision-makers,C-LEVEL-IT-MANAGER,Manager,44,True,0.2273,0.6364,10,0.2391,0.1288,0.3709
+D-LEVEL-BUS,Level — business decision-makers,C-LEVEL-BUS-C-LEVEL,C-level,18,False,0.2222,0.5555,4,0.25,0.0915,0.4557
+D-LEVEL-BUS,Level — business decision-makers,C-LEVEL-BUS-VICE-PRESIDENT,Vice president,30,True,0.3,0.5,9,0.3125,0.1668,0.4804
+D-LEVEL-BUS,Level — business decision-makers,C-LEVEL-BUS-DIRECTOR,Director,81,True,0.2222,0.5432,18,0.2289,0.1456,0.3246
+D-LEVEL-BUS,Level — business decision-makers,C-LEVEL-BUS-MANAGER,Manager,30,True,0.1667,0.5,5,0.1875,0.0745,0.3373
+D-REVENUE,Company revenue,C-REVENUE-LESS-THAN-50-MILLION,Less than $50 million,8,False,0.125,0.375,1,0.2,0.0281,0.4825
+D-REVENUE,Company revenue,C-REVENUE-50-MILLION-TO-99-9-MILLION,$50 million to $99.9 million,8,False,0.25,0.75,2,0.3,0.0749,0.6001
+D-REVENUE,Company revenue,C-REVENUE-100-MILLION-TO-499-9-MILLION,$100 million to $499.9 million,15,False,0.2667,0.6667,4,0.2941,0.1102,0.5238
+D-REVENUE,Company revenue,C-REVENUE-500-MILLION-TO-749-9-MILLION,$500 million to $749.9 million,24,False,0.2917,0.5417,7,0.3077,0.1495,0.4939
+D-REVENUE,Company revenue,C-REVENUE-750-MILLION-TO-999-9-MILLION,$750 million to $999.9 million,31,True,0.1613,0.5161,5,0.1818,0.0721,0.3279
+D-REVENUE,Company revenue,C-REVENUE-1-BILLION-TO-4-9-BILLION,$1 billion to $4.9 billion,79,True,0.2405,0.557,19,0.2469,0.1599,0.3458
+D-REVENUE,Company revenue,C-REVENUE-5-BILLION-TO-9-9-BILLION,$5 billion to $9.9 billion,37,True,0.2432,0.5675,9,0.2564,0.134,0.4024
+D-REVENUE,Company revenue,C-REVENUE-10-BILLION-OR-GREATER,$10 billion or greater,117,True,0.3248,0.5898,38,0.3277,0.2467,0.4143
+D-EMPLOYEES,Company employees,C-EMPLOYEES-1-0000-TO-4-999-EMPLOYEES,"1,0000 to 4,999 employees",96,True,0.1771,0.5209,17,0.1837,0.1138,0.2657
+D-EMPLOYEES,Company employees,C-EMPLOYEES-5-000-TO-19-999-EMPLOYEES,"5,000 to 19,999 employees",94,True,0.3298,0.5745,31,0.3333,0.2431,0.4302
+D-EMPLOYEES,Company employees,C-EMPLOYEES-20-000-EMPLOYEES,"20,000+ employees",129,True,0.2868,0.6046,37,0.2901,0.2159,0.3704
+D-REGION,Headquarters region,C-REGION-NORTH-AMERICA,North America,157,True,0.2994,0.5542,47,0.3019,0.2332,0.3753
+D-REGION,Headquarters region,C-REGION-EUROPE,Europe,162,True,0.2346,0.5865,38,0.2378,0.176,0.3057
+D-COUNTRY,Headquarters country,C-COUNTRY-CANADA,Canada,7,False,0.4286,0.7143,3,0.4444,0.157,0.7551
+D-COUNTRY,Headquarters country,C-COUNTRY-FRANCE,France,54,True,0.2593,0.5926,14,0.2679,0.1614,0.39
+D-COUNTRY,Headquarters country,C-COUNTRY-GERMANY,Germany,54,True,0.1667,0.5,9,0.1786,0.0908,0.288
+D-COUNTRY,Headquarters country,C-COUNTRY-UNITED-KINGDOM,United Kingdom,54,True,0.2778,0.6667,15,0.2857,0.1763,0.4096
+D-COUNTRY,Headquarters country,C-COUNTRY-UNITED-STATES,United States,150,True,0.2933,0.5466,44,0.2961,0.2264,0.3708
+D-CONTACTFREQ,Frequency of contact with salespeople,C-CONTACTFREQ-BETWEEN-ONCE-A-QUARTER-OR-ON,Between once a quarter or once a month,148,True,0.1959,0.4864,29,0.2,0.1402,0.2674
+D-CONTACTFREQ,Frequency of contact with salespeople,C-CONTACTFREQ-BETWEEN-ONCE-A-MONTH-AND-ONC,Between once a month and once a week,115,True,0.2435,0.5913,28,0.2479,0.1743,0.3296
+D-CONTACTFREQ,Frequency of contact with salespeople,C-CONTACTFREQ-ONCE-A-WEEK-OR-MORE-OFTEN,Once a week or more often,56,True,0.5,0.75,28,0.5,0.3729,0.6271
+D-SELLSTO,Company's own customers (B2B/B2C),C-SELLSTO-EXCLUSIVELY-CONSUMERS,Exclusively consumers,28,True,0.2857,0.5,8,0.3,0.1528,0.4724
+D-SELLSTO,Company's own customers (B2B/B2C),C-SELLSTO-MOSTLY-CONSUMERS-BUT-SOME-BU,"Mostly consumers, but some businesses",71,True,0.2535,0.5493,18,0.2603,0.167,0.366
+D-SELLSTO,Company's own customers (B2B/B2C),C-SELLSTO-CONSUMERS-AND-BUSINESSES-ROU,Consumers and businesses roughly equally,112,True,0.1875,0.5714,21,0.193,0.1262,0.2699
+D-SELLSTO,Company's own customers (B2B/B2C),C-SELLSTO-MOSTLY-BUSINESSES,Mostly businesses,64,True,0.3906,0.625,25,0.3939,0.2804,0.5136
+D-SELLSTO,Company's own customers (B2B/B2C),C-SELLSTO-EXCLUSIVELY-BUSINESSES,Exclusively businesses,44,True,0.2955,0.5682,13,0.3043,0.1817,0.4431
+D-INDUSTRY7,Industry — 7 groups,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade,33,True,0.303,0.6666,10,0.3143,0.1739,0.4748
+D-INDUSTRY7,Industry — 7 groups,C-INDUSTRY7-SERVICES,Services,60,True,0.2833,0.6666,17,0.2903,0.1852,0.4083
+D-INDUSTRY7,Industry — 7 groups,C-INDUSTRY7-MEDIA-ENTERTAINMENT-AND-LEIS,"Media, Entertainment, and Leisure",14,False,0.2143,0.5714,3,0.25,0.0779,0.4809
+D-INDUSTRY7,Industry — 7 groups,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications,29,True,0.2069,0.5862,6,0.2258,0.0993,0.3857
+D-INDUSTRY7,Industry — 7 groups,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance,60,True,0.2333,0.5166,14,0.2419,0.1446,0.355
+D-INDUSTRY7,Industry — 7 groups,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector,26,True,0.1538,0.3076,4,0.1786,0.063,0.3373
+D-INDUSTRY7,Industry — 7 groups,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech,97,True,0.3196,0.5773,31,0.3232,0.2352,0.418

@@ -1,0 +1,11 @@
+output_id,metric,value,note
+L20261217-06,answers_with_behaviour,741,30 behaviour codes; 288 edges
+L20261217-06,price_answers,78,answers naming price (B-PRICE); rank by answers 4 of 30
+L20261217-06,price_alone,0.269,21 of 78 price answers name no other behaviour; all answers naming one behaviour only: 0.440; code-weighted: 0.238
+L20261217-06,price_strength_rank,2,"strength 112 (per answer 1.44; median per answer, all codes 1.34); degree 26"
+L20261217-06,price_betweenness_rank,3,betweenness 0.1207 (median 0.0000)
+L20261217-06,price_co_top,Keeps promises; delivers 14 (lift 2.61); Product quality 13 (lift 2.63); Responsive 11 (lift 1.34); Competent people 9 (lift 1.31); Brings insight and ideas 7 (lift 1.30); Flexible 7 (lift 1.23); Fits our environment 6 (lift 1.33); Knows my business 6 (lift 0.32),"codes named in the same answer as price, most frequent"
+L20261217-06,price_co_bh,2,"Keeps promises; delivers (lift 2.61, BH 0.00779); Product quality (lift 2.63, BH 0.00779)"
+L20261217-06,price_with_case_work,Quantifies the value 1; Proven track record 3; Helps me sell it internally 0,the vendor's case work named with price
+L20261217-06,price_with_product,Product quality 13; Knows the product 4; Fits our environment 6,the product named with price
+L20261217-06,hubs,Knows my business 216; Price and value for money 112; Solves my problem 106; Responsive 104; Puts my needs before their sale 95,highest strength
