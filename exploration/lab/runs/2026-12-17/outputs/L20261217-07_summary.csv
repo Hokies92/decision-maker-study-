@@ -1,0 +1,13 @@
+output_id,metric,value,note
+L20261217-07,design_graph,"32 threads, 27 links","meaning links (same construct, mirror, topic): 8"
+L20261217-07,evidence_graph,291 links,from 58 patterns (not withdrawn) after 2026-12-16; 18 emerging
+L20261217-07,edge_overlap,0.078,Jaccard; shared 23; design only 4; evidence only 268
+L20261217-07,meaning_links_walked,8,of 8: Q11–Q13 (same_construct; 3.33); Q12–Q18 (same_construct; 1.77); Q17–Q18 (same_construct; 1.18); Q09–Q10 (same_construct;shared_scale; 0.71); Q16–Q19 (same_construct; 0.42); Q08–Q11 (same_construct; 0.33); Q09–Q11 (same_construct; 0.33); Q15–Q16 (same_construct; 0.33)
+L20261217-07,degree_spearman,0.5838,"design degree vs evidence weight over Q1–Q20 threads (p 0.00688, descriptive)"
+L20261217-07,evidence_only_links,268,crossing a gate 217; weight 77.69 of 96.50 (0.805)
+L20261217-07,evidence_only_top,Q08–Q13 1.83 (emerging 1.65; PT02; PT28; PT29; PT35; PT45; PT52; PT54); Q03–Q05 1.77 (emerging 0.66; PT02; PT07; PT10; PT28; PT43; PT45; PT54); Q08–Q14 1.35 (emerging 1.24; PT01; PT02; PT28; PT43; PT45; PT54; PT57); Q07–Q11 1.33 (emerging 1.15; PT02; PT23; PT28; PT45; PT52; PT54; PT57); Q15–Q18 1.26 (emerging 1.15; PT02; PT04; PT28; PT45; PT54; PT57); Q12–Q17 1.18 (emerging 0.74; PT02; PT03; PT28; PT39; PT43; PT45; PT54); S05–S06 1.17 (emerging 1.17; PT42; PT48); Q05–Q06 1.10 (emerging 1.00; PT02; PT07; PT10; PT13; PT28; PT43; PT45),heaviest links the design did not draw
+L20261217-07,evidence_only_top_emerging,Q08–Q13 1.65; Q08–Q14 1.24; S05–S06 1.17; Q07–Q11 1.15; Q15–Q18 1.15; Q05–Q06 1.00,heaviest by the weight of emerging patterns alone
+L20261217-07,patterns_on_written,15,"patterns resting on written answers (Q21–Q25 block), left out of both graphs"
+L20261217-07,design_unused_q,0,designed links between two questions that no pattern rests on together
+L20261217-07,most_evidence_threads,Q08 13.00 (13); Q03 11.00 (11); Q12 11.00 (11); Q10 11.00 (11); Q13 11.00 (12); Q18 11.00 (11),evidence weight (patterns resting on it)
+L20261217-07,no_evidence_threads,S01; S04; S09; S12,threads no pattern rests on

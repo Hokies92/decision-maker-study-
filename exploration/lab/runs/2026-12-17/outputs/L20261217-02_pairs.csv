@@ -1,0 +1,58 @@
+dimension,group_a,n_a,share_a,group_b,n_b,share_b,p_a_gt_b,decisive,combo_id
+D-FUNCTION,ITDM,160,0.3063,BDM,159,0.2264,0.9459,False,BY02:Q2
+D-LEVEL,Manager,74,0.2027,Director,151,0.2649,0.163,False,BY02:Q2
+D-LEVEL,Manager,74,0.2027,Vice president,42,0.3333,0.0597,False,BY02:Q2
+D-LEVEL,Manager,74,0.2027,C-level,52,0.3077,0.0895,False,BY02:Q2
+D-LEVEL,Director,151,0.2649,Vice president,42,0.3333,0.1806,False,BY02:Q2
+D-LEVEL,Director,151,0.2649,C-level,52,0.3077,0.2626,False,BY02:Q2
+D-LEVEL,Vice president,42,0.3333,C-level,52,0.3077,0.6072,False,BY02:Q2
+D-LEVEL-IT,C-level,34,0.3529,Director,70,0.3143,0.6631,False,BY02:Q2
+D-LEVEL-IT,C-level,34,0.3529,Manager,44,0.2273,0.8874,False,BY02:Q2
+D-LEVEL-IT,Director,70,0.3143,Manager,44,0.2273,0.8343,False,BY02:Q2
+D-LEVEL-BUS,Vice president,30,0.3,Director,81,0.2222,0.8138,False,BY02:Q2
+D-LEVEL-BUS,Vice president,30,0.3,Manager,30,0.1667,0.8824,False,BY02:Q2
+D-LEVEL-BUS,Director,81,0.2222,Manager,30,0.1667,0.7059,False,BY02:Q2
+D-REVENUE,$750 million to $999.9 million,31,0.1613,$1 billion to $4.9 billion,79,0.2405,0.2068,False,BY02:Q2
+D-REVENUE,$750 million to $999.9 million,31,0.1613,$5 billion to $9.9 billion,37,0.2432,0.2147,False,BY02:Q2
+D-REVENUE,$750 million to $999.9 million,31,0.1613,$10 billion or greater,117,0.3248,0.0404,False,BY02:Q2
+D-REVENUE,$1 billion to $4.9 billion,79,0.2405,$5 billion to $9.9 billion,37,0.2432,0.4651,False,BY02:Q2
+D-REVENUE,$1 billion to $4.9 billion,79,0.2405,$10 billion or greater,117,0.3248,0.1047,False,BY02:Q2
+D-REVENUE,$5 billion to $9.9 billion,37,0.2432,$10 billion or greater,117,0.3248,0.1887,False,BY02:Q2
+D-EMPLOYEES,"1,0000 to 4,999 employees",96,0.1771,"5,000 to 19,999 employees",94,0.3298,0.0079,True,BY02:Q2
+D-EMPLOYEES,"1,0000 to 4,999 employees",96,0.1771,"20,000+ employees",129,0.2868,0.0291,False,BY02:Q2
+D-EMPLOYEES,"5,000 to 19,999 employees",94,0.3298,"20,000+ employees",129,0.2868,0.7562,False,BY02:Q2
+D-REGION,North America,157,0.2994,Europe,162,0.2346,0.9038,False,BY02:Q2
+D-COUNTRY,France,54,0.2593,Germany,54,0.1667,0.8759,False,BY02:Q2
+D-COUNTRY,France,54,0.2593,United Kingdom,54,0.2778,0.4154,False,BY02:Q2
+D-COUNTRY,France,54,0.2593,United States,150,0.2933,0.3349,False,BY02:Q2
+D-COUNTRY,Germany,54,0.1667,United Kingdom,54,0.2778,0.0858,False,BY02:Q2
+D-COUNTRY,Germany,54,0.1667,United States,150,0.2933,0.0362,False,BY02:Q2
+D-COUNTRY,United Kingdom,54,0.2778,United States,150,0.2933,0.433,False,BY02:Q2
+D-CONTACTFREQ,Between once a quarter or once a month,148,0.1959,Between once a month and once a week,115,0.2435,0.1756,False,BY02:Q2
+D-CONTACTFREQ,Between once a quarter or once a month,148,0.1959,Once a week or more often,56,0.5,0.0,True,BY02:Q2
+D-CONTACTFREQ,Between once a month and once a week,115,0.2435,Once a week or more often,56,0.5,0.0005,True,BY02:Q2
+D-SELLSTO,Exclusively consumers,28,0.2857,"Mostly consumers, but some businesses",71,0.2535,0.6499,False,BY02:Q2
+D-SELLSTO,Exclusively consumers,28,0.2857,Consumers and businesses roughly equally,112,0.1875,0.885,False,BY02:Q2
+D-SELLSTO,Exclusively consumers,28,0.2857,Mostly businesses,64,0.3906,0.178,False,BY02:Q2
+D-SELLSTO,Exclusively consumers,28,0.2857,Exclusively businesses,44,0.2955,0.4779,False,BY02:Q2
+D-SELLSTO,"Mostly consumers, but some businesses",71,0.2535,Consumers and businesses roughly equally,112,0.1875,0.8584,False,BY02:Q2
+D-SELLSTO,"Mostly consumers, but some businesses",71,0.2535,Mostly businesses,64,0.3906,0.045,False,BY02:Q2
+D-SELLSTO,"Mostly consumers, but some businesses",71,0.2535,Exclusively businesses,44,0.2955,0.3039,False,BY02:Q2
+D-SELLSTO,Consumers and businesses roughly equally,112,0.1875,Mostly businesses,64,0.3906,0.0018,True,BY02:Q2
+D-SELLSTO,Consumers and businesses roughly equally,112,0.1875,Exclusively businesses,44,0.2955,0.0691,False,BY02:Q2
+D-SELLSTO,Mostly businesses,64,0.3906,Exclusively businesses,44,0.2955,0.8401,False,BY02:Q2
+D-INDUSTRY7,Retail and Wholesale Trade,33,0.303,Services,60,0.2833,0.5922,False,BY02:Q2
+D-INDUSTRY7,Retail and Wholesale Trade,33,0.303,Utilities and Telecommunications,29,0.2069,0.797,False,BY02:Q2
+D-INDUSTRY7,Retail and Wholesale Trade,33,0.303,Finance and Insurance,60,0.2333,0.776,False,BY02:Q2
+D-INDUSTRY7,Retail and Wholesale Trade,33,0.303,Public Sector,26,0.1538,0.9009,False,BY02:Q2
+D-INDUSTRY7,Retail and Wholesale Trade,33,0.303,Manufacturing and HighTech,97,0.3196,0.451,False,BY02:Q2
+D-INDUSTRY7,Services,60,0.2833,Utilities and Telecommunications,29,0.2069,0.7601,False,BY02:Q2
+D-INDUSTRY7,Services,60,0.2833,Finance and Insurance,60,0.2333,0.7313,False,BY02:Q2
+D-INDUSTRY7,Services,60,0.2833,Public Sector,26,0.1538,0.887,False,BY02:Q2
+D-INDUSTRY7,Services,60,0.2833,Manufacturing and HighTech,97,0.3196,0.3249,False,BY02:Q2
+D-INDUSTRY7,Utilities and Telecommunications,29,0.2069,Finance and Insurance,60,0.2333,0.4179,False,BY02:Q2
+D-INDUSTRY7,Utilities and Telecommunications,29,0.2069,Public Sector,26,0.1538,0.6817,False,BY02:Q2
+D-INDUSTRY7,Utilities and Telecommunications,29,0.2069,Manufacturing and HighTech,97,0.3196,0.135,False,BY02:Q2
+D-INDUSTRY7,Finance and Insurance,60,0.2333,Public Sector,26,0.1538,0.769,False,BY02:Q2
+D-INDUSTRY7,Finance and Insurance,60,0.2333,Manufacturing and HighTech,97,0.3196,0.1284,False,BY02:Q2
+D-INDUSTRY7,Public Sector,26,0.1538,Manufacturing and HighTech,97,0.3196,0.0535,False,BY02:Q2

@@ -1,0 +1,10 @@
+output_id,metric,value,note
+L20261217-02,all_319,0.2665,"'Yes, significantly more' (95% posterior 0.221–0.318); significantly or moderately more 0.571"
+L20261217-02,pairs,57,pairs of usable groups within 11 non-overlapping dimensions
+L20261217-02,decisive,4,expected by chance about 2.9 (5% of pairs)
+L20261217-02,decisive_pairs,"1,0000 to 4,999 employees 0.18 vs 5,000 to 19,999 employees 0.33 (P 0.008); Between once a quarter or once a month 0.20 vs Once a week or more often 0.50 (P 0.000); Between once a month and once a week 0.24 vs Once a week or more often 0.50 (P 0.001); Consumers and businesses roughly equally 0.19 vs Mostly businesses 0.39 (P 0.002)",P(A > B) >= 0.975 or <= 0.025
+L20261217-02,by_dimension,Frequency of contact with salespeople 2/3; Headquarters country 0/6; Company employees 1/3; Function (IT vs business) 0/1; Industry — 7 groups 0/15; Level — combined 0/6; Level — business decision-makers 0/3; Level — IT decision-makers 0/3; Headquarters region 0/1; Company revenue 0/6; Company's own customers (B2B/B2C) 1/10,decisive / pairs
+L20261217-02,range_usable,Public Sector 0.15 … Once a week or more often 0.50,lowest and highest usable group (Industry — 7 groups; Frequency of contact with salespeople)
+L20261217-02,contactfreq,Between once a quarter or once a month 0.20; Between once a month and once a week 0.24; Once a week or more often 0.50,frequency of contact with salespeople
+L20261217-02,sellsto,"Exclusively consumers 0.29; Mostly consumers, but some businesses 0.25; Consumers and businesses roughly equally 0.19; Mostly businesses 0.39; Exclusively businesses 0.30",whom the company sells to
+L20261217-02,level,Manager 0.20; Director 0.26; Vice president 0.33; C-level 0.31,combined level

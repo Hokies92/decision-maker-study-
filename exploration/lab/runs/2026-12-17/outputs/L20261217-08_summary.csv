@@ -1,0 +1,10 @@
+output_id,metric,value,note
+L20261217-08,cells,500,"50 questions × 10 level groups (combined, IT, business; n >= 25)"
+L20261217-08,below_05,57,share 0.114 (chance 0.05); BH < 0.05: 12
+L20261217-08,combined_by_level,C-level 12/50 (median ratio 1.45); Vice president 6/50 (median ratio 1.28); Director 7/50 (median ratio 1.19); Manager 3/50 (median ratio 0.77),"questions with p < 0.05 / questions, combined level"
+L20261217-08,most_divergent_by_gate,Baseline Vice president (1.90; 0/1); Access C-level (2.39; 6/12); Agree Director (2.03; 3/9); Vision Vice president (0.99; 3/21); Case Vice president (1.65; 1/7),combined level with the highest median ratio at each gate
+L20261217-08,vp_by_gate,Baseline 0/1 (ratio 1.90); Access 0/12 (ratio 1.20); Agree 2/9 (ratio 1.58); Vision 3/21 (ratio 0.99); Case 1/7 (ratio 1.65),combined vice president
+L20261217-08,c_level_by_gate,Baseline 0/1 (ratio 1.18); Access 6/12 (ratio 2.39); Agree 1/9 (ratio 1.12); Vision 3/21 (ratio 0.91); Case 2/7 (ratio 1.22),combined C-level
+L20261217-08,cross_levels,C-level (IT) 14/50; Director (IT) 3/50; Manager (IT) 3/50; Vice president (business) 2/50; Director (business) 5/50; Manager (business) 2/50,"published function × level groups, all gates"
+L20261217-08,bh_cells,C-level (IT) Q3_1 ratio 7.2; Director (combined) Q3_4 ratio 5.9; C-level (combined) Q3_5 ratio 6.5; Director (combined) Q3_5 ratio 7.0; Director (BUS) Q3_5 ratio 5.9; C-level (combined) Q5 ratio 5.9; Director (combined) Q5 ratio 4.2; C-level (IT) Q6 ratio 2.5; Director (IT) Q8_3 ratio 4.6; C-level (combined) Q13_3 ratio 5.4; C-level (IT) Q13_3 ratio 7.1; C-level (combined) Q18 ratio 4.5,cells surviving BH
+L20261217-08,vp_patterns,PT13 emerging; PT19 candidate; PT39 candidate; PT55 candidate,lab patterns whose statement names the vice president (through 2026-12-16)

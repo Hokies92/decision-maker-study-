@@ -1,0 +1,9 @@
+output_id,metric,value,note
+L20261217-09,groups,39,usable groups of 11 non-overlapping dimensions; profiles of 6 options (Q15_1–Q15_6)
+L20261217-09,best_k,2,mean silhouette 0.4428; by k: 2 0.443; 3 0.345; 4 0.289; 5 0.262; 6 0.223
+L20261217-09,null_best_silhouette,0.401,95th pct 0.5182; observed exceeds it: False; p 0.2791 (descriptive)
+L20261217-09,structure_beyond_null,False,rule fixed before results
+L20261217-09,cluster_sizes,1: 2; 2: 37,groups per cluster
+L20261217-09,smallest_cluster,Vice president · bus. lev…; Vice president · level,departure from all 319 (points): Q15_1 +10.5; Q15_2 +5.8; Q15_3 -11.1; Q15_4 -11.9; Q15_5 -18.1; Q15_6 -5.5
+L20261217-09,all_319,Q15_1 47.3; Q15_2 42.3; Q15_3 27.3; Q15_4 25.7; Q15_5 23.8; Q15_6 11.9,percent of all 319 selecting each reason
+L20261217-09,profiles,"cluster 1 (2): Q15_1 58, Q15_2 48, Q15_3 16, Q15_4 14, Q15_5 6, Q15_6 6 | cluster 2 (37): Q15_1 47, Q15_2 43, Q15_3 28, Q15_4 26, Q15_5 24, Q15_6 12",mean profile per cluster (percent)

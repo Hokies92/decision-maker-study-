@@ -1,0 +1,9 @@
+output_id,metric,value,note
+L20261217-05,cells,1950,50 questions × 39 usable groups
+L20261217-05,more_uniform,164,share 0.084; expected by chance 0.05 (98 cells)
+L20261217-05,more_diverse,137,share 0.070; expected by chance 0.05
+L20261217-05,bh_uniform_below_05,0,none
+L20261217-05,by_dimension,Function (IT vs business) 8/100; Level — IT decision-makers 11/150; Level — business decision-makers 10/150; Level — combined 21/200; Company revenue 15/200; Company employees 14/150; Headquarters country 24/200; Headquarters region 14/100; Frequency of contact with salespeople 16/150; Company's own customers (B2B/B2C) 14/250; Industry — 7 groups 17/300,cells more uniform than chance / cells
+L20261217-05,by_gate,BASELINE 3/39 (diverse 3); ACCESS 71/468 (diverse 42); AGREE 32/351 (diverse 30); VISION 46/819 (diverse 43); CASE 12/273 (diverse 19),more uniform / cells (more diverse)
+L20261217-05,most_uniform_cells,"C-level · IT level Q3_1 0.48 vs null 0.85 (p 0.001); United States · country Q6 0.57 vs null 0.70 (p 0.001); North America · region Q6 0.57 vs null 0.70 (p 0.001); 20,000+ employees · emplo… Q8_1 0.48 vs null 0.60 (p 0.001); $10 billion or greater ·… Q3_5 0.56 vs null 0.72 (p 0.001); Europe · region Q3_6 0.82 vs null 0.94 (p 0.001); Exclusively businesses ·… Q3_5 0.44 vs null 0.70 (p 0.001); North America · region Q3_5 0.57 vs null 0.72 (p 0.001)",lowest p_uniform
+L20261217-05,median_entropy_vs_null,+0.0001,median (group entropy − null mean) over all cells
