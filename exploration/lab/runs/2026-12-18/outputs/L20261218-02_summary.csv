@@ -1,0 +1,12 @@
+output_id,metric,value,note
+L20261218-02,all_319_order,1. Q1_3 0.50; 2. Q1_2 0.45; 3. Q1_6 0.37; 4. Q1_4 0.29; 5. Q1_7 0.28; 6. Q1_8 0.26; 7. Q1_5 0.25; 8. Q1_1 0.24; 9. Q1_10 0.14; 10. Q1_9 0.05,"share selecting each quality (several answers), all 319"
+L20261218-02,all_319_top,"Q1_3 'Understand our business, culture, and how to help us execute' 0.495",lead over second +0.044; robust False
+L20261218-02,groups_read,40,usable groups incl. All 319 and the function × level cross
+L20261218-02,top_item_counts,Q1_3 23; Q1_2 14; Q1_1 2; Q1_6 1,"which quality ranks first, groups"
+L20261218-02,top_lead_robust,0,groups where the first quality leads the second beyond the worst-case bound: none
+L20261218-02,class_top3_slots,decision-maker's words (L03) 78; working together 34; vendor's positioning 8,of 120 top-three slots (3 × 40 groups); class sizes 2 / 5 / 3 items
+L20261218-02,class_median_rank,decision-maker's words (L03) 2.0; working together 7.0; vendor's positioning 6.0,median rank of the class's items across groups
+L20261218-02,positioning_best,Q1_1 rank 1 in $750 million to $999.9 mi…,best rank any positioning quality reaches in any usable group
+L20261218-02,positioning_in_top3_groups,7,of 40 groups where a positioning quality is in the top three: C-level · IT level (Q1_1 rank 2); C-level · level (Q1_1 rank 3); Vice president · level (Q1_5 rank 3); $750 million to $999.9 mi… (Q1_1 rank 1); $750 million to $999.9 mi… (Q1_5 rank 3); Germany · country (Q1_1 rank 1); Once a week or more often… (Q1_1 rank 3); Retail and Wholesale Trad… (Q1_1 rank 3)
+L20261218-02,level_top3,"C-level: Q1_3, Q1_2, Q1_1; Vice president: Q1_2, Q1_3, Q1_5; Director: Q1_3, Q1_2, Q1_6; Manager: Q1_2, Q1_3, Q1_6",combined level
+L20261218-02,items_median_rank,Q1_3 1 (1–3); Q1_2 2 (1–4); Q1_6 3 (1–10); Q1_4 5 (3–8); Q1_7 6 (2–8); Q1_8 7 (4–9); Q1_5 6 (3–9); Q1_1 7 (1–9); Q1_10 9 (8–10); Q1_9 10 (9–10),median (best–worst) rank across usable groups

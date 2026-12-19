@@ -1,0 +1,11 @@
+output_id,metric,value,note
+L20261218-03,all_319,median 2 'Sometimes challenging',"cumulative 0.102 below, 0.603 at the median; margin 0.103 (up); 'Don't know/Not applicable' 0.013 left out"
+L20261218-03,all_319_distribution,"1 very easy 0.102; 2 sometimes challenging 0.502; 3 always challenging 0.305; 4 extremely challenging, done before 0.073; 5 no capability, need help 0.019",renormalised over options 1–5
+L20261218-03,all_319_always_or_harder,0.397,"options 3–5: always challenging, extremely challenging, or no capability"
+L20261218-03,groups_read,40,usable groups incl. All 319 and the function × level cross
+L20261218-03,median_counts,2 (sometimes challenging) 39; 3 (always challenging) 1,of 40 usable groups
+L20261218-03,groups_off_the_all_median,1,Manager · IT level median 3 (margin 0.012)
+L20261218-03,closest_to_moving,Exclusively businesses ·… 0.000 up; Manager · IT level 0.012 down; Manager · level 0.034 up; $5 billion to $9.9 billio… 0.041 up; Services · industry 0.042 up,smallest margins (share points that would move the median)
+L20261218-03,always_or_harder_range,0.24–0.51,lowest C-level · IT level; highest Manager · IT level
+L20261218-03,very_easy_range,0.00–0.18,"'Very easy, we do it all the time': lowest Exclusively businesses ·…; highest Once a week or more often…"
+L20261218-03,level,C-level median 2 (3–5 0.25; very easy 0.13); Vice president median 2 (3–5 0.40; very easy 0.12); Director median 2 (3–5 0.41; very easy 0.09); Manager median 2 (3–5 0.47; very easy 0.08),combined level

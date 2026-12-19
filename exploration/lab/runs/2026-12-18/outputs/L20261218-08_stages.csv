@@ -1,0 +1,19 @@
+stage_a,stage_b,edge_weight,share_of_weight,same_stage
+Baseline,Agree,54,0.2935,False
+Baseline,Vision,33,0.1793,False
+Vision,Relationship,20,0.1087,False
+Baseline,Relationship,14,0.0761,False
+Agree,Relationship,13,0.0707,False
+Baseline,Case,13,0.0707,False
+Case,Not yes,9,0.0489,False
+Agree,Agree,5,0.0272,True
+Target,Baseline,4,0.0217,False
+Target,Agree,3,0.0163,False
+Case,Relationship,3,0.0163,False
+Baseline,Access,3,0.0163,False
+Target,Vision,2,0.0109,False
+Vision,Vision,2,0.0109,True
+Vision,Case,2,0.0109,False
+Vision,Not yes,2,0.0109,False
+Access,Agree,1,0.0054,False
+Access,Access,1,0.0054,True

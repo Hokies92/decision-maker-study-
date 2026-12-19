@@ -1,0 +1,16 @@
+output_id,metric,value,note
+L20261218-04,dimensions,9,non-overlapping dimensions with >= 3 groups of n >= 25
+L20261218-04,all_most_screened,0.1756,"'61%-80%' or '81%-100%' screened out, all 319"
+L20261218-04,dims_tau_positive_most_screened,6,Level — IT decision-makers τ 0.056: pooled 0.058–0.142; Level — combined τ 0.037: pooled 0.142–0.193; Company revenue τ 0.086: pooled 0.097–0.238; Company employees τ 0.097: pooled 0.087–0.261; Headquarters country τ 0.011: pooled 0.174–0.179; Industry — 7 groups τ 0.043: pooled 0.135–0.208
+L20261218-04,dims_tau_zero_most_screened,3,Level — business decision-makers; Frequency of contact with salespeople; Company's own customers (B2B/B2C)
+L20261218-04,raw_range_most_screened,0.0227 to 0.3077,lowest Manager · IT level; highest Public Sector · industry
+L20261218-04,pooled_range_most_screened,0.0575 to 0.2611,"lowest Manager · IT level; highest 20,000+ employees · emplo…"
+L20261218-04,level_most_screened,C-level raw 0.173 → 0.175; Director raw 0.199 → 0.189; Manager raw 0.095 → 0.142; Vice president raw 0.238 → 0.193,combined level (PT13 reads this line)
+L20261218-04,employees_most_screened,"1,0000 to 4,999 employees raw 0.073 → 0.087; 20,000+ employees raw 0.271 → 0.261; 5,000 to 19,999 employees raw 0.149 → 0.153","company employees (PT58 reads this line; metric added after the first run, see report)"
+L20261218-04,all_over_40,0.4703,"more than 40% screened out ('41%-60%' or higher), all 319"
+L20261218-04,dims_tau_positive_over_40,9,Level — IT decision-makers τ 0.101: pooled 0.391–0.543; Level — business decision-makers τ 0.096: pooled 0.412–0.551; Level — combined τ 0.118: pooled 0.405–0.593; Company revenue τ 0.088: pooled 0.387–0.538; Company employees τ 0.045: pooled 0.446–0.503; Headquarters country τ 0.084: pooled 0.420–0.577; Frequency of contact with salespeople τ 0.078: pooled 0.431–0.560; Company's own customers (B2B/B2C) τ 0.033: pooled 0.456–0.495; Industry — 7 groups τ 0.067: pooled 0.400–0.536
+L20261218-04,dims_tau_zero_over_40,0,none
+L20261218-04,raw_range_over_40,0.2759 to 0.6481,lowest Utilities and Telecommuni…; highest United Kingdom · country
+L20261218-04,pooled_range_over_40,0.3865 to 0.5926,lowest $1 billion to $4.9 billio…; highest C-level · level
+L20261218-04,level_over_40,C-level raw 0.635 → 0.593; Director raw 0.397 → 0.405; Manager raw 0.405 → 0.418; Vice president raw 0.643 → 0.591,combined level (PT13 reads this line)
+L20261218-04,employees_over_40,"1,0000 to 4,999 employees raw 0.438 → 0.456; 20,000+ employees raw 0.535 → 0.503; 5,000 to 19,999 employees raw 0.415 → 0.446","company employees (PT58 reads this line; metric added after the first run, see report)"

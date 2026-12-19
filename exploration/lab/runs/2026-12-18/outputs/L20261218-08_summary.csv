@@ -1,0 +1,13 @@
+output_id,metric,value,note
+L20261218-08,answers_coded,593,answers with at least one lexicon code; with two or more: 167 (0.282)
+L20261218-08,concepts,22,of 28 lexicon entries named in at least one answer; edges 46; total edge weight 184
+L20261218-08,by_stage_answers,Target 6; Baseline 290; Access 14; Agree 118; Vision 78; Case 36; Not yes 14; Relationship 212,answers naming a concept of the stage (an answer may count in several)
+L20261218-08,same_stage_share,0.0435,share of edge weight joining two concepts of the same stage; relabelled null median 0.1359 (95th pct 0.3152); p 0.9030
+L20261218-08,stage_keeping_beyond_null,False,"rule fixed before results (one-sided, 999 permutations of stage labels)"
+L20261218-08,same_stage_lower_tail,0.137,"share of relabelled networks with as little same-stage weight or less (other tail; reported after the first run, descriptive)"
+L20261218-08,heaviest_edges,L03 (Baseline) – L15 (Vision) 24; L03 (Baseline) – L12 (Agree) 17; L03 (Baseline) – L14 (Agree) 17; L03 (Baseline) – L11 (Agree) 15; L03 (Baseline) – L25 (Relationship) 14; L25 (Relationship) – L27 (Vision) 12,answers naming both
+L20261218-08,heaviest_stage_pairs_across,Baseline–Agree 54 (0.29); Baseline–Vision 33 (0.18); Vision–Relationship 20 (0.11); Baseline–Relationship 14 (0.08),edge weight between two different stages
+L20261218-08,ego_L25,212,answers naming who carries the relationship (L25); naming nothing else: 164 (0.774)
+L20261218-08,ego_L25_with,L03 What makes a vendor worth it 14 (lift 0.14; BH 1); L27 Selling inside the vendor on the c 12 (lift 1.97; BH 0.0687); L14 Being helped 5 (lift 0.45; BH 1); L12 Being presented to 4 (lift 0.37; BH 1); L15 Seeing the path to value 4 (lift 0.27; BH 1),concepts most often named with L25
+L20261218-08,ego_L25_beyond_chance,0,none (BH < 0.05)
+L20261218-08,top_concepts,L03 290; L25 212; L15 41; L11 36; L14 31; L12 30,answers

@@ -1,0 +1,85 @@
+cohort,group,dimension,n,usable,cut,cut_label,inside_Q4_1,outside_Q4_2,inside_minus_outside,worst_case_se,robust_1_96,direction,combo_id
+C-L-ALL-RESPONDENTS,All 319,All,319,True,topbox,Frequently,0.2821,0.1379,0.1442,0.0445,True,inside,DS07:Q4_1__topbox+Q4_2__topbox
+C-L-ALL-RESPONDENTS,All 319,All,319,True,top2,Occasionally or frequently,0.8777,0.7241,0.1536,0.0434,True,inside,DS07:Q4_1__top2+Q4_2__top2
+C-FUNCTION-ITDM,ITDM,D-FUNCTION,160,True,topbox,Frequently,0.2437,0.1125,0.1312,0.0589,True,inside,DS07:Q4_1__topbox+Q4_2__topbox
+C-FUNCTION-ITDM,ITDM,D-FUNCTION,160,True,top2,Occasionally or frequently,0.8499,0.7437,0.1062,0.0628,False,inside,DS07:Q4_1__top2+Q4_2__top2
+C-FUNCTION-BDM,BDM,D-FUNCTION,159,True,topbox,Frequently,0.3208,0.1635,0.1573,0.0663,True,inside,DS07:Q4_1__topbox+Q4_2__topbox
+C-FUNCTION-BDM,BDM,D-FUNCTION,159,True,top2,Occasionally or frequently,0.9057,0.7044,0.2013,0.0594,True,inside,DS07:Q4_1__top2+Q4_2__top2
+C-LEVEL-IT-C-LEVEL,C-level,D-LEVEL-IT,34,True,topbox,Frequently,0.3529,0.1765,0.1764,0.1473,False,inside,DS07:Q4_1__topbox+Q4_2__topbox
+C-LEVEL-IT-C-LEVEL,C-level,D-LEVEL-IT,34,True,top2,Occasionally or frequently,0.8529,0.7941,0.0588,0.1301,False,inside,DS07:Q4_1__top2+Q4_2__top2
+C-LEVEL-IT-DIRECTOR,Director,D-LEVEL-IT,70,True,topbox,Frequently,0.2571,0.0857,0.1714,0.0857,True,inside,DS07:Q4_1__topbox+Q4_2__topbox
+C-LEVEL-IT-DIRECTOR,Director,D-LEVEL-IT,70,True,top2,Occasionally or frequently,0.8714,0.7428,0.1286,0.0923,False,inside,DS07:Q4_1__top2+Q4_2__top2
+C-LEVEL-IT-MANAGER,Manager,D-LEVEL-IT,44,True,topbox,Frequently,0.1818,0.0909,0.0909,0.1015,False,inside,DS07:Q4_1__topbox+Q4_2__topbox
+C-LEVEL-IT-MANAGER,Manager,D-LEVEL-IT,44,True,top2,Occasionally or frequently,0.8182,0.7045,0.1137,0.1269,False,inside,DS07:Q4_1__top2+Q4_2__top2
+C-LEVEL-BUS-VICE-PRESIDENT,Vice president,D-LEVEL-BUS,30,True,topbox,Frequently,0.4333,0.1,0.3333,0.1452,True,inside,DS07:Q4_1__topbox+Q4_2__topbox
+C-LEVEL-BUS-VICE-PRESIDENT,Vice president,D-LEVEL-BUS,30,True,top2,Occasionally or frequently,1.0,0.8667,0.1333,0.0621,True,inside,DS07:Q4_1__top2+Q4_2__top2
+C-LEVEL-BUS-DIRECTOR,Director,D-LEVEL-BUS,81,True,topbox,Frequently,0.2593,0.1358,0.1235,0.0868,False,inside,DS07:Q4_1__topbox+Q4_2__topbox
+C-LEVEL-BUS-DIRECTOR,Director,D-LEVEL-BUS,81,True,top2,Occasionally or frequently,0.8889,0.6667,0.2222,0.0873,True,inside,DS07:Q4_1__top2+Q4_2__top2
+C-LEVEL-BUS-MANAGER,Manager,D-LEVEL-BUS,30,True,topbox,Frequently,0.3333,0.1333,0.2,0.1481,False,inside,DS07:Q4_1__topbox+Q4_2__topbox
+C-LEVEL-BUS-MANAGER,Manager,D-LEVEL-BUS,30,True,top2,Occasionally or frequently,0.9333,0.6,0.3333,0.135,True,inside,DS07:Q4_1__top2+Q4_2__top2
+C-LEVEL-C-LEVEL,C-level,D-LEVEL,52,True,topbox,Frequently,0.3654,0.2692,0.0962,0.1283,False,inside,DS07:Q4_1__topbox+Q4_2__topbox
+C-LEVEL-C-LEVEL,C-level,D-LEVEL,52,True,top2,Occasionally or frequently,0.8269,0.7884,0.0385,0.1091,False,inside,DS07:Q4_1__top2+Q4_2__top2
+C-LEVEL-VICE-PRESIDENT,Vice president,D-LEVEL,42,True,topbox,Frequently,0.3333,0.119,0.2143,0.1227,False,inside,DS07:Q4_1__topbox+Q4_2__topbox
+C-LEVEL-VICE-PRESIDENT,Vice president,D-LEVEL,42,True,top2,Occasionally or frequently,0.9523,0.8333,0.119,0.0904,False,inside,DS07:Q4_1__top2+Q4_2__top2
+C-LEVEL-DIRECTOR,Director,D-LEVEL,151,True,topbox,Frequently,0.2583,0.1126,0.1457,0.0613,True,inside,DS07:Q4_1__topbox+Q4_2__topbox
+C-LEVEL-DIRECTOR,Director,D-LEVEL,151,True,top2,Occasionally or frequently,0.8808,0.702,0.1788,0.0636,True,inside,DS07:Q4_1__top2+Q4_2__top2
+C-LEVEL-MANAGER,Manager,D-LEVEL,74,True,topbox,Frequently,0.2432,0.1081,0.1351,0.086,False,inside,DS07:Q4_1__topbox+Q4_2__topbox
+C-LEVEL-MANAGER,Manager,D-LEVEL,74,True,top2,Occasionally or frequently,0.8648,0.6622,0.2026,0.0947,True,inside,DS07:Q4_1__top2+Q4_2__top2
+C-REVENUE-750-MILLION-TO-999-9-MILLION,$750 million to $999.9 million,D-REVENUE,31,True,topbox,Frequently,0.1935,0.1935,0.0,0.1419,False,equal,DS07:Q4_1__topbox+Q4_2__topbox
+C-REVENUE-750-MILLION-TO-999-9-MILLION,$750 million to $999.9 million,D-REVENUE,31,True,top2,Occasionally or frequently,0.9032,0.8064,0.0968,0.1241,False,inside,DS07:Q4_1__top2+Q4_2__top2
+C-REVENUE-1-BILLION-TO-4-9-BILLION,$1 billion to $4.9 billion,D-REVENUE,79,True,topbox,Frequently,0.3038,0.1392,0.1646,0.0907,False,inside,DS07:Q4_1__topbox+Q4_2__topbox
+C-REVENUE-1-BILLION-TO-4-9-BILLION,$1 billion to $4.9 billion,D-REVENUE,79,True,top2,Occasionally or frequently,0.8608,0.7341,0.1267,0.0887,False,inside,DS07:Q4_1__top2+Q4_2__top2
+C-REVENUE-5-BILLION-TO-9-9-BILLION,$5 billion to $9.9 billion,D-REVENUE,37,True,topbox,Frequently,0.2432,0.1351,0.1081,0.1267,False,inside,DS07:Q4_1__topbox+Q4_2__topbox
+C-REVENUE-5-BILLION-TO-9-9-BILLION,$5 billion to $9.9 billion,D-REVENUE,37,True,top2,Occasionally or frequently,0.8918,0.7567,0.1351,0.1216,False,inside,DS07:Q4_1__top2+Q4_2__top2
+C-REVENUE-10-BILLION-OR-GREATER,$10 billion or greater,D-REVENUE,117,True,topbox,Frequently,0.3077,0.1026,0.2051,0.0707,True,inside,DS07:Q4_1__topbox+Q4_2__topbox
+C-REVENUE-10-BILLION-OR-GREATER,$10 billion or greater,D-REVENUE,117,True,top2,Occasionally or frequently,0.8633,0.6496,0.2137,0.0759,True,inside,DS07:Q4_1__top2+Q4_2__top2
+C-EMPLOYEES-1-0000-TO-4-999-EMPLOYEES,"1,0000 to 4,999 employees",D-EMPLOYEES,96,True,topbox,Frequently,0.3229,0.1875,0.1354,0.0876,False,inside,DS07:Q4_1__topbox+Q4_2__topbox
+C-EMPLOYEES-1-0000-TO-4-999-EMPLOYEES,"1,0000 to 4,999 employees",D-EMPLOYEES,96,True,top2,Occasionally or frequently,0.8958,0.8021,0.0937,0.0718,False,inside,DS07:Q4_1__top2+Q4_2__top2
+C-EMPLOYEES-5-000-TO-19-999-EMPLOYEES,"5,000 to 19,999 employees",D-EMPLOYEES,94,True,topbox,Frequently,0.2553,0.1702,0.0851,0.0837,False,inside,DS07:Q4_1__topbox+Q4_2__topbox
+C-EMPLOYEES-5-000-TO-19-999-EMPLOYEES,"5,000 to 19,999 employees",D-EMPLOYEES,94,True,top2,Occasionally or frequently,0.883,0.7234,0.1596,0.0793,True,inside,DS07:Q4_1__top2+Q4_2__top2
+C-EMPLOYEES-20-000-EMPLOYEES,"20,000+ employees",D-EMPLOYEES,129,True,topbox,Frequently,0.2713,0.0775,0.1938,0.0627,True,inside,DS07:Q4_1__topbox+Q4_2__topbox
+C-EMPLOYEES-20-000-EMPLOYEES,"20,000+ employees",D-EMPLOYEES,129,True,top2,Occasionally or frequently,0.8604,0.6666,0.1938,0.072,True,inside,DS07:Q4_1__top2+Q4_2__top2
+C-COUNTRY-FRANCE,France,D-COUNTRY,54,True,topbox,Frequently,0.1852,0.1111,0.0741,0.0956,False,inside,DS07:Q4_1__topbox+Q4_2__topbox
+C-COUNTRY-FRANCE,France,D-COUNTRY,54,True,top2,Occasionally or frequently,0.7593,0.7037,0.0556,0.1203,False,inside,DS07:Q4_1__top2+Q4_2__top2
+C-COUNTRY-GERMANY,Germany,D-COUNTRY,54,True,topbox,Frequently,0.2222,0.2037,0.0185,0.1114,False,inside,DS07:Q4_1__topbox+Q4_2__topbox
+C-COUNTRY-GERMANY,Germany,D-COUNTRY,54,True,top2,Occasionally or frequently,0.8518,0.7222,0.1296,0.1093,False,inside,DS07:Q4_1__top2+Q4_2__top2
+C-COUNTRY-UNITED-KINGDOM,United Kingdom,D-COUNTRY,54,True,topbox,Frequently,0.2407,0.1296,0.1111,0.1039,False,inside,DS07:Q4_1__topbox+Q4_2__topbox
+C-COUNTRY-UNITED-KINGDOM,United Kingdom,D-COUNTRY,54,True,top2,Occasionally or frequently,0.9444,0.7407,0.2037,0.0908,True,inside,DS07:Q4_1__top2+Q4_2__top2
+C-COUNTRY-UNITED-STATES,United States,D-COUNTRY,150,True,topbox,Frequently,0.36,0.1333,0.2267,0.0669,True,inside,DS07:Q4_1__topbox+Q4_2__topbox
+C-COUNTRY-UNITED-STATES,United States,D-COUNTRY,150,True,top2,Occasionally or frequently,0.9067,0.74,0.1667,0.0596,True,inside,DS07:Q4_1__top2+Q4_2__top2
+C-REGION-NORTH-AMERICA,North America,D-REGION,157,True,topbox,Frequently,0.3503,0.1274,0.2229,0.0647,True,inside,DS07:Q4_1__topbox+Q4_2__topbox
+C-REGION-NORTH-AMERICA,North America,D-REGION,157,True,top2,Occasionally or frequently,0.9044,0.7261,0.1783,0.0591,True,inside,DS07:Q4_1__top2+Q4_2__top2
+C-REGION-EUROPE,Europe,D-REGION,162,True,topbox,Frequently,0.216,0.1481,0.0679,0.0602,False,inside,DS07:Q4_1__topbox+Q4_2__topbox
+C-REGION-EUROPE,Europe,D-REGION,162,True,top2,Occasionally or frequently,0.8518,0.7222,0.1296,0.0631,True,inside,DS07:Q4_1__top2+Q4_2__top2
+C-CONTACTFREQ-BETWEEN-ONCE-A-QUARTER-OR-ON,Between once a quarter or once a month,D-CONTACTFREQ,148,True,topbox,Frequently,0.2635,0.1284,0.1351,0.0637,True,inside,DS07:Q4_1__topbox+Q4_2__topbox
+C-CONTACTFREQ-BETWEEN-ONCE-A-QUARTER-OR-ON,Between once a quarter or once a month,D-CONTACTFREQ,148,True,top2,Occasionally or frequently,0.8986,0.7095,0.1891,0.0621,True,inside,DS07:Q4_1__top2+Q4_2__top2
+C-CONTACTFREQ-BETWEEN-ONCE-A-MONTH-AND-ONC,Between once a month and once a week,D-CONTACTFREQ,115,True,topbox,Frequently,0.287,0.1478,0.1392,0.0753,False,inside,DS07:Q4_1__topbox+Q4_2__topbox
+C-CONTACTFREQ-BETWEEN-ONCE-A-MONTH-AND-ONC,Between once a month and once a week,D-CONTACTFREQ,115,True,top2,Occasionally or frequently,0.8696,0.7652,0.1044,0.0709,False,inside,DS07:Q4_1__top2+Q4_2__top2
+C-CONTACTFREQ-ONCE-A-WEEK-OR-MORE-OFTEN,Once a week or more often,D-CONTACTFREQ,56,True,topbox,Frequently,0.3214,0.1429,0.1785,0.1092,False,inside,DS07:Q4_1__topbox+Q4_2__topbox
+C-CONTACTFREQ-ONCE-A-WEEK-OR-MORE-OFTEN,Once a week or more often,D-CONTACTFREQ,56,True,top2,Occasionally or frequently,0.8393,0.6786,0.1607,0.1115,False,inside,DS07:Q4_1__top2+Q4_2__top2
+C-SELLSTO-EXCLUSIVELY-CONSUMERS,Exclusively consumers,D-SELLSTO,28,True,topbox,Frequently,0.2857,0.1786,0.1071,0.1578,False,inside,DS07:Q4_1__topbox+Q4_2__topbox
+C-SELLSTO-EXCLUSIVELY-CONSUMERS,Exclusively consumers,D-SELLSTO,28,True,top2,Occasionally or frequently,0.9643,0.8572,0.1071,0.1012,False,inside,DS07:Q4_1__top2+Q4_2__top2
+C-SELLSTO-MOSTLY-CONSUMERS-BUT-SOME-BU,"Mostly consumers, but some businesses",D-SELLSTO,71,True,topbox,Frequently,0.2817,0.1268,0.1549,0.0929,False,inside,DS07:Q4_1__topbox+Q4_2__topbox
+C-SELLSTO-MOSTLY-CONSUMERS-BUT-SOME-BU,"Mostly consumers, but some businesses",D-SELLSTO,71,True,top2,Occasionally or frequently,0.8169,0.6902,0.1267,0.1008,False,inside,DS07:Q4_1__top2+Q4_2__top2
+C-SELLSTO-CONSUMERS-AND-BUSINESSES-ROU,Consumers and businesses roughly equally,D-SELLSTO,112,True,topbox,Frequently,0.2857,0.1875,0.0982,0.0796,False,inside,DS07:Q4_1__topbox+Q4_2__topbox
+C-SELLSTO-CONSUMERS-AND-BUSINESSES-ROU,Consumers and businesses roughly equally,D-SELLSTO,112,True,top2,Occasionally or frequently,0.9018,0.7143,0.1875,0.0708,True,inside,DS07:Q4_1__top2+Q4_2__top2
+C-SELLSTO-MOSTLY-BUSINESSES,Mostly businesses,D-SELLSTO,64,True,topbox,Frequently,0.3281,0.1094,0.2187,0.0977,True,inside,DS07:Q4_1__topbox+Q4_2__topbox
+C-SELLSTO-MOSTLY-BUSINESSES,Mostly businesses,D-SELLSTO,64,True,top2,Occasionally or frequently,0.875,0.7813,0.0937,0.093,False,inside,DS07:Q4_1__top2+Q4_2__top2
+C-SELLSTO-EXCLUSIVELY-BUSINESSES,Exclusively businesses,D-SELLSTO,44,True,topbox,Frequently,0.2045,0.0455,0.159,0.0922,False,inside,DS07:Q4_1__topbox+Q4_2__topbox
+C-SELLSTO-EXCLUSIVELY-BUSINESSES,Exclusively businesses,D-SELLSTO,44,True,top2,Occasionally or frequently,0.8636,0.6364,0.2272,0.1243,False,inside,DS07:Q4_1__top2+Q4_2__top2
+C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade,D-INDUSTRY7,33,True,topbox,Frequently,0.3333,0.2424,0.0909,0.1567,False,inside,DS07:Q4_1__topbox+Q4_2__topbox
+C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade,D-INDUSTRY7,33,True,top2,Occasionally or frequently,0.9091,0.8182,0.0909,0.1172,False,inside,DS07:Q4_1__top2+Q4_2__top2
+C-INDUSTRY7-SERVICES,Services,D-INDUSTRY7,60,True,topbox,Frequently,0.2333,0.0833,0.15,0.0903,False,inside,DS07:Q4_1__topbox+Q4_2__topbox
+C-INDUSTRY7-SERVICES,Services,D-INDUSTRY7,60,True,top2,Occasionally or frequently,0.8166,0.7,0.1166,0.1091,False,inside,DS07:Q4_1__top2+Q4_2__top2
+C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications,D-INDUSTRY7,29,True,topbox,Frequently,0.2069,0.1379,0.069,0.1392,False,inside,DS07:Q4_1__topbox+Q4_2__topbox
+C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications,D-INDUSTRY7,29,True,top2,Occasionally or frequently,0.8621,0.5862,0.2759,0.1555,False,inside,DS07:Q4_1__top2+Q4_2__top2
+C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance,D-INDUSTRY7,60,True,topbox,Frequently,0.3333,0.1167,0.2166,0.1023,True,inside,DS07:Q4_1__topbox+Q4_2__topbox
+C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance,D-INDUSTRY7,60,True,top2,Occasionally or frequently,0.8333,0.8,0.0333,0.0998,False,inside,DS07:Q4_1__top2+Q4_2__top2
+C-INDUSTRY7-PUBLIC-SECTOR,Public Sector,D-INDUSTRY7,26,True,topbox,Frequently,0.3846,0.1538,0.2308,0.1662,False,inside,DS07:Q4_1__topbox+Q4_2__topbox
+C-INDUSTRY7-PUBLIC-SECTOR,Public Sector,D-INDUSTRY7,26,True,top2,Occasionally or frequently,0.9615,0.8461,0.1154,0.1085,False,inside,DS07:Q4_1__top2+Q4_2__top2
+C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech,D-INDUSTRY7,97,True,topbox,Frequently,0.268,0.1443,0.1237,0.0807,False,inside,DS07:Q4_1__topbox+Q4_2__topbox
+C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech,D-INDUSTRY7,97,True,top2,Occasionally or frequently,0.8969,0.6391,0.2578,0.0796,True,inside,DS07:Q4_1__top2+Q4_2__top2
+C-LEVEL-IT-VICE-PRESIDENT,Vice president,D-LEVEL-IT,12,False,topbox,Frequently,0.0833,0.1667,-0.0834,0.1874,False,outside,DS07:Q4_1__topbox+Q4_2__topbox
+C-LEVEL-IT-VICE-PRESIDENT,Vice president,D-LEVEL-IT,12,False,top2,Occasionally or frequently,0.8333,0.75,0.0833,0.2326,False,inside,DS07:Q4_1__top2+Q4_2__top2
+C-LEVEL-BUS-C-LEVEL,C-level,D-LEVEL-BUS,18,False,topbox,Frequently,0.3889,0.4444,-0.0555,0.232,False,outside,DS07:Q4_1__topbox+Q4_2__topbox
+C-LEVEL-BUS-C-LEVEL,C-level,D-LEVEL-BUS,18,False,top2,Occasionally or frequently,0.7778,0.7777,0.0001,0.196,False,inside,DS07:Q4_1__top2+Q4_2__top2
