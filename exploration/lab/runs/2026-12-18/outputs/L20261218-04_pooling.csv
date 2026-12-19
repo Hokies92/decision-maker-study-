@@ -1,0 +1,71 @@
+cut,cut_label,dimension_id,dimension,cohort,group,n,x_reconstructed,raw_share,dimension_mean,Q,groups_in_dimension,tau,shrinkage_B,pooled_share,all_respondents_share,combo_id
+most_screened,'61%-80%' or '81%-100%' screened out,D-LEVEL-IT,Level — IT decision-makers,C-LEVEL-IT-C-LEVEL,C-level,34,4,0.1176,0.1081,5.104,3,0.0564,0.4711,0.1132,0.1756,BY03:Q5
+most_screened,'61%-80%' or '81%-100%' screened out,D-LEVEL-IT,Level — IT decision-makers,C-LEVEL-IT-DIRECTOR,Director,70,11,0.1571,0.1081,5.104,3,0.0564,0.302,0.1423,0.1756,BY03:Q5
+most_screened,'61%-80%' or '81%-100%' screened out,D-LEVEL-IT,Level — IT decision-makers,C-LEVEL-IT-MANAGER,Manager,44,1,0.0227,0.1081,5.104,3,0.0564,0.4077,0.0575,0.1756,BY03:Q5
+most_screened,'61%-80%' or '81%-100%' screened out,D-LEVEL-BUS,Level — business decision-makers,C-LEVEL-BUS-DIRECTOR,Director,81,19,0.2346,0.2199,0.24,3,0.0,1.0,0.2199,0.1756,BY03:Q5
+most_screened,'61%-80%' or '81%-100%' screened out,D-LEVEL-BUS,Level — business decision-makers,C-LEVEL-BUS-MANAGER,Manager,30,6,0.2,0.2199,0.24,3,0.0,1.0,0.2199,0.1756,BY03:Q5
+most_screened,'61%-80%' or '81%-100%' screened out,D-LEVEL-BUS,Level — business decision-makers,C-LEVEL-BUS-VICE-PRESIDENT,Vice president,30,6,0.2,0.2199,0.24,3,0.0,1.0,0.2199,0.1756,BY03:Q5
+most_screened,'61%-80%' or '81%-100%' screened out,D-LEVEL,Level — combined,C-LEVEL-C-LEVEL,C-level,52,9,0.1731,0.1755,5.046,4,0.037,0.6703,0.1747,0.1756,BY03:Q5
+most_screened,'61%-80%' or '81%-100%' screened out,D-LEVEL,Level — combined,C-LEVEL-DIRECTOR,Director,151,30,0.1987,0.1755,5.046,4,0.037,0.4118,0.1892,0.1756,BY03:Q5
+most_screened,'61%-80%' or '81%-100%' screened out,D-LEVEL,Level — combined,C-LEVEL-MANAGER,Manager,74,7,0.0946,0.1755,5.046,4,0.037,0.5883,0.1422,0.1756,BY03:Q5
+most_screened,'61%-80%' or '81%-100%' screened out,D-LEVEL,Level — combined,C-LEVEL-VICE-PRESIDENT,Vice president,42,10,0.2381,0.1755,5.046,4,0.037,0.7157,0.1933,0.1756,BY03:Q5
+most_screened,'61%-80%' or '81%-100%' screened out,D-REVENUE,Company revenue,C-REVENUE-1-BILLION-TO-4-9-BILLION,$1 billion to $4.9 billion,79,6,0.0759,0.178,11.999,4,0.0856,0.2018,0.0965,0.1756,BY03:Q5
+most_screened,'61%-80%' or '81%-100%' screened out,D-REVENUE,Company revenue,C-REVENUE-10-BILLION-OR-GREATER,$10 billion or greater,117,29,0.2479,0.178,11.999,4,0.0856,0.1458,0.2377,0.1756,BY03:Q5
+most_screened,'61%-80%' or '81%-100%' screened out,D-REVENUE,Company revenue,C-REVENUE-5-BILLION-TO-9-9-BILLION,$5 billion to $9.9 billion,37,9,0.2432,0.178,11.999,4,0.0856,0.3505,0.2204,0.1756,BY03:Q5
+most_screened,'61%-80%' or '81%-100%' screened out,D-REVENUE,Company revenue,C-REVENUE-750-MILLION-TO-999-9-MILLION,$750 million to $999.9 million,31,3,0.0968,0.178,11.999,4,0.0856,0.3918,0.1286,0.1756,BY03:Q5
+most_screened,'61%-80%' or '81%-100%' screened out,D-EMPLOYEES,Company employees,C-EMPLOYEES-1-0000-TO-4-999-EMPLOYEES,"1,0000 to 4,999 employees",96,7,0.0729,0.1755,15.622,3,0.0968,0.1385,0.0871,0.1756,BY03:Q5
+most_screened,'61%-80%' or '81%-100%' screened out,D-EMPLOYEES,Company employees,C-EMPLOYEES-20-000-EMPLOYEES,"20,000+ employees",129,35,0.2713,0.1755,15.622,3,0.0968,0.1069,0.2611,0.1756,BY03:Q5
+most_screened,'61%-80%' or '81%-100%' screened out,D-EMPLOYEES,Company employees,C-EMPLOYEES-5-000-TO-19-999-EMPLOYEES,"5,000 to 19,999 employees",94,14,0.1489,0.1755,15.622,3,0.0968,0.141,0.1527,0.1756,BY03:Q5
+most_screened,'61%-80%' or '81%-100%' screened out,D-COUNTRY,Headquarters country,C-COUNTRY-FRANCE,France,54,10,0.1852,0.1763,3.163,4,0.0106,0.9601,0.1766,0.1756,BY03:Q5
+most_screened,'61%-80%' or '81%-100%' screened out,D-COUNTRY,Headquarters country,C-COUNTRY-GERMANY,Germany,54,6,0.1111,0.1763,3.163,4,0.0106,0.9601,0.1737,0.1756,BY03:Q5
+most_screened,'61%-80%' or '81%-100%' screened out,D-COUNTRY,Headquarters country,C-COUNTRY-UNITED-KINGDOM,United Kingdom,54,13,0.2407,0.1763,3.163,4,0.0106,0.9601,0.1789,0.1756,BY03:Q5
+most_screened,'61%-80%' or '81%-100%' screened out,D-COUNTRY,Headquarters country,C-COUNTRY-UNITED-STATES,United States,150,26,0.1733,0.1763,3.163,4,0.0106,0.8965,0.176,0.1756,BY03:Q5
+most_screened,'61%-80%' or '81%-100%' screened out,D-CONTACTFREQ,Frequency of contact with salespeople,C-CONTACTFREQ-BETWEEN-ONCE-A-MONTH-AND-ONC,Between once a month and once a week,115,17,0.1478,0.1755,1.24,3,0.0,1.0,0.1755,0.1756,BY03:Q5
+most_screened,'61%-80%' or '81%-100%' screened out,D-CONTACTFREQ,Frequency of contact with salespeople,C-CONTACTFREQ-BETWEEN-ONCE-A-QUARTER-OR-ON,Between once a quarter or once a month,148,27,0.1824,0.1755,1.24,3,0.0,1.0,0.1755,0.1756,BY03:Q5
+most_screened,'61%-80%' or '81%-100%' screened out,D-CONTACTFREQ,Frequency of contact with salespeople,C-CONTACTFREQ-ONCE-A-WEEK-OR-MORE-OFTEN,Once a week or more often,56,12,0.2143,0.1755,1.24,3,0.0,1.0,0.1755,0.1756,BY03:Q5
+most_screened,'61%-80%' or '81%-100%' screened out,D-SELLSTO,Company's own customers (B2B/B2C),C-SELLSTO-CONSUMERS-AND-BUSINESSES-ROU,Consumers and businesses roughly equally,112,19,0.1696,0.1755,0.573,5,0.0,1.0,0.1755,0.1756,BY03:Q5
+most_screened,'61%-80%' or '81%-100%' screened out,D-SELLSTO,Company's own customers (B2B/B2C),C-SELLSTO-EXCLUSIVELY-BUSINESSES,Exclusively businesses,44,9,0.2045,0.1755,0.573,5,0.0,1.0,0.1755,0.1756,BY03:Q5
+most_screened,'61%-80%' or '81%-100%' screened out,D-SELLSTO,Company's own customers (B2B/B2C),C-SELLSTO-EXCLUSIVELY-CONSUMERS,Exclusively consumers,28,4,0.1429,0.1755,0.573,5,0.0,1.0,0.1755,0.1756,BY03:Q5
+most_screened,'61%-80%' or '81%-100%' screened out,D-SELLSTO,Company's own customers (B2B/B2C),C-SELLSTO-MOSTLY-BUSINESSES,Mostly businesses,64,12,0.1875,0.1755,0.573,5,0.0,1.0,0.1755,0.1756,BY03:Q5
+most_screened,'61%-80%' or '81%-100%' screened out,D-SELLSTO,Company's own customers (B2B/B2C),C-SELLSTO-MOSTLY-CONSUMERS-BUT-SOME-BU,"Mostly consumers, but some businesses",71,12,0.169,0.1755,0.573,5,0.0,1.0,0.1755,0.1756,BY03:Q5
+most_screened,'61%-80%' or '81%-100%' screened out,D-INDUSTRY7,Industry — 7 groups,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance,60,11,0.1833,0.1738,8.191,6,0.0435,0.5583,0.178,0.1756,BY03:Q5
+most_screened,'61%-80%' or '81%-100%' screened out,D-INDUSTRY7,Industry — 7 groups,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech,97,19,0.1959,0.1738,8.191,6,0.0435,0.4388,0.1862,0.1756,BY03:Q5
+most_screened,'61%-80%' or '81%-100%' screened out,D-INDUSTRY7,Industry — 7 groups,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector,26,8,0.3077,0.1738,8.191,6,0.0435,0.7447,0.208,0.1756,BY03:Q5
+most_screened,'61%-80%' or '81%-100%' screened out,D-INDUSTRY7,Industry — 7 groups,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade,33,4,0.1212,0.1738,8.191,6,0.0435,0.6968,0.1578,0.1756,BY03:Q5
+most_screened,'61%-80%' or '81%-100%' screened out,D-INDUSTRY7,Industry — 7 groups,C-INDUSTRY7-SERVICES,Services,60,10,0.1667,0.1738,8.191,6,0.0435,0.5583,0.1706,0.1756,BY03:Q5
+most_screened,'61%-80%' or '81%-100%' screened out,D-INDUSTRY7,Industry — 7 groups,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications,29,1,0.0345,0.1738,8.191,6,0.0435,0.7234,0.1352,0.1756,BY03:Q5
+over_40,more than 40% screened out ('41%-60%' or higher),D-LEVEL-IT,Level — IT decision-makers,C-LEVEL-IT-C-LEVEL,C-level,34,21,0.6176,0.4392,5.852,3,0.1005,0.4178,0.5431,0.4703,BY03:Q5
+over_40,more than 40% screened out ('41%-60%' or higher),D-LEVEL-IT,Level — IT decision-makers,C-LEVEL-IT-DIRECTOR,Director,70,28,0.4,0.4392,5.852,3,0.1005,0.2585,0.4101,0.4703,BY03:Q5
+over_40,more than 40% screened out ('41%-60%' or higher),D-LEVEL-IT,Level — IT decision-makers,C-LEVEL-IT-MANAGER,Manager,44,16,0.3636,0.4392,5.852,3,0.1005,0.3567,0.3906,0.4703,BY03:Q5
+over_40,more than 40% screened out ('41%-60%' or higher),D-LEVEL-BUS,Level — business decision-makers,C-LEVEL-BUS-DIRECTOR,Director,81,32,0.3951,0.461,5.007,3,0.0956,0.2512,0.4116,0.4703,BY03:Q5
+over_40,more than 40% screened out ('41%-60%' or higher),D-LEVEL-BUS,Level — business decision-makers,C-LEVEL-BUS-MANAGER,Manager,30,14,0.4667,0.461,5.007,3,0.0956,0.4753,0.464,0.4703,BY03:Q5
+over_40,more than 40% screened out ('41%-60%' or higher),D-LEVEL-BUS,Level — business decision-makers,C-LEVEL-BUS-VICE-PRESIDENT,Vice president,30,19,0.6333,0.461,5.007,3,0.0956,0.4753,0.5514,0.4703,BY03:Q5
+over_40,more than 40% screened out ('41%-60%' or higher),D-LEVEL,Level — combined,C-LEVEL-C-LEVEL,C-level,52,33,0.6346,0.4702,15.133,4,0.1182,0.2554,0.5926,0.4703,BY03:Q5
+over_40,more than 40% screened out ('41%-60%' or higher),D-LEVEL,Level — combined,C-LEVEL-DIRECTOR,Director,151,60,0.3974,0.4702,15.133,4,0.1182,0.1056,0.405,0.4703,BY03:Q5
+over_40,more than 40% screened out ('41%-60%' or higher),D-LEVEL,Level — combined,C-LEVEL-MANAGER,Manager,74,30,0.4054,0.4702,15.133,4,0.1182,0.1942,0.418,0.4703,BY03:Q5
+over_40,more than 40% screened out ('41%-60%' or higher),D-LEVEL,Level — combined,C-LEVEL-VICE-PRESIDENT,Vice president,42,27,0.6429,0.4702,15.133,4,0.1182,0.298,0.5914,0.4703,BY03:Q5
+over_40,more than 40% screened out ('41%-60%' or higher),D-REVENUE,Company revenue,C-REVENUE-1-BILLION-TO-4-9-BILLION,$1 billion to $4.9 billion,79,28,0.3544,0.4659,8.628,4,0.0883,0.2878,0.3865,0.4703,BY03:Q5
+over_40,more than 40% screened out ('41%-60%' or higher),D-REVENUE,Company revenue,C-REVENUE-10-BILLION-OR-GREATER,$10 billion or greater,117,61,0.5214,0.4659,8.628,4,0.0883,0.2144,0.5095,0.4703,BY03:Q5
+over_40,more than 40% screened out ('41%-60%' or higher),D-REVENUE,Company revenue,C-REVENUE-5-BILLION-TO-9-9-BILLION,$5 billion to $9.9 billion,37,15,0.4054,0.4659,8.628,4,0.0883,0.4632,0.4334,0.4703,BY03:Q5
+over_40,more than 40% screened out ('41%-60%' or higher),D-REVENUE,Company revenue,C-REVENUE-750-MILLION-TO-999-9-MILLION,$750 million to $999.9 million,31,19,0.6129,0.4659,8.628,4,0.0883,0.5074,0.5383,0.4703,BY03:Q5
+over_40,more than 40% screened out ('41%-60%' or higher),D-EMPLOYEES,Company employees,C-EMPLOYEES-1-0000-TO-4-999-EMPLOYEES,"1,0000 to 4,999 employees",96,42,0.4375,0.4702,3.733,3,0.0453,0.5583,0.4558,0.4703,BY03:Q5
+over_40,more than 40% screened out ('41%-60%' or higher),D-EMPLOYEES,Company employees,C-EMPLOYEES-20-000-EMPLOYEES,"20,000+ employees",129,69,0.5349,0.4702,3.733,3,0.0453,0.4847,0.5035,0.4703,BY03:Q5
+over_40,more than 40% screened out ('41%-60%' or higher),D-EMPLOYEES,Company employees,C-EMPLOYEES-5-000-TO-19-999-EMPLOYEES,"5,000 to 19,999 employees",94,39,0.4149,0.4702,3.733,3,0.0453,0.5635,0.4461,0.4703,BY03:Q5
+over_40,more than 40% screened out ('41%-60%' or higher),D-COUNTRY,Headquarters country,C-COUNTRY-FRANCE,France,54,21,0.3889,0.4679,8.989,4,0.0839,0.3958,0.4202,0.4703,BY03:Q5
+over_40,more than 40% screened out ('41%-60%' or higher),D-COUNTRY,Headquarters country,C-COUNTRY-GERMANY,Germany,54,24,0.4444,0.4679,8.989,4,0.0839,0.3958,0.4537,0.4703,BY03:Q5
+over_40,more than 40% screened out ('41%-60%' or higher),D-COUNTRY,Headquarters country,C-COUNTRY-UNITED-KINGDOM,United Kingdom,54,35,0.6481,0.4679,8.989,4,0.0839,0.3958,0.5768,0.4703,BY03:Q5
+over_40,more than 40% screened out ('41%-60%' or higher),D-COUNTRY,Headquarters country,C-COUNTRY-UNITED-STATES,United States,150,66,0.44,0.4679,8.989,4,0.0839,0.1908,0.4453,0.4703,BY03:Q5
+over_40,more than 40% screened out ('41%-60%' or higher),D-CONTACTFREQ,Frequency of contact with salespeople,C-CONTACTFREQ-BETWEEN-ONCE-A-MONTH-AND-ONC,Between once a month and once a week,115,48,0.4174,0.4702,6.856,3,0.078,0.2628,0.4313,0.4703,BY03:Q5
+over_40,more than 40% screened out ('41%-60%' or higher),D-CONTACTFREQ,Frequency of contact with salespeople,C-CONTACTFREQ-BETWEEN-ONCE-A-QUARTER-OR-ON,Between once a quarter or once a month,148,67,0.4527,0.4702,6.856,3,0.078,0.2169,0.4565,0.4703,BY03:Q5
+over_40,more than 40% screened out ('41%-60%' or higher),D-CONTACTFREQ,Frequency of contact with salespeople,C-CONTACTFREQ-ONCE-A-WEEK-OR-MORE-OFTEN,Once a week or more often,56,35,0.625,0.4702,6.856,3,0.078,0.4226,0.5596,0.4703,BY03:Q5
+over_40,more than 40% screened out ('41%-60%' or higher),D-SELLSTO,Company's own customers (B2B/B2C),C-SELLSTO-CONSUMERS-AND-BUSINESSES-ROU,Consumers and businesses roughly equally,112,61,0.5446,0.4702,5.059,5,0.033,0.6716,0.4947,0.4703,BY03:Q5
+over_40,more than 40% screened out ('41%-60%' or higher),D-SELLSTO,Company's own customers (B2B/B2C),C-SELLSTO-EXCLUSIVELY-BUSINESSES,Exclusively businesses,44,20,0.4545,0.4702,5.059,5,0.033,0.8389,0.4677,0.4703,BY03:Q5
+over_40,more than 40% screened out ('41%-60%' or higher),D-SELLSTO,Company's own customers (B2B/B2C),C-SELLSTO-EXCLUSIVELY-CONSUMERS,Exclusively consumers,28,10,0.3571,0.4702,5.059,5,0.033,0.8911,0.4579,0.4703,BY03:Q5
+over_40,more than 40% screened out ('41%-60%' or higher),D-SELLSTO,Company's own customers (B2B/B2C),C-SELLSTO-MOSTLY-BUSINESSES,Mostly businesses,64,30,0.4688,0.4702,5.059,5,0.033,0.7816,0.4699,0.4703,BY03:Q5
+over_40,more than 40% screened out ('41%-60%' or higher),D-SELLSTO,Company's own customers (B2B/B2C),C-SELLSTO-MOSTLY-CONSUMERS-BUT-SOME-BU,"Mostly consumers, but some businesses",71,29,0.4085,0.4702,5.059,5,0.033,0.7634,0.4556,0.4703,BY03:Q5
+over_40,more than 40% screened out ('41%-60%' or higher),D-INDUSTRY7,Industry — 7 groups,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance,60,28,0.4667,0.4656,9.413,6,0.0674,0.4775,0.4661,0.4703,BY03:Q5
+over_40,more than 40% screened out ('41%-60%' or higher),D-INDUSTRY7,Industry — 7 groups,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech,97,44,0.4536,0.4656,9.413,6,0.0674,0.3612,0.4579,0.4703,BY03:Q5
+over_40,more than 40% screened out ('41%-60%' or higher),D-INDUSTRY7,Industry — 7 groups,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector,26,13,0.5,0.4656,9.413,6,0.0674,0.6784,0.4766,0.4703,BY03:Q5
+over_40,more than 40% screened out ('41%-60%' or higher),D-INDUSTRY7,Industry — 7 groups,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade,33,13,0.3939,0.4656,9.413,6,0.0674,0.6243,0.4387,0.4703,BY03:Q5
+over_40,more than 40% screened out ('41%-60%' or higher),D-INDUSTRY7,Industry — 7 groups,C-INDUSTRY7-SERVICES,Services,60,36,0.6,0.4656,9.413,6,0.0674,0.4775,0.5358,0.4703,BY03:Q5
+over_40,more than 40% screened out ('41%-60%' or higher),D-INDUSTRY7,Industry — 7 groups,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications,29,8,0.2759,0.4656,9.413,6,0.0674,0.6541,0.4,0.4703,BY03:Q5

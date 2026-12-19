@@ -1,0 +1,11 @@
+output_id,metric,value,note
+L20261218-06,all_319,Q11_1 0.542; Q11_6 0.160; pitch share 0.596; customer-centred 0.147,"shares, all 319 (each on its own axis)"
+L20261218-06,groups,39,usable groups of 11 non-overlapping dimensions; restricted permutation within dimension
+L20261218-06,q11_1_vs_pitch,0.4552,rho +0.455 (p 0.0099; BH 0.0396; null 95% -0.35 to +0.37)
+L20261218-06,q11_6_vs_pitch,-0.0525,rho -0.052 (p 0.7738; BH 0.8532; null 95% -0.37 to +0.33)
+L20261218-06,q11_1_vs_customer,-0.2914,rho -0.291 (p 0.1113; BH 0.2226; null 95% -0.32 to +0.38)
+L20261218-06,q11_6_vs_customer,-0.0364,rho -0.036 (p 0.8532; BH 0.8532; null 95% -0.42 to +0.31)
+L20261218-06,bh_below_05,1,of 4 correlations
+L20261218-06,pitch_range,0.48–0.73,Q14 options 1–2 across the 39 groups
+L20261218-06,most_pitch_groups,"Once a week or more often… pitch 0.73 · Q11_1 0.62 · Q11_6 0.14; Public Sector · industry pitch 0.73 · Q11_1 0.54 · Q11_6 0.08; Services · industry pitch 0.67 · Q11_1 0.53 · Q11_6 0.18; Mostly consumers, but som… pitch 0.66 · Q11_1 0.49 · Q11_6 0.24; Exclusively businesses ·… pitch 0.66 · Q11_1 0.64 · Q11_6 0.14",five groups with the highest pitch share
+L20261218-06,least_pitch_groups,United Kingdom · country pitch 0.48 · Q11_1 0.46 · Q11_6 0.11; Finance and Insurance · i… pitch 0.48 · Q11_1 0.53 · Q11_6 0.25; Manager · IT level pitch 0.52 · Q11_1 0.36 · Q11_6 0.32; Consumers and businesses… pitch 0.53 · Q11_1 0.49 · Q11_6 0.13; $5 billion to $9.9 billio… pitch 0.54 · Q11_1 0.70 · Q11_6 0.11,five groups with the lowest pitch share

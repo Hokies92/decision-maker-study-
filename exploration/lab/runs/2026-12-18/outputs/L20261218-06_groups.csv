@@ -1,0 +1,41 @@
+cohort,group,dimension,n,Q11_1_selected,Q11_6_selected,Q14_pitch_1_2,Q14_customer_4_5
+C-L-ALL-RESPONDENTS,All 319,All,319,0.5423,0.1599,0.5956,0.1473
+C-FUNCTION-ITDM,ITDM (Function (IT vs business)),D-FUNCTION,160,0.5,0.1875,0.5875,0.1437
+C-FUNCTION-BDM,BDM (Function (IT vs business)),D-FUNCTION,159,0.5849,0.1321,0.6038,0.1509
+C-LEVEL-IT-C-LEVEL,C-level (Level — IT decision-makers),D-LEVEL-IT,34,0.5294,0.2059,0.5589,0.2353
+C-LEVEL-IT-DIRECTOR,Director (Level — IT decision-makers),D-LEVEL-IT,70,0.6,0.1286,0.6286,0.1143
+C-LEVEL-IT-MANAGER,Manager (Level — IT decision-makers),D-LEVEL-IT,44,0.3636,0.3182,0.5227,0.1136
+C-LEVEL-BUS-VICE-PRESIDENT,Vice president (Level — business decision-makers),D-LEVEL-BUS,30,0.5667,0.1333,0.6,0.1667
+C-LEVEL-BUS-DIRECTOR,Director (Level — business decision-makers),D-LEVEL-BUS,81,0.5556,0.1358,0.605,0.1481
+C-LEVEL-BUS-MANAGER,Manager (Level — business decision-makers),D-LEVEL-BUS,30,0.6667,0.1667,0.6,0.1666
+C-LEVEL-C-LEVEL,C-level (Level — combined),D-LEVEL,52,0.5577,0.1538,0.577,0.1923
+C-LEVEL-VICE-PRESIDENT,Vice president (Level — combined),D-LEVEL,42,0.5,0.0952,0.6191,0.1666
+C-LEVEL-DIRECTOR,Director (Level — combined),D-LEVEL,151,0.5762,0.1325,0.6159,0.1324
+C-LEVEL-MANAGER,Manager (Level — combined),D-LEVEL,74,0.4865,0.2568,0.5541,0.1351
+C-REVENUE-750-MILLION-TO-999-9-MILLION,$750 million to $999.9 million (Company revenue),D-REVENUE,31,0.5806,0.0968,0.5806,0.1613
+C-REVENUE-1-BILLION-TO-4-9-BILLION,$1 billion to $4.9 billion (Company revenue),D-REVENUE,79,0.5823,0.1899,0.6455,0.1393
+C-REVENUE-5-BILLION-TO-9-9-BILLION,$5 billion to $9.9 billion (Company revenue),D-REVENUE,37,0.7027,0.1081,0.5405,0.2432
+C-REVENUE-10-BILLION-OR-GREATER,$10 billion or greater (Company revenue),D-REVENUE,117,0.5214,0.2051,0.5812,0.1282
+C-EMPLOYEES-1-0000-TO-4-999-EMPLOYEES,"1,0000 to 4,999 employees (Company employees)",D-EMPLOYEES,96,0.5625,0.1354,0.5938,0.125
+C-EMPLOYEES-5-000-TO-19-999-EMPLOYEES,"5,000 to 19,999 employees (Company employees)",D-EMPLOYEES,94,0.5638,0.1277,0.617,0.1383
+C-EMPLOYEES-20-000-EMPLOYEES,"20,000+ employees (Company employees)",D-EMPLOYEES,129,0.5116,0.2016,0.5814,0.1706
+C-COUNTRY-FRANCE,France (Headquarters country),D-COUNTRY,54,0.4074,0.2407,0.5926,0.1667
+C-COUNTRY-GERMANY,Germany (Headquarters country),D-COUNTRY,54,0.5741,0.0741,0.5741,0.1481
+C-COUNTRY-UNITED-KINGDOM,United Kingdom (Headquarters country),D-COUNTRY,54,0.463,0.1111,0.4815,0.2222
+C-COUNTRY-UNITED-STATES,United States (Headquarters country),D-COUNTRY,150,0.6067,0.1867,0.6467,0.12
+C-REGION-NORTH-AMERICA,North America (Headquarters region),D-REGION,157,0.6051,0.1783,0.6433,0.1147
+C-REGION-EUROPE,Europe (Headquarters region),D-REGION,162,0.4815,0.142,0.5494,0.179
+C-CONTACTFREQ-BETWEEN-ONCE-A-QUARTER-OR-ON,Between once a quarter or once a month (Frequency of contact with salespeople),D-CONTACTFREQ,148,0.5338,0.1554,0.554,0.1352
+C-CONTACTFREQ-BETWEEN-ONCE-A-MONTH-AND-ONC,Between once a month and once a week (Frequency of contact with salespeople),D-CONTACTFREQ,115,0.513,0.1739,0.5826,0.1739
+C-CONTACTFREQ-ONCE-A-WEEK-OR-MORE-OFTEN,Once a week or more often (Frequency of contact with salespeople),D-CONTACTFREQ,56,0.625,0.1429,0.7321,0.125
+C-SELLSTO-EXCLUSIVELY-CONSUMERS,Exclusively consumers (Company's own customers (B2B/B2C)),D-SELLSTO,28,0.5,0.1786,0.5714,0.1428
+C-SELLSTO-MOSTLY-CONSUMERS-BUT-SOME-BU,"Mostly consumers, but some businesses (Company's own customers (B2B/B2C))",D-SELLSTO,71,0.493,0.2394,0.662,0.155
+C-SELLSTO-CONSUMERS-AND-BUSINESSES-ROU,Consumers and businesses roughly equally (Company's own customers (B2B/B2C)),D-SELLSTO,112,0.4911,0.1339,0.5268,0.1607
+C-SELLSTO-MOSTLY-BUSINESSES,Mostly businesses (Company's own customers (B2B/B2C)),D-SELLSTO,64,0.6406,0.125,0.6094,0.125
+C-SELLSTO-EXCLUSIVELY-BUSINESSES,Exclusively businesses (Company's own customers (B2B/B2C)),D-SELLSTO,44,0.6364,0.1364,0.659,0.1364
+C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade (Industry — 7 groups),D-INDUSTRY7,33,0.4848,0.1212,0.5454,0.1818
+C-INDUSTRY7-SERVICES,Services (Industry — 7 groups),D-INDUSTRY7,60,0.5333,0.1833,0.6667,0.1
+C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications (Industry — 7 groups),D-INDUSTRY7,29,0.4828,0.2069,0.6207,0.1724
+C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance (Industry — 7 groups),D-INDUSTRY7,60,0.5333,0.25,0.4834,0.1834
+C-INDUSTRY7-PUBLIC-SECTOR,Public Sector (Industry — 7 groups),D-INDUSTRY7,26,0.5385,0.0769,0.7308,0.0385
+C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech (Industry — 7 groups),D-INDUSTRY7,97,0.5979,0.1134,0.598,0.1547

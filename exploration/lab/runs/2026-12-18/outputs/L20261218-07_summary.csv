@@ -1,0 +1,12 @@
+output_id,metric,value,note
+L20261218-07,groups,39,usable groups of 11 non-overlapping dimensions; profiles of ten qualities (Q1_1–Q1_10)
+L20261218-07,variance_axes,axis 1 0.338; axis 2 0.180; axis 3 0.161,share of the scaled group variation
+L20261218-07,null_axis1,0.217,median of 500 subsample redraws; 95th pct 0.260; observed exceeds it: True; p 0.0020 (descriptive)
+L20261218-07,structure_beyond_null,True,rule fixed before results
+L20261218-07,axis1_negative_end_items,Q1_6 -0.64; Q1_2 -0.43; Q1_10 -0.15,qualities loading most negative on axis 1
+L20261218-07,axis1_positive_end_items,Q1_1 +0.50; Q1_4 +0.30; Q1_5 +0.19,qualities loading most positive on axis 1
+L20261218-07,axis1_class_mean_loading,decision-maker's words (L03) -0.25; vendor's positioning +0.24; working together -0.08,mean loading by class (INFERRED classes); positioning oriented positive by convention fixed before results
+L20261218-07,axis1_negative_groups,"Mostly consumers, but som… -1.56; France · country -1.37; Manager · level -1.33; United States · country -1.24",groups at the negative end
+L20261218-07,axis1_positive_groups,Germany · country +2.66; Europe · region +1.19; $750 million to $999.9 mi… +1.00; C-level · level +1.00,groups at the positive end
+L20261218-07,axis1_spread_by_dimension,country 4.03; region 2.41; level 2.33; sells to 2.29; revenue 1.64; bus. level 1.34; IT level 1.33; industry 1.15; contact 1.04; employees 0.87; function 0.41,range of axis-1 scores within each dimension
+L20261218-07,axis2_items,Q1_2 +0.69; Q1_6 -0.45; Q1_10 +0.34; Q1_7 -0.28,largest |loading| on axis 2

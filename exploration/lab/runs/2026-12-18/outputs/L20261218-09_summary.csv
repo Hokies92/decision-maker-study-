@@ -1,0 +1,15 @@
+output_id,metric,value,note
+L20261218-09,groups,39,usable groups of 11 non-overlapping dimensions
+L20261218-09,Q17_best_k,2,mean silhouette 0.4152; by k: 2 0.415; 3 0.313; 4 0.235; 5 0.170; 6 0.159
+L20261218-09,Q17_null,0.4729,95th pct 0.6028; observed exceeds it: False; p 0.7608 (descriptive)
+L20261218-09,Q17_structure_beyond_null,False,rule fixed before results
+L20261218-09,Q17_cluster_sizes,1: 4; 2: 35,groups per cluster
+L20261218-09,Q17_smallest_cluster,C-level · IT level; C-level · level; Germany · country; Public Sector · industry,"departure from all 319 (points): 1 very easy +1.6; 2 sometimes challenging +10.7; 3 always challenging -11.7; 4 extremely challenging, done before +0.4; 5 no capability, need help -0.9"
+L20261218-09,Q17_all_319,1 10.2; 2 50.2; 3 30.5; 4 7.3; 5 1.9,percent (renormalised over options 1–5)
+L20261218-09,Q18_best_k,2,mean silhouette 0.4898; by k: 2 0.490; 3 0.393; 4 0.287; 5 0.277; 6 0.267
+L20261218-09,Q18_null,0.4423,95th pct 0.5641; observed exceeds it: False; p 0.2757 (descriptive)
+L20261218-09,Q18_structure_beyond_null,False,rule fixed before results
+L20261218-09,Q18_cluster_sizes,1: 2; 2: 37,groups per cluster
+L20261218-09,Q18_smallest_cluster,C-level · IT level; C-level · level,"departure from all 319 (points): 1 simple task +13.8; 2 quantify; limited customisation +9.0; 3 quantify; significant customisation -17.1; 4 identify, not quantify; most ourselves -0.7; 5 limited materials; all ourselves -5.1"
+L20261218-09,Q18_all_319,1 9.9; 2 30.4; 3 30.7; 4 24.0; 5 5.1,percent (renormalised over options 1–5)
+L20261218-09,ari_q17_q18,0.6022,restricted-permutation null median -0.0643; 95th pct 0.6022; p 0.0870 (descriptive)
