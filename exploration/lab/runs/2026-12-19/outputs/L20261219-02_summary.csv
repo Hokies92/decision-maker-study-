@@ -1,0 +1,11 @@
+output_id,metric,value,note
+L20261219-02,all_319,Q7_4 referral 0.298; Q7_7 compelling conversation 0.194; reference Q7_2 business problem 0.571,share giving each reason (several answers)
+L20261219-02,groups,39,usable groups in 11 non-overlapping dimensions; pairs only inside a dimension (R06)
+L20261219-02,Q7_4_range,0.182–0.417,lowest Manager · IT level; highest Finance and Insurance · i…
+L20261219-02,Q7_4_clear_pairs,7,of 57 within-dimension pairs with P > 0.975 or < 0.025 (about 2.9 expected if no group differed): BDM > ITDM (function; P 0.995); C-level > Manager (level; P 0.980); Germany > France (country; P 0.980); United Kingdom > France (country; P 0.980); Germany > United States (country; P 0.983); United Kingdom > United States (country; P 0.983); Finance and Insurance > Manufacturing and HighTech (industry; P 0.994)
+L20261219-02,Q7_4_leaders,3,BDM · function 0.36 (P highest 1.00); C-level · IT level 0.35 (P highest 0.91); Europe · region 0.35 (P highest 0.97)
+L20261219-02,Q7_4_level,C-level 0.38 [0.26–0.52]; Vice president 0.31 [0.19–0.46]; Director 0.30 [0.24–0.38]; Manager 0.22 [0.14–0.32],level: share and 95% posterior interval
+L20261219-02,Q7_7_range,0.091–0.303,lowest Manager · IT level; highest Retail and Wholesale Trad…
+L20261219-02,Q7_7_clear_pairs,4,of 57 within-dimension pairs with P > 0.975 or < 0.025 (about 2.9 expected if no group differed): Director > Manager (level; P 0.992); United States > United Kingdom (country; P 0.980); Between once a month and once a week > Between once a quarter or once a month (contact; P 0.987); Once a week or more often > Between once a quarter or once a month (contact; P 0.995)
+L20261219-02,Q7_7_leaders,1,BDM · function 0.23 (P highest 0.96)
+L20261219-02,Q7_7_level,C-level 0.15 [0.08–0.28]; Vice president 0.21 [0.12–0.36]; Director 0.24 [0.18–0.32]; Manager 0.11 [0.06–0.20],level: share and 95% posterior interval
