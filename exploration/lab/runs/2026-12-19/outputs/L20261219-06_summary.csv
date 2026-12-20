@@ -1,0 +1,10 @@
+output_id,metric,value,note
+L20261219-06,all_319,Q12_5 agree 0.545; Q12_1 agree 0.618; Q19_6 important 0.862; Q19_1 important 0.897,"shares, all 319 (each on its own axis)"
+L20261219-06,groups,39,usable groups of 11 non-overlapping dimensions; restricted permutation within dimension
+L20261219-06,top2_Q12_5_vs_Q19_6,0.0297,rho +0.030 (p 0.8707; BH 0.8707; null 95% -0.36 to +0.37)
+L20261219-06,top2_Q12_5_vs_Q19_1,-0.0366,rho -0.037 (p 0.8526; BH 0.8707; null 95% -0.38 to +0.34)
+L20261219-06,top2_Q12_1_vs_Q19_6,0.0981,rho +0.098 (p 0.5962; BH 0.8707; null 95% -0.38 to +0.34)
+L20261219-06,top2_Q12_1_vs_Q19_1,0.2092,rho +0.209 (p 0.2404; BH 0.8707; null 95% -0.33 to +0.35)
+L20261219-06,bh_below_05,0,of 4 correlations
+L20261219-06,p_below_05,0,"of 4 correlations, before correction"
+L20261219-06,ranges,Q12_5 0.34–0.71; Q12_1 0.47–0.80; Q19_6 0.74–1.00; Q19_1 0.86–0.97,across the 39 groups

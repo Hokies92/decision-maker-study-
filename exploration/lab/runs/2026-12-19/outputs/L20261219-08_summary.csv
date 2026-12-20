@@ -1,0 +1,13 @@
+output_id,metric,value,note
+L20261219-08,groups,39,usable groups of 11 non-overlapping dimensions
+L20261219-08,Q12_best_k,2,mean silhouette 0.3792; by k: 2 0.379; 3 0.253; 4 0.239; 5 0.213; 6 0.202
+L20261219-08,Q12_null,0.375,95th pct 0.4636; observed exceeds it: False; p 0.4618 (descriptive)
+L20261219-08,Q12_structure_beyond_null,False,rule fixed before results
+L20261219-08,Q12_cluster_sizes,1: 4; 2: 35,groups per cluster
+L20261219-08,Q12_smallest_cluster,Vice president · bus. lev…; Vice president · level; Exclusively businesses ·…; Public Sector · industry,"largest departures from all 319 (points): Q12_7 what I was looking for -14.9; Q12_6 written for people like me -13.9; Q12_5 relevant and useful -12.5; Q12_8 scan, then trash +8.1"
+L20261219-08,Q19_best_k,2,mean silhouette 0.4422; by k: 2 0.442; 3 0.383; 4 0.317; 5 0.280; 6 0.277
+L20261219-08,Q19_null,0.404,95th pct 0.5279; observed exceeds it: False; p 0.2658 (descriptive)
+L20261219-08,Q19_structure_beyond_null,False,rule fixed before results
+L20261219-08,Q19_cluster_sizes,1: 2; 2: 37,groups per cluster
+L20261219-08,Q19_smallest_cluster,Vice president · bus. lev…; Vice president · level,largest departures from all 319 (points): Q19_3 skills recommendations -12.1; Q19_5 technical schematic -11.9; Q19_6 way to keep proving value -11.0; Q19_2 process map -6.9
+L20261219-08,ari_q12_q19,0.6022,restricted-permutation null median -0.0643; 95th pct 0.6022; p 0.0790 (descriptive)

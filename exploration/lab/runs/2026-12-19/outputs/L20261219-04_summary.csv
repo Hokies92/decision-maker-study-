@@ -1,0 +1,8 @@
+output_id,metric,value,note
+L20261219-04,answers_read,1403,"differentiator 307; best 573; worst 523 (Q21–Q25, non-answers and 'please specify' excluded)"
+L20261219-04,self_plural,127,127 answers (per 100: diff 12.05 / best 10.82 / worst 5.35); with: business 34; needs 26; understand 13; problems 10; company 9; understanding 9; knows 8; manager 8
+L20261219-04,self_singular,149,149 answers (per 100: diff 18.57 / best 9.95 / worst 6.69); with: business 40; needs 16; understanding 12; knowledge 11; company 10; problems 8; rather 8; understand 8
+L20261219-04,vendor_word,45,45 answers (per 100: diff 4.89 / best 2.79 / worst 2.68); with: service 20; representative 17; products 3; business 2; executive 2; ibm 2; knows 2; need 2
+L20261219-04,owned_top10,business 66 (d 32/b 27/w 7); needs 28 (d 11/b 12/w 5); company 16 (d 5/b 8/w 3); problems 12 (d 6/b 5/w 1); industry 10 (d 6/b 3/w 1); specific 5 (d 3/b 1/w 1); issues 4 (d 1/b 2/w 1); challenges 3 (d 0/b 1/w 2); organization 3 (d 1/b 2/w 0); problem 3 (d 3/b 0/w 0),words decision-makers put after 'our' or 'my' (answers)
+L20261219-04,owned_words,54,different words after 'our' or 'my'
+L20261219-04,ratio_self_to_vendor_word,6.13,answers naming themselves in their own words per answer using a vendor's word for them (answers can hold both)

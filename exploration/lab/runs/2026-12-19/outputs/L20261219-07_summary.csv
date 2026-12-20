@@ -1,0 +1,12 @@
+output_id,metric,value,note
+L20261219-07,groups,39,usable groups of 11 non-overlapping dimensions; profiles of seven reasons (Q7_1–Q7_7)
+L20261219-07,variance_axes,axis 1 0.418; axis 2 0.223; axis 3 0.151,share of the scaled group variation
+L20261219-07,null_axis1,0.257,median of 500 subsample redraws; 95th pct 0.302; observed exceeds it: True; p 0.0020 (descriptive)
+L20261219-07,structure_beyond_null,True,rule fixed before results
+L20261219-07,axis1_negative_end_items,Q7_3 -0.73; Q7_5 -0.27; Q7_4 +0.15,reasons loading most negative on axis 1
+L20261219-07,axis1_positive_end_items,Q7_1 +0.44; Q7_2 +0.29; Q7_6 +0.26,reasons loading most positive on axis 1
+L20261219-07,axis1_class_mean_loading,circumstance and history -0.00; own need +0.00; vendor's door-openers +0.17,mean loading by class (INFERRED classes); door-openers oriented positive by convention fixed before results
+L20261219-07,axis1_negative_groups,ITDM · function -1.99; France · country -1.66; Europe · region -1.52; Manager · IT level -1.28,groups at the negative end
+L20261219-07,axis1_positive_groups,BDM · function +2.00; United States · country +1.68; North America · region +1.54; Vice president · bus. lev… +1.31,groups at the positive end
+L20261219-07,axis1_spread_by_dimension,function 3.99; country 3.34; region 3.06; revenue 2.35; sells to 1.94; employees 1.64; level 1.58; contact 1.39; industry 1.30; bus. level 0.58; IT level 0.20,range of axis-1 scores within each dimension
+L20261219-07,axis2_items,Q7_5 +0.68; Q7_3 -0.56; Q7_2 -0.32; Q7_1 -0.28,largest |loading| on axis 2
