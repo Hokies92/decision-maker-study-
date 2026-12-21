@@ -1,0 +1,23 @@
+output_id,metric,value,note
+L20261220-01,groups,39,usable groups (n >= 25) of 11 non-overlapping dimensions; IT vice president (12) and business C-level (18) shown only
+L20261220-01,P1_all_319,frequently their company and products 0.624; frequently my specific business 0.244; the first without the second at least 0.379 (conservative 0.275); at most 0.624,Q8_1 and not Q8_3; independence reference 0.471
+L20261220-01,P1_groups_forced,39,of 39 groups where the margins force some decision-makers to meet the vendor's side without their own; conservative bound above 0 in 30
+L20261220-01,P1_lower_range,0.056–0.557,forced share across the usable groups
+L20261220-01,P1_highest,"Director · IT level 0.56; 20,000+ employees · emplo… 0.52; Retail and Wholesale Trad… 0.52",three groups with the highest forced share
+L20261220-01,P1_reversed,0,groups where the customer side is frequent more often than the vendor side: none
+L20261220-01,P1_level,C-level 0.19 (0.56/0.37); Vice president 0.38 (0.57/0.19); Director 0.49 (0.70/0.21); Manager 0.28 (0.55/0.27),level: forced share (vendor side / customer side frequently)
+L20261220-01,P1_country,France 0.37 (0.67/0.30); Germany 0.06 (0.43/0.37); United Kingdom 0.33 (0.56/0.22); United States 0.51 (0.71/0.20),country (n >= 25): forced share (vendor side / customer side frequently)
+L20261220-01,P2_all_319,frequently their company and products 0.624; frequently my issues and where they can help 0.223; the first without the second at least 0.401 (conservative 0.298); at most 0.624,Q8_1 and not Q8_5; independence reference 0.485
+L20261220-01,P2_groups_forced,39,of 39 groups where the margins force some decision-makers to meet the vendor's side without their own; conservative bound above 0 in 35
+L20261220-01,P2_lower_range,0.056–0.567,forced share across the usable groups
+L20261220-01,P2_highest,Vice president · bus. lev… 0.57; Mostly businesses · sells… 0.53; North America · region 0.52,three groups with the highest forced share
+L20261220-01,P2_reversed,0,groups where the customer side is frequent more often than the vendor side: none
+L20261220-01,P2_level,C-level 0.29 (0.56/0.27); Vice president 0.45 (0.57/0.12); Director 0.46 (0.70/0.24); Manager 0.34 (0.55/0.22),level: forced share (vendor side / customer side frequently)
+L20261220-01,P2_country,France 0.44 (0.67/0.22); Germany 0.06 (0.43/0.37); United Kingdom 0.35 (0.56/0.20); United States 0.52 (0.71/0.19),country (n >= 25): forced share (vendor side / customer side frequently)
+L20261220-01,P3_all_319,frequently case studies to share 0.213; frequently my role and responsibilities 0.232; the first without the second at least 0.000 (conservative 0.000); at most 0.213,Q8_7 and not Q8_4; independence reference 0.164
+L20261220-01,P3_groups_forced,16,of 39 groups where the margins force some decision-makers to meet the vendor's side without their own; conservative bound above 0 in 0
+L20261220-01,P3_lower_range,0.000–0.125,forced share across the usable groups
+L20261220-01,P3_highest,Once a week or more often… 0.12; Public Sector · industry 0.12; $5 billion to $9.9 billio… 0.11,three groups with the highest forced share
+L20261220-01,P3_reversed,19,"groups where the customer side is frequent more often than the vendor side: ITDM · function -0.04; Director · IT level -0.13; Director · bus. level -0.04; Director · level -0.08; $1 billion to $4.9 billio… -0.06; $10 billion or greater ·… -0.05; 5,000 to 19,999 employees… -0.02; 20,000+ employees · emplo… -0.05; Germany · country -0.15; United States · country -0.02; North America · region -0.03; Europe · region -0.01; Between once a quarter or… -0.05; Between once a month and… -0.05; Consumers and businesses… -0.05; Exclusively businesses ·… -0.11; Services · industry -0.05; Finance and Insurance · i… -0.12; Manufacturing and HighTec… -0.01"
+L20261220-01,P3_level,C-level 0.04 (0.31/0.27); Vice president 0.00 (0.12/0.12); Director 0.00 (0.19/0.26); Manager 0.05 (0.26/0.20),level: forced share (vendor side / customer side frequently)
+L20261220-01,P3_country,France 0.07 (0.30/0.22); Germany 0.00 (0.26/0.41); United Kingdom 0.06 (0.20/0.15); United States 0.00 (0.18/0.20),country (n >= 25): forced share (vendor side / customer side frequently)

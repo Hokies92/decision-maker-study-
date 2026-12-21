@@ -1,0 +1,9 @@
+flag,gate,groups_departing,also_at_access,share_also_at_access,null_mean,null_p2_5,null_p97_5,p_above_null
+dep_p05,BASELINE,6,5,0.8333,0.9416,0.6667,1.0,0.96
+dep_p05,AGREE,28,22,0.7857,0.9111,0.8077,1.0,0.994
+dep_p05,VISION,29,23,0.7931,0.9054,0.8065,1.0,0.988
+dep_p05,CASE,19,16,0.8421,0.9379,0.8125,1.0,0.94
+dep_bh,BASELINE,0,0,,,,,
+dep_bh,AGREE,2,1,0.5,0.8398,0.5,1.0,0.98
+dep_bh,VISION,5,5,1.0,0.8801,0.5,1.0,0.558
+dep_bh,CASE,4,4,1.0,0.9236,0.6667,1.0,0.728

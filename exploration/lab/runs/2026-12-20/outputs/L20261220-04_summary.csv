@@ -1,0 +1,10 @@
+output_id,metric,value,note
+L20261220-04,groups,Between once a quarter or once a month (148) → Between once a month and once a week (115) → Once a week or more often (56),"ordered contact frequency, low to high"
+L20261220-04,measures,70,"yes/no measures Baseline → Case; tested (every expected count >= 5, R15) 67"
+L20261220-04,p_below_05,9,trend p < 0.05 before correction (chance about 3.4)
+L20261220-04,bh_below_05,0,none
+L20261220-04,direction_only,7,"Q7_3 0.3649→0.4696→0.5893 (z +2.97, BH 0.106); Q8_7__topbox 0.1622→0.2087→0.3571 (z +2.86, BH 0.106); Q7_7 0.1284→0.2348→0.2857 (z +2.82, BH 0.106); Q12_2__top2 0.8108→0.7130→0.6428 (z -2.65, BH 0.135); Q18__self_built 0.2567→0.2348→0.4643 (z +2.37, BH 0.240); Q13_3__differentiator 0.6824→0.6087→0.5357 (z -2.03, BH 0.409); Q19_6__top2 0.8175→0.8956→0.9108 (z +2.03, BH 0.409)"
+L20261220-04,by_gate,"Baseline 0/10 (rises 0, falls 0); Access 0/17 (rises 0, falls 0); Agree 0/13 (rises 0, falls 0); Vision 0/24 (rises 0, falls 0); Case 0/6 (rises 0, falls 0)","measures with a trend after BH, by gate"
+L20261220-04,experience_after_bh_INFERRED,better 0; worse 0,direction authored per measure before results (INFERRED)
+L20261220-04,experience_direction_only_INFERRED,better 3; worse 2,p < 0.05 before BH only
+L20261220-04,departures,7,measures whose three groups depart from a straight line (1 df; p < 0.05; descriptive)

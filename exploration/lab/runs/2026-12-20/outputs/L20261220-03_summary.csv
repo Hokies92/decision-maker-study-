@@ -1,0 +1,11 @@
+output_id,metric,value,note
+L20261220-03,answers_read,1403,"differentiator 307; best 573; worst 523 (Q21–Q25, non-answers excluded)"
+L20261220-03,referral,1,1 answers (per 100: diff 0.33 / best 0.0 / worst 0.0); terms: recommendation 1; with: listen 1; needs 1; tailor 1
+L20261220-03,peers_references,10,10 answers (per 100: diff 1.95 / best 0.7 / worst 0.0); terms: references 3; colleague 2; network 2; peer 1; peers 1; reference 1; with: customer 2; products 2; broadstreet 1; cisco 1; competitive 1; competitors 1; development 1; dunn 1
+L20261220-03,reputation,1,1 answers (per 100: diff 0.0 / best 0.17 / worst 0.0); terms: reputation 1; with: industries 1; knowledge 1
+L20261220-03,trust,11,11 answers (per 100: diff 2.61 / best 0.17 / worst 0.38); terms: trust 7; trustworthy 2; trusted 1; trusting 1; with: long 2; activities 1; based 1; building 1; cannot 1; capgemini 1; consultation 1; consulting 1
+L20261220-03,someone_else_vouches,11,"answers naming a referral, recommendation, introduction, peer, colleague, reference, network or word of mouth; per 100: diff 2.28 / best 0.70 / wors 0.00"
+L20261220-03,third_party_vouches_INFERRED,5,"of the door-opener hits, answers in which a third party vouches for the vendor (reading authored after the concordance): differentiator 5; best 0; worst 0; Q21-R106 success within the peer group; Q21-R121 customer references; Q21-R223 product references; Q21-R226 customer references; Q21-R248 use of products by competitors and peers"
+L20261220-03,door_opener_words,0,"of the six referral and introduction words (refer, referral, referred, introduce, introduced, introduction), how many appear at all in 1,403 answers"
+L20261220-03,standing_words_per_vouch_word,1.09,answers with trust or reputation words (classes counted separately; an answer can hold both) per answer in which someone else vouches
+L20261220-03,q7_other,4,'please specify' answers to Q7 (reasons for taking an appointment); naming a referral or peer: 0

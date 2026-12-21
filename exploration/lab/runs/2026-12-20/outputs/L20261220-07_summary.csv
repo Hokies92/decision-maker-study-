@@ -1,0 +1,10 @@
+output_id,metric,value,note
+L20261220-07,all_319,Q8_3 frequently 0.244; Q8_1 frequently 0.624; Q12_6 agree 0.502; Q12_5 agree 0.545; Q12_4 agree 0.746; Q12_1 agree 0.618,"shares, all 319 (each on its own axis)"
+L20261220-07,groups,39,usable groups of 11 non-overlapping dimensions; restricted permutation within dimension
+L20261220-07,Q8_3_vs_Q12_6,0.399,rho +0.399 (p 0.0286; BH 0.0381; null 95% -0.37 to +0.35)
+L20261220-07,Q8_3_vs_Q12_5,0.5158,rho +0.516 (p 0.0052; BH 0.0140; null 95% -0.38 to +0.36)
+L20261220-07,Q8_1_vs_Q12_4,0.464,rho +0.464 (p 0.0070; BH 0.0140; null 95% -0.30 to +0.37)
+L20261220-07,Q8_1_vs_Q12_1,0.3638,rho +0.364 (p 0.0527; BH 0.0527; null 95% -0.21 to +0.41)
+L20261220-07,bh_below_05,3,of 4 correlations
+L20261220-07,p_below_05,3,"of 4 correlations, before correction"
+L20261220-07,ranges,Q8_1 0.42–0.74; Q8_3 0.08–0.41; Q12_1 0.47–0.80; Q12_4 0.59–0.92; Q12_5 0.34–0.71; Q12_6 0.30–0.71,across the 39 groups

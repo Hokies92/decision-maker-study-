@@ -1,0 +1,13 @@
+output_id,metric,value,note
+L20261220-08,stability_ari,0.829,"adjusted Rand index between the families of 2026-12-19 and today's, over 67 patterns present both days"
+L20261220-08,moved,5,patterns that kept fewer than half their family companions: PT01 (3→1); PT12 (3→1); PT21 (3→1); PT29 (3→1); PT65 (3→1)
+L20261220-08,new_patterns_placed,5,PT68 → family 4; PT69 → family 2; PT70 → family 2; PT71 → family 3; PT72 → family 3
+L20261220-08,patterns,72,readings with at least one evidence cell through 2026-12-19 (withdrawn cells left out); coupled pairs 189; isolated 4 (PT06; PT15; PT22; PT59)
+L20261220-08,modularity,0.4409,greedy modularity; curveball null (200 draws) median 0.2626; 95th pct 0.2940; observed exceeds it: True; p 0.0050 (descriptive)
+L20261220-08,structure_beyond_null,True,rule fixed before results
+L20261220-08,families,11,1: 18 (3 emerging); 2: 16 (5 emerging); 3: 12 (0 emerging); 4: 9 (5 emerging); 5: 6 (3 emerging); 6: 5 (2 emerging); 7: 2 (0 emerging); 8: 1 (0 emerging); 9: 1 (1 emerging); 10: 1 (0 emerging); 11: 1 (0 emerging)
+L20261220-08,family_members,1: PT01; PT08; PT12; PT14; PT17; PT20; PT21; PT25; PT29; PT33; PT38; PT44; PT46; PT50; PT56; PT60; PT61; PT65 | 2: PT02; PT05; PT07; PT10; PT13; PT18; PT19; PT28; PT32; PT36; PT52; PT53; PT57; PT58; PT69; PT70 | 3: PT09; PT30; PT34; PT40; PT41; PT45; PT47; PT63; PT66; PT67; PT71; PT72 | 4: PT03; PT04; PT37; PT39; PT43; PT54; PT55; PT62; PT68 | 5: PT11; PT23; PT26; PT27; PT31; PT35 | 6: PT16; PT42; PT48; PT49; PT51 | 7: PT24; PT64 | 8: PT06 | 9: PT15 | 10: PT22 | 11: PT59,members of each family
+L20261220-08,bridges,PT02 0.641; PT01 0.387; PT20 0.188; PT07 0.117; PT30 0.115,highest betweenness (normalised)
+L20261220-08,heaviest_couplings,PT02–PT07 22; PT10–PT13 9; PT01–PT29 5; PT02–PT10 5; PT02–PT13 5; PT02–PT32 5,shared outputs
+L20261220-08,tensions,85,"output × (supported, contrasted) pairs; across families 23; distinct pattern pairs 73"
+L20261220-08,tension_pairs_top,PT07 vs PT02 (4); PT02 vs PT36 (2); PT02 vs PT28 (2); PT32 vs PT02 (2); PT30 vs PT02 (2); PT10 vs PT13 (2); PT13 vs PT10 (2); PT07 vs PT62 (2),supported vs contrasted by the same output (number of outputs)
