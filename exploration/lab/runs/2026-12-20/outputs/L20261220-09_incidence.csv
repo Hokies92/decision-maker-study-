@@ -1,0 +1,40 @@
+cohort,group,Q10,Q12_1,Q12_2,Q12_3,Q12_4,Q12_5,Q12_6,Q12_7,Q12_8,Q12_9,Q13_1,Q13_2,Q13_3,Q13_4,Q13_5,Q13_6,Q13_7,Q13_8,Q13_9,Q14,Q16,Q17,Q18,Q19_1,Q19_2,Q19_3,Q19_5,Q19_6,Q2,Q20_PurchaseLimit,Q3_1,Q3_2,Q3_3,Q3_4,Q3_5,Q3_6,Q4_1,Q4_2,Q4_3,Q4_4,Q5,Q6,Q8_1,Q8_2,Q8_3,Q8_4,Q8_5,Q8_6,Q8_7,Q9,departures,gates_departed
+C-FUNCTION-ITDM,ITDM (Function (IT vs business)),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,5,BASELINE; ACCESS; AGREE; VISION; CASE
+C-FUNCTION-BDM,BDM (Function (IT vs business)),0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,1,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,7,ACCESS; AGREE; VISION; CASE
+C-LEVEL-IT-C-LEVEL,C-level (Level — IT decision-makers),1,0,0,1,1,1,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,1,1,0,0,0,0,0,1,1,0,0,1,0,0,0,0,0,14,ACCESS; AGREE; VISION; CASE
+C-LEVEL-IT-DIRECTOR,Director (Level — IT decision-makers),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,2,ACCESS; AGREE
+C-LEVEL-IT-MANAGER,Manager (Level — IT decision-makers),1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1,5,ACCESS; AGREE; CASE
+C-LEVEL-BUS-VICE-PRESIDENT,Vice president (Level — business decision-makers),0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,4,AGREE; VISION; CASE
+C-LEVEL-BUS-DIRECTOR,Director (Level — business decision-makers),0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1,1,0,0,0,0,1,1,0,0,0,7,ACCESS; AGREE; VISION; CASE
+C-LEVEL-BUS-MANAGER,Manager (Level — business decision-makers),0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,2,AGREE; VISION
+C-LEVEL-C-LEVEL,C-level (Level — combined),0,0,1,1,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,1,0,0,1,1,1,0,1,0,0,1,1,0,0,0,0,0,0,1,0,14,ACCESS; AGREE; VISION; CASE
+C-LEVEL-VICE-PRESIDENT,Vice president (Level — combined),0,0,0,0,0,0,1,1,0,0,0,1,0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,9,AGREE; VISION; CASE
+C-LEVEL-DIRECTOR,Director (Level — combined),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,1,0,0,0,0,0,1,0,1,0,0,1,1,0,0,0,7,ACCESS; AGREE; CASE
+C-LEVEL-MANAGER,Manager (Level — combined),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,3,AGREE; VISION
+C-REVENUE-750-MILLION-TO-999-9-MILLION,$750 million to $999.9 million (Company revenue),0,0,0,0,0,0,0,0,1,0,1,0,1,0,0,0,0,0,1,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,1,1,1,0,0,0,0,1,1,0,0,0,0,0,0,0,12,ACCESS; AGREE; VISION; CASE
+C-REVENUE-1-BILLION-TO-4-9-BILLION,$1 billion to $4.9 billion (Company revenue),0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,3,ACCESS; VISION
+C-REVENUE-5-BILLION-TO-9-9-BILLION,$5 billion to $9.9 billion (Company revenue),0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,2,ACCESS; VISION
+C-REVENUE-10-BILLION-OR-GREATER,$10 billion or greater (Company revenue),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,4,ACCESS; AGREE
+C-EMPLOYEES-1-0000-TO-4-999-EMPLOYEES,"1,0000 to 4,999 employees (Company employees)",0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,5,ACCESS; VISION
+C-EMPLOYEES-5-000-TO-19-999-EMPLOYEES,"5,000 to 19,999 employees (Company employees)",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,AGREE
+C-EMPLOYEES-20-000-EMPLOYEES,"20,000+ employees (Company employees)",0,0,1,0,0,0,1,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,1,0,1,0,0,1,0,0,0,0,9,ACCESS; AGREE; VISION
+C-COUNTRY-FRANCE,France (Headquarters country),1,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,1,0,0,0,0,0,1,0,0,1,1,1,1,0,0,0,0,1,0,0,0,0,0,0,1,1,13,ACCESS; AGREE; VISION; CASE
+C-COUNTRY-GERMANY,Germany (Headquarters country),0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,1,1,1,1,1,1,1,1,0,0,0,12,ACCESS; AGREE; VISION; CASE
+C-COUNTRY-UNITED-KINGDOM,United Kingdom (Headquarters country),0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,1,7,ACCESS; AGREE; VISION; CASE
+C-COUNTRY-UNITED-STATES,United States (Headquarters country),0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,1,1,1,1,0,0,1,1,1,1,0,0,0,0,0,1,0,13,ACCESS; AGREE; VISION; CASE
+C-REGION-NORTH-AMERICA,North America (Headquarters region),1,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,1,0,0,1,1,1,1,0,0,1,1,1,1,1,0,0,0,0,1,0,16,BASELINE; ACCESS; AGREE; VISION; CASE
+C-REGION-EUROPE,Europe (Headquarters region),1,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,1,1,0,0,0,0,1,0,1,0,0,1,1,1,1,0,0,1,1,1,1,1,0,0,0,0,1,0,18,BASELINE; ACCESS; AGREE; VISION; CASE
+C-CONTACTFREQ-BETWEEN-ONCE-A-QUARTER-OR-ON,Between once a quarter or once a month (Frequency of contact with salespeople),1,0,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,6,BASELINE; ACCESS; AGREE; VISION
+C-CONTACTFREQ-BETWEEN-ONCE-A-MONTH-AND-ONC,Between once a month and once a week (Frequency of contact with salespeople),0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,4,ACCESS; VISION
+C-CONTACTFREQ-ONCE-A-WEEK-OR-MORE-OFTEN,Once a week or more often (Frequency of contact with salespeople),0,0,0,1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,1,0,1,0,1,0,0,1,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,0,13,BASELINE; ACCESS; AGREE; VISION; CASE
+C-SELLSTO-EXCLUSIVELY-CONSUMERS,Exclusively consumers (Company's own customers (B2B/B2C)),1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,AGREE; CASE
+C-SELLSTO-MOSTLY-CONSUMERS-BUT-SOME-BU,"Mostly consumers, but some businesses (Company's own customers (B2B/B2C))",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,3,ACCESS
+C-SELLSTO-CONSUMERS-AND-BUSINESSES-ROU,Consumers and businesses roughly equally (Company's own customers (B2B/B2C)),0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,5,ACCESS; AGREE; VISION
+C-SELLSTO-MOSTLY-BUSINESSES,Mostly businesses (Company's own customers (B2B/B2C)),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,ACCESS
+C-SELLSTO-EXCLUSIVELY-BUSINESSES,Exclusively businesses (Company's own customers (B2B/B2C)),0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,6,ACCESS; VISION; CASE
+C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade (Industry — 7 groups),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,ACCESS
+C-INDUSTRY7-SERVICES,Services (Industry — 7 groups),0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,4,ACCESS; AGREE; VISION
+C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications (Industry — 7 groups),1,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,1,1,1,0,0,1,0,1,9,ACCESS; AGREE; VISION
+C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance (Industry — 7 groups),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+C-INDUSTRY7-PUBLIC-SECTOR,Public Sector (Industry — 7 groups),0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,BASELINE; VISION
+C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech (Industry — 7 groups),0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,VISION

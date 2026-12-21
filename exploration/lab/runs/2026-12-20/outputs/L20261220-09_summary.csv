@@ -1,0 +1,11 @@
+output_id,metric,value,note
+L20261220-09,matrix,39 groups × 50 questions,departures (p_subsample < 0.05) 251 (fill 0.129); BH-surviving 49
+L20261220-09,nodf,23.7,"rows 26.87; columns 21.78; curveball null (999 draws) mean 24.97, 95th pct 26.20; z -1.72; p 0.9550 (one-sided)"
+L20261220-09,nested_beyond_null,False,rule fixed before results
+L20261220-09,nodf_bh,4.36,"BH-surviving cells only: null mean 4.75, 95th pct 5.12; z -1.56; p 0.9250"
+L20261220-09,containment,Baseline 5/6 (0.83; null 0.94; p 0.960); Agree 22/28 (0.79; null 0.91; p 0.994); Vision 23/29 (0.79; null 0.91; p 0.988); Case 16/19 (0.84; null 0.94; p 0.940),groups departing at the gate that also depart at Access (p_subsample < 0.05 cells)
+L20261220-09,containment_bh,Baseline 0/0; Agree 1/2; Vision 5/5; Case 4/4,"same, BH-surviving cells only"
+L20261220-09,access_groups,30,"groups with at least one departure at Access, of 39"
+L20261220-09,later_without_access,8,"groups departing at Agree, Vision or Case but nowhere at Access: Vice president · bus. lev…; Manager · bus. level; Vice president · level; Manager · level; 5,000 to 19,999 employees…; Exclusively consumers · s…; Public Sector · industry; Manufacturing and HighTec…"
+L20261220-09,access_only,3,"groups departing at Access and nowhere later: Mostly consumers, but som…; Mostly businesses · sells…; Retail and Wholesale Trad…"
+L20261220-09,most_departing,Europe · region 18; North America · region 16; C-level · level 14; C-level · IT level 14; Once a week or more often… 13; France · country 13,groups with the most departures (of 50 questions)

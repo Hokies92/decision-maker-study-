@@ -1,0 +1,13 @@
+output_id,metric,value,note
+L20261220-06,total_inertia,0.03959,subsample null mean 0.02809 (95th pct 0.03055); ratio 1.409; p 0.0010 (descriptive)
+L20261220-06,axis_shares,axis 1 0.270; axis 2 0.136; axis 3 0.129; axis 4 0.106,share of total inertia
+L20261220-06,axis1_answers,"Q8_3=4 my specific business — frequently (0.111, +); Q8_1=3 their company and products — occasionally (0.108, +); Q8_7=2 examples or case studies — rarely (0.094, −); Q8_5=2 my issues — rarely (0.084, −); Q8_6=4 prepared for my questions — frequently (0.081, +); Q8_1=4 their company and products — frequently (0.074, −)",largest contributions to axis 1 (sign = side)
+L20261220-06,axis2_answers,"Q8_6=1 prepared for my questions — never (0.236, −); Q8_1=1 their company and products — never (0.155, −); Q8_2=2 my industry — rarely (0.108, +); Q8_4=2 my role — rarely (0.105, −); Q8_6=2 prepared for my questions — rarely (0.086, +)",
+L20261220-06,axis2_frequently_order,Q8_2 -0.04; Q8_1 -0.01; Q8_5 +0.01; Q8_3 +0.02; Q8_6 +0.02; Q8_7 +0.03; Q8_4 +0.04,"'frequently' answers along axis 2, low to high"
+L20261220-06,axis1_groups,"Germany · country (0.111, +0.260); $750 million to $999.9 mi… (0.104, +0.332); Europe · region (0.088, +0.134); North America · region (0.084, -0.133); United States · country (0.070, -0.124)",largest contributions to axis 1
+L20261220-06,axis2_groups,"Utilities and Telecommuni… (0.343, -0.443); Exclusively consumers · s… (0.061, -0.190); Exclusively businesses ·… (0.061, +0.151); Between once a month and… (0.056, +0.090); Germany · country (0.036, +0.105)",largest contributions to axis 2
+L20261220-06,axis1_by_dimension,country 0.207; region 0.172; revenue 0.143; level 0.113; IT level 0.096,"sum of group contributions to axis 1, by dimension"
+L20261220-06,axis2_by_dimension,industry 0.407; sells to 0.165; country 0.097; contact 0.091; level 0.050,"sum of group contributions to axis 2, by dimension"
+L20261220-06,germany,axis 1 +0.260; axis 2 +0.105,contributions 0.111 / 0.036; rank by axis-2 contribution 5 of 39
+L20261220-06,frequently_side,$750 million to $999.9 mi… +0.33; Germany · country +0.26; C-level · IT level +0.24; C-level · level +0.19,groups furthest toward 'frequently' on axis 1
+L20261220-06,seldom_side,"Public Sector · industry -0.20; North America · region -0.13; United States · country -0.12; Mostly consumers, but som… -0.12",groups furthest the other way

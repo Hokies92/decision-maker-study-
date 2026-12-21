@@ -1,0 +1,16 @@
+output_id,metric,value,note
+L20261220-05,groups,39,usable groups (n >= 25) of 11 non-overlapping dimensions; IT vice president (12) and business C-level (18) shown only
+L20261220-05,all_319,Q13_1 0.30 minority; Q13_2 0.72 majority; Q13_3 0.63 majority; Q13_4 0.45 open; Q13_5 0.48 open; Q13_6 0.45 open; Q13_7 0.49 open; Q13_8 0.39 minority; Q13_9 0.45 minority,"share 'important, and a differentiator' and reading in all 319"
+L20261220-05,Q13_1_groups,majority 0; open 2; minority 37,"a conversation, not a PowerPoint (form); range 0.10–0.42"
+L20261220-05,Q13_2_groups,majority 35; open 4; minority 0,"well structured, to the point (substance); range 0.57–0.86"
+L20261220-05,Q13_3_groups,majority 28; open 9; minority 2,"my business problems, not only their product (substance); range 0.32–0.73"
+L20261220-05,Q13_4_groups,majority 0; open 36; minority 3,new knowledge about my industry (teaching); range 0.36–0.57
+L20261220-05,Q13_5_groups,majority 0; open 37; minority 2,a new way of approaching my problems (teaching); range 0.33–0.58
+L20261220-05,Q13_6_groups,majority 0; open 30; minority 9,insights outside their products (teaching); range 0.33–0.58
+L20261220-05,Q13_7_groups,majority 2; open 36; minority 1,what I was looking for then (substance); range 0.35–0.69
+L20261220-05,Q13_8_groups,majority 0; open 16; minority 23,changes my mind or teaches me (teaching); range 0.27–0.57
+L20261220-05,Q13_9_groups,majority 0; open 32; minority 7,a new or better way to approach my problem (teaching); range 0.36–0.52
+L20261220-05,by_class,"substance: majority 65, open 49, minority 3; teaching: majority 0, open 151, minority 44; form: majority 0, open 2, minority 37",group × item cells (39 groups × items in the class)
+L20261220-05,teaching_majority_groups,0,none
+L20261220-05,substance_not_majority,15,"Q13_2 or Q13_3 cells not a majority: C-level · IT level Q13_2 0.62 (open); Vice president · level Q13_2 0.57 (open); $750 million to $999.9 mi… Q13_2 0.58 (open); Germany · country Q13_2 0.61 (open); C-level · IT level Q13_3 0.35 (minority); C-level · level Q13_3 0.46 (open); $750 million to $999.9 mi… Q13_3 0.32 (minority); 1,0000 to 4,999 employees… Q13_3 0.56 (open); 5,000 to 19,999 employees… Q13_3 0.57 (open); France · country Q13_3 0.57 (open); Germany · country Q13_3 0.52 (open); Once a week or more often… Q13_3 0.54 (open); Exclusively consumers · s… Q13_3 0.64 (open); Services · industry Q13_3 0.60 (open); Finance and Insurance · i… Q13_3 0.57 (open)"
+L20261220-05,level_majorities,"C-level: Q13_2; Vice president: Q13_3; Director: Q13_2, Q13_3; Manager: Q13_2, Q13_3","items a majority calls a differentiator, by level"
