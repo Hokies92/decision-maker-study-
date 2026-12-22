@@ -1,0 +1,5 @@
+family,dimensions,groups,departures,fill,nodf,nodf_rows,nodf_cols,tested,null_mean,null_p95,z,p_one_sided,nested_beyond_null,access_rate,later_rate,groups_access,groups_later,later_without_access,access_only,stops_at_access
+person,D-FUNCTION; D-LEVEL; D-LEVEL-IT; D-LEVEL-BUS,12,79,0.1317,14.26,25.44,13.66,True,13.89,14.58,0.76,0.238,False,0.1597,0.1239,8,12,Vice president · bus. lev…; Manager · bus. level; Vice president · level; Manager · level,,False
+firm,D-EMPLOYEES; D-REVENUE; D-SELLSTO; D-INDUSTRY7,18,70,0.0778,10.02,15.2,9.37,True,10.19,10.8,-0.41,0.675,False,0.1435,0.0571,13,14,"5,000 to 19,999 employees…; Exclusively consumers · s…; Public Sector · industry; Manufacturing and HighTec…","Mostly consumers, but som…; Mostly businesses · sells…; Retail and Wholesale Trad…",False
+geography,D-COUNTRY; D-REGION,6,79,0.2633,14.92,57.44,14.39,True,18.01,18.46,-9.47,1.0,False,0.5139,0.1802,6,6,,,False
+contact,D-CONTACTFREQ,3,23,0.1533,4.49,38.89,4.41,False,,,,,False,0.2222,0.1171,3,3,,,False

@@ -1,0 +1,13 @@
+output_id,metric,value,note
+L20261221-02,tests,21,21 measure × line combinations; R15 met in 21
+L20261221-02,bh_below_05,2,Q8_1 along employees z +3.25 (BH 0.012); Q8_1 along revenue z +3.51 (BH 0.009)
+L20261221-02,p_below_05,2,"Q8_1 along employees 0.5417; 0.5426; 0.7442 (z +3.25, p 0.0012); Q8_1 along revenue 0.4194; 0.5570; 0.6757; 0.7265 (z +3.51, p 0.0004)"
+L20261221-02,pairs_same_sign,9,of 12 person–paper pairs along the three lines
+L20261221-02,pairs_tested_together,4,pairs with the same sign and at least one member beyond BH
+L20261221-02,pairs_both_tested,0,pairs with the same sign and both members beyond BH
+L20261221-02,pairs_level,Q8_3×Q12_5 apart (direction only) (z +1.11 / -0.15); Q8_3×Q12_6 apart (direction only) (z +1.11 / -0.58); Q8_1×Q12_4 together (direction only) (z -0.46 / -1.40); Q8_1×Q12_1 apart (direction only) (z -0.46 / +0.53),level (manager → C-level)
+L20261221-02,shares_level,Q8_3 0.2703; 0.2053; 0.1905; 0.3654; Q8_1 0.5541; 0.6954; 0.5714; 0.5577; Q8_5 0.2162; 0.2384; 0.1190; 0.2692; Q12_5 0.6351; 0.4967; 0.4524; 0.6346; Q12_6 0.6216; 0.4569; 0.3095; 0.6154; Q12_4 0.7703; 0.7616; 0.7619; 0.6539; Q12_1 0.5540; 0.6291; 0.7619; 0.5577,low → high: Manager; Director; Vice president; C-level
+L20261221-02,pairs_employees,Q8_3×Q12_5 together (direction only) (z -0.64 / -1.35); Q8_3×Q12_6 together (direction only) (z -0.64 / -1.69); Q8_1×Q12_4 together (one side tested) (z +3.25 / +1.29); Q8_1×Q12_1 together (one side tested) (z +3.25 / +0.09),employees (small → large)
+L20261221-02,shares_employees,Q8_3 0.2604; 0.2553; 0.2248; Q8_1 0.5417; 0.5426; 0.7442; Q8_5 0.2292; 0.2021; 0.2326; Q12_5 0.5937; 0.5532; 0.5039; Q12_6 0.5833; 0.4681; 0.4652; Q12_4 0.7083; 0.7340; 0.7830; Q12_1 0.6041; 0.6383; 0.6124,"low → high: 1,0000 to 4,999 employees; 5,000 to 19,999 employees; 20,000+ employees"
+L20261221-02,pairs_revenue,Q8_3×Q12_5 together (direction only) (z -0.31 / -0.48); Q8_3×Q12_6 together (direction only) (z -0.31 / -0.78); Q8_1×Q12_4 together (one side tested) (z +3.51 / +0.35); Q8_1×Q12_1 together (one side tested) (z +3.51 / +0.31),revenue (low → high)
+L20261221-02,shares_revenue,Q8_3 0.2903; 0.2025; 0.2973; 0.2222; Q8_1 0.4194; 0.5570; 0.6757; 0.7265; Q8_5 0.2581; 0.1519; 0.2162; 0.2393; Q12_5 0.6774; 0.4810; 0.4865; 0.5384; Q12_6 0.5484; 0.4556; 0.4594; 0.4445; Q12_4 0.7097; 0.7216; 0.8108; 0.7350; Q12_1 0.5484; 0.6202; 0.6756; 0.6069,low → high: $750 million to $999.9 million; $1 billion to $4.9 billion; $5 billion to $9.9 billion; $10 billion or greater

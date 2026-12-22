@@ -1,0 +1,20 @@
+output_id,metric,value,note
+L20261221-06,families,4,"person 12, firm 18, geography 6, contact 3 groups; cells from L20261213-09 (p_subsample < 0.05)"
+L20261221-06,person_nodf,14.26,"null mean 13.89, 95th pct 14.58; z +0.76; p 0.2380 (one-sided); nested beyond null False"
+L20261221-06,person_rates,Access 0.160; Agree–Case 0.124,"departure rate per group × question cell; groups departing at Access 8 of 12, past Access 12"
+L20261221-06,person_later_without_access,4,Vice president · bus. lev…; Manager · bus. level; Vice president · level; Manager · level
+L20261221-06,person_access_only,0,none
+L20261221-06,firm_nodf,10.02,"null mean 10.19, 95th pct 10.80; z -0.41; p 0.6750 (one-sided); nested beyond null False"
+L20261221-06,firm_rates,Access 0.143; Agree–Case 0.057,"departure rate per group × question cell; groups departing at Access 13 of 18, past Access 14"
+L20261221-06,firm_later_without_access,4,"5,000 to 19,999 employees…; Exclusively consumers · s…; Public Sector · industry; Manufacturing and HighTec…"
+L20261221-06,firm_access_only,3,"Mostly consumers, but som…; Mostly businesses · sells…; Retail and Wholesale Trad…"
+L20261221-06,geography_nodf,14.92,"null mean 18.01, 95th pct 18.46; z -9.47; p 1.0000 (one-sided); nested beyond null False"
+L20261221-06,geography_rates,Access 0.514; Agree–Case 0.180,"departure rate per group × question cell; groups departing at Access 6 of 6, past Access 6"
+L20261221-06,geography_later_without_access,0,none
+L20261221-06,geography_access_only,0,none
+L20261221-06,contact_nodf,4.49,"shown, not tested (fewer than 6 groups)"
+L20261221-06,contact_rates,Access 0.222; Agree–Case 0.117,"departure rate per group × question cell; groups departing at Access 3 of 3, past Access 3"
+L20261221-06,contact_later_without_access,0,none
+L20261221-06,contact_access_only,0,none
+L20261221-06,rate_by_gate,"person: Access 0.16, Agree 0.19, Vision 0.09, Case 0.14; firm: Access 0.14, Agree 0.09, Vision 0.06, Case 0.02; geography: Access 0.51, Agree 0.35, Vision 0.11, Case 0.17; contact: Access 0.22, Agree 0.07, Vision 0.14, Case 0.10",departure rate (cells departing / cells) by gate
+L20261221-06,highest_family_by_gate,Access geography; Agree geography; Vision contact; Case geography,family with the highest departure rate at each gate

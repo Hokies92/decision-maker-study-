@@ -1,0 +1,12 @@
+output_id,metric,value,note
+L20261221-07,total_inertia,0.03451,subsample null mean 0.02809 (95th pct 0.03016); ratio 1.229; p 0.0010 (descriptive)
+L20261221-07,axis_shares,axis 1 0.357; axis 2 0.128; axis 3 0.087; axis 4 0.075,share of total inertia
+L20261221-07,axis1_answers,"Q12_7=4 what I was looking for then — strongly agree (0.152, +); Q12_6=4 written for people like me — strongly agree (0.141, +); Q12_3=4 easy to share inside — strongly agree (0.076, +); Q12_8=1 scan, then trash — strongly disagree (0.066, +); Q12_6=2 written for people like me — disagree (0.066, −); Q12_5=4 relevant and useful — strongly agree (0.065, +)",largest contributions to axis 1 (sign = side)
+L20261221-07,axis2_answers,"Q12_6=3 written for people like me — agree (0.104, −); Q12_6=1 written for people like me — strongly disagree (0.103, +); Q12_6=4 written for people like me — strongly agree (0.089, +); Q12_7=3 what I was looking for then — agree (0.085, −); Q12_1=4 much is useless — strongly agree (0.077, +); Q12_4=4 style over substance — strongly agree (0.061, +)",
+L20261221-07,axis1_groups,"C-level · IT level (0.158, +0.420); C-level · level (0.104, +0.275); France · country (0.092, +0.255); Europe · region (0.060, +0.118); Once a week or more often… (0.059, +0.200)",largest contributions to axis 1
+L20261221-07,axis2_groups,"Once a week or more often… (0.258, +0.251); Vice president · level (0.149, +0.221); Public Sector · industry (0.120, +0.252); Vice president · bus. lev… (0.086, +0.198); Exclusively consumers · s… (0.056, +0.165)",largest contributions to axis 2
+L20261221-07,axis1_by_dimension,level 0.192; IT level 0.177; country 0.156; region 0.117; contact 0.078,"sum of group contributions to axis 1, by dimension"
+L20261221-07,axis2_by_dimension,contact 0.309; industry 0.183; level 0.176; sells to 0.094; bus. level 0.093,"sum of group contributions to axis 2, by dimension"
+L20261221-07,level,C-level +0.275 / +0.002; Vice president -0.187 / +0.221; Director -0.087 / -0.031; Manager +0.099 / -0.053,level groups: axis 1 / axis 2
+L20261221-07,relevant_side,C-level · IT level +0.42; C-level · level +0.28; France · country +0.25; Once a week or more often… +0.20,"groups furthest toward 'relevant, written for me'"
+L20261221-07,other_side,Vice president · bus. lev… -0.19; Vice president · level -0.19; North America · region -0.12; Exclusively businesses ·… -0.11,groups furthest the other way
