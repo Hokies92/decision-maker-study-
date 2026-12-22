@@ -1,0 +1,13 @@
+dimension,side,person_item,paper_item,z_person,z_paper,p_bh_person,p_bh_paper,same_sign,either_bh_below_05,both_p_below_05,reading
+D-LEVEL,A,Q8_3,Q12_5,1.1134,-0.1457,0.7966,0.9316,False,False,False,apart (direction only)
+D-LEVEL,A,Q8_3,Q12_6,1.1134,-0.5829,0.7966,0.9316,False,False,False,apart (direction only)
+D-LEVEL,B,Q8_1,Q12_4,-0.4607,-1.4037,0.9316,0.6857,True,False,False,together (direction only)
+D-LEVEL,B,Q8_1,Q12_1,-0.4607,0.5321,0.9316,0.9316,False,False,False,apart (direction only)
+D-EMPLOYEES,A,Q8_3,Q12_5,-0.636,-1.3492,0.9316,0.6857,True,False,False,together (direction only)
+D-EMPLOYEES,A,Q8_3,Q12_6,-0.636,-1.6864,0.9316,0.642,True,False,False,together (direction only)
+D-EMPLOYEES,B,Q8_1,Q12_4,3.2469,1.2933,0.0122,0.6857,True,True,False,together (one side tested)
+D-EMPLOYEES,B,Q8_1,Q12_1,3.2469,0.0858,0.0122,0.9316,True,True,False,together (one side tested)
+D-REVENUE,A,Q8_3,Q12_5,-0.3128,-0.4802,0.9316,0.9316,True,False,False,together (direction only)
+D-REVENUE,A,Q8_3,Q12_6,-0.3128,-0.7773,0.9316,0.9316,True,False,False,together (direction only)
+D-REVENUE,B,Q8_1,Q12_4,3.5117,0.3482,0.0094,0.9316,True,True,False,together (one side tested)
+D-REVENUE,B,Q8_1,Q12_1,3.5117,0.3142,0.0094,0.9316,True,True,False,together (one side tested)

@@ -1,0 +1,13 @@
+output_id,metric,value,note
+L20261221-08,complex,63 readings × 23 questions,"incidences 117; cells read 297; cells left out as naming more than 3 questions 30; tokens left out 39 (broad ranges, 'please specify', lab evidence)"
+L20261221-08,q_vector,q0: 3; q1: 3; q2: 2; q3: 3; q4: 2; q5: 3; q6: 2; q7: 2; q8: 2; q9: 1; q10: 1; q11: 1; q12: 1; q13: 1; q14: 1,q-connected components among readings of dimension >= q (Atkin's Q-vector)
+L20261221-08,q1,3 components; largest 18 of 20,null components mean 4.88 (95%: 2–8); p fewer 0.1910; largest null mean 16.0 (97.5th pct 19); p 0.1780
+L20261221-08,q2,2 components; largest 8 of 9,null components mean 3.49 (95%: 2–6); p fewer 0.1750
+L20261221-08,top_dimension,14,PT02 (14); PT07 (8); PT10 (5); PT62 (4); PT13 (3)
+L20261221-08,backbone_questions,W (Written) 20; Q8 (Agree) 11; Q11 (Agree) 7; Q12 (Vision) 7; Q13 (Vision) 7; Q18 (Case) 6,questions held by the most readings
+L20261221-08,backbone_pairs,Q11–Q13 5; Q17–Q18 4; Q1–Q8 3; Q12–Q18 3; Q15–Q18 3; Q3–Q5 3,question pairs held together by the most readings
+L20261221-08,readings_by_gate,Target 2 q / 5 incidences; Baseline 2 q / 7 incidences; Access 5 q / 21 incidences; Agree 4 q / 24 incidences; Vision 6 q / 28 incidences; Case 3 q / 12 incidences; Written 1 q / 20 incidences,questions and incidences per gate
+L20261221-08,isolated,0,none
+L20261221-08,most_eccentric,PT02 2.00; PT23 1.00; PT42 1.00; PT07 0.80; PT62 0.67; PT15 0.50,(q̂ − q̌)/(q̌ + 1): stands apart from every other reading
+L20261221-08,emerging_span,PT01 2; PT02 6; PT03 2; PT04 2; PT07 4; PT10 2; PT11 2; PT12 2; PT13 3; PT15 3; PT23 2; PT29 3; PT35 2; PT42 1; PT43 2; PT54 1; PT57 1; PT62 2,gates spanned by each emerging reading's questions
+L20261221-08,written_holders,20,readings holding the written block W

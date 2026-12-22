@@ -1,0 +1,13 @@
+output_id,metric,value,note
+L20261221-05,vendor_side_all_319,knows own products 0.624 (0.570–0.675); knows my business 0.244 (0.201–0.294),Q8 'Frequently' (Agree)
+L20261221-05,decision_maker_side_all_319,no limit 0.455; limit shared 0.072; limit kept 0.433; don't know 0.041,Q20 (Case)
+L20261221-05,kept_among_with_limit_all_319,0.857,"Q20 option 3 / (options 2 + 3), one question; Wilson 0.795–0.903; 161 with a limit (reconstructed)"
+L20261221-05,groups,39,groups (n >= 25) in the 11 non-overlapping dimensions
+L20261221-05,business_known_minority_groups,34,groups where 'knows my specific business' is a minority beyond the Wilson interval
+L20261221-05,kept_majority_groups,25,"groups where most of those with a limit keep it (Wilson lower bound above half, at least 25 with a limit)"
+L20261221-05,both_sides_groups,24,groups where both hold: the salesperson seldom knows the business and the limit is mostly kept
+L20261221-05,kept_range,0.73–1.00,"kept among those with a limit, across the groups"
+L20261221-05,business_range,0.08–0.41,"knows my business 'Frequently', across the groups"
+L20261221-05,level,C-level business 0.37 / limit kept 0.76 (no limit 0.63); Vice president business 0.19 / limit kept 1.00 (no limit 0.55); Director business 0.21 / limit kept 0.82 (no limit 0.40); Manager business 0.27 / limit kept 0.93 (no limit 0.39),Q8_3 'Frequently' / Q20 kept among those with a limit
+L20261221-05,function,ITDM business 0.21 / limit kept 0.90; BDM business 0.28 / limit kept 0.82,
+L20261221-05,lowest_kept,Exclusively consumers · s… 0.73; Germany · country 0.76; C-level · level 0.76,groups where those with a limit most often share it

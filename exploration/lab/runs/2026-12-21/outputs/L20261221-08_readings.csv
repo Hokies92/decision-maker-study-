@@ -1,0 +1,64 @@
+pattern_id,status,questions,dimension_q_hat,bottleneck_q_check,eccentricity,nearest_readings,gates,gate_span,component_q1
+PT01,emerging,Q8; Q14,1,1,0.0,PT02; PT35,Agree; Vision,2,1
+PT02,emerging,S5; Q1; Q2; Q3; Q5; Q6; Q8; Q9; Q11; Q13; Q14; Q15; Q17; Q18; Q20,14,4,2.0,PT07; PT10,Target; Baseline; Access; Agree; Vision; Case,6,1
+PT03,emerging,Q12; Q17; Q18,2,2,0.0,PT62,Vision; Case,2,1
+PT04,emerging,Q15; Q18,1,1,0.0,PT02; PT62,Vision; Case,2,1
+PT05,candidate,Q7,0,0,0.0,PT07; PT23; PT32; PT53; PT69,Access,1,
+PT07,emerging,Q1; Q3; Q6; Q7; Q8; Q9; Q10; Q12; Q16,8,4,0.8,PT02; PT10,Baseline; Access; Agree; Vision,4,1
+PT08,candidate,W,0,0,0.0,PT09; PT14; PT17; PT20; PT22; PT25,Written,1,
+PT09,candidate,W,0,0,0.0,PT08; PT14; PT17; PT20; PT22; PT25,Written,1,
+PT10,emerging,Q3; Q5; Q6; Q8; Q9; Q10,5,4,0.2,PT02; PT07,Access; Agree,2,1
+PT11,emerging,Q11; Q13,1,1,0.0,PT02; PT31; PT35; PT36,Agree; Vision,2,1
+PT12,emerging,Q8; Q16,1,1,0.0,PT07,Agree; Vision,2,1
+PT13,emerging,Q5; Q6; Q10; Q16,3,2,0.3333,PT07; PT10,Access; Agree; Vision,3,1
+PT14,candidate,W,0,0,0.0,PT08; PT09; PT17; PT20; PT22; PT25,Written,1,
+PT15,emerging,Q8; Q12; Q18,2,1,0.5,PT02; PT03; PT07; PT62; PT74,Agree; Vision; Case,3,1
+PT16,candidate,Q20,0,0,0.0,PT02; PT49,Case,1,
+PT17,candidate,W,0,0,0.0,PT08; PT09; PT14; PT20; PT22; PT25,Written,1,
+PT18,candidate,Q2,0,0,0.0,PT02; PT57,Baseline,1,
+PT19,candidate,Q6,0,0,0.0,PT02; PT07; PT10; PT13,Access,1,
+PT20,candidate,W,0,0,0.0,PT08; PT09; PT14; PT17; PT22; PT25,Written,1,
+PT21,candidate,Q19,0,0,0.0,PT55; PT62,Case,1,
+PT22,candidate,W,0,0,0.0,PT08; PT09; PT14; PT17; PT20; PT25,Written,1,
+PT23,emerging,Q7; Q11,1,0,1.0,PT02; PT05; PT07; PT11; PT31; PT32,Access; Agree,2,2
+PT24,candidate,Q4,0,0,0.0,PT64,Access,1,
+PT25,candidate,W,0,0,0.0,PT08; PT09; PT14; PT17; PT20; PT22,Written,1,
+PT26,candidate,Q13,0,0,0.0,PT02; PT11; PT29; PT31; PT35; PT36,Vision,1,
+PT27,candidate,W,0,0,0.0,PT08; PT09; PT14; PT17; PT20; PT22,Written,1,
+PT29,emerging,Q1; Q8; Q13,2,2,0.0,PT02,Baseline; Agree; Vision,3,1
+PT31,candidate,Q11; Q13,1,1,0.0,PT02; PT11; PT35; PT36,Agree; Vision,2,1
+PT32,candidate,Q7,0,0,0.0,PT05; PT07; PT23; PT53; PT69,Access,1,
+PT33,candidate,W,0,0,0.0,PT08; PT09; PT14; PT17; PT20; PT22,Written,1,
+PT35,emerging,Q8; Q11; Q13; Q14,3,3,0.0,PT02,Agree; Vision,2,1
+PT36,candidate,Q11; Q13,1,1,0.0,PT02; PT11; PT31; PT35,Agree; Vision,2,1
+PT37,candidate,Q15,0,0,0.0,PT02; PT04; PT62,Vision,1,
+PT38,candidate,W,0,0,0.0,PT08; PT09; PT14; PT17; PT20; PT22,Written,1,
+PT39,candidate,Q12,0,0,0.0,PT03; PT07; PT15; PT62; PT68; PT74,Vision,1,
+PT40,candidate,W,0,0,0.0,PT08; PT09; PT14; PT17; PT20; PT22,Written,1,
+PT42,emerging,S5; S6,1,0,1.0,PT02; PT45; PT51,Target,1,3
+PT43,emerging,Q17; Q18,1,1,0.0,PT02; PT03; PT62,Vision; Case,2,1
+PT44,candidate,W,0,0,0.0,PT08; PT09; PT14; PT17; PT20; PT22,Written,1,
+PT45,candidate,S5,0,0,0.0,PT02; PT42; PT51,Target,1,
+PT46,candidate,W,0,0,0.0,PT08; PT09; PT14; PT17; PT20; PT22,Written,1,
+PT49,candidate,Q20,0,0,0.0,PT02; PT16,Case,1,
+PT50,candidate,W,0,0,0.0,PT08; PT09; PT14; PT17; PT20; PT22,Written,1,
+PT51,candidate,S5,0,0,0.0,PT02; PT42; PT45,Target,1,
+PT53,candidate,Q7,0,0,0.0,PT05; PT07; PT23; PT32; PT69,Access,1,
+PT54,emerging,Q11,0,0,0.0,PT02; PT11; PT23; PT31; PT35; PT36,Agree,1,
+PT55,candidate,Q19,0,0,0.0,PT21; PT62,Case,1,
+PT56,candidate,W,0,0,0.0,PT08; PT09; PT14; PT17; PT20; PT22,Written,1,
+PT57,emerging,Q2,0,0,0.0,PT02; PT18,Baseline,1,
+PT58,candidate,Q3; Q5,1,1,0.0,PT02; PT10,Access,1,1
+PT61,candidate,W,0,0,0.0,PT08; PT09; PT14; PT17; PT20; PT22,Written,1,
+PT62,emerging,Q12; Q15; Q17; Q18; Q19,4,2,0.6667,PT02; PT03,Vision; Case,2,1
+PT64,candidate,Q4,0,0,0.0,PT24,Access,1,
+PT65,candidate,Q1,0,0,0.0,PT02; PT07; PT29,Baseline,1,
+PT66,candidate,W,0,0,0.0,PT08; PT09; PT14; PT17; PT20; PT22,Written,1,
+PT67,candidate,W,0,0,0.0,PT08; PT09; PT14; PT17; PT20; PT22,Written,1,
+PT68,candidate,Q12,0,0,0.0,PT03; PT07; PT15; PT39; PT62; PT74,Vision,1,
+PT69,candidate,Q7,0,0,0.0,PT05; PT07; PT23; PT32; PT53,Access,1,
+PT70,candidate,Q8,0,0,0.0,PT01; PT02; PT07; PT10; PT12; PT15,Agree,1,
+PT71,candidate,W,0,0,0.0,PT08; PT09; PT14; PT17; PT20; PT22,Written,1,
+PT73,candidate,Q8,0,0,0.0,PT01; PT02; PT07; PT10; PT12; PT15,Agree,1,
+PT74,candidate,Q8; Q12,1,1,0.0,PT07; PT15,Agree; Vision,2,1
+PT75,candidate,W,0,0,0.0,PT08; PT09; PT14; PT17; PT20; PT22,Written,1,

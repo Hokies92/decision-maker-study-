@@ -1,0 +1,9 @@
+output_id,metric,value,note
+L20261221-04,all_319,Q9 top 0.163 / top two 0.774 / occasionally 0.611; Q10 top 0.116 / top two 0.765 / occasionally 0.649; Q16 top 0.254 / top two 0.840 / occasionally 0.586,Q9 valuable; Q10 follow-on accepted; Q16 chose the vendor who turned a vision into a path
+L20261221-04,steps_shown,1,of 12 (3 questions × 2 lines × 2 cuts); a step = Wilson intervals of the lowest and highest group do not overlap
+L20261221-04,top_contactfreq,Q9 0.149; 0.157; 0.214; Q10 0.074; 0.130; 0.196; Q16 0.203; 0.252; 0.393,"'Frequently', how often they meet salespeople (low → high)"
+L20261221-04,top2_contactfreq,Q9 0.777; 0.791; 0.732; Q10 0.716; 0.826; 0.768; Q16 0.804; 0.861; 0.893,"'Occasionally' or 'Frequently', how often they meet salespeople (low → high)"
+L20261221-04,top_level,Q9 0.257; 0.126; 0.095; 0.192; Q10 0.162; 0.086; 0.048; 0.192; Q16 0.297; 0.285; 0.119; 0.211,"'Frequently', level (manager → C-level)"
+L20261221-04,top2_level,Q9 0.797; 0.801; 0.595; 0.808; Q10 0.743; 0.768; 0.714; 0.827; Q16 0.905; 0.854; 0.690; 0.827,"'Occasionally' or 'Frequently', level (manager → C-level)"
+L20261221-04,steps,Q16 top along contactfreq: 0.20 → 0.39,steps beyond the Wilson rule
+L20261221-04,occasionally_majority,Q9 yes; Q10 yes; Q16 yes,'Occasionally' alone above half of all 319

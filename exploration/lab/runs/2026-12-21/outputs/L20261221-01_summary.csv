@@ -1,0 +1,14 @@
+output_id,metric,value,note
+L20261221-01,all_319,presented to 0.596; shown the product 0.257; helped 0.147,presented to minus helped 0.448 (worst-case SE 0.047; robust True); presented-to Wilson 0.541–0.648
+L20261221-01,vendor_products_all_319,0.853,options 1–3: the agenda is the vendor's products in any form; Wilson 0.810–0.887
+L20261221-01,groups,39,groups (n >= 25) in the 11 non-overlapping dimensions
+L20261221-01,presented_exceeds_helped_robust,38,of 39 groups; reversed (helped above presented to) in 0
+L20261221-01,presented_majority,13,"groups where 'presented to' is a majority beyond the Wilson interval, of 39"
+L20261221-01,vendor_products_range,0.757–0.962,options 1–3 across the groups
+L20261221-01,helped_range,0.038–0.243,options 4–5 across the groups
+L20261221-01,presented_range,0.481–0.732,options 1–2 across the groups
+L20261221-01,highest_helped,$5 billion to $9.9 billio… 0.24; C-level · IT level 0.24; United Kingdom · country 0.22; C-level · level 0.19,groups with the most decision-makers helped
+L20261221-01,highest_presented,"Once a week or more often… 0.73; Public Sector · industry 0.73; Services · industry 0.67; Mostly consumers, but som… 0.66",groups with the most decision-makers presented to
+L20261221-01,level,C-level 0.58/0.23/0.19; Vice president 0.62/0.21/0.17; Director 0.62/0.25/0.13; Manager 0.55/0.31/0.14,presented to / shown the product / helped
+L20261221-01,country,France 0.59/0.24/0.17; Germany 0.57/0.28/0.15; United Kingdom 0.48/0.30/0.22; United States 0.65/0.23/0.12,presented to / shown the product / helped
+L20261221-01,shown_only,Vice president · IT level (n 12) 0.67/0.17; C-level · bus. level (n 18) 0.61/0.11,"below 25: shown, not compared (R05)"
