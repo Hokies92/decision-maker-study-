@@ -1,0 +1,5 @@
+line,dimension,table,groups,n,chi2,df,p,min_expected,expected_ok_R15,cramers_v,detectable_w_80,groups_in_test,p_bh,reported
+company size (employees),D-EMPLOYEES,three classes,3,319,1.281,4,0.8647,13.85,True,0.0448,0.1934,"1,0000 to 4,999 employees; 5,000 to 19,999 employees; 20,000+ employees",0.8647,tested
+company size (employees),D-EMPLOYEES,five options,3,319,2.694,8,0.9521,4.13,False,0.065,0.217,"1,0000 to 4,999 employees; 5,000 to 19,999 employees; 20,000+ employees",,not reported (R15: an expected count below 5)
+company revenue,D-REVENUE,three classes,4,264,4.441,6,0.6172,4.7,False,0.0917,0.2272,$750 million to $999.9 million; $1 billion to $4.9 billion; $5 billion to $9.9 billion; $10 billion or greater,,not reported (R15: an expected count below 5)
+company revenue,D-REVENUE,five options,4,264,16.658,12,0.1629,1.53,False,0.145,0.2563,$750 million to $999.9 million; $1 billion to $4.9 billion; $5 billion to $9.9 billion; $10 billion or greater,,not reported (R15: an expected count below 5)

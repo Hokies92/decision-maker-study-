@@ -1,0 +1,9 @@
+output_id,metric,value,note
+L20261222-06,dont_know_all_319,S5_6 0.000 (0 people; Wilson 0.000–0.012); Q15_8 0.028 (9 people; Wilson 0.015–0.053); Q17 opt 6 0.013 (4 people; Wilson 0.005–0.032); Q18 opt 7 0.016 (5 people; Wilson 0.007–0.036); Q20_PurchaseLimit opt 4 0.041 (13 people; Wilson 0.024–0.069),"Don't know / Not applicable, all 319, by question (Target → Case)"
+L20261222-06,dont_know_max_all,0.041,the highest of the five 'don't know' shares (all 319): Q20_PurchaseLimit
+L20261222-06,dont_know_below_5pct,5,of 5 questions where fewer than one in twenty of all 319 say they do not know
+L20261222-06,groups_with_zero_dont_know,S5_6 39/39; Q15_8 4/39; Q17 12/39; Q18 9/39; Q20_PurchaseLimit 1/39,"groups (of 39) where nobody chose 'don't know', by question"
+L20261222-06,highest_group_dont_know,Q15_8 $750 million to $999.9 mi… 0.13 (4 of 31); Q18 $750 million to $999.9 mi… 0.10 (3 of 31); Q20_PurchaseLimit Retail and Wholesale Trad… 0.09 (3 of 33); Q20_PurchaseLimit Manager · IT level 0.09 (4 of 44); Q15_8 Vice president · level 0.07 (3 of 42),the highest group shares (counts are small)
+L20261222-06,s5_6_screen_out,0 by design,"01_instrument_reconstruction/skip_logic.md R03: S5 'Don't know/Not applicable' terminated the interview — the floor, not a finding"
+L20261222-06,other_all_319,Q1_11 0.003 (1 people; Wilson 0.001–0.018); Q7_8 0.013 (4 people; Wilson 0.005–0.032); Q11_7 0.000 (0 people; Wilson 0.000–0.012); Q15_7 0.047 (15 people; Wilson 0.029–0.076); Q18 opt 6 0.003 (1 people; Wilson 0.001–0.018),"Other (please specify), all 319"
+L20261222-06,groups_with_zero_other,Q1_11 29/39; Q7_8 13/39; Q11_7 39/39; Q15_7 3/39; Q18 30/39,groups (of 39) where nobody wrote in 'Other'

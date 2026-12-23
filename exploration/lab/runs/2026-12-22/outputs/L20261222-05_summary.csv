@@ -1,0 +1,15 @@
+output_id,metric,value,note
+L20261222-05,threshold_bits,0.8815,"top-5% surprise over 3003 cells (all fields × all 39 groups), as on 2026-12-15"
+L20261222-05,level_cells,770,10 level groups (n >= 25) × 77 fields
+L20261222-05,top5_level_cells,35,"of 770; at the door (Target–Access) 21, past it (Agree–Case) 14"
+L20261222-05,vp_by_gate,Access 1; Vision 3,vice president (combined level): top-5% cells by gate
+L20261222-05,vp_questions,Q12 2/9 (↑0 ↓2); Q15 1/6 (↑0 ↓1); Q7 1/7 (↑0 ↓1),"questions carrying the vice-president departures: top cells / fields (above all 319 ↑, below ↓)"
+L20261222-05,vp_cells,Q15_5 0.05 vs 0.24; Q12_7 0.31 vs 0.51; Q12_6 0.31 vs 0.50; Q7_3 0.26 vs 0.44,most surprising vice-president cells: group vs all 319
+L20261222-05,manager_by_gate,Target 3; Agree 2,manager (combined level)
+L20261222-05,manager_questions,S5 3/5 (↑0 ↓3); Q11 1/6 (↑1 ↓0); Q9 1/1 (↑1 ↓0),
+L20261222-05,manager_cells,S5_1 0.68 vs 0.80; S5_4 0.51 vs 0.65; S5_5 0.32 vs 0.46; Q11_6 0.26 vs 0.16,
+L20261222-05,director_by_gate,Access 1; Agree 1,director (combined level)
+L20261222-05,clevel_by_gate,Target 2; Access 3; Vision 1,C-level (combined level)
+L20261222-05,clevel_questions,S5 2/5 (↑2 ↓0); Q3 2/6 (↑2 ↓0); Q4 1/4 (↑1 ↓0); Q13 1/9 (↑0 ↓1),
+L20261222-05,split_groups,C-level · IT level Target 2; Access 3; Vision 2; Director · IT level Access 1; Agree 1; Manager · IT level Target 1; Agree 2; Vice president · bus. lev… Access 1; Agree 1; Director · bus. level Access 1; Agree 1; Manager · bus. level Target 1; Access 1,IT and business level groups (n >= 25)
+L20261222-05,shown_only,Vice president · IT level (n 12) 1 cells over the threshold; C-level · bus. level (n 18) 3 cells over the threshold,"below 25: shown, not compared (R05)"
