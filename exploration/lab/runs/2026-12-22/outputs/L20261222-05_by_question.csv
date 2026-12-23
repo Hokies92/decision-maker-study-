@@ -1,0 +1,141 @@
+cohort,question,gate,fields,top5_cells,max_surprise,above,below,group
+C-LEVEL-IT-C-LEVEL,S5,Target,5,2,0.9876,2,0,C-level · IT level
+C-LEVEL-IT-DIRECTOR,S5,Target,5,0,0.5556,0,0,Director · IT level
+C-LEVEL-IT-MANAGER,S5,Target,5,1,0.9871,0,1,Manager · IT level
+C-LEVEL-BUS-VICE-PRESIDENT,S5,Target,5,0,0.6749,0,0,Vice president · bus. level
+C-LEVEL-BUS-DIRECTOR,S5,Target,5,0,0.4333,0,0,Director · bus. level
+C-LEVEL-BUS-MANAGER,S5,Target,5,1,0.9182,0,1,Manager · bus. level
+C-LEVEL-C-LEVEL,S5,Target,5,2,0.9944,2,0,C-level · level
+C-LEVEL-VICE-PRESIDENT,S5,Target,5,0,0.8158,0,0,Vice president · level
+C-LEVEL-DIRECTOR,S5,Target,5,0,0.5215,0,0,Director · level
+C-LEVEL-MANAGER,S5,Target,5,3,0.9722,0,3,Manager · level
+C-LEVEL-IT-C-LEVEL,Q1,Baseline,10,0,0.7015,0,0,C-level · IT level
+C-LEVEL-IT-DIRECTOR,Q1,Baseline,10,0,0.8465,0,0,Director · IT level
+C-LEVEL-IT-MANAGER,Q1,Baseline,10,0,0.5728,0,0,Manager · IT level
+C-LEVEL-BUS-VICE-PRESIDENT,Q1,Baseline,10,0,0.3558,0,0,Vice president · bus. level
+C-LEVEL-BUS-DIRECTOR,Q1,Baseline,10,0,0.3148,0,0,Director · bus. level
+C-LEVEL-BUS-MANAGER,Q1,Baseline,10,0,0.8804,0,0,Manager · bus. level
+C-LEVEL-C-LEVEL,Q1,Baseline,10,0,0.8075,0,0,C-level · level
+C-LEVEL-VICE-PRESIDENT,Q1,Baseline,10,0,0.3773,0,0,Vice president · level
+C-LEVEL-DIRECTOR,Q1,Baseline,10,0,0.3969,0,0,Director · level
+C-LEVEL-MANAGER,Q1,Baseline,10,0,0.665,0,0,Manager · level
+C-LEVEL-IT-C-LEVEL,Q3,Access,6,2,0.9889,2,0,C-level · IT level
+C-LEVEL-IT-DIRECTOR,Q3,Access,6,0,0.3154,0,0,Director · IT level
+C-LEVEL-IT-MANAGER,Q3,Access,6,0,0.5805,0,0,Manager · IT level
+C-LEVEL-BUS-VICE-PRESIDENT,Q3,Access,6,0,0.2123,0,0,Vice president · bus. level
+C-LEVEL-BUS-DIRECTOR,Q3,Access,6,0,0.7668,0,0,Director · bus. level
+C-LEVEL-BUS-MANAGER,Q3,Access,6,0,0.5477,0,0,Manager · bus. level
+C-LEVEL-C-LEVEL,Q3,Access,6,2,0.8968,2,0,C-level · level
+C-LEVEL-VICE-PRESIDENT,Q3,Access,6,0,0.448,0,0,Vice president · level
+C-LEVEL-DIRECTOR,Q3,Access,6,1,0.9565,0,1,Director · level
+C-LEVEL-MANAGER,Q3,Access,6,0,0.6308,0,0,Manager · level
+C-LEVEL-IT-C-LEVEL,Q4,Access,4,0,0.6911,0,0,C-level · IT level
+C-LEVEL-IT-DIRECTOR,Q4,Access,4,0,0.4198,0,0,Director · IT level
+C-LEVEL-IT-MANAGER,Q4,Access,4,0,0.8419,0,0,Manager · IT level
+C-LEVEL-BUS-VICE-PRESIDENT,Q4,Access,4,0,0.6751,0,0,Vice president · bus. level
+C-LEVEL-BUS-DIRECTOR,Q4,Access,4,0,0.5043,0,0,Director · bus. level
+C-LEVEL-BUS-MANAGER,Q4,Access,4,0,0.1815,0,0,Manager · bus. level
+C-LEVEL-C-LEVEL,Q4,Access,4,1,0.9694,1,0,C-level · level
+C-LEVEL-VICE-PRESIDENT,Q4,Access,4,0,0.105,0,0,Vice president · level
+C-LEVEL-DIRECTOR,Q4,Access,4,0,0.4341,0,0,Director · level
+C-LEVEL-MANAGER,Q4,Access,4,0,0.4394,0,0,Manager · level
+C-LEVEL-IT-C-LEVEL,Q7,Access,7,1,0.9567,1,0,C-level · IT level
+C-LEVEL-IT-DIRECTOR,Q7,Access,7,1,0.9861,1,0,Director · IT level
+C-LEVEL-IT-MANAGER,Q7,Access,7,0,0.6538,0,0,Manager · IT level
+C-LEVEL-BUS-VICE-PRESIDENT,Q7,Access,7,1,0.942,0,1,Vice president · bus. level
+C-LEVEL-BUS-DIRECTOR,Q7,Access,7,1,0.9317,1,0,Director · bus. level
+C-LEVEL-BUS-MANAGER,Q7,Access,7,1,0.9792,0,1,Manager · bus. level
+C-LEVEL-C-LEVEL,Q7,Access,7,0,0.4633,0,0,C-level · level
+C-LEVEL-VICE-PRESIDENT,Q7,Access,7,1,0.8926,0,1,Vice president · level
+C-LEVEL-DIRECTOR,Q7,Access,7,0,0.7993,0,0,Director · level
+C-LEVEL-MANAGER,Q7,Access,7,0,0.7839,0,0,Manager · level
+C-LEVEL-IT-C-LEVEL,Q8,Agree,7,0,0.8617,0,0,C-level · IT level
+C-LEVEL-IT-DIRECTOR,Q8,Agree,7,1,0.9931,0,1,Director · IT level
+C-LEVEL-IT-MANAGER,Q8,Agree,7,0,0.6254,0,0,Manager · IT level
+C-LEVEL-BUS-VICE-PRESIDENT,Q8,Agree,7,0,0.5523,0,0,Vice president · bus. level
+C-LEVEL-BUS-DIRECTOR,Q8,Agree,7,1,0.897,1,0,Director · bus. level
+C-LEVEL-BUS-MANAGER,Q8,Agree,7,0,0.1128,0,0,Manager · bus. level
+C-LEVEL-C-LEVEL,Q8,Agree,7,0,0.8731,0,0,C-level · level
+C-LEVEL-VICE-PRESIDENT,Q8,Agree,7,0,0.6478,0,0,Vice president · level
+C-LEVEL-DIRECTOR,Q8,Agree,7,1,0.8984,1,0,Director · level
+C-LEVEL-MANAGER,Q8,Agree,7,0,0.4013,0,0,Manager · level
+C-LEVEL-IT-C-LEVEL,Q9,Agree,1,0,0.0837,0,0,C-level · IT level
+C-LEVEL-IT-DIRECTOR,Q9,Agree,1,0,0.7166,0,0,Director · IT level
+C-LEVEL-IT-MANAGER,Q9,Agree,1,0,0.5556,0,0,Manager · IT level
+C-LEVEL-BUS-VICE-PRESIDENT,Q9,Agree,1,0,0.1751,0,0,Vice president · bus. level
+C-LEVEL-BUS-DIRECTOR,Q9,Agree,1,0,0.0006,0,0,Director · bus. level
+C-LEVEL-BUS-MANAGER,Q9,Agree,1,0,0.511,0,0,Manager · bus. level
+C-LEVEL-C-LEVEL,Q9,Agree,1,0,0.0622,0,0,C-level · level
+C-LEVEL-VICE-PRESIDENT,Q9,Agree,1,0,0.3234,0,0,Vice president · level
+C-LEVEL-DIRECTOR,Q9,Agree,1,0,0.5829,0,0,Director · level
+C-LEVEL-MANAGER,Q9,Agree,1,1,0.8941,1,0,Manager · level
+C-LEVEL-IT-C-LEVEL,Q10,Agree,1,0,0.8361,0,0,C-level · IT level
+C-LEVEL-IT-DIRECTOR,Q10,Agree,1,0,0.5972,0,0,Director · IT level
+C-LEVEL-IT-MANAGER,Q10,Agree,1,0,0.4357,0,0,Manager · IT level
+C-LEVEL-BUS-VICE-PRESIDENT,Q10,Agree,1,0,0.1397,0,0,Vice president · bus. level
+C-LEVEL-BUS-DIRECTOR,Q10,Agree,1,0,0.0031,0,0,Director · bus. level
+C-LEVEL-BUS-MANAGER,Q10,Agree,1,0,0.0123,0,0,Manager · bus. level
+C-LEVEL-C-LEVEL,Q10,Agree,1,0,0.6657,0,0,C-level · level
+C-LEVEL-VICE-PRESIDENT,Q10,Agree,1,0,0.4452,0,0,Vice president · level
+C-LEVEL-DIRECTOR,Q10,Agree,1,0,0.5138,0,0,Director · level
+C-LEVEL-MANAGER,Q10,Agree,1,0,0.4115,0,0,Manager · level
+C-LEVEL-IT-C-LEVEL,Q11,Agree,6,0,0.7898,0,0,C-level · IT level
+C-LEVEL-IT-DIRECTOR,Q11,Agree,6,0,0.8234,0,0,Director · IT level
+C-LEVEL-IT-MANAGER,Q11,Agree,6,2,0.9752,1,1,Manager · IT level
+C-LEVEL-BUS-VICE-PRESIDENT,Q11,Agree,6,1,0.9766,0,1,Vice president · bus. level
+C-LEVEL-BUS-DIRECTOR,Q11,Agree,6,0,0.8243,0,0,Director · bus. level
+C-LEVEL-BUS-MANAGER,Q11,Agree,6,0,0.617,0,0,Manager · bus. level
+C-LEVEL-C-LEVEL,Q11,Agree,6,0,0.6425,0,0,C-level · level
+C-LEVEL-VICE-PRESIDENT,Q11,Agree,6,0,0.7585,0,0,Vice president · level
+C-LEVEL-DIRECTOR,Q11,Agree,6,0,0.4599,0,0,Director · level
+C-LEVEL-MANAGER,Q11,Agree,6,1,0.916,1,0,Manager · level
+C-LEVEL-IT-C-LEVEL,Q12,Vision,9,1,0.8896,1,0,C-level · IT level
+C-LEVEL-IT-DIRECTOR,Q12,Vision,9,0,0.1689,0,0,Director · IT level
+C-LEVEL-IT-MANAGER,Q12,Vision,9,0,0.4483,0,0,Manager · IT level
+C-LEVEL-BUS-VICE-PRESIDENT,Q12,Vision,9,0,0.831,0,0,Vice president · bus. level
+C-LEVEL-BUS-DIRECTOR,Q12,Vision,9,0,0.7039,0,0,Director · bus. level
+C-LEVEL-BUS-MANAGER,Q12,Vision,9,0,0.6534,0,0,Manager · bus. level
+C-LEVEL-C-LEVEL,Q12,Vision,9,0,0.6108,0,0,C-level · level
+C-LEVEL-VICE-PRESIDENT,Q12,Vision,9,2,0.9378,0,2,Vice president · level
+C-LEVEL-DIRECTOR,Q12,Vision,9,0,0.5536,0,0,Director · level
+C-LEVEL-MANAGER,Q12,Vision,9,0,0.8542,0,0,Manager · level
+C-LEVEL-IT-C-LEVEL,Q13,Vision,9,1,0.9931,0,1,C-level · IT level
+C-LEVEL-IT-DIRECTOR,Q13,Vision,9,0,0.3953,0,0,Director · IT level
+C-LEVEL-IT-MANAGER,Q13,Vision,9,0,0.545,0,0,Manager · IT level
+C-LEVEL-BUS-VICE-PRESIDENT,Q13,Vision,9,0,0.285,0,0,Vice president · bus. level
+C-LEVEL-BUS-DIRECTOR,Q13,Vision,9,0,0.8701,0,0,Director · bus. level
+C-LEVEL-BUS-MANAGER,Q13,Vision,9,0,0.5036,0,0,Manager · bus. level
+C-LEVEL-C-LEVEL,Q13,Vision,9,1,0.9387,0,1,C-level · level
+C-LEVEL-VICE-PRESIDENT,Q13,Vision,9,0,0.8561,0,0,Vice president · level
+C-LEVEL-DIRECTOR,Q13,Vision,9,0,0.6931,0,0,Director · level
+C-LEVEL-MANAGER,Q13,Vision,9,0,0.2924,0,0,Manager · level
+C-LEVEL-IT-C-LEVEL,Q15,Vision,6,0,0.1611,0,0,C-level · IT level
+C-LEVEL-IT-DIRECTOR,Q15,Vision,6,0,0.7024,0,0,Director · IT level
+C-LEVEL-IT-MANAGER,Q15,Vision,6,0,0.6356,0,0,Manager · IT level
+C-LEVEL-BUS-VICE-PRESIDENT,Q15,Vision,6,0,0.8346,0,0,Vice president · bus. level
+C-LEVEL-BUS-DIRECTOR,Q15,Vision,6,0,0.5829,0,0,Director · bus. level
+C-LEVEL-BUS-MANAGER,Q15,Vision,6,0,0.4123,0,0,Manager · bus. level
+C-LEVEL-C-LEVEL,Q15,Vision,6,0,0.1503,0,0,C-level · level
+C-LEVEL-VICE-PRESIDENT,Q15,Vision,6,1,0.9763,0,1,Vice president · level
+C-LEVEL-DIRECTOR,Q15,Vision,6,0,0.5137,0,0,Director · level
+C-LEVEL-MANAGER,Q15,Vision,6,0,0.7768,0,0,Manager · level
+C-LEVEL-IT-C-LEVEL,Q16,Vision,1,0,0.0025,0,0,C-level · IT level
+C-LEVEL-IT-DIRECTOR,Q16,Vision,1,0,0.0005,0,0,Director · IT level
+C-LEVEL-IT-MANAGER,Q16,Vision,1,0,0.0119,0,0,Manager · IT level
+C-LEVEL-BUS-VICE-PRESIDENT,Q16,Vision,1,0,0.4928,0,0,Vice president · bus. level
+C-LEVEL-BUS-DIRECTOR,Q16,Vision,1,0,0.3466,0,0,Director · bus. level
+C-LEVEL-BUS-MANAGER,Q16,Vision,1,0,0.201,0,0,Manager · bus. level
+C-LEVEL-C-LEVEL,Q16,Vision,1,0,0.0995,0,0,C-level · level
+C-LEVEL-VICE-PRESIDENT,Q16,Vision,1,0,0.7811,0,0,Vice president · level
+C-LEVEL-DIRECTOR,Q16,Vision,1,0,0.2947,0,0,Director · level
+C-LEVEL-MANAGER,Q16,Vision,1,0,0.18,0,0,Manager · level
+C-LEVEL-IT-C-LEVEL,Q19,Case,5,0,0.8403,0,0,C-level · IT level
+C-LEVEL-IT-DIRECTOR,Q19,Case,5,0,0.0962,0,0,Director · IT level
+C-LEVEL-IT-MANAGER,Q19,Case,5,0,0.7181,0,0,Manager · IT level
+C-LEVEL-BUS-VICE-PRESIDENT,Q19,Case,5,0,0.3837,0,0,Vice president · bus. level
+C-LEVEL-BUS-DIRECTOR,Q19,Case,5,0,0.5468,0,0,Director · bus. level
+C-LEVEL-BUS-MANAGER,Q19,Case,5,0,0.3837,0,0,Manager · bus. level
+C-LEVEL-C-LEVEL,Q19,Case,5,0,0.4935,0,0,C-level · level
+C-LEVEL-VICE-PRESIDENT,Q19,Case,5,0,0.2614,0,0,Vice president · level
+C-LEVEL-DIRECTOR,Q19,Case,5,0,0.5333,0,0,Director · level
+C-LEVEL-MANAGER,Q19,Case,5,0,0.2667,0,0,Manager · level

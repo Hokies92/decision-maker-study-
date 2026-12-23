@@ -1,0 +1,11 @@
+output_id,metric,value,note
+L20261222-07,questions,19,Baseline 2; Access 5; Agree 4; Vision 6; Case 2
+L20261222-07,pairs,171,same gate 33; different gates 138
+L20261222-07,same_vs_different_k3,0.0683 vs 0.0599,"mean ARI, k = 3; difference +0.0084 (gate-label permutation p 0.2740, one-sided)"
+L20261222-07,same_vs_different_k4,0.0711 vs 0.0568,k = 4 robustness; difference +0.0143 (p 0.1329)
+L20261222-07,distance_rho_k3,-0.0775,"Spearman rho, gate distance vs ARI (k = 3); permutation p 0.1975 for 'falls with distance'"
+L20261222-07,distance_rho_k4,-0.1152,k = 4; p 0.1107
+L20261222-07,by_distance_k3,0: 0.068 (33); 1: 0.070 (66); 2: 0.053 (46); 3: 0.051 (22); 4: 0.030 (4),gate distance: mean ARI (pairs)
+L20261222-07,inside_gate_k3,Access 0.093 (10); Agree 0.171 (6); Baseline 0.107 (1); Case 0.055 (1); Vision 0.009 (15),mean ARI of pairs inside each gate
+L20261222-07,highest_pairs,Q8–Q12 0.30; Q10–Q12 0.30; Q11–Q12 0.30; Q4–Q8 0.26; Q7–Q10 0.26,k = 3
+L20261222-07,median_ari_k3,0.0467,all pairs (0 = chance agreement)

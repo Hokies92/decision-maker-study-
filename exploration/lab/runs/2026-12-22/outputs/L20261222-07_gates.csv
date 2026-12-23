@@ -1,0 +1,11 @@
+gate_distance,pairs,mean_ari_k3,mean_ari_k4,reading,gate,questions
+0.0,33,0.0683,0.0711,by gate distance,,
+1.0,66,0.0695,0.0641,by gate distance,,
+2.0,46,0.0529,0.0568,by gate distance,,
+3.0,22,0.051,0.0398,by gate distance,,
+4.0,4,0.0296,0.03,by gate distance,,
+,10,0.0928,0.0943,inside one gate,Access,Q3; Q4; Q5; Q6; Q7
+,6,0.1707,0.1659,inside one gate,Agree,Q8; Q9; Q10; Q11
+,1,0.1072,0.0445,inside one gate,Baseline,Q1; Q2
+,1,0.0548,0.0507,inside one gate,Case,Q18; Q19
+,15,0.0092,0.0209,inside one gate,Vision,Q12; Q13; Q14; Q15; Q16; Q17

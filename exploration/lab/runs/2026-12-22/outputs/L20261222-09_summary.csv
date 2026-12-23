@@ -1,0 +1,12 @@
+output_id,metric,value,note
+L20261222-09,total_inertia,0.03305,subsample null mean 0.02800 (95th pct 0.03114); ratio 1.180; p 0.0080 (descriptive)
+L20261222-09,axis_shares,axis 1 0.275; axis 2 0.174; axis 3 0.140; axis 4 0.130,share of total inertia
+L20261222-09,axis1_answers,"Q4_4=3 superior — occasionally (0.238, −); Q4_4=4 superior — frequently (0.227, +); Q4_1=4 colleague in the company — frequently (0.168, +); Q4_1=1 colleague in the company — never (0.118, −); Q4_3=1 subordinate — never (0.080, −); Q4_2=1 colleague outside the company — never (0.051, −)",largest contributions to axis 1 (sign = side)
+L20261222-09,axis2_answers,"Q4_2=4 colleague outside the company — frequently (0.318, −); Q4_1=2 colleague in the company — rarely (0.177, +); Q4_2=2 colleague outside the company — rarely (0.131, +); Q4_3=4 subordinate — frequently (0.100, −); Q4_1=4 colleague in the company — frequently (0.064, −); Q4_2=1 colleague outside the company — never (0.058, +)",
+L20261222-09,axis1_groups,"United States · country (0.129, +0.155); North America · region (0.108, +0.139); Europe · region (0.106, -0.135); Vice president · bus. lev… (0.097, +0.300); Germany · country (0.093, -0.220)",largest contributions to axis 1
+L20261222-09,axis2_groups,"20,000+ employees · emplo… (0.102, +0.118); C-level · level (0.101, -0.185); 1,0000 to 4,999 employees… (0.099, -0.135); Mostly consumers, but som… (0.054, +0.117); Germany · country (0.048, -0.125)",largest contributions to axis 2
+L20261222-09,axis1_by_dimension,country 0.268; region 0.214; industry 0.107; bus. level 0.099; revenue 0.080,"sum of group contributions to axis 1, by dimension"
+L20261222-09,axis2_by_dimension,employees 0.207; sells to 0.161; industry 0.155; level 0.147; IT level 0.091,"sum of group contributions to axis 2, by dimension"
+L20261222-09,level,C-level -0.063 / -0.185; Vice president +0.183 / -0.069; Director +0.009 / +0.045; Manager -0.078 / +0.064,level groups: axis 1 / axis 2
+L20261222-09,frequent_side,Vice president · bus. lev… +0.30; Vice president · level +0.18; United States · country +0.16; North America · region +0.14,groups furthest toward 'Frequently' (axis 1 +)
+L20261222-09,seldom_side,$750 million to $999.9 mi… -0.24; Germany · country -0.22; Utilities and Telecommuni… -0.18; Manager · IT level -0.16,groups furthest toward rarely or never (axis 1 −)

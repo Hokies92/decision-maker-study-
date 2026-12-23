@@ -1,0 +1,13 @@
+output_id,metric,value,note
+L20261222-01,items,47,"ordinal items asked of all 319 (one-answer and grid), Baseline to Case (Q19_4 excluded)"
+L20261222-01,groups,quarterly to monthly 148; monthly to weekly 115; weekly 56,"D-CONTACTFREQ, non-overlapping"
+L20261222-01,weekly_less_consensus,36,items of 47 where the weekly group is less of one mind than the quarterly-to-monthly group (direction only)
+L20261222-01,monotone_down,20,items where consensus falls at each step of contact frequency (direction only)
+L20261222-01,weekly_more_at_ends,41,items of 47 where the weekly group puts more weight on the two end categories
+L20261222-01,p_below_05,Q3_1 -0.158 (p 0.016); Q3_4 -0.135 (p 0.025); Q3_5 -0.177 (p 0.005); Q12_2 -0.158 (p 0.008); Q12_3 -0.095 (p 0.035); Q12_5 -0.076 (p 0.017); Q12_6 -0.136 (p 0.001); Q12_7 -0.124 (p 0.001); Q13_5 -0.146 (p 0.002); Q17 -0.140 (p 0.004); Q18 -0.092 (p 0.043); Q19_3 -0.110 (p 0.027); Q19_5 -0.138 (p 0.001),before correction
+L20261222-01,bh_below_05,6,Q3_5 -0.177 (BH 0.039); Q12_6 -0.136 (BH 0.016); Q12_7 -0.124 (BH 0.016); Q13_5 -0.146 (BH 0.018); Q17 -0.140 (BH 0.038); Q19_5 -0.138 (BH 0.016)
+L20261222-01,expected_by_chance,2.4,items expected below p 0.05 by chance alone
+L20261222-01,by_question,Q2 0/1; Q3 4/6; Q4 3/4; Q8 5/7; Q9 1/1; Q10 0/1; Q12 8/9; Q13 8/9; Q14 1/1; Q16 1/1; Q17 1/1; Q18 1/1; Q19 3/5,weekly lower / items in the question
+L20261222-01,median_delta,-0.0606,"consensus points, across items (direction only)"
+L20261222-01,largest_drops,Q3_5 0.65→0.48; Q12_2 0.76→0.60; Q3_1 0.58→0.43; Q13_5 0.54→0.39; Q17 0.74→0.60,quarterly-to-monthly → weekly
+L20261222-01,largest_rises,Q3_3 0.57→0.63; Q8_1 0.69→0.74; Q19_6 0.64→0.67,quarterly-to-monthly → weekly

@@ -1,0 +1,196 @@
+concept_no,extent_size,intent_size,extent,intent
+1,3,14,L20; L22; L28,gate:Target; gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; gate:written; op:identity; op:inversion; op:mirror; op:rotation; op:translation; home; emerging
+2,4,13,L01; L20; L22; L28,gate:Target; gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; op:identity; op:inversion; op:mirror; op:rotation; op:translation; home; emerging
+3,6,13,L03; L05; L15; L20; L22; L28,gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; gate:written; op:identity; op:inversion; op:mirror; op:rotation; op:translation; home; emerging
+4,4,13,L20; L22; L23; L28,gate:Target; gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; gate:written; op:inversion; op:mirror; op:rotation; op:translation; home; emerging
+5,7,12,L01; L03; L05; L15; L20; L22; L28,gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; op:identity; op:inversion; op:mirror; op:rotation; op:translation; home; emerging
+6,5,12,L01; L20; L22; L23; L28,gate:Target; gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; op:inversion; op:mirror; op:rotation; op:translation; home; emerging
+7,10,12,L03; L05; L07; L11; L14; L15; L20; L22; L23; L28,gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; gate:written; op:inversion; op:mirror; op:rotation; op:translation; home; emerging
+8,5,12,L20; L22; L23; L26; L28,gate:Target; gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; gate:written; op:inversion; op:mirror; op:rotation; op:translation; home
+9,8,11,L01; L02; L03; L05; L15; L20; L22; L28,gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; op:identity; op:inversion; op:mirror; op:rotation; op:translation; emerging
+10,11,11,L01; L03; L05; L07; L11; L14; L15; L20; L22; L23; L28,gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; op:inversion; op:mirror; op:rotation; op:translation; home; emerging
+11,6,11,L01; L09; L20; L22; L23; L28,gate:Target; gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; op:inversion; op:rotation; op:translation; home; emerging
+12,6,11,L01; L20; L22; L23; L26; L28,gate:Target; gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; op:inversion; op:mirror; op:rotation; op:translation; home
+13,11,11,L03; L05; L07; L11; L13; L14; L15; L20; L22; L23; L28,gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; gate:written; op:inversion; op:mirror; op:rotation; home; emerging
+14,11,11,L03; L05; L07; L11; L14; L15; L20; L22; L23; L26; L28,gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; gate:written; op:inversion; op:mirror; op:rotation; op:translation; home
+15,12,10,L01; L02; L03; L05; L07; L11; L14; L15; L20; L22; L23; L28,gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; op:inversion; op:mirror; op:rotation; op:translation; emerging
+16,13,10,L01; L03; L05; L06; L07; L09; L11; L14; L15; L20; L22; L23; L28,gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; op:inversion; op:rotation; op:translation; home; emerging
+17,12,10,L01; L03; L05; L07; L11; L13; L14; L15; L20; L22; L23; L28,gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; op:inversion; op:mirror; op:rotation; home; emerging
+18,12,10,L01; L03; L05; L07; L11; L14; L15; L20; L22; L23; L26; L28,gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; op:inversion; op:mirror; op:rotation; op:translation; home
+19,7,10,L01; L09; L20; L22; L23; L26; L28,gate:Target; gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; op:inversion; op:rotation; op:translation; home
+20,13,10,L03; L05; L07; L11; L13; L14; L15; L20; L22; L23; L25; L26; L28,gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; gate:written; op:inversion; op:mirror; op:rotation; home
+21,14,9,L01; L02; L03; L05; L06; L07; L09; L11; L14; L15; L20; L22; L23; L28,gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; op:inversion; op:rotation; op:translation; emerging
+22,13,9,L01; L02; L03; L05; L07; L11; L13; L14; L15; L20; L22; L23; L28,gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; op:inversion; op:mirror; op:rotation; emerging
+23,13,9,L01; L02; L03; L05; L07; L11; L14; L15; L20; L22; L23; L26; L28,gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; op:inversion; op:mirror; op:rotation; op:translation
+24,14,9,L01; L03; L05; L06; L07; L09; L11; L13; L14; L15; L20; L22; L23; L28,gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; op:inversion; op:rotation; home; emerging
+25,14,9,L01; L03; L05; L06; L07; L09; L11; L14; L15; L16; L20; L22; L23; L28,gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; op:inversion; op:translation; home; emerging
+26,14,9,L01; L03; L05; L06; L07; L09; L11; L14; L15; L20; L22; L23; L26; L28,gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; op:inversion; op:rotation; op:translation; home
+27,12,9,L01; L03; L05; L07; L11; L12; L14; L15; L20; L22; L23; L28,gate:Access; gate:Agree; gate:Vision; op:inversion; op:mirror; op:rotation; op:translation; home; emerging
+28,14,9,L01; L03; L05; L07; L11; L13; L14; L15; L20; L22; L23; L25; L26; L28,gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; op:inversion; op:mirror; op:rotation; home
+29,8,9,L01; L09; L18; L20; L22; L23; L26; L28,gate:Target; gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; op:rotation; op:translation; home
+30,15,8,L01; L02; L03; L05; L06; L07; L09; L11; L13; L14; L15; L20; L22; L23; L28,gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; op:inversion; op:rotation; emerging
+31,15,8,L01; L02; L03; L05; L06; L07; L09; L11; L14; L15; L16; L20; L22; L23; L28,gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; op:inversion; op:translation; emerging
+32,15,8,L01; L02; L03; L05; L06; L07; L09; L11; L14; L15; L20; L22; L23; L26; L28,gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; op:inversion; op:rotation; op:translation
+33,13,8,L01; L02; L03; L05; L07; L11; L12; L14; L15; L20; L22; L23; L28,gate:Access; gate:Agree; gate:Vision; op:inversion; op:mirror; op:rotation; op:translation; emerging
+34,15,8,L01; L02; L03; L05; L07; L11; L13; L14; L15; L20; L22; L23; L25; L26; L28,gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; op:inversion; op:mirror; op:rotation
+35,14,8,L01; L03; L05; L06; L07; L09; L11; L12; L14; L15; L20; L22; L23; L28,gate:Access; gate:Agree; gate:Vision; op:inversion; op:rotation; op:translation; home; emerging
+36,15,8,L01; L03; L05; L06; L07; L09; L11; L13; L14; L15; L16; L20; L22; L23; L28,gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; op:inversion; home; emerging
+37,16,8,L01; L03; L05; L06; L07; L09; L11; L13; L14; L15; L20; L22; L23; L25; L26; L28,gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; op:inversion; op:rotation; home
+38,15,8,L01; L03; L05; L06; L07; L09; L11; L14; L15; L16; L20; L22; L23; L26; L28,gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; op:inversion; op:translation; home
+39,15,8,L01; L03; L05; L06; L07; L09; L11; L14; L15; L18; L20; L22; L23; L26; L28,gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; op:rotation; op:translation; home
+40,13,8,L01; L03; L05; L07; L11; L12; L13; L14; L15; L20; L22; L23; L28,gate:Access; gate:Agree; gate:Vision; op:inversion; op:mirror; op:rotation; home; emerging
+41,13,8,L01; L03; L05; L07; L11; L12; L14; L15; L20; L22; L23; L26; L28,gate:Access; gate:Agree; gate:Vision; op:inversion; op:mirror; op:rotation; op:translation; home
+42,15,8,L01; L03; L05; L07; L11; L13; L14; L15; L20; L22; L23; L25; L26; L27; L28,gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; op:inversion; op:mirror; home
+43,8,8,L01; L03; L05; L10; L15; L20; L22; L28,gate:Agree; gate:Vision; op:identity; op:inversion; op:rotation; op:translation; home; emerging
+44,15,7,L01; L02; L03; L05; L06; L07; L09; L11; L12; L14; L15; L20; L22; L23; L28,gate:Access; gate:Agree; gate:Vision; op:inversion; op:rotation; op:translation; emerging
+45,16,7,L01; L02; L03; L05; L06; L07; L09; L11; L13; L14; L15; L16; L20; L22; L23; L28,gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; op:inversion; emerging
+46,17,7,L01; L02; L03; L05; L06; L07; L09; L11; L13; L14; L15; L20; L22; L23; L25; L26; L28,gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; op:inversion; op:rotation
+47,16,7,L01; L02; L03; L05; L06; L07; L09; L11; L14; L15; L16; L20; L22; L23; L26; L28,gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; op:inversion; op:translation
+48,16,7,L01; L02; L03; L05; L06; L07; L09; L11; L14; L15; L18; L20; L22; L23; L26; L28,gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; op:rotation; op:translation
+49,14,7,L01; L02; L03; L05; L07; L11; L12; L13; L14; L15; L20; L22; L23; L28,gate:Access; gate:Agree; gate:Vision; op:inversion; op:mirror; op:rotation; emerging
+50,14,7,L01; L02; L03; L05; L07; L11; L12; L14; L15; L20; L22; L23; L26; L28,gate:Access; gate:Agree; gate:Vision; op:inversion; op:mirror; op:rotation; op:translation
+51,16,7,L01; L02; L03; L05; L07; L11; L13; L14; L15; L20; L22; L23; L25; L26; L27; L28,gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; op:inversion; op:mirror
+52,9,7,L01; L02; L03; L05; L10; L15; L20; L22; L28,gate:Agree; gate:Vision; op:identity; op:inversion; op:rotation; op:translation; emerging
+53,15,7,L01; L03; L05; L06; L07; L09; L10; L11; L12; L14; L15; L20; L22; L23; L28,gate:Agree; gate:Vision; op:inversion; op:rotation; op:translation; home; emerging
+54,15,7,L01; L03; L05; L06; L07; L09; L11; L12; L13; L14; L15; L20; L22; L23; L28,gate:Access; gate:Agree; gate:Vision; op:inversion; op:rotation; home; emerging
+55,15,7,L01; L03; L05; L06; L07; L09; L11; L12; L14; L15; L16; L20; L22; L23; L28,gate:Access; gate:Agree; gate:Vision; op:inversion; op:translation; home; emerging
+56,15,7,L01; L03; L05; L06; L07; L09; L11; L12; L14; L15; L20; L22; L23; L26; L28,gate:Access; gate:Agree; gate:Vision; op:inversion; op:rotation; op:translation; home
+57,18,7,L01; L03; L05; L06; L07; L09; L11; L13; L14; L15; L16; L20; L22; L23; L25; L26; L27; L28,gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; op:inversion; home
+58,17,7,L01; L03; L05; L06; L07; L09; L11; L13; L14; L15; L18; L20; L22; L23; L25; L26; L28,gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; op:rotation; home
+59,16,7,L01; L03; L05; L06; L07; L09; L11; L14; L15; L16; L18; L20; L22; L23; L26; L28,gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; op:translation; home
+60,13,7,L01; L03; L05; L07; L08; L11; L13; L14; L15; L20; L22; L23; L28,gate:Access; gate:Case; op:inversion; op:mirror; op:rotation; home; emerging
+61,15,7,L01; L03; L05; L07; L11; L12; L13; L14; L15; L20; L22; L23; L25; L26; L28,gate:Access; gate:Agree; gate:Vision; op:inversion; op:mirror; op:rotation; home
+62,16,6,L01; L02; L03; L05; L06; L07; L09; L10; L11; L12; L14; L15; L20; L22; L23; L28,gate:Agree; gate:Vision; op:inversion; op:rotation; op:translation; emerging
+63,16,6,L01; L02; L03; L05; L06; L07; L09; L11; L12; L13; L14; L15; L20; L22; L23; L28,gate:Access; gate:Agree; gate:Vision; op:inversion; op:rotation; emerging
+64,16,6,L01; L02; L03; L05; L06; L07; L09; L11; L12; L14; L15; L16; L20; L22; L23; L28,gate:Access; gate:Agree; gate:Vision; op:inversion; op:translation; emerging
+65,16,6,L01; L02; L03; L05; L06; L07; L09; L11; L12; L14; L15; L20; L22; L23; L26; L28,gate:Access; gate:Agree; gate:Vision; op:inversion; op:rotation; op:translation
+66,19,6,L01; L02; L03; L05; L06; L07; L09; L11; L13; L14; L15; L16; L20; L22; L23; L25; L26; L27; L28,gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; op:inversion
+67,18,6,L01; L02; L03; L05; L06; L07; L09; L11; L13; L14; L15; L18; L20; L22; L23; L25; L26; L28,gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; op:rotation
+68,17,6,L01; L02; L03; L05; L06; L07; L09; L11; L14; L15; L16; L18; L20; L22; L23; L26; L28,gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; op:translation
+69,14,6,L01; L02; L03; L05; L07; L08; L11; L13; L14; L15; L20; L22; L23; L28,gate:Access; gate:Case; op:inversion; op:mirror; op:rotation; emerging
+70,16,6,L01; L02; L03; L05; L07; L11; L12; L13; L14; L15; L20; L22; L23; L25; L26; L28,gate:Access; gate:Agree; gate:Vision; op:inversion; op:mirror; op:rotation
+71,8,6,L01; L03; L04; L05; L15; L20; L22; L28,gate:Baseline; op:identity; op:inversion; op:rotation; home; emerging
+72,15,6,L01; L03; L05; L06; L07; L08; L09; L11; L13; L14; L15; L20; L22; L23; L28,gate:Access; gate:Case; op:inversion; op:rotation; home; emerging
+73,16,6,L01; L03; L05; L06; L07; L09; L10; L11; L12; L13; L14; L15; L20; L22; L23; L28,gate:Agree; gate:Vision; op:inversion; op:rotation; home; emerging
+74,16,6,L01; L03; L05; L06; L07; L09; L10; L11; L12; L14; L15; L16; L20; L22; L23; L28,gate:Agree; gate:Vision; op:inversion; op:translation; home; emerging
+75,16,6,L01; L03; L05; L06; L07; L09; L10; L11; L12; L14; L15; L20; L22; L23; L26; L28,gate:Agree; gate:Vision; op:inversion; op:rotation; op:translation; home
+76,16,6,L01; L03; L05; L06; L07; L09; L11; L12; L13; L14; L15; L16; L20; L22; L23; L28,gate:Access; gate:Agree; gate:Vision; op:inversion; home; emerging
+77,17,6,L01; L03; L05; L06; L07; L09; L11; L12; L13; L14; L15; L20; L22; L23; L25; L26; L28,gate:Access; gate:Agree; gate:Vision; op:inversion; op:rotation; home
+78,16,6,L01; L03; L05; L06; L07; L09; L11; L12; L14; L15; L16; L20; L22; L23; L26; L28,gate:Access; gate:Agree; gate:Vision; op:inversion; op:translation; home
+79,16,6,L01; L03; L05; L06; L07; L09; L11; L12; L14; L15; L18; L20; L22; L23; L26; L28,gate:Access; gate:Agree; gate:Vision; op:rotation; op:translation; home
+80,19,6,L01; L03; L05; L06; L07; L09; L11; L13; L14; L15; L16; L18; L20; L22; L23; L25; L26; L27; L28,gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case; home
+81,14,6,L01; L03; L05; L07; L08; L11; L12; L13; L14; L15; L20; L22; L23; L28,gate:Access; op:inversion; op:mirror; op:rotation; home; emerging
+82,15,6,L01; L03; L05; L07; L08; L11; L13; L14; L15; L20; L22; L23; L25; L26; L28,gate:Access; gate:Case; op:inversion; op:mirror; op:rotation; home
+83,16,6,L01; L03; L05; L07; L11; L12; L13; L14; L15; L20; L22; L23; L25; L26; L27; L28,gate:Access; gate:Agree; gate:Vision; op:inversion; op:mirror; home
+84,9,5,L01; L02; L03; L04; L05; L15; L20; L22; L28,gate:Baseline; op:identity; op:inversion; op:rotation; emerging
+85,16,5,L01; L02; L03; L05; L06; L07; L08; L09; L11; L13; L14; L15; L20; L22; L23; L28,gate:Access; gate:Case; op:inversion; op:rotation; emerging
+86,17,5,L01; L02; L03; L05; L06; L07; L09; L10; L11; L12; L13; L14; L15; L20; L22; L23; L28,gate:Agree; gate:Vision; op:inversion; op:rotation; emerging
+87,17,5,L01; L02; L03; L05; L06; L07; L09; L10; L11; L12; L14; L15; L16; L20; L22; L23; L28,gate:Agree; gate:Vision; op:inversion; op:translation; emerging
+88,17,5,L01; L02; L03; L05; L06; L07; L09; L10; L11; L12; L14; L15; L20; L22; L23; L26; L28,gate:Agree; gate:Vision; op:inversion; op:rotation; op:translation
+89,17,5,L01; L02; L03; L05; L06; L07; L09; L11; L12; L13; L14; L15; L16; L20; L22; L23; L28,gate:Access; gate:Agree; gate:Vision; op:inversion; emerging
+90,18,5,L01; L02; L03; L05; L06; L07; L09; L11; L12; L13; L14; L15; L20; L22; L23; L25; L26; L28,gate:Access; gate:Agree; gate:Vision; op:inversion; op:rotation
+91,17,5,L01; L02; L03; L05; L06; L07; L09; L11; L12; L14; L15; L16; L20; L22; L23; L26; L28,gate:Access; gate:Agree; gate:Vision; op:inversion; op:translation
+92,17,5,L01; L02; L03; L05; L06; L07; L09; L11; L12; L14; L15; L18; L20; L22; L23; L26; L28,gate:Access; gate:Agree; gate:Vision; op:rotation; op:translation
+93,20,5,L01; L02; L03; L05; L06; L07; L09; L11; L13; L14; L15; L16; L18; L20; L22; L23; L25; L26; L27; L28,gate:Baseline; gate:Access; gate:Agree; gate:Vision; gate:Case
+94,15,5,L01; L02; L03; L05; L07; L08; L11; L12; L13; L14; L15; L20; L22; L23; L28,gate:Access; op:inversion; op:mirror; op:rotation; emerging
+95,16,5,L01; L02; L03; L05; L07; L08; L11; L13; L14; L15; L20; L22; L23; L25; L26; L28,gate:Access; gate:Case; op:inversion; op:mirror; op:rotation
+96,17,5,L01; L02; L03; L05; L07; L11; L12; L13; L14; L15; L20; L22; L23; L25; L26; L27; L28,gate:Access; gate:Agree; gate:Vision; op:inversion; op:mirror
+97,15,5,L01; L03; L04; L05; L06; L07; L09; L11; L13; L14; L15; L20; L22; L23; L28,gate:Baseline; op:inversion; op:rotation; home; emerging
+98,9,5,L01; L03; L04; L05; L10; L15; L20; L22; L28,op:identity; op:inversion; op:rotation; home; emerging
+99,16,5,L01; L03; L05; L06; L07; L08; L09; L11; L12; L13; L14; L15; L20; L22; L23; L28,gate:Access; op:inversion; op:rotation; home; emerging
+100,16,5,L01; L03; L05; L06; L07; L08; L09; L11; L13; L14; L15; L16; L20; L22; L23; L28,gate:Access; gate:Case; op:inversion; home; emerging
+101,17,5,L01; L03; L05; L06; L07; L08; L09; L11; L13; L14; L15; L20; L22; L23; L25; L26; L28,gate:Access; gate:Case; op:inversion; op:rotation; home
+102,17,5,L01; L03; L05; L06; L07; L09; L10; L11; L12; L13; L14; L15; L16; L20; L22; L23; L28,gate:Agree; gate:Vision; op:inversion; home; emerging
+103,18,5,L01; L03; L05; L06; L07; L09; L10; L11; L12; L13; L14; L15; L20; L22; L23; L25; L26; L28,gate:Agree; gate:Vision; op:inversion; op:rotation; home
+104,17,5,L01; L03; L05; L06; L07; L09; L10; L11; L12; L14; L15; L16; L20; L22; L23; L26; L28,gate:Agree; gate:Vision; op:inversion; op:translation; home
+105,17,5,L01; L03; L05; L06; L07; L09; L10; L11; L12; L14; L15; L18; L20; L22; L23; L26; L28,gate:Agree; gate:Vision; op:rotation; op:translation; home
+106,19,5,L01; L03; L05; L06; L07; L09; L11; L12; L13; L14; L15; L16; L20; L22; L23; L25; L26; L27; L28,gate:Access; gate:Agree; gate:Vision; op:inversion; home
+107,18,5,L01; L03; L05; L06; L07; L09; L11; L12; L13; L14; L15; L18; L20; L22; L23; L25; L26; L28,gate:Access; gate:Agree; gate:Vision; op:rotation; home
+108,17,5,L01; L03; L05; L06; L07; L09; L11; L12; L14; L15; L16; L18; L20; L22; L23; L26; L28,gate:Access; gate:Agree; gate:Vision; op:translation; home
+109,16,5,L01; L03; L05; L07; L08; L11; L12; L13; L14; L15; L20; L22; L23; L25; L26; L28,gate:Access; op:inversion; op:mirror; op:rotation; home
+110,16,5,L01; L03; L05; L07; L08; L11; L13; L14; L15; L20; L22; L23; L25; L26; L27; L28,gate:Access; gate:Case; op:inversion; op:mirror; home
+111,14,5,L03; L05; L07; L11; L13; L14; L15; L20; L21; L22; L23; L25; L26; L28,gate:Case; gate:written; op:inversion; op:rotation; home
+112,16,4,L01; L02; L03; L04; L05; L06; L07; L09; L11; L13; L14; L15; L20; L22; L23; L28,gate:Baseline; op:inversion; op:rotation; emerging
+113,10,4,L01; L02; L03; L04; L05; L10; L15; L20; L22; L28,op:identity; op:inversion; op:rotation; emerging
+114,17,4,L01; L02; L03; L05; L06; L07; L08; L09; L11; L12; L13; L14; L15; L20; L22; L23; L28,gate:Access; op:inversion; op:rotation; emerging
+115,17,4,L01; L02; L03; L05; L06; L07; L08; L09; L11; L13; L14; L15; L16; L20; L22; L23; L28,gate:Access; gate:Case; op:inversion; emerging
+116,18,4,L01; L02; L03; L05; L06; L07; L08; L09; L11; L13; L14; L15; L20; L22; L23; L25; L26; L28,gate:Access; gate:Case; op:inversion; op:rotation
+117,18,4,L01; L02; L03; L05; L06; L07; L09; L10; L11; L12; L13; L14; L15; L16; L20; L22; L23; L28,gate:Agree; gate:Vision; op:inversion; emerging
+118,18,4,L01; L02; L03; L05; L06; L07; L09; L10; L11; L12; L13; L14; L15; L20; L22; L23; L24; L28,gate:Vision; op:inversion; op:rotation; emerging
+119,19,4,L01; L02; L03; L05; L06; L07; L09; L10; L11; L12; L13; L14; L15; L20; L22; L23; L25; L26; L28,gate:Agree; gate:Vision; op:inversion; op:rotation
+120,18,4,L01; L02; L03; L05; L06; L07; L09; L10; L11; L12; L14; L15; L16; L20; L22; L23; L26; L28,gate:Agree; gate:Vision; op:inversion; op:translation
+121,18,4,L01; L02; L03; L05; L06; L07; L09; L10; L11; L12; L14; L15; L18; L20; L22; L23; L26; L28,gate:Agree; gate:Vision; op:rotation; op:translation
+122,20,4,L01; L02; L03; L05; L06; L07; L09; L11; L12; L13; L14; L15; L16; L20; L22; L23; L25; L26; L27; L28,gate:Access; gate:Agree; gate:Vision; op:inversion
+123,19,4,L01; L02; L03; L05; L06; L07; L09; L11; L12; L13; L14; L15; L18; L20; L22; L23; L25; L26; L28,gate:Access; gate:Agree; gate:Vision; op:rotation
+124,18,4,L01; L02; L03; L05; L06; L07; L09; L11; L12; L14; L15; L16; L18; L20; L22; L23; L26; L28,gate:Access; gate:Agree; gate:Vision; op:translation
+125,17,4,L01; L02; L03; L05; L07; L08; L11; L12; L13; L14; L15; L20; L22; L23; L25; L26; L28,gate:Access; op:inversion; op:mirror; op:rotation
+126,17,4,L01; L02; L03; L05; L07; L08; L11; L13; L14; L15; L20; L22; L23; L25; L26; L27; L28,gate:Access; gate:Case; op:inversion; op:mirror
+127,18,4,L01; L03; L04; L05; L06; L07; L08; L09; L10; L11; L12; L13; L14; L15; L20; L22; L23; L28,op:inversion; op:rotation; home; emerging
+128,16,4,L01; L03; L04; L05; L06; L07; L09; L11; L13; L14; L15; L16; L20; L22; L23; L28,gate:Baseline; op:inversion; home; emerging
+129,17,4,L01; L03; L04; L05; L06; L07; L09; L11; L13; L14; L15; L20; L22; L23; L25; L26; L28,gate:Baseline; op:inversion; op:rotation; home
+130,17,4,L01; L03; L05; L06; L07; L08; L09; L11; L12; L13; L14; L15; L16; L20; L22; L23; L28,gate:Access; op:inversion; home; emerging
+131,18,4,L01; L03; L05; L06; L07; L08; L09; L11; L12; L13; L14; L15; L20; L22; L23; L25; L26; L28,gate:Access; op:inversion; op:rotation; home
+132,19,4,L01; L03; L05; L06; L07; L08; L09; L11; L13; L14; L15; L16; L20; L22; L23; L25; L26; L27; L28,gate:Access; gate:Case; op:inversion; home
+133,18,4,L01; L03; L05; L06; L07; L08; L09; L11; L13; L14; L15; L18; L20; L22; L23; L25; L26; L28,gate:Access; gate:Case; op:rotation; home
+134,18,4,L01; L03; L05; L06; L07; L08; L09; L11; L13; L14; L15; L20; L21; L22; L23; L25; L26; L28,gate:Case; op:inversion; op:rotation; home
+135,20,4,L01; L03; L05; L06; L07; L09; L10; L11; L12; L13; L14; L15; L16; L20; L22; L23; L25; L26; L27; L28,gate:Agree; gate:Vision; op:inversion; home
+136,19,4,L01; L03; L05; L06; L07; L09; L10; L11; L12; L13; L14; L15; L18; L20; L22; L23; L25; L26; L28,gate:Agree; gate:Vision; op:rotation; home
+137,18,4,L01; L03; L05; L06; L07; L09; L10; L11; L12; L14; L15; L16; L18; L20; L22; L23; L26; L28,gate:Agree; gate:Vision; op:translation; home
+138,20,4,L01; L03; L05; L06; L07; L09; L11; L12; L13; L14; L15; L16; L18; L20; L22; L23; L25; L26; L27; L28,gate:Access; gate:Agree; gate:Vision; home
+139,17,4,L01; L03; L05; L07; L08; L11; L12; L13; L14; L15; L20; L22; L23; L25; L26; L27; L28,gate:Access; op:inversion; op:mirror; home
+140,14,4,L03; L05; L07; L11; L13; L14; L15; L19; L20; L22; L23; L25; L26; L28,gate:Case; gate:written; op:mirror; op:rotation
+141,20,3,L01; L02; L03; L04; L05; L06; L07; L08; L09; L10; L11; L12; L13; L14; L15; L20; L22; L23; L24; L28,op:inversion; op:rotation; emerging
+142,17,3,L01; L02; L03; L04; L05; L06; L07; L09; L11; L13; L14; L15; L16; L20; L22; L23; L28,gate:Baseline; op:inversion; emerging
+143,18,3,L01; L02; L03; L04; L05; L06; L07; L09; L11; L13; L14; L15; L20; L22; L23; L25; L26; L28,gate:Baseline; op:inversion; op:rotation
+144,18,3,L01; L02; L03; L05; L06; L07; L08; L09; L11; L12; L13; L14; L15; L16; L20; L22; L23; L28,gate:Access; op:inversion; emerging
+145,19,3,L01; L02; L03; L05; L06; L07; L08; L09; L11; L12; L13; L14; L15; L20; L22; L23; L25; L26; L28,gate:Access; op:inversion; op:rotation
+146,20,3,L01; L02; L03; L05; L06; L07; L08; L09; L11; L13; L14; L15; L16; L20; L22; L23; L25; L26; L27; L28,gate:Access; gate:Case; op:inversion
+147,19,3,L01; L02; L03; L05; L06; L07; L08; L09; L11; L13; L14; L15; L18; L20; L22; L23; L25; L26; L28,gate:Access; gate:Case; op:rotation
+148,19,3,L01; L02; L03; L05; L06; L07; L08; L09; L11; L13; L14; L15; L20; L21; L22; L23; L25; L26; L28,gate:Case; op:inversion; op:rotation
+149,19,3,L01; L02; L03; L05; L06; L07; L09; L10; L11; L12; L13; L14; L15; L16; L20; L22; L23; L24; L28,gate:Vision; op:inversion; emerging
+150,21,3,L01; L02; L03; L05; L06; L07; L09; L10; L11; L12; L13; L14; L15; L16; L20; L22; L23; L25; L26; L27; L28,gate:Agree; gate:Vision; op:inversion
+151,20,3,L01; L02; L03; L05; L06; L07; L09; L10; L11; L12; L13; L14; L15; L18; L20; L22; L23; L25; L26; L28,gate:Agree; gate:Vision; op:rotation
+152,20,3,L01; L02; L03; L05; L06; L07; L09; L10; L11; L12; L13; L14; L15; L20; L22; L23; L24; L25; L26; L28,gate:Vision; op:inversion; op:rotation
+153,19,3,L01; L02; L03; L05; L06; L07; L09; L10; L11; L12; L14; L15; L16; L18; L20; L22; L23; L26; L28,gate:Agree; gate:Vision; op:translation
+154,21,3,L01; L02; L03; L05; L06; L07; L09; L11; L12; L13; L14; L15; L16; L18; L20; L22; L23; L25; L26; L27; L28,gate:Access; gate:Agree; gate:Vision
+155,18,3,L01; L02; L03; L05; L07; L08; L11; L12; L13; L14; L15; L20; L22; L23; L25; L26; L27; L28,gate:Access; op:inversion; op:mirror
+156,17,3,L01; L02; L03; L05; L07; L08; L11; L13; L14; L15; L19; L20; L22; L23; L25; L26; L28,gate:Case; op:mirror; op:rotation
+157,19,3,L01; L03; L04; L05; L06; L07; L08; L09; L10; L11; L12; L13; L14; L15; L16; L20; L22; L23; L28,op:inversion; home; emerging
+158,21,3,L01; L03; L04; L05; L06; L07; L08; L09; L10; L11; L12; L13; L14; L15; L20; L21; L22; L23; L25; L26; L28,op:inversion; op:rotation; home
+159,19,3,L01; L03; L04; L05; L06; L07; L09; L11; L13; L14; L15; L16; L20; L22; L23; L25; L26; L27; L28,gate:Baseline; op:inversion; home
+160,18,3,L01; L03; L04; L05; L06; L07; L09; L11; L13; L14; L15; L18; L20; L22; L23; L25; L26; L28,gate:Baseline; op:rotation; home
+161,20,3,L01; L03; L05; L06; L07; L08; L09; L11; L12; L13; L14; L15; L16; L20; L22; L23; L25; L26; L27; L28,gate:Access; op:inversion; home
+162,19,3,L01; L03; L05; L06; L07; L08; L09; L11; L12; L13; L14; L15; L18; L20; L22; L23; L25; L26; L28,gate:Access; op:rotation; home
+163,20,3,L01; L03; L05; L06; L07; L08; L09; L11; L13; L14; L15; L16; L18; L20; L22; L23; L25; L26; L27; L28,gate:Access; gate:Case; home
+164,20,3,L01; L03; L05; L06; L07; L08; L09; L11; L13; L14; L15; L16; L20; L21; L22; L23; L25; L26; L27; L28,gate:Case; op:inversion; home
+165,19,3,L01; L03; L05; L06; L07; L08; L09; L11; L13; L14; L15; L18; L20; L21; L22; L23; L25; L26; L28,gate:Case; op:rotation; home
+166,21,3,L01; L03; L05; L06; L07; L09; L10; L11; L12; L13; L14; L15; L16; L18; L20; L22; L23; L25; L26; L27; L28,gate:Agree; gate:Vision; home
+167,15,3,L03; L05; L07; L11; L13; L14; L15; L19; L20; L21; L22; L23; L25; L26; L28,gate:Case; gate:written; op:rotation
+168,21,2,L01; L02; L03; L04; L05; L06; L07; L08; L09; L10; L11; L12; L13; L14; L15; L16; L20; L22; L23; L24; L28,op:inversion; emerging
+169,23,2,L01; L02; L03; L04; L05; L06; L07; L08; L09; L10; L11; L12; L13; L14; L15; L20; L21; L22; L23; L24; L25; L26; L28,op:inversion; op:rotation
+170,20,2,L01; L02; L03; L04; L05; L06; L07; L09; L11; L13; L14; L15; L16; L20; L22; L23; L25; L26; L27; L28,gate:Baseline; op:inversion
+171,19,2,L01; L02; L03; L04; L05; L06; L07; L09; L11; L13; L14; L15; L18; L20; L22; L23; L25; L26; L28,gate:Baseline; op:rotation
+172,21,2,L01; L02; L03; L05; L06; L07; L08; L09; L11; L12; L13; L14; L15; L16; L20; L22; L23; L25; L26; L27; L28,gate:Access; op:inversion
+173,20,2,L01; L02; L03; L05; L06; L07; L08; L09; L11; L12; L13; L14; L15; L18; L20; L22; L23; L25; L26; L28,gate:Access; op:rotation
+174,21,2,L01; L02; L03; L05; L06; L07; L08; L09; L11; L13; L14; L15; L16; L18; L20; L22; L23; L25; L26; L27; L28,gate:Access; gate:Case
+175,21,2,L01; L02; L03; L05; L06; L07; L08; L09; L11; L13; L14; L15; L16; L20; L21; L22; L23; L25; L26; L27; L28,gate:Case; op:inversion
+176,21,2,L01; L02; L03; L05; L06; L07; L08; L09; L11; L13; L14; L15; L18; L19; L20; L21; L22; L23; L25; L26; L28,gate:Case; op:rotation
+177,22,2,L01; L02; L03; L05; L06; L07; L09; L10; L11; L12; L13; L14; L15; L16; L18; L20; L22; L23; L25; L26; L27; L28,gate:Agree; gate:Vision
+178,22,2,L01; L02; L03; L05; L06; L07; L09; L10; L11; L12; L13; L14; L15; L16; L20; L22; L23; L24; L25; L26; L27; L28,gate:Vision; op:inversion
+179,21,2,L01; L02; L03; L05; L06; L07; L09; L10; L11; L12; L13; L14; L15; L18; L20; L22; L23; L24; L25; L26; L28,gate:Vision; op:rotation
+180,18,2,L01; L02; L03; L05; L07; L08; L11; L12; L13; L14; L15; L19; L20; L22; L23; L25; L26; L28,op:mirror; op:rotation
+181,18,2,L01; L02; L03; L05; L07; L08; L11; L13; L14; L15; L19; L20; L22; L23; L25; L26; L27; L28,gate:Case; op:mirror
+182,23,2,L01; L03; L04; L05; L06; L07; L08; L09; L10; L11; L12; L13; L14; L15; L16; L20; L21; L22; L23; L25; L26; L27; L28,op:inversion; home
+183,22,2,L01; L03; L04; L05; L06; L07; L08; L09; L10; L11; L12; L13; L14; L15; L18; L20; L21; L22; L23; L25; L26; L28,op:rotation; home
+184,20,2,L01; L03; L04; L05; L06; L07; L09; L11; L13; L14; L15; L16; L18; L20; L22; L23; L25; L26; L27; L28,gate:Baseline; home
+185,21,2,L01; L03; L05; L06; L07; L08; L09; L11; L12; L13; L14; L15; L16; L18; L20; L22; L23; L25; L26; L27; L28,gate:Access; home
+186,21,2,L01; L03; L05; L06; L07; L08; L09; L11; L13; L14; L15; L16; L18; L20; L21; L22; L23; L25; L26; L27; L28,gate:Case; home
+187,25,1,L01; L02; L03; L04; L05; L06; L07; L08; L09; L10; L11; L12; L13; L14; L15; L16; L20; L21; L22; L23; L24; L25; L26; L27; L28,op:inversion
+188,25,1,L01; L02; L03; L04; L05; L06; L07; L08; L09; L10; L11; L12; L13; L14; L15; L18; L19; L20; L21; L22; L23; L24; L25; L26; L28,op:rotation
+189,21,1,L01; L02; L03; L04; L05; L06; L07; L09; L11; L13; L14; L15; L16; L18; L20; L22; L23; L25; L26; L27; L28,gate:Baseline
+190,22,1,L01; L02; L03; L05; L06; L07; L08; L09; L11; L12; L13; L14; L15; L16; L18; L20; L22; L23; L25; L26; L27; L28,gate:Access
+191,23,1,L01; L02; L03; L05; L06; L07; L08; L09; L11; L13; L14; L15; L16; L18; L19; L20; L21; L22; L23; L25; L26; L27; L28,gate:Case
+192,23,1,L01; L02; L03; L05; L06; L07; L09; L10; L11; L12; L13; L14; L15; L16; L18; L20; L22; L23; L24; L25; L26; L27; L28,gate:Vision
+193,19,1,L01; L02; L03; L05; L07; L08; L11; L12; L13; L14; L15; L19; L20; L22; L23; L25; L26; L27; L28,op:mirror
+194,24,1,L01; L03; L04; L05; L06; L07; L08; L09; L10; L11; L12; L13; L14; L15; L16; L18; L20; L21; L22; L23; L25; L26; L27; L28,home
+195,28,0,L01; L02; L03; L04; L05; L06; L07; L08; L09; L10; L11; L12; L13; L14; L15; L16; L17; L18; L19; L20; L21; L22; L23; L24; L25; L26; L27; L28,

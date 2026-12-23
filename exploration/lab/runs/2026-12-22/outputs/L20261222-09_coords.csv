@@ -1,0 +1,56 @@
+kind,id,label,dimension,n,dim1,dim2,contrib1,contrib2,item_label_VERBATIM,answer,combo_id
+group,C-FUNCTION-ITDM,ITDM (Function (IT vs business)),D-FUNCTION,160.0,-0.0566,0.0264,0.0183,0.0063,,,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+group,C-FUNCTION-BDM,BDM (Function (IT vs business)),D-FUNCTION,159.0,0.0564,-0.0326,0.018,0.0095,,,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+group,C-LEVEL-IT-C-LEVEL,C-level (Level — IT decision-makers),D-LEVEL-IT,34.0,-0.0367,-0.1475,0.0016,0.0418,,,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+group,C-LEVEL-IT-DIRECTOR,Director (Level — IT decision-makers),D-LEVEL-IT,70.0,0.0112,0.0367,0.0003,0.0053,,,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+group,C-LEVEL-IT-MANAGER,Manager (Level — IT decision-makers),D-LEVEL-IT,44.0,-0.1649,0.1328,0.0427,0.0438,,,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+group,C-LEVEL-BUS-VICE-PRESIDENT,Vice president (Level — business decision-makers),D-LEVEL-BUS,30.0,0.3005,-0.124,0.0966,0.026,,,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+group,C-LEVEL-BUS-DIRECTOR,Director (Level — business decision-makers),D-LEVEL-BUS,81.0,0.0062,0.053,0.0001,0.0129,,,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+group,C-LEVEL-BUS-MANAGER,Manager (Level — business decision-makers),D-LEVEL-BUS,30.0,0.0489,-0.0376,0.0026,0.0024,,,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+group,C-LEVEL-C-LEVEL,C-level (Level — combined),D-LEVEL,52.0,-0.0627,-0.1854,0.0073,0.1009,,,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+group,C-LEVEL-VICE-PRESIDENT,Vice president (Level — combined),D-LEVEL,42.0,0.1828,-0.069,0.0501,0.0113,,,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+group,C-LEVEL-DIRECTOR,Director (Level — combined),D-LEVEL,151.0,0.0085,0.0455,0.0004,0.0176,,,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+group,C-LEVEL-MANAGER,Manager (Level — combined),D-LEVEL,74.0,-0.0782,0.0637,0.0161,0.0169,,,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+group,C-REVENUE-750-MILLION-TO-999-9-MILLION,$750 million to $999.9 million (Company revenue),D-REVENUE,31.0,-0.2365,-0.1577,0.0618,0.0435,,,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+group,C-REVENUE-1-BILLION-TO-4-9-BILLION,$1 billion to $4.9 billion (Company revenue),D-REVENUE,79.0,-0.0485,-0.0182,0.0066,0.0015,,,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+group,C-REVENUE-5-BILLION-TO-9-9-BILLION,$5 billion to $9.9 billion (Company revenue),D-REVENUE,37.0,0.0489,0.0173,0.0032,0.0006,,,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+group,C-REVENUE-10-BILLION-OR-GREATER,$10 billion or greater (Company revenue),D-REVENUE,117.0,0.0445,0.079,0.0083,0.0412,,,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+group,C-EMPLOYEES-1-0000-TO-4-999-EMPLOYEES,"1,0000 to 4,999 employees (Company employees)",D-EMPLOYEES,96.0,0.0009,-0.135,0.0,0.0987,,,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+group,C-EMPLOYEES-5-000-TO-19-999-EMPLOYEES,"5,000 to 19,999 employees (Company employees)",D-EMPLOYEES,94.0,-0.0406,-0.035,0.0055,0.0065,,,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+group,C-EMPLOYEES-20-000-EMPLOYEES,"20,000+ employees (Company employees)",D-EMPLOYEES,129.0,0.0282,0.1185,0.0037,0.1022,,,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+group,C-COUNTRY-FRANCE,France (Headquarters country),D-COUNTRY,54.0,-0.1512,0.0979,0.044,0.0292,,,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+group,C-COUNTRY-GERMANY,Germany (Headquarters country),D-COUNTRY,54.0,-0.2203,-0.125,0.0934,0.0476,,,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+group,C-COUNTRY-UNITED-KINGDOM,United Kingdom (Headquarters country),D-COUNTRY,54.0,-0.0343,-0.0118,0.0023,0.0004,,,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+group,C-COUNTRY-UNITED-STATES,United States (Headquarters country),D-COUNTRY,150.0,0.1552,-0.0054,0.1287,0.0002,,,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+group,C-REGION-NORTH-AMERICA,North America (Headquarters region),D-REGION,157.0,0.139,0.0072,0.1082,0.0005,,,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+group,C-REGION-EUROPE,Europe (Headquarters region),D-REGION,162.0,-0.1353,-0.0129,0.1057,0.0015,,,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+group,C-CONTACTFREQ-BETWEEN-ONCE-A-QUARTER-OR-ON,Between once a quarter or once a month (Frequency of contact with salespeople),D-CONTACTFREQ,148.0,0.021,0.0269,0.0023,0.006,,,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+group,C-CONTACTFREQ-BETWEEN-ONCE-A-MONTH-AND-ONC,Between once a month and once a week (Frequency of contact with salespeople),D-CONTACTFREQ,115.0,-0.0432,-0.0369,0.0076,0.0088,,,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+group,C-CONTACTFREQ-ONCE-A-WEEK-OR-MORE-OFTEN,Once a week or more often (Frequency of contact with salespeople),D-CONTACTFREQ,56.0,0.0315,-0.0123,0.002,0.0005,,,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+group,C-SELLSTO-EXCLUSIVELY-CONSUMERS,Exclusively consumers (Company's own customers (B2B/B2C)),D-SELLSTO,28.0,-0.0139,-0.1618,0.0002,0.0414,,,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+group,C-SELLSTO-MOSTLY-CONSUMERS-BUT-SOME-BU,"Mostly consumers, but some businesses (Company's own customers (B2B/B2C))",D-SELLSTO,71.0,0.0393,0.1166,0.0039,0.0545,,,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+group,C-SELLSTO-CONSUMERS-AND-BUSINESSES-ROU,Consumers and businesses roughly equally (Company's own customers (B2B/B2C)),D-SELLSTO,112.0,-0.0399,-0.0778,0.0064,0.0383,,,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+group,C-SELLSTO-MOSTLY-BUSINESSES,Mostly businesses (Company's own customers (B2B/B2C)),D-SELLSTO,64.0,0.1064,-0.0087,0.0258,0.0003,,,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+group,C-SELLSTO-EXCLUSIVELY-BUSINESSES,Exclusively businesses (Company's own customers (B2B/B2C)),D-SELLSTO,44.0,-0.1097,0.1037,0.0189,0.0267,,,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+group,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade (Industry — 7 groups),D-INDUSTRY7,33.0,0.0627,-0.1578,0.0046,0.0464,,,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+group,C-INDUSTRY7-SERVICES,Services (Industry — 7 groups),D-INDUSTRY7,60.0,-0.0776,0.0955,0.0129,0.0309,,,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+group,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications (Industry — 7 groups),D-INDUSTRY7,29.0,-0.1752,0.0943,0.0317,0.0145,,,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+group,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance (Industry — 7 groups),D-INDUSTRY7,60.0,0.1368,0.0829,0.0401,0.0233,,,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+group,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector (Industry — 7 groups),D-INDUSTRY7,26.0,0.1198,-0.1613,0.0133,0.0382,,,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+group,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech (Industry — 7 groups),D-INDUSTRY7,97.0,-0.0372,-0.018,0.0048,0.0018,,,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+answer,Q4_1=1,Q4_1 colleague in the company — never,,,-0.5748,-0.2773,0.1178,0.0434,Referral from a colleague in the company,never,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+answer,Q4_1=2,Q4_1 colleague in the company — rarely,,,-0.1094,0.1927,0.0361,0.1771,Referral from a colleague in the company,rarely,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+answer,Q4_1=3,Q4_1 colleague in the company — occasionally,,,-0.0373,0.0048,0.0228,0.0006,Referral from a colleague in the company,occasionally,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+answer,Q4_1=4,Q4_1 colleague in the company — frequently,,,0.1471,-0.0719,0.1683,0.0637,Referral from a colleague in the company,frequently,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+answer,Q4_2=1,Q4_2 colleague outside the company — never,,,-0.2871,0.2414,0.0514,0.0576,Referral from a colleague outside of the company,never,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+answer,Q4_2=2,Q4_2 colleague outside the company — rarely,,,-0.0263,0.1086,0.0048,0.1309,Referral from a colleague outside of the company,rarely,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+answer,Q4_2=3,Q4_2 colleague outside the company — occasionally,,,0.0335,-0.0029,0.0181,0.0002,Referral from a colleague outside of the company,occasionally,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+answer,Q4_2=4,Q4_2 colleague outside the company — frequently,,,-0.0473,-0.2321,0.0083,0.3177,Referral from a colleague outside of the company,frequently,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+answer,Q4_3=1,Q4_3 subordinate — never,,,-0.3187,0.1644,0.0797,0.0336,Referral from a subordinate,never,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+answer,Q4_3=2,Q4_3 subordinate — rarely,,,-0.0063,0.01,0.0002,0.0008,Referral from a subordinate,rarely,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+answer,Q4_3=3,Q4_3 subordinate — occasionally,,,0.0265,0.0249,0.0113,0.0159,Referral from a subordinate,occasionally,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+answer,Q4_3=4,Q4_3 subordinate — frequently,,,-0.027,-0.1079,0.0039,0.0996,Referral from a subordinate,frequently,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+answer,Q4_4=1,Q4_4 superior — never,,,-0.2307,-0.0783,0.0095,0.0017,Referral from a superior,never,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+answer,Q4_4=2,Q4_4 superior — rarely,,,0.0372,0.0361,0.0025,0.0037,Referral from a superior,rarely,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+answer,Q4_4=3,Q4_4 superior — occasionally,,,-0.1375,-0.0387,0.2385,0.03,Referral from a superior,occasionally,CM01:Q4_1+Q4_2+Q4_3+Q4_4
+answer,Q4_4=4,Q4_4 superior — frequently,,,0.1327,0.034,0.2267,0.0235,Referral from a superior,frequently,CM01:Q4_1+Q4_2+Q4_3+Q4_4

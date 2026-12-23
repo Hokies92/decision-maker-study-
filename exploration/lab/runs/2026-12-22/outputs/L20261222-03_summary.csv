@@ -1,0 +1,11 @@
+output_id,metric,value,note
+L20261222-03,all_319,presented to 0.596; shown the product 0.257; helped 0.147,"Q14 classes (lexicon L12, L14)"
+L20261222-03,employees,"1,0000 to 4,999 employees 0.59/0.28/0.12; 5,000 to 19,999 employees 0.62/0.24/0.14; 20,000+ employees 0.58/0.25/0.17","presented to / shown the product / helped, smallest → largest"
+L20261222-03,revenue,$750 million to $999.9 mill… 0.58/0.26/0.16; $1 billion to $4.9 billion 0.65/0.22/0.14; $5 billion to $9.9 billion 0.54/0.22/0.24; $10 billion or greater 0.58/0.29/0.13,"presented to / shown the product / helped, the four bands with n >= 25, low → high"
+L20261222-03,test_employees_classes,"chi2 1.28, df 4, p 0.865 (BH 0.865); V 0.045; detectable w 0.193",IS04 on the three classes
+L20261222-03,test_revenue_classes,"not reported (min expected 4.7 < 5, R15)",IS04 on the three classes
+L20261222-03,test_employees_options,"not reported (min expected 4.1 < 5, R15)",IS04 on the five options
+L20261222-03,test_revenue_options,"not reported (min expected 1.5 < 5, R15)",IS04 on the five options
+L20261222-03,presented_range_employees,0.581–0.617,across the three size bands
+L20261222-03,helped_range_revenue,0.128–0.243,across the four revenue bands with n >= 25
+L20261222-03,shown_only,Less than $50 million (n 8) 0.88/0.12; $50 million to $99.9 million (n 8) 0.75/0.00; $100 million to $499.9 million (n 15) 0.67/0.13; $500 million to $749.9 million (n 24) 0.42/0.17,"below 25: shown, not compared (R05)"
