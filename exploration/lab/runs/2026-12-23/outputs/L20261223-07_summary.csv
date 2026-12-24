@@ -1,0 +1,10 @@
+output_id,metric,value,note
+L20261223-07,answers,best (Q24) 110; worst (Q25) 80,answers coded L25; respondents with both: 64
+L20261223-07,no_behaviour_code,best 0; worst 0,"L25 answers that carry no behaviour code (the person named, nothing said of them)"
+L20261223-07,network_best,nodes 26; edges 73; density 0.225,behaviour codes co-occurring in Q24 L25 answers
+L20261223-07,network_worst,nodes 22; edges 36; density 0.156,behaviour codes co-occurring in Q25 L25 answers
+L20261223-07,edge_overlap,0.1596,Jaccard of the two edge sets; null mean 0.2170; p (lower than chance) 0.0180
+L20261223-07,top_best,B-KNOWS-BUSINESS 34; B-RELATIONSHIP 22; B-ACCESS-TO-RESOURCES 17; B-RESPONSIVE 16; B-PRODUCT-EXPERTISE 15,answers
+L20261223-07,top_worst,B-CUSTOMER-FIRST 26 (26 negative); B-KNOWS-BUSINESS 16 (16 negative); B-COMMITTED 14 (14 negative); B-COMPETENT 11 (11 negative); B-FIT 6 (6 negative),answers (negative polarity: the behaviour named as missing or failed)
+L20261223-07,beyond_bh,3,B-CUSTOMER-FIRST 0.05/0.33 (BH 0.014); B-ACCESS-TO-RESOURCES 0.15/0.03 (BH 0.047); B-RELATIONSHIP 0.20/0.04 (BH 0.014)
+L20261223-07,p_below_05,5,B-CUSTOMER-FIRST -0.28 (p 0.001); B-RESPECT -0.06 (p 0.029); B-RESPONSIVE +0.10 (p 0.028); B-ACCESS-TO-RESOURCES +0.13 (p 0.005); B-RELATIONSHIP +0.16 (p 0.001)

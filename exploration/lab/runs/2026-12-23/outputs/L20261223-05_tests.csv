@@ -1,0 +1,7 @@
+line,line_name,reading,groups,n,chi2,df,p,min_expected,expected_ok,cramers_v,detectable_w,combo_id,p_bh
+D-EMPLOYEES,Company employees,a_four_options,3,319,4.5002,6,0.609309,3.83,False,0.084,0.2067,IS04:Q20_PurchaseLimit,
+D-EMPLOYEES,Company employees,b_three_substantive,3,306,3.8928,4,0.42071,6.69,True,0.0798,0.1975,IS04:Q20_PurchaseLimit,0.631065
+D-EMPLOYEES,Company employees,c_limit_or_not,3,306,1.8032,2,0.405915,42.17,True,0.0768,0.1774,IS04:Q20_PurchaseLimit,0.631065
+D-REVENUE,Company revenue,a_four_options,4,264,5.5829,9,0.78083,1.41,False,0.084,0.2435,IS04:Q20_PurchaseLimit,
+D-REVENUE,Company revenue,b_three_substantive,4,252,4.8547,6,0.562582,2.07,False,0.0981,0.2325,IS04:Q20_PurchaseLimit,
+D-REVENUE,Company revenue,c_limit_or_not,4,252,1.3629,3,0.714245,12.54,True,0.0735,0.208,IS04:Q20_PurchaseLimit,0.714245

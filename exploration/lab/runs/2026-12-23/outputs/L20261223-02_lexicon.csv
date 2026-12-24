@@ -1,0 +1,29 @@
+entry_id,concept,vendor_term,gate_group,resp_best,resp_worst,resp_differentiator,answers_best,answers_worst,answers_differentiator,share_best,share_worst,share_differentiator,worst_case_se,separated,class_INFERRED,pt85_belief,combo_id
+L01,Who the right people are,ideal customer profile; persona; target account,Target,0,0,0,0,0,0,0.0,0.0,0.0,0.0,False,rare,False,MK02:CODE:lexicon
+L02,Message fit,messaging; personalization; relevance,Target,0,1,4,0,1,4,0.0,0.0072,0.0138,0.0072,False,rare,False,MK02:CODE:lexicon
+L03,What makes a vendor worth it,value proposition; differentiation,Baseline,0,0,289,0,0,289,0.0,0.0,1.0,0.0,False,rare,False,MK02:CODE:lexicon
+L04,Spending concentrates with strategic vendors,share of wallet; account expansion,Baseline,0,0,0,0,0,0,0.0,0.0,0.0,0.0,False,rare,False,MK02:CODE:lexicon
+L05,Being contacted,prospecting; outbound; cadence; touches,Access,1,3,1,1,3,1,0.0062,0.0217,0.0035,0.0186,False,rare,False,MK02:CODE:lexicon
+L06,Being screened,getting past the gatekeeper,Access,0,0,0,0,0,0,0.0,0.0,0.0,0.0,False,rare,False,MK02:CODE:lexicon
+L07,Introductions,warm intro; referral,Access,0,0,0,0,0,0,0.0,0.0,0.0,0.0,False,rare,False,MK02:CODE:lexicon
+L08,The moment of need,intent signal; in-market; buying window,Access,2,0,2,2,0,2,0.0125,0.0,0.0069,0.0088,False,rare,False,MK02:CODE:lexicon
+L09,Meeting granted,meeting set; appointment booked; qualified lead,Access,0,0,0,0,0,0,0.0,0.0,0.0,0.0,False,rare,False,MK02:CODE:lexicon
+L10,The first meeting,discovery call; first call,Agree,1,1,1,1,1,1,0.0062,0.0072,0.0035,0.0135,False,rare,False,MK02:CODE:lexicon
+L11,Preparation,account research; call prep,Agree,10,5,15,10,5,15,0.0625,0.0362,0.0519,0.035,False,critical (both),False,MK02:CODE:lexicon
+L12,Being presented to,pitch; demo; presentation,Agree,2,9,17,2,10,17,0.0125,0.0652,0.0588,0.0298,False,critical (both),False,MK02:CODE:lexicon
+L13,Being taught something,insight selling; thought leadership,Agree,5,0,3,5,0,3,0.0312,0.0,0.0104,0.0138,True,satisfier,False,MK02:CODE:lexicon
+L14,Being helped,consultative selling; partnership,Agree,12,2,17,12,2,17,0.075,0.0145,0.0588,0.031,False,critical (both),False,MK02:CODE:lexicon
+L15,Seeing the path to value,solution; value proposition; vision selling,Vision,12,0,24,12,0,24,0.075,0.0,0.083,0.0208,True,satisfier,False,MK02:CODE:lexicon
+L16,Vendor material,collateral; content; enablement assets,Vision,1,0,1,1,0,1,0.0062,0.0,0.0035,0.0062,False,rare,False,MK02:CODE:lexicon
+L17,Carrying the idea inside the company,champion; internal advocate; multithreading,Vision,1,0,3,1,0,3,0.0062,0.0,0.0104,0.0062,False,rare,False,MK02:CODE:lexicon
+L18,The agreement network widens,buying committee; stakeholder mapping,Vision,0,1,0,0,1,0,0.0,0.0072,0.0,0.0072,False,rare,True,MK02:CODE:lexicon
+L19,Who will carry it out,implementation handoff; onboarding,Vision,4,0,3,4,0,3,0.025,0.0,0.0104,0.0123,True,rare,True,MK02:CODE:lexicon
+L20,Building the case,business case; ROI calculator; value engineering,Case,5,1,10,5,1,10,0.0312,0.0072,0.0346,0.021,False,critical (both),False,MK02:CODE:lexicon
+L21,Risk,objection handling; risk mitigation,Case,1,2,3,1,2,3,0.0062,0.0145,0.0104,0.0164,False,rare,True,MK02:CODE:lexicon
+L22,Authority,economic buyer; signing authority,Case,0,1,0,0,1,0,0.0,0.0072,0.0,0.0072,False,rare,False,MK02:CODE:lexicon
+L23,Not yes,stalled; no decision; closed-lost,Not yes,0,0,0,0,0,0,0.0,0.0,0.0,0.0,False,rare,False,MK02:CODE:lexicon
+L24,Another vendor earned the yes,lost to competitor,Not yes,0,0,0,0,0,0,0.0,0.0,0.0,0.0,False,rare,False,MK02:CODE:lexicon
+L25,Who carries the relationship,account manager; customer success,Relationship,114,82,14,116,82,14,0.7125,0.5942,0.0484,0.0776,False,critical (both),True,MK02:CODE:lexicon
+L26,Judging sales teams,win/loss analysis; sales effectiveness,Relationship,0,0,0,0,0,0,0.0,0.0,0.0,0.0,False,rare,True,MK02:CODE:lexicon
+L27,Selling inside the vendor on the customer's behalf,internal advocacy; account orchestration; mobilising resources; deal desk,Vision,11,4,2,11,4,2,0.0688,0.029,0.0069,0.0343,False,critical (both),True,MK02:CODE:lexicon
+L28,Being condescended to,educating the customer; challenging the customer; thought leadership,Agree,0,8,1,0,9,1,0.0,0.058,0.0035,0.0199,True,dissatisfier,False,MK02:CODE:lexicon

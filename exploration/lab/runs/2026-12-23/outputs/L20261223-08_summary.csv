@@ -1,0 +1,14 @@
+output_id,metric,value,note
+L20261223-08,pairs,171,19 questions Q1–Q19; 39 groups
+L20261223-08,median_r,0.2273,range -0.086 to 0.569
+L20261223-08,p_below_05,110,of 171 (8.6 expected by chance)
+L20261223-08,bh_below_05,97,of 171 pairs: distances alike beyond chance after BH
+L20261223-08,unweighted_bh_below_05,147,robustness without the √base weighting: median r 0.3925; beyond BH in both readings 97; flat types (ARI < 0.1) among unweighted beyond BH 102
+L20261223-08,alike_distances_flat_types,58,"of the 97 pairs beyond BH, partitions agree barely (ARI k = 3 < 0.1, 2026-12-22)"
+L20261223-08,spearman_r_vs_ari,0.4911,"across the 171 pairs, Mantel r against yesterday's ARI (descriptive)"
+L20261223-08,same_vs_different_gate,0.2360 vs 0.2255,"mean Mantel r; difference +0.0105; gate-label permutation p 0.3290 (9,999 draws)"
+L20261223-08,by_distance,0: 0.236; 1: 0.226; 2: 0.204; 3: 0.261; 4: 0.274,mean Mantel r by gate distance (0 = same gate)
+L20261223-08,highest_pairs,Q3×Q5 0.569 (ARI 0.257); Q3×Q8 0.535 (ARI 0.197); Q9×Q16 0.520 (ARI 0.005); Q3×Q4 0.502 (ARI 0.084); Q3×Q13 0.492 (ARI 0.110),
+L20261223-08,lowest_pairs,Q13×Q14 -0.086; Q15×Q17 -0.077; Q14×Q16 -0.051,
+L20261223-08,most_connected_questions,Q3 0.343; Q12 0.309; Q8 0.287; Q6 0.284,mean Mantel r with the other 18
+L20261223-08,least_connected_questions,Q14 0.056; Q17 0.121; Q15 0.152; Q16 0.172,mean Mantel r with the other 18
