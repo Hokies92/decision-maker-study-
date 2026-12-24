@@ -1,0 +1,18 @@
+layer,code,Q12_Other,Q13_Other,Q15_Other,Q18_Other,Q19_Other,total,label,combo_id
+attribution,A-OWN,0,0,4,0,0,4,A-OWN,QL01:CODE:attribution
+attribution,A-PRODUCT,0,0,5,0,1,6,A-PRODUCT,QL01:CODE:attribution
+attribution,A-SALESPERSON,0,4,2,0,0,6,A-SALESPERSON,QL01:CODE:attribution
+attribution,A-VENDOR,4,0,3,1,5,13,A-VENDOR,QL01:CODE:attribution
+lexicon,L02,1,0,0,0,0,1,Message fit,QL01:CODE:lexicon
+lexicon,L08,0,1,0,0,0,1,The moment of need,QL01:CODE:lexicon
+lexicon,L11,0,1,0,0,0,1,Preparation,QL01:CODE:lexicon
+lexicon,L12,0,1,0,0,0,1,Being presented to,QL01:CODE:lexicon
+lexicon,L15,0,0,2,0,3,5,Seeing the path to value,QL01:CODE:lexicon
+lexicon,L16,4,0,0,0,1,5,Vendor material,QL01:CODE:lexicon
+lexicon,L19,0,0,0,0,1,1,Who will carry it out,QL01:CODE:lexicon
+lexicon,L20,0,0,4,1,3,8,Building the case,QL01:CODE:lexicon
+lexicon,L21,0,0,2,0,0,2,Risk,QL01:CODE:lexicon
+lexicon,L22,0,0,3,0,0,3,Authority,QL01:CODE:lexicon
+lexicon,L23,0,0,14,0,0,14,Not yes,QL01:CODE:lexicon
+valence,V-NEG,3,0,10,0,0,13,V-NEG,QL01:CODE:valence
+valence,V-NEUTRAL,1,4,4,1,6,16,V-NEUTRAL,QL01:CODE:valence

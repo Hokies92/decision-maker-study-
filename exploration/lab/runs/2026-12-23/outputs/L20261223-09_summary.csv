@@ -1,0 +1,15 @@
+output_id,metric,value,note
+L20261223-09,total_inertia,0.04411,subsample null mean 0.02799 (95th pct 0.03171); ratio 1.576; p 0.0010 (descriptive)
+L20261223-09,axis_shares,axis 1 0.432; axis 2 0.272; axis 3 0.103; axis 4 0.058,share of total inertia
+L20261223-09,inertia_by_question,Q9 0.318; Q10 0.322; Q16 0.359,share of total inertia carried by each question's four columns
+L20261223-09,frequently_positions,"Q9 (+0.260, -0.012); Q10 (+0.329, +0.024); Q16 (+0.225, +0.085)",'Frequently' of each question on axes 1 / 2
+L20261223-09,axis1_answers,"Q16=4 (0.226, +); Q10=4 (0.221, +); Q9=4 (0.194, +); Q9=2 (0.117, −); Q16=2 (0.090, −)",largest contributions to axis 1
+L20261223-09,axis2_answers,"Q10=1 (0.286, −); Q9=1 (0.269, −); Q16=1 (0.269, −); Q16=4 (0.051, +); Q9=3 (0.035, +)",largest contributions to axis 2
+L20261223-09,axis1_by_dimension,country 0.478; level 0.130; region 0.083; IT level 0.079; industry 0.059,"sum of group contributions to axis 1, by dimension"
+L20261223-09,axis2_by_dimension,industry 0.265; IT level 0.175; level 0.149; sells to 0.141; revenue 0.092,"sum of group contributions to axis 2, by dimension"
+L20261223-09,frequent_side,France · country +0.64; Utilities and Telecommuni… +0.26; Manager · IT level +0.25; Manager · level +0.22,axis 1 +
+L20261223-09,seldom_side,Vice president · level -0.29; United Kingdom · country -0.27; Vice president · bus. lev… -0.27; Public Sector · industry -0.21,axis 1 −
+L20261223-09,axis2_top,C-level · IT level +0.17; Manager · bus. level +0.15; Director · bus. level +0.12,axis 2 + (toward Q16 'Frequently')
+L20261223-09,level_frequently,All Respondents: 0.16/0.12/0.25; Manager: 0.26/0.16/0.30; Director: 0.13/0.09/0.28; Vice president: 0.10/0.05/0.12; C-level: 0.19/0.19/0.21,share answering 'Frequently' on Q9 / Q10 / Q16 (added after the first run: a descriptive read-out of the table already mapped; no number of the map changed)
+L20261223-09,level_axis1,C-level +0.068; Vice president -0.292; Director -0.052; Manager +0.215,combined level groups on axis 1
+L20261223-09,axis2_bottom,Utilities and Telecommuni… -0.53; Exclusively consumers · s… -0.40; Manager · IT level -0.32,axis 2 −

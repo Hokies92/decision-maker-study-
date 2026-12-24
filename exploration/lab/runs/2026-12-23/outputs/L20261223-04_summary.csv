@@ -1,0 +1,9 @@
+output_id,metric,value,note
+L20261223-04,answers,52,Q12_Other 11; Q13_Other 13; Q15_Other 15; Q18_Other 1; Q19_Other 12
+L20261223-04,codable,29,Q12_Other 4; Q13_Other 4; Q15_Other 14; Q18_Other 1; Q19_Other 6
+L20261223-04,attribution,A-VENDOR 13; A-PRODUCT 6; A-SALESPERSON 6; A-OWN 4,codable answers carrying each attribution code (an answer may carry more than one)
+L20261223-04,own_company_q15,4,Q15 written-in reasons attributed to the decision-maker's own company
+L20261223-04,valence,V-NEUTRAL 16; V-NEG 13,codable answers
+L20261223-04,lexicon,L23 Not yes 14; L20 Building the case 8; L15 Seeing the path to value 5; L16 Vendor material 5; L22 Authority 3; L21 Risk 2; L02 Message fit 1; L08 The moment of need 1; L11 Preparation 1; L12 Being presented to 1; L19 Who will carry it out 1,vendor beliefs the coders saw in the written-in answers
+L20261223-04,quotes,"Q12_Other (Q12_Other-R141): 'to much information is presented before they know what my needs are' | Q13_Other (Q13_Other-R141): 'get to the point without a lot of fluff' | Q15_Other (Q15_Other-R360): 'vendor did not really have what I needed already in production- showed me ""vaporware""' | Q18_Other (Q18_Other-R356): 'quantified ROI' | Q19_Other (Q19_Other-R346): 'project plan and cost estimate'","longest codable answer per item, VERBATIM, trimmed"
+L20261223-04,tests,none,every item has fewer than 25 answers (R05): counts only

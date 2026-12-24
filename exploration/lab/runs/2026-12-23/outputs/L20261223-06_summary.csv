@@ -1,0 +1,10 @@
+output_id,metric,value,note
+L20261223-06,bases,Europe 162; North America 157,non-overlapping regions (R06)
+L20261223-06,regions,"Q15_1 EU 0.426 / NA 0.522 (z -1.72, p 0.085, BH 0.254, h -0.193); Q15_2 EU 0.414 / NA 0.433 (z -0.35, p 0.724, BH 0.927, h -0.040); Q15_3 EU 0.278 / NA 0.268 (z +0.21, p 0.837, BH 0.927, h +0.023); Q15_4 EU 0.259 / NA 0.255 (z +0.09, p 0.927, BH 0.927, h +0.010); Q15_5 EU 0.185 / NA 0.293 (z -2.26, p 0.024, BH 0.143, h -0.254); Q15_6 EU 0.093 / NA 0.146 (z -1.49, p 0.137, BH 0.275, h -0.167)",
+L20261223-06,p_below_05,1,Q15_5 -0.108
+L20261223-06,bh_below_05,0,none
+L20261223-06,largest_difference,Q15_5 0.108,absolute EU − NA
+L20261223-06,detectable_h,0.3138,"smallest Cohen's h detectable at 80% power, two-sided 0.05, with these bases"
+L20261223-06,countries,France: 0.54/0.35/0.20/0.31/0.19/0.04; Germany: 0.37/0.43/0.26/0.24/0.19/0.13; United Kingdom: 0.37/0.46/0.37/0.22/0.19/0.11; United States: 0.55/0.43/0.27/0.25/0.30/0.14,"Q15_1 … Q15_6, n >= 25, shown not tested"
+L20261223-06,country_range,Q15_1 0.37–0.55; Q15_2 0.35–0.46; Q15_3 0.20–0.37; Q15_4 0.22–0.31; Q15_5 0.19–0.30; Q15_6 0.04–0.14,across the four countries of n >= 25
+L20261223-06,shown_only,Canada (n 7): 0.00/0.43/0.14/0.29/0.14/0.29,"n < 25, never compared (R05)"

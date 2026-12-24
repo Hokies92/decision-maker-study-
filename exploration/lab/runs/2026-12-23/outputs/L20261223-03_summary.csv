@@ -1,0 +1,12 @@
+output_id,metric,value,note
+L20261223-03,all_319,Q12_3__top2 0.652 (Wilson 0.598–0.702); Q15_4 0.257 (Wilson 0.212–0.308); Q15_5 0.238 (Wilson 0.195–0.288); Q15_6 0.119 (Wilson 0.088–0.159),share of all 319
+L20261223-03,union_q15_4_5_all,0.257–0.495,Fréchet–Hoeffding bounds on the share selecting Q15_4 or Q15_5 (LM24); no single figure without respondent data (R04)
+L20261223-03,union_lower_bound_range,0.133–0.385,lower bound across the 39 groups
+L20261223-03,groups,39,39 groups (n >= 25) of 11 non-overlapping dimensions
+L20261223-03,easy_share_range,0.545 (Exclusively businesses ·…) – 0.733 (Manager · bus. level),Q12_3 agree + strongly agree across groups
+L20261223-03,easy_below_half_groups,0,groups where fewer than half agree they can easily share material inside
+L20261223-03,committee_range,0.133 (Vice president · bus. lev…) – 0.385 (Public Sector · industry),Q15_4 across groups
+L20261223-03,internal_sale_range,0.048 (Vice president · level) – 0.385 (Public Sector · industry),Q15_5 across groups
+L20261223-03,delegate_range,0.033 (Vice president · bus. lev…) – 0.200 (Manager · bus. level),Q15_6 across groups
+L20261223-03,level,Manager: easy 0.70 / committee 0.30 / on board 0.28 / delegate 0.14; Director: easy 0.64 / committee 0.28 / on board 0.28 / delegate 0.13; Vice president: easy 0.60 / committee 0.14 / on board 0.05 / delegate 0.10; C-level: easy 0.67 / committee 0.23 / on board 0.21 / delegate 0.10,"combined level, n >= 25"
+L20261223-03,shown_only,"Vice president · IT level (n 12) on board 0.00; C-level · bus. level (n 18) on board 0.06; Canada · country (n 7) on board 0.14; Media, Entertainment, and… (n 14) on board 0.21; Less than $50 million · r… (n 8) on board 0.25; $50 million to $99.9 mill… (n 8) on board 0.00; $100 million to $499.9 mi… (n 15) on board 0.07; $500 million to $749.9 mi… (n 24) on board 0.38","n < 25, never compared (R05)"
