@@ -1,0 +1,13 @@
+item,line,reading,groups,n,chi2,df,p,cramers_v,min_expected,reported,detectable_w,combo_id,p_bh
+Q17,region,a_substantive,Europe; North America,315,,4,,,2.97,False,0.1947,IS04:Q17,
+Q17,region,b_easy_or_sometimes,Europe; North America,315,1.971,1,0.1603,0.0791,61.9,True,0.1579,IS04:Q17,0.2156
+Q17,region,c_best_answer,Europe; North America,315,0.1,1,0.7519,0.0178,15.85,True,0.1579,IS04:Q17,0.8066
+Q17,country,a_substantive,France; Germany; United Kingdom; United States,308,,12,,,1.03,False,0.2372,IS04:Q17,
+Q17,country,b_easy_or_sometimes,France; Germany; United Kingdom; United States,308,5.056,3,0.1677,0.1281,20.48,True,0.1881,IS04:Q17,0.2156
+Q17,country,c_best_answer,France; Germany; United Kingdom; United States,308,0.978,3,0.8066,0.0563,5.51,True,0.1881,IS04:Q17,0.8066
+Q18,region,a_substantive,Europe; North America,313,10.862,4,0.0282,0.1863,7.92,True,0.1953,IS04:Q18,0.1269
+Q18,region,b_can_quantify,Europe; North America,313,6.119,1,0.0134,0.1398,45.06,True,0.1584,IS04:Q18,0.1206
+Q18,region,c_best_answer,Europe; North America,313,1.907,1,0.1673,0.078,15.35,True,0.1584,IS04:Q18,0.2156
+Q18,country,a_substantive,France; Germany; United Kingdom; United States,306,,12,,,2.55,False,0.238,IS04:Q18,
+Q18,country,b_can_quantify,France; Germany; United Kingdom; United States,306,6.432,3,0.0924,0.145,15.12,True,0.1888,IS04:Q18,0.2079
+Q18,country,c_best_answer,France; Germany; United Kingdom; United States,306,6.875,3,0.076,0.1499,5.1,True,0.1888,IS04:Q18,0.2079

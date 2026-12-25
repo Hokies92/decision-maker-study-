@@ -1,0 +1,11 @@
+output_id,metric,value,note
+L20261224-05,bases,best 160; worst 138; differentiator 289,respondents with a codable answer in the frame
+L20261224-05,frames,best 0.350 (56); worst 0.123 (17); differentiator 0.214 (62),share of respondents with an answer that climbs to consequence or value
+L20261224-05,best_vs_worst,0.350 vs 0.123,worst-case SE 0.0657; separated True; class satisfier
+L20261224-05,team_q22_vs_q23,0.217 vs 0.126,worst-case SE 0.0741; separated False
+L20261224-05,person_q24_vs_q25,0.357 vs 0.057,worst-case SE 0.0677; separated True
+L20261224-05,best_person_vs_team,0.357 vs 0.217,Q24 vs Q22; worst-case SE 0.0837; separated False
+L20261224-05,worst_team_vs_person,0.126 vs 0.057,Q23 vs Q25; worst-case SE 0.0581; separated False
+L20261224-05,items,Q21 0.214 (62 of 289); Q22 0.217 (25 of 115); Q23 0.126 (11 of 87); Q24 0.357 (40 of 112); Q25 0.057 (6 of 106),share of codable answers that climb
+L20261224-05,value_rung,Q21 11; Q22 2; Q23 0; Q24 2; Q25 0,answers reaching M-VALUE
+L20261224-05,ratio_best_worst,2.841,"best share ÷ worst share (descriptive, same layer and unit)"

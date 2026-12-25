@@ -1,0 +1,45 @@
+item,label_VERBATIM,cohort,level,n,count,share,post_mean,post_lo,post_hi,shown_only,p_vp_greater,clear,combo_id
+S5_1,Setting or managing budgets,C-LEVEL-MANAGER,Manager,74,50,0.6757,0.6711,0.5622,0.7714,False,0.9993,VP higher,BY02:S5_1
+S5_1,Setting or managing budgets,C-LEVEL-DIRECTOR,Director,151,115,0.7616,0.7582,0.6875,0.8225,False,0.9924,VP higher,BY02:S5_1
+S5_1,Setting or managing budgets,C-LEVEL-VICE-PRESIDENT,Vice president,42,39,0.9286,0.9091,0.8094,0.9741,False,,,BY02:S5_1
+S5_1,Setting or managing budgets,C-LEVEL-C-LEVEL,C-level,52,51,0.9808,0.963,0.8993,0.9954,False,0.1228,not clear,BY02:S5_1
+S5_2,Requirements definition,C-LEVEL-MANAGER,Manager,74,52,0.7027,0.6974,0.5902,0.7947,False,0.4343,not clear,BY02:S5_2
+S5_2,Requirements definition,C-LEVEL-DIRECTOR,Director,151,109,0.7219,0.719,0.6454,0.7871,False,0.3259,not clear,BY02:S5_2
+S5_2,Requirements definition,C-LEVEL-VICE-PRESIDENT,Vice president,42,29,0.6905,0.6818,0.5387,0.8092,False,,,BY02:S5_2
+S5_2,Requirements definition,C-LEVEL-C-LEVEL,C-level,52,36,0.6923,0.6852,0.5566,0.8008,False,0.4878,not clear,BY02:S5_2
+S5_3,Choosing/recommending vendors,C-LEVEL-MANAGER,Manager,74,55,0.7432,0.7368,0.633,0.8289,False,0.7765,not clear,BY02:S5_3
+S5_3,Choosing/recommending vendors,C-LEVEL-DIRECTOR,Director,151,125,0.8278,0.8235,0.7595,0.8796,False,0.3538,not clear,BY02:S5_3
+S5_3,Choosing/recommending vendors,C-LEVEL-VICE-PRESIDENT,Vice president,42,34,0.8095,0.7955,0.666,0.8996,False,,,BY02:S5_3
+S5_3,Choosing/recommending vendors,C-LEVEL-C-LEVEL,C-level,52,42,0.8077,0.7963,0.6803,0.8916,False,0.4999,not clear,BY02:S5_3
+S5_4,Authorizing purchases,C-LEVEL-MANAGER,Manager,74,38,0.5135,0.5132,0.4015,0.6242,False,0.9433,not clear,BY02:S5_4
+S5_4,Authorizing purchases,C-LEVEL-DIRECTOR,Director,151,103,0.6821,0.6797,0.604,0.7511,False,0.4068,not clear,BY02:S5_4
+S5_4,Authorizing purchases,C-LEVEL-VICE-PRESIDENT,Vice president,42,28,0.6667,0.6591,0.5146,0.7899,False,,,BY02:S5_4
+S5_4,Authorizing purchases,C-LEVEL-C-LEVEL,C-level,52,38,0.7308,0.7222,0.5967,0.8321,False,0.2494,not clear,BY02:S5_4
+S5_5,RFP management,C-LEVEL-MANAGER,Manager,74,24,0.3243,0.3289,0.2286,0.4378,False,0.9902,VP higher,BY02:S5_5
+S5_5,RFP management,C-LEVEL-DIRECTOR,Director,151,68,0.4503,0.451,0.3731,0.5301,False,0.8668,not clear,BY02:S5_5
+S5_5,RFP management,C-LEVEL-VICE-PRESIDENT,Vice president,42,23,0.5476,0.5455,0.3988,0.6882,False,,,BY02:S5_5
+S5_5,RFP management,C-LEVEL-C-LEVEL,C-level,52,33,0.6346,0.6296,0.498,0.7521,False,0.198,not clear,BY02:S5_5
+S6_1,Business Decision Maker - Setting budgets,C-LEVEL-BUS-MANAGER,Manager,30,10,0.3333,0.3438,0.1923,0.5137,False,0.8498,not clear,BY02:S6_1
+S6_1,Business Decision Maker - Setting budgets,C-LEVEL-BUS-DIRECTOR,Director,81,35,0.4321,0.4337,0.3296,0.5409,False,0.6313,not clear,BY02:S6_1
+S6_1,Business Decision Maker - Setting budgets,C-LEVEL-BUS-VICE-PRESIDENT,Vice president,30,14,0.4667,0.4688,0.3015,0.6397,False,,,BY02:S6_1
+S6_1,Business Decision Maker - Setting budgets,C-LEVEL-BUS-C-LEVEL,C-level,18,15,0.8333,0.8,0.6042,0.9395,True,,,BY02:S6_1
+S6_2,Business Decision Maker - Setting strategy,C-LEVEL-BUS-MANAGER,Manager,30,9,0.3,0.3125,0.1668,0.4804,False,0.9402,not clear,BY02:S6_2
+S6_2,Business Decision Maker - Setting strategy,C-LEVEL-BUS-DIRECTOR,Director,81,43,0.5309,0.5301,0.423,0.6359,False,0.3858,not clear,BY02:S6_2
+S6_2,Business Decision Maker - Setting strategy,C-LEVEL-BUS-VICE-PRESIDENT,Vice president,30,15,0.5,0.5,0.3306,0.6694,False,,,BY02:S6_2
+S6_2,Business Decision Maker - Setting strategy,C-LEVEL-BUS-C-LEVEL,C-level,18,15,0.8333,0.8,0.6042,0.9395,True,,,BY02:S6_2
+S6_3,Business Decision Maker - Choosing vendors,C-LEVEL-BUS-MANAGER,Manager,30,16,0.5333,0.5312,0.3603,0.6985,False,0.6006,not clear,BY02:S6_3
+S6_3,Business Decision Maker - Choosing vendors,C-LEVEL-BUS-DIRECTOR,Director,81,49,0.6049,0.6024,0.4957,0.7044,False,0.351,not clear,BY02:S6_3
+S6_3,Business Decision Maker - Choosing vendors,C-LEVEL-BUS-VICE-PRESIDENT,Vice president,30,17,0.5667,0.5625,0.3908,0.7268,False,,,BY02:S6_3
+S6_3,Business Decision Maker - Choosing vendors,C-LEVEL-BUS-C-LEVEL,C-level,18,14,0.7778,0.75,0.5443,0.9085,True,,,BY02:S6_3
+S6_4,Business Decision Maker - Authorizing purchases,C-LEVEL-BUS-MANAGER,Manager,30,17,0.5667,0.5625,0.3908,0.7268,False,0.1548,not clear,BY02:S6_4
+S6_4,Business Decision Maker - Authorizing purchases,C-LEVEL-BUS-DIRECTOR,Director,81,34,0.4198,0.4217,0.3182,0.5288,False,0.5581,not clear,BY02:S6_4
+S6_4,Business Decision Maker - Authorizing purchases,C-LEVEL-BUS-VICE-PRESIDENT,Vice president,30,13,0.4333,0.4375,0.2732,0.6092,False,,,BY02:S6_4
+S6_4,Business Decision Maker - Authorizing purchases,C-LEVEL-BUS-C-LEVEL,C-level,18,14,0.7778,0.75,0.5443,0.9085,True,,,BY02:S6_4
+S6_5,Business Decision Maker - Project management,C-LEVEL-BUS-MANAGER,Manager,30,12,0.4,0.4062,0.2455,0.5781,False,0.2131,not clear,BY02:S6_5
+S6_5,Business Decision Maker - Project management,C-LEVEL-BUS-DIRECTOR,Director,81,49,0.6049,0.6024,0.4957,0.7044,False,0.0022,VP lower,BY02:S6_5
+S6_5,Business Decision Maker - Project management,C-LEVEL-BUS-VICE-PRESIDENT,Vice president,30,9,0.3,0.3125,0.1668,0.4804,False,,,BY02:S6_5
+S6_5,Business Decision Maker - Project management,C-LEVEL-BUS-C-LEVEL,C-level,18,5,0.2778,0.3,0.1258,0.512,True,,,BY02:S6_5
+S6_6,Business Decision Maker - I am not involved in IT decision-making,C-LEVEL-BUS-MANAGER,Manager,30,0,0.0,0.0312,0.0008,0.1122,False,0.5,not clear,BY02:S6_6
+S6_6,Business Decision Maker - I am not involved in IT decision-making,C-LEVEL-BUS-DIRECTOR,Director,81,0,0.0,0.012,0.0003,0.044,False,0.7257,not clear,BY02:S6_6
+S6_6,Business Decision Maker - I am not involved in IT decision-making,C-LEVEL-BUS-VICE-PRESIDENT,Vice president,30,0,0.0,0.0312,0.0008,0.1122,False,,,BY02:S6_6
+S6_6,Business Decision Maker - I am not involved in IT decision-making,C-LEVEL-BUS-C-LEVEL,C-level,18,0,0.0,0.05,0.0013,0.1765,True,,,BY02:S6_6

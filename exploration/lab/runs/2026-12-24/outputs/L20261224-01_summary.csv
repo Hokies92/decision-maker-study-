@@ -1,0 +1,12 @@
+output_id,metric,value,note
+L20261224-01,bases,Vice president 42; other levels 277,Manager 74; Director 151; C-Level 52
+L20261224-01,tests,15,"6 IS03 (Q11) + 9 LM16 (Q13), BH across 15"
+L20261224-01,p_below_05,4,Q11_2 -0.161 (p 0.048); Q11_3 +0.170 (p 0.035); Q13_2 -0.176 (p 0.032); Q13_5 -0.172 (p 0.022)
+L20261224-01,bh_below_05,0,none
+L20261224-01,q11,Q11_1 VP 0.50 / others 0.55; Q11_2 VP 0.26 / others 0.42; Q11_3 VP 0.76 / others 0.59; Q11_4 VP 0.57 / others 0.48; Q11_5 VP 0.31 / others 0.35; Q11_6 VP 0.10 / others 0.17,share selecting (valuable meeting)
+L20261224-01,q13,Q13_1 VP 0.24 / others 0.31 (δ -0.07); Q13_2 VP 0.57 / others 0.75 (δ -0.18); Q13_3 VP 0.69 / others 0.62 (δ +0.07); Q13_4 VP 0.36 / others 0.47 (δ -0.13); Q13_5 VP 0.33 / others 0.51 (δ -0.20); Q13_6 VP 0.48 / others 0.45 (δ -0.00); Q13_7 VP 0.50 / others 0.49 (δ -0.01); Q13_8 VP 0.36 / others 0.39 (δ -0.04); Q13_9 VP 0.48 / others 0.44 (δ +0.02),"share 'Important, and a differentiator'; Cliff's delta on the 3-point answer"
+L20261224-01,vp_higher,6,of 15 items vice presidents' share is higher (direction only)
+L20261224-01,largest_abs_difference,Q13_2 0.176,VP minus other levels
+L20261224-01,vp_top_q11,Q11_3 0.76,others' top: Q11_3 0.59
+L20261224-01,vp_top_q13,Q13_3 0.69,others' top: Q13_2 0.75
+L20261224-01,rank_agreement,0.7706,mean Spearman rho between VP and other-level item orders within Q11 and within Q13 (descriptive)
