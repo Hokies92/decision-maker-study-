@@ -1,0 +1,15 @@
+output_id,metric,value,note
+L20261224-02,bases,Europe 162; North America 157; France 54; Germany 54; United Kingdom 54; United States 150,Canada 7 shown only (R05)
+L20261224-02,tests_reported,9,of 12 (R15: every expected count >= 5); not reported: Q17 region a_substantive (min exp 2.97); Q17 country a_substantive (min exp 1.03); Q18 country a_substantive (min exp 2.55)
+L20261224-02,p_below_05,2,Q18 region a_substantive p 0.028 V 0.186; Q18 region b_can_quantify p 0.013 V 0.140
+L20261224-02,bh_below_05,0,none
+L20261224-02,q17_by_group,All respondents 0.60/0.39; Europe 0.63/0.35; North America 0.56/0.43; France 0.63/0.35; Germany 0.72/0.26; United Kingdom 0.54/0.44; United States 0.58/0.41,easy or sometimes / always or extremely challenging / need help
+L20261224-02,q17_best_answer,All respondents 0.10; Europe 0.10; North America 0.10; France 0.13; Germany 0.11; United Kingdom 0.07; United States 0.10,share of the single best answer
+L20261224-02,q17_region_test,not reported (R15),detectable w 0.1947
+L20261224-02,q17_country_test_b,"chi2 5.056, df 3, p 0.1677, V 0.1281",detectable w 0.1881
+L20261224-02,q18_by_group,All respondents 0.70/0.29; Europe 0.75/0.22; North America 0.64/0.35; France 0.76/0.20; Germany 0.76/0.22; United Kingdom 0.74/0.24; United States 0.63/0.35,can quantify / most or all ourselves
+L20261224-02,q18_best_answer,All respondents 0.10; Europe 0.07; North America 0.12; France 0.04; Germany 0.15; United Kingdom 0.04; United States 0.12,share of the single best answer
+L20261224-02,q18_region_test,"chi2 10.862, df 4, p 0.0282, V 0.1863",detectable w 0.1953
+L20261224-02,q18_country_test_b,"chi2 6.432, df 3, p 0.0924, V 0.145",detectable w 0.1888
+L20261224-02,shown_only,Canada (n 7) Q17 0.14/0.86; Canada (n 7) Q18 0.71/0.29,not compared (R05)
+L20261224-02,nonsubstantive,Q17 DK/other all 319 0.013; Q18 DK/other all 319 0.019,left out of every test

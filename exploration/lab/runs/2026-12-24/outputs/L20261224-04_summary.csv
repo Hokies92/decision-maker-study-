@@ -1,0 +1,14 @@
+output_id,metric,value,note
+L20261224-04,pairs,57,"pairs of groups inside 11 lines, both n >= 25"
+L20261224-04,fields,65,Access 17; Agree 15; Vision 27; Case 6
+L20261224-04,comparisons,3705,pairs × fields
+L20261224-04,all_10,21 / 3670 / 14,equivalent / inconclusive / different at ±0.10 (BH)
+L20261224-04,all_15,59 / 3632 / 14,equivalent / inconclusive / different at ±0.15 (BH)
+L20261224-04,by_gate_10,Access 0.022 eq / 0.006 diff; Agree 0.000 eq / 0.004 diff; Vision 0.000 eq / 0.003 diff; Case 0.000 eq / 0.003 diff,"share equivalent / share different, ±0.10"
+L20261224-04,by_gate_15,Access 0.056; Agree 0.005; Vision 0.001; Case 0.000,share equivalent at ±0.15
+L20261224-04,by_line_10,Function (IT vs business) 0.02/0.015; Level — IT decision-makers 0.01/0.005; Level — business decision-makers 0.00/0.000; Level — combined 0.00/0.000; Company revenue 0.01/0.003; Company employees 0.01/0.000; Headquarters country 0.00/0.021; Headquarters region 0.00/0.046; Frequency of contact with salespeople 0.01/0.000; Company's own customers (B2B/B2C) 0.01/0.000; Industry — 7 groups 0.01/0.000,"share equivalent / share different, ±0.10"
+L20261224-04,equivalent_unadjusted,±0.10: 100; ±0.15: 670,"Access 60 of 969; Agree 18 of 855; Vision 22 of 1539; Case 0 of 342 (±0.10, per comparison, no correction; lenient reading added after the first run)"
+L20261224-04,abs_diff_below_margin,0.6988,share of comparisons whose observed gap is under ten points (not a test)
+L20261224-04,median_abs_difference,0.0636,all comparisons
+L20261224-04,different,14,Q7_3 ITDM vs BDM +0.30; Q16 France vs United Kingdom +0.52; Q3_6 France vs United States +0.31; Q3_6 North America vs Europe -0.23; Q16 France vs United States +0.40; Q7_5 France vs United States +0.34; Q19_1 North America vs Europe +0.22; Q16 France vs Germany +0.39
+L20261224-04,equivalent_by_smaller_group,"n (24, 49] 0.007; n (49, 99] 0.003; n (99, 400] 0.010",share equivalent at ±0.10 by the smaller group's size

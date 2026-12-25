@@ -1,0 +1,11 @@
+output_id,metric,value,note
+L20261224-07,pairs,171,"19 questions Q1–Q19, per set"
+L20261224-07,full_set_20261223,39 groups: median r 0.2273; beyond BH 97 of 171,read unchanged from L20261223-08
+L20261224-07,set_A,37 groups: median r 0.2036; beyond BH 83 of 171; of yesterday's 97 still beyond BH 83,unweighted: median r 0.3775; beyond BH 144; r lower than the full set in 157 of 171 pairs
+L20261224-07,set_A_retained_share,0.8557,share of yesterday's pairs beyond BH that stay beyond BH
+L20261224-07,set_A_highest,Q3×Q5 0.548 (full 0.569); Q3×Q13 0.511 (full 0.492); Q9×Q16 0.511 (full 0.520); Q3×Q8 0.491 (full 0.535),
+L20261224-07,set_A_same_vs_different_gate,0.2162 vs 0.2023,"mean Mantel r, same gate vs different gates (descriptive)"
+L20261224-07,set_B,30 groups: median r 0.2016; beyond BH 53 of 171; of yesterday's 97 still beyond BH 53,unweighted: median r 0.3745; beyond BH 125; r lower than the full set in 131 of 171 pairs
+L20261224-07,set_B_retained_share,0.5464,share of yesterday's pairs beyond BH that stay beyond BH
+L20261224-07,set_B_highest,Q9×Q16 0.616 (full 0.520); Q3×Q5 0.534 (full 0.569); Q3×Q13 0.515 (full 0.492); Q3×Q4 0.482 (full 0.502),
+L20261224-07,set_B_same_vs_different_gate,0.2032 vs 0.1936,"mean Mantel r, same gate vs different gates (descriptive)"

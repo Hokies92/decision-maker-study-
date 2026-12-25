@@ -1,0 +1,111 @@
+upper,lower,upper_label,lower_label
+C-FUNCTION-ITDM,C-LEVEL-DIRECTOR,ITDM · function,Director · level
+C-FUNCTION-ITDM,C-REVENUE-1-BILLION-TO-4-9-BILLION,ITDM · function,$1 billion to $4.9 billio…
+C-FUNCTION-ITDM,C-COUNTRY-UNITED-STATES,ITDM · function,United States · country
+C-FUNCTION-ITDM,C-REGION-NORTH-AMERICA,ITDM · function,North America · region
+C-FUNCTION-ITDM,C-INDUSTRY7-PUBLIC-SECTOR,ITDM · function,Public Sector · industry
+C-FUNCTION-BDM,C-LEVEL-DIRECTOR,BDM · function,Director · level
+C-FUNCTION-BDM,C-COUNTRY-UNITED-STATES,BDM · function,United States · country
+C-FUNCTION-BDM,C-REGION-NORTH-AMERICA,BDM · function,North America · region
+C-FUNCTION-BDM,C-INDUSTRY7-PUBLIC-SECTOR,BDM · function,Public Sector · industry
+C-LEVEL-IT-C-LEVEL,C-REVENUE-750-MILLION-TO-999-9-MILLION,C-level · IT level,$750 million to $999.9 mi…
+C-LEVEL-IT-C-LEVEL,C-EMPLOYEES-1-0000-TO-4-999-EMPLOYEES,C-level · IT level,"1,0000 to 4,999 employees…"
+C-LEVEL-IT-C-LEVEL,C-COUNTRY-GERMANY,C-level · IT level,Germany · country
+C-LEVEL-IT-C-LEVEL,C-COUNTRY-UNITED-KINGDOM,C-level · IT level,United Kingdom · country
+C-LEVEL-IT-C-LEVEL,C-REGION-EUROPE,C-level · IT level,Europe · region
+C-LEVEL-IT-C-LEVEL,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,C-level · IT level,Retail and Wholesale Trad…
+C-LEVEL-IT-C-LEVEL,C-INDUSTRY7-SERVICES,C-level · IT level,Services · industry
+C-LEVEL-IT-C-LEVEL,C-INDUSTRY7-FINANCE-AND-INSURANCE,C-level · IT level,Finance and Insurance · i…
+C-LEVEL-IT-MANAGER,C-INDUSTRY7-PUBLIC-SECTOR,Manager · IT level,Public Sector · industry
+C-LEVEL-BUS-VICE-PRESIDENT,C-LEVEL-VICE-PRESIDENT,Vice president · bus. lev…,Vice president · level
+C-LEVEL-BUS-DIRECTOR,C-INDUSTRY7-PUBLIC-SECTOR,Director · bus. level,Public Sector · industry
+C-LEVEL-BUS-MANAGER,C-FUNCTION-ITDM,Manager · bus. level,ITDM · function
+C-LEVEL-BUS-MANAGER,C-FUNCTION-BDM,Manager · bus. level,BDM · function
+C-LEVEL-BUS-MANAGER,C-LEVEL-IT-DIRECTOR,Manager · bus. level,Director · IT level
+C-LEVEL-BUS-MANAGER,C-LEVEL-MANAGER,Manager · bus. level,Manager · level
+C-LEVEL-BUS-MANAGER,C-REVENUE-750-MILLION-TO-999-9-MILLION,Manager · bus. level,$750 million to $999.9 mi…
+C-LEVEL-BUS-MANAGER,C-EMPLOYEES-1-0000-TO-4-999-EMPLOYEES,Manager · bus. level,"1,0000 to 4,999 employees…"
+C-LEVEL-BUS-MANAGER,C-EMPLOYEES-5-000-TO-19-999-EMPLOYEES,Manager · bus. level,"5,000 to 19,999 employees…"
+C-LEVEL-BUS-MANAGER,C-SELLSTO-MOSTLY-CONSUMERS-BUT-SOME-BU,Manager · bus. level,"Mostly consumers, but som…"
+C-LEVEL-BUS-MANAGER,C-SELLSTO-MOSTLY-BUSINESSES,Manager · bus. level,Mostly businesses · sells…
+C-LEVEL-BUS-MANAGER,C-SELLSTO-EXCLUSIVELY-BUSINESSES,Manager · bus. level,Exclusively businesses ·…
+C-LEVEL-C-LEVEL,C-LEVEL-BUS-DIRECTOR,C-level · level,Director · bus. level
+C-LEVEL-C-LEVEL,C-EMPLOYEES-1-0000-TO-4-999-EMPLOYEES,C-level · level,"1,0000 to 4,999 employees…"
+C-LEVEL-C-LEVEL,C-REGION-EUROPE,C-level · level,Europe · region
+C-LEVEL-C-LEVEL,C-SELLSTO-EXCLUSIVELY-CONSUMERS,C-level · level,Exclusively consumers · s…
+C-LEVEL-C-LEVEL,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,C-level · level,Retail and Wholesale Trad…
+C-LEVEL-C-LEVEL,C-INDUSTRY7-FINANCE-AND-INSURANCE,C-level · level,Finance and Insurance · i…
+C-LEVEL-MANAGER,C-LEVEL-IT-MANAGER,Manager · level,Manager · IT level
+C-LEVEL-MANAGER,C-LEVEL-DIRECTOR,Manager · level,Director · level
+C-LEVEL-MANAGER,C-REVENUE-10-BILLION-OR-GREATER,Manager · level,$10 billion or greater ·…
+C-REVENUE-750-MILLION-TO-999-9-MILLION,C-INDUSTRY7-PUBLIC-SECTOR,$750 million to $999.9 mi…,Public Sector · industry
+C-REVENUE-10-BILLION-OR-GREATER,C-COUNTRY-UNITED-STATES,$10 billion or greater ·…,United States · country
+C-REVENUE-10-BILLION-OR-GREATER,C-REGION-NORTH-AMERICA,$10 billion or greater ·…,North America · region
+C-REVENUE-10-BILLION-OR-GREATER,C-INDUSTRY7-PUBLIC-SECTOR,$10 billion or greater ·…,Public Sector · industry
+C-EMPLOYEES-1-0000-TO-4-999-EMPLOYEES,C-COUNTRY-UNITED-STATES,"1,0000 to 4,999 employees…",United States · country
+C-EMPLOYEES-1-0000-TO-4-999-EMPLOYEES,C-REGION-NORTH-AMERICA,"1,0000 to 4,999 employees…",North America · region
+C-EMPLOYEES-1-0000-TO-4-999-EMPLOYEES,C-INDUSTRY7-PUBLIC-SECTOR,"1,0000 to 4,999 employees…",Public Sector · industry
+C-EMPLOYEES-5-000-TO-19-999-EMPLOYEES,C-CONTACTFREQ-BETWEEN-ONCE-A-QUARTER-OR-ON,"5,000 to 19,999 employees…",Between once a quarter or…
+C-EMPLOYEES-5-000-TO-19-999-EMPLOYEES,C-INDUSTRY7-PUBLIC-SECTOR,"5,000 to 19,999 employees…",Public Sector · industry
+C-EMPLOYEES-20-000-EMPLOYEES,C-LEVEL-VICE-PRESIDENT,"20,000+ employees · emplo…",Vice president · level
+C-EMPLOYEES-20-000-EMPLOYEES,C-REGION-NORTH-AMERICA,"20,000+ employees · emplo…",North America · region
+C-COUNTRY-FRANCE,C-FUNCTION-BDM,France · country,BDM · function
+C-COUNTRY-FRANCE,C-LEVEL-IT-DIRECTOR,France · country,Director · IT level
+C-COUNTRY-FRANCE,C-LEVEL-BUS-VICE-PRESIDENT,France · country,Vice president · bus. lev…
+C-COUNTRY-FRANCE,C-REVENUE-1-BILLION-TO-4-9-BILLION,France · country,$1 billion to $4.9 billio…
+C-COUNTRY-FRANCE,C-REVENUE-10-BILLION-OR-GREATER,France · country,$10 billion or greater ·…
+C-COUNTRY-FRANCE,C-EMPLOYEES-5-000-TO-19-999-EMPLOYEES,France · country,"5,000 to 19,999 employees…"
+C-COUNTRY-FRANCE,C-SELLSTO-MOSTLY-BUSINESSES,France · country,Mostly businesses · sells…
+C-COUNTRY-FRANCE,C-SELLSTO-EXCLUSIVELY-BUSINESSES,France · country,Exclusively businesses ·…
+C-COUNTRY-FRANCE,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,France · country,Manufacturing and HighTec…
+C-COUNTRY-GERMANY,C-FUNCTION-ITDM,Germany · country,ITDM · function
+C-COUNTRY-GERMANY,C-LEVEL-IT-DIRECTOR,Germany · country,Director · IT level
+C-COUNTRY-GERMANY,C-LEVEL-BUS-DIRECTOR,Germany · country,Director · bus. level
+C-COUNTRY-GERMANY,C-EMPLOYEES-5-000-TO-19-999-EMPLOYEES,Germany · country,"5,000 to 19,999 employees…"
+C-COUNTRY-GERMANY,C-SELLSTO-EXCLUSIVELY-CONSUMERS,Germany · country,Exclusively consumers · s…
+C-COUNTRY-GERMANY,C-SELLSTO-MOSTLY-BUSINESSES,Germany · country,Mostly businesses · sells…
+C-REGION-EUROPE,C-FUNCTION-ITDM,Europe · region,ITDM · function
+C-REGION-EUROPE,C-FUNCTION-BDM,Europe · region,BDM · function
+C-REGION-EUROPE,C-REVENUE-10-BILLION-OR-GREATER,Europe · region,$10 billion or greater ·…
+C-REGION-EUROPE,C-EMPLOYEES-5-000-TO-19-999-EMPLOYEES,Europe · region,"5,000 to 19,999 employees…"
+C-REGION-EUROPE,C-EMPLOYEES-20-000-EMPLOYEES,Europe · region,"20,000+ employees · emplo…"
+C-REGION-EUROPE,C-CONTACTFREQ-BETWEEN-ONCE-A-MONTH-AND-ONC,Europe · region,Between once a month and…
+C-REGION-EUROPE,C-SELLSTO-MOSTLY-CONSUMERS-BUT-SOME-BU,Europe · region,"Mostly consumers, but som…"
+C-REGION-EUROPE,C-SELLSTO-MOSTLY-BUSINESSES,Europe · region,Mostly businesses · sells…
+C-REGION-EUROPE,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Europe · region,Manufacturing and HighTec…
+C-CONTACTFREQ-BETWEEN-ONCE-A-QUARTER-OR-ON,C-LEVEL-DIRECTOR,Between once a quarter or…,Director · level
+C-CONTACTFREQ-BETWEEN-ONCE-A-QUARTER-OR-ON,C-COUNTRY-UNITED-STATES,Between once a quarter or…,United States · country
+C-CONTACTFREQ-BETWEEN-ONCE-A-QUARTER-OR-ON,C-REGION-NORTH-AMERICA,Between once a quarter or…,North America · region
+C-CONTACTFREQ-BETWEEN-ONCE-A-MONTH-AND-ONC,C-LEVEL-IT-DIRECTOR,Between once a month and…,Director · IT level
+C-CONTACTFREQ-BETWEEN-ONCE-A-MONTH-AND-ONC,C-LEVEL-BUS-VICE-PRESIDENT,Between once a month and…,Vice president · bus. lev…
+C-CONTACTFREQ-BETWEEN-ONCE-A-MONTH-AND-ONC,C-LEVEL-DIRECTOR,Between once a month and…,Director · level
+C-CONTACTFREQ-BETWEEN-ONCE-A-MONTH-AND-ONC,C-REVENUE-1-BILLION-TO-4-9-BILLION,Between once a month and…,$1 billion to $4.9 billio…
+C-CONTACTFREQ-BETWEEN-ONCE-A-MONTH-AND-ONC,C-COUNTRY-UNITED-STATES,Between once a month and…,United States · country
+C-CONTACTFREQ-BETWEEN-ONCE-A-MONTH-AND-ONC,C-REGION-NORTH-AMERICA,Between once a month and…,North America · region
+C-CONTACTFREQ-BETWEEN-ONCE-A-MONTH-AND-ONC,C-INDUSTRY7-PUBLIC-SECTOR,Between once a month and…,Public Sector · industry
+C-CONTACTFREQ-ONCE-A-WEEK-OR-MORE-OFTEN,C-INDUSTRY7-PUBLIC-SECTOR,Once a week or more often…,Public Sector · industry
+C-SELLSTO-CONSUMERS-AND-BUSINESSES-ROU,C-FUNCTION-ITDM,Consumers and businesses…,ITDM · function
+C-SELLSTO-CONSUMERS-AND-BUSINESSES-ROU,C-LEVEL-IT-DIRECTOR,Consumers and businesses…,Director · IT level
+C-SELLSTO-CONSUMERS-AND-BUSINESSES-ROU,C-CONTACTFREQ-BETWEEN-ONCE-A-QUARTER-OR-ON,Consumers and businesses…,Between once a quarter or…
+C-SELLSTO-CONSUMERS-AND-BUSINESSES-ROU,C-SELLSTO-MOSTLY-CONSUMERS-BUT-SOME-BU,Consumers and businesses…,"Mostly consumers, but som…"
+C-SELLSTO-CONSUMERS-AND-BUSINESSES-ROU,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Consumers and businesses…,Manufacturing and HighTec…
+C-SELLSTO-MOSTLY-BUSINESSES,C-COUNTRY-UNITED-STATES,Mostly businesses · sells…,United States · country
+C-SELLSTO-MOSTLY-BUSINESSES,C-REGION-NORTH-AMERICA,Mostly businesses · sells…,North America · region
+C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,C-LEVEL-VICE-PRESIDENT,Retail and Wholesale Trad…,Vice president · level
+C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,C-COUNTRY-UNITED-STATES,Retail and Wholesale Trad…,United States · country
+C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,C-REGION-NORTH-AMERICA,Retail and Wholesale Trad…,North America · region
+C-INDUSTRY7-SERVICES,C-INDUSTRY7-PUBLIC-SECTOR,Services · industry,Public Sector · industry
+C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,C-FUNCTION-ITDM,Utilities and Telecommuni…,ITDM · function
+C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,C-FUNCTION-BDM,Utilities and Telecommuni…,BDM · function
+C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,C-LEVEL-BUS-VICE-PRESIDENT,Utilities and Telecommuni…,Vice president · bus. lev…
+C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,C-LEVEL-BUS-DIRECTOR,Utilities and Telecommuni…,Director · bus. level
+C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,C-REVENUE-10-BILLION-OR-GREATER,Utilities and Telecommuni…,$10 billion or greater ·…
+C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,C-EMPLOYEES-5-000-TO-19-999-EMPLOYEES,Utilities and Telecommuni…,"5,000 to 19,999 employees…"
+C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,C-EMPLOYEES-20-000-EMPLOYEES,Utilities and Telecommuni…,"20,000+ employees · emplo…"
+C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,C-SELLSTO-MOSTLY-CONSUMERS-BUT-SOME-BU,Utilities and Telecommuni…,"Mostly consumers, but som…"
+C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,C-SELLSTO-MOSTLY-BUSINESSES,Utilities and Telecommuni…,Mostly businesses · sells…
+C-INDUSTRY7-FINANCE-AND-INSURANCE,C-LEVEL-BUS-VICE-PRESIDENT,Finance and Insurance · i…,Vice president · bus. lev…
+C-INDUSTRY7-FINANCE-AND-INSURANCE,C-COUNTRY-UNITED-STATES,Finance and Insurance · i…,United States · country
+C-INDUSTRY7-FINANCE-AND-INSURANCE,C-REGION-NORTH-AMERICA,Finance and Insurance · i…,North America · region
+C-INDUSTRY7-FINANCE-AND-INSURANCE,C-SELLSTO-MOSTLY-CONSUMERS-BUT-SOME-BU,Finance and Insurance · i…,"Mostly consumers, but som…"
+C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,C-INDUSTRY7-PUBLIC-SECTOR,Manufacturing and HighTec…,Public Sector · industry

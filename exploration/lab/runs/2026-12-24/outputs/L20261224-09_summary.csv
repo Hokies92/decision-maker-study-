@@ -1,0 +1,10 @@
+output_id,metric,value,note
+L20261224-09,answers,Q21 289; Q22 115; Q23 87; Q24 112; Q25 106,respondents with a codable answer (gate-coded)
+L20261224-09,pairs_beyond_bh,1,Q21×Q22 0.35 vs 0.23
+L20261224-09,abstract_to_remembered,"Q21×Q22 0.35 (null 0.23, p 0.004); Q21×Q23 0.34 (null 0.23, p 0.014); Q21×Q24 0.12 (null 0.17, p 0.972); Q21×Q25 0.13 (null 0.16, p 0.836)",share whose abstract and remembered answers share a gate
+L20261224-09,between_remembered,"Q22×Q23 0.33 (null 0.26, p 0.078); Q22×Q24 0.21 (null 0.20, p 0.452); Q22×Q25 0.21 (null 0.18, p 0.229); Q23×Q24 0.13 (null 0.17, p 0.885); Q23×Q25 0.18 (null 0.16, p 0.408); Q24×Q25 0.87 (null 0.87, p 0.633)",
+L20261224-09,edges_tested,50,edges with expected count >= 5
+L20261224-09,edges_beyond_bh,2,Q21 Agree — Q22 Agree 19 (null 8.9); Q21 Agree — Q23 Agree 19 (null 9.4)
+L20261224-09,same_gate_edges_beyond_bh,2,of 2
+L20261224-09,mean_ratio_to_null,1.1,"observed ÷ null shared-gate counts, mean over 10 pairs (descriptive)"
+L20261224-09,gate_mix,"Q21: Target 1, Access 1, Agree 74, Vision 58, Case 50, After the case 45, No single gate 80; Q22: Access 2, Agree 35, Vision 17, Case 4, After the case 22, No single gate 37; Q23: Target 2, Access 1, Agree 37, Vision 1, Case 8, After the case 14, No single gate 25; Q24: Agree 1, Vision 4, Case 1, After the case 112; Q25: Access 2, Agree 4, Case 8, After the case 92",respondents per gate code

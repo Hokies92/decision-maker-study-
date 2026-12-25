@@ -1,0 +1,17 @@
+slice,comparisons,equivalent_10,inconclusive_10,different_10,equivalent_15,inconclusive_15,different_15,equivalent_share_10,different_share,median_abs_difference,share_abs_diff_below_margin
+all,3705,21,3670,14,59,3632,14,0.0057,0.0038,0.0636,0.6988
+gate:Access,969,21,942,6,54,909,6,0.0217,0.0062,0.0652,0.6987
+gate:Agree,855,0,852,3,4,848,3,0.0,0.0035,0.0666,0.6702
+gate:Vision,1539,0,1535,4,1,1534,4,0.0,0.0026,0.0611,0.7167
+gate:Case,342,0,341,1,0,341,1,0.0,0.0029,0.061,0.6901
+line:Function (IT vs business),65,1,63,1,5,59,1,0.0154,0.0154,0.051,0.8615
+line:Level — IT decision-makers,195,1,193,1,1,193,1,0.0051,0.0051,0.0753,0.6308
+line:Level — business decision-makers,195,0,195,0,3,192,0,0.0,0.0,0.0728,0.5897
+line:Level — combined,390,1,389,0,5,385,0,0.0026,0.0,0.0708,0.6615
+line:Company revenue,390,2,387,1,5,384,1,0.0051,0.0026,0.0636,0.7179
+line:Company employees,195,1,194,0,6,189,0,0.0051,0.0,0.0402,0.8923
+line:Headquarters country,390,1,381,8,2,380,8,0.0026,0.0205,0.0867,0.5821
+line:Headquarters region,65,0,62,3,3,59,3,0.0,0.0462,0.0687,0.6923
+line:Frequency of contact with salespeople,195,1,194,0,3,192,0,0.0051,0.0,0.0561,0.759
+line:Company's own customers (B2B/B2C),650,6,644,0,15,635,0,0.0092,0.0,0.0562,0.76
+line:Industry — 7 groups,975,7,968,0,11,964,0,0.0072,0.0,0.0634,0.6862

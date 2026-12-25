@@ -1,0 +1,12 @@
+output_id,metric,value,note
+L20261224-03,bases,ITDM 160; BDM 159,"inside level: Manager 44 / 30, Director 70 / 81 (compared); VP 12 IT and C-level 18 business shown only"
+L20261224-03,tests,10,"5 items × 2 readings, BH across 10"
+L20261224-03,borne_out,0,none
+L20261224-03,reversed,0,none
+L20261224-03,direction_as_predicted,7,"of 10 (direction only, any p)"
+L20261224-03,p_below_05,2,Q19_3 very_or_somewhat +0.108 (p 0.009); Q19_5 very +0.130 (p 0.013)
+L20261224-03,very_important,Q19_1 IT 0.29 / bus 0.37; Q19_2 IT 0.38 / bus 0.36; Q19_3 IT 0.32 / bus 0.23; Q19_5 IT 0.39 / bus 0.26; Q19_6 IT 0.37 / bus 0.42,share 'Very important'
+L20261224-03,very_or_somewhat,Q19_1 IT 0.88 / bus 0.91; Q19_2 IT 0.86 / bus 0.84; Q19_3 IT 0.89 / bus 0.79; Q19_5 IT 0.84 / bus 0.77; Q19_6 IT 0.86 / bus 0.86,share 'Very' or 'Somewhat important'
+L20261224-03,largest_gap,Q19_5 very 0.130,"IT minus business, absolute"
+L20261224-03,top_item_both,IT: Q19_5 0.39; business: Q19_6 0.42,most often 'Very important'
+L20261224-03,inside_level_very,"Q19_1 Mgr IT 0.27/bus 0.40, Dir IT 0.31/bus 0.41; Q19_2 Mgr IT 0.39/bus 0.47, Dir IT 0.37/bus 0.32; Q19_3 Mgr IT 0.34/bus 0.17, Dir IT 0.27/bus 0.26; Q19_5 Mgr IT 0.45/bus 0.27, Dir IT 0.29/bus 0.27; Q19_6 Mgr IT 0.34/bus 0.47, Dir IT 0.41/bus 0.42","shares only, not tested"

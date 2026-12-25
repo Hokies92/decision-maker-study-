@@ -1,0 +1,13 @@
+output_id,metric,value,note
+L20261224-06,bases,"S5: Manager 74, Director 151, Vice president 42, C-level 52; S6 (business only): Manager 30, Director 81, Vice president 30, C-level 18 (shown only)",
+L20261224-06,comparisons,27,"vice president against each other level n >= 25, per stage"
+L20261224-06,vp_clearly_higher,3,S5_1 vs Manager (P 0.999); S5_1 vs Director (P 0.992); S5_5 vs Manager (P 0.990)
+L20261224-06,vp_clearly_lower,1,S6_5 vs Director (P 0.002)
+L20261224-06,s5_by_level,S5_1 0.68/0.76/0.93/0.98; S5_2 0.70/0.72/0.69/0.69; S5_3 0.74/0.83/0.81/0.81; S5_4 0.51/0.68/0.67/0.73; S5_5 0.32/0.45/0.55/0.63,Manager / Director / VP / C-level
+L20261224-06,s6_by_level,S6_1 0.33/0.43/0.47/0.83; S6_2 0.30/0.53/0.50/0.83; S6_3 0.53/0.60/0.57/0.78; S6_4 0.57/0.42/0.43/0.78; S6_5 0.40/0.60/0.30/0.28; S6_6 0.00/0.00/0.00/0.00,business Manager / Director / VP / C-level (C-level n 18 shown only)
+L20261224-06,s5_3_vp_vs,Manager P 0.776; Director P 0.354; C-level P 0.500,Choosing/recommending vendors
+L20261224-06,s5_4_vp_vs,Manager P 0.943; Director P 0.407; C-level P 0.249,Authorizing purchases
+L20261224-06,s6_3_vp_vs,Manager P 0.601; Director P 0.351,Business Decision Maker - Choosing vendors
+L20261224-06,s6_4_vp_vs,Manager P 0.155; Director P 0.558,Business Decision Maker - Authorizing purchases
+L20261224-06,s6_6_vp_vs,Manager P 0.500; Director P 0.726,Business Decision Maker - I am not involved in IT decision-making
+L20261224-06,vp_choose_and_authorize,choose 0.81 (95% 0.67–0.90); authorize 0.67 (95% 0.51–0.79),"vice presidents, S5 (all 319 base)"
