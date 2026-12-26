@@ -1,0 +1,15 @@
+output_id,metric,value,note
+L20261225-09,nodes,DESIGN 25; READINGS-THEN 25; READINGS-NOW 25,question threads
+L20261225-09,edges,DESIGN 80; READINGS-THEN 97; READINGS-NOW 187,
+L20261225-09,readings_cells,"then 100 used, 14 dropped, 27 patterns; now 312 used, 87 dropped, 73 patterns",SUPPORTS/ROBUSTNESS cells; dropped = span 8+ questions or none
+L20261225-09,communities,DESIGN 6 (modularity 0.266); READINGS-THEN 6 (modularity 0.417); READINGS-NOW 2 (modularity 0.432),greedy modularity
+L20261225-09,communities_now,"Q1, Q2, Q3, Q4, Q5, Q6, Q7, Q8, Q9, Q10, Q11, Q12, Q13, Q14, Q15, Q16, Q17, Q18, Q19, Q20 | Q21, Q22, Q23, Q24, Q25",
+L20261225-09,communities_then,"Q1, Q3, Q4, Q5, Q6, Q8, Q9, Q10, Q12, Q16 | Q7, Q11, Q13, Q14, Q15, Q17, Q18 | Q21, Q22, Q23, Q24, Q25 | Q2 | Q19 | Q20",
+L20261225-09,vs_gates,"DESIGN NMI 0.425 (null 0.304, p 0.0189); ARI 0.116; READINGS-THEN NMI 0.569 (null 0.305, p 0.0004); ARI 0.297; READINGS-NOW NMI 0.448 (null 0.112, p 0.0001); ARI 0.162",communities against the gate partition; null = gate labels permuted across nodes
+L20261225-09,then_vs_now,NMI 0.518; ARI 0.290,"the lab's own communities, 2026-12-10 vs 2026-12-24"
+L20261225-09,design_vs_now,NMI 0.154; ARI -0.114,then: NMI 0.486
+L20261225-09,within_gate_weight,"DESIGN 0.212 (null 0.151, p 0.0477); READINGS-THEN 0.433 (null 0.150, p 0.0001); READINGS-NOW 0.467 (null 0.150, p 0.0001)",share of edge weight joining two questions of the same gate
+L20261225-09,within_gate_structured,"DESIGN 0.318 (null 0.183, p 0.0731); READINGS-THEN 0.209 (null 0.184, p 0.2423); READINGS-NOW 0.220 (null 0.184, p 0.0386)",structured questions Q1–Q20 only (added after the first run)
+L20261225-09,hubs_now,Q22 85; Q23 85; Q24 84; Q25 84; Q8 74,weighted degree (patterns × links)
+L20261225-09,hubs_then,Q8 31; Q3 27; Q9 27; Q6 25; Q22 24,
+L20261225-09,new_edges,90,of which across gates 74: Q1–Q4; Q1–Q5; Q1–Q7; Q1–Q19; Q1–Q20; Q2–Q3; Q2–Q4; Q2–Q5; Q2–Q6; Q2–Q8; Q2–Q9; Q2–Q10

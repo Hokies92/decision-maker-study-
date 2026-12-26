@@ -1,0 +1,12 @@
+output_id,metric,value,note
+L20261225-08,cells,491,SUPPORTS 139; ROBUSTNESS 260; CONTRASTS 92; outputs 189 (through 2026-12-24)
+L20261225-08,cells_new,110,SUPPORTS 21; ROBUSTNESS 70; CONTRASTS 19; outputs 35 (first produced 2026-12-21 to -24)
+L20261225-08,overall_contrasts_share,0.1874,all cells; new cells 0.1727
+L20261225-08,contrasts_by_operation,identity 0.020 vs 0.206 (p 0.001; BH 0.005; 50 cells); inversion 0.145 vs 0.209 (p 0.101; BH 0.168; 165 cells); mirror 0.160 vs 0.197 (p 0.349; BH 0.380; 131 cells); rotation 0.232 vs 0.126 (p 0.002; BH 0.005; 284 cells); translation 0.207 vs 0.174 (p 0.380; BH 0.380; 193 cells),all cells: share CONTRASTS among cells of outputs with the operation vs without
+L20261225-08,contrasts_by_operation_new,identity 0.000 vs 0.178 (p 0.437; BH 0.437; 3 cells); inversion 0.094 vs 0.205 (p 0.222; BH 0.437; 32 cells); mirror 0.087 vs 0.195 (p 0.291; BH 0.437; 23 cells); rotation 0.263 vs 0.075 (p 0.011; BH 0.052; 57 cells); translation 0.125 vs 0.200 (p 0.398; BH 0.437; 40 cells),new cells only (out of sample)
+L20261225-08,supports_by_operation,identity 0.240 vs 0.288 (p 0.403); inversion 0.345 vs 0.252 (p 0.011); mirror 0.321 vs 0.269 (p 0.182); rotation 0.222 vs 0.367 (p 0.000); translation 0.259 vs 0.299 (p 0.275),"share SUPPORTS, all cells"
+L20261225-08,identity_outputs,21,of which identity only: 4; identity cells by role: ROBUSTNESS 37; SUPPORTS 12; CONTRASTS 1
+L20261225-08,identity_new,1,identity outputs since 2026-12-21; cells by role: ROBUSTNESS 3
+L20261225-08,identity_contrasts,1,"CONTRASTS cells from outputs taking the identity vantage, all cells (new: 0)"
+L20261225-08,bh_below_05,4,identity; inversion; rotation
+L20261225-08,bh_below_05_new,0,none

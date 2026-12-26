@@ -1,0 +1,13 @@
+output_id,metric,value,note
+L20261225-04,base,319,"all respondents; IT 160, business 159"
+L20261225-04,q11_valued,Q11_3 0.61 (costly); Q11_1 0.54 (costly); Q11_4 0.49 (costly); Q11_2 0.40 (not classed); Q11_5 0.34 (costly); Q11_6 0.16 (cheap),share selecting
+L20261225-04,q8_received,Q8_1 0.62 (cheap); Q8_2 0.42 (not classed); Q8_6 0.30 (costly); Q8_3 0.24 (costly); Q8_4 0.23 (costly); Q8_5 0.22 (costly); Q8_7 0.21 (cheap),share 'Frequently'
+L20261225-04,q11_costly_above_cheap,4 of 4; robust 4,"valued: costly item above the cheap item (worst-case bound, same people)"
+L20261225-04,q8_costly_above_cheap,4 of 8; robust 0,received: costly preparation above cheap preparation
+L20261225-04,q8_cheap_above_costly,4 of 8; robust 4,received: cheap preparation above costly
+L20261225-04,largest_valued_gap,Q11_3−Q11_6 +0.45; Q11_1−Q11_6 +0.38,
+L20261225-04,largest_received_gap,Q8_5−Q8_1 -0.40; Q8_4−Q8_1 -0.39,
+L20261225-04,function_tests,13,"IS03 IT vs business, BH across 13"
+L20261225-04,function_bh_below_05,0,none
+L20261225-04,function_p_below_05,3,Q11_3 -0.142 (p 0.009); Q11_2 +0.110 (p 0.044); Q8_1 -0.148 (p 0.006)
+L20261225-04,demo,Q11_6 IT 0.19 / bus 0.13,"the cheap signal, by function"

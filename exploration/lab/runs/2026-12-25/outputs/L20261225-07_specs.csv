@@ -1,0 +1,673 @@
+focal,comparator,item,gate,cut,n_focal,n_comparator,share_focal,share_comparator,difference,ci_lo,ci_hi,p,combo_id,p_bh_within_focal
+Manager,Director,Q8_1,Agree,Frequently,74,151,0.5541,0.6954,-0.1413,-0.2763,-0.0063,0.03695,IS03:Q8_1,0.34487
+Manager,Vice president,Q8_1,Agree,Frequently,74,42,0.5541,0.5714,-0.0174,-0.2051,0.1703,0.85622,IS03:Q8_1,0.96125
+Manager,C-level,Q8_1,Agree,Frequently,74,52,0.5541,0.5577,-0.0036,-0.1798,0.1726,0.96772,IS03:Q8_1,0.98531
+Manager,other three levels,Q8_1,Agree,Frequently,74,245,0.5541,0.6449,-0.0908,-0.219,0.0373,0.15744,IS03:Q8_1,0.63096
+Manager,Director,Q8_1,Agree,Frequently or occasionally,74,151,0.9189,0.9404,-0.0215,-0.0942,0.0513,0.54399,IS03:Q8_1,0.82334
+Manager,Vice president,Q8_1,Agree,Frequently or occasionally,74,42,0.9189,0.9524,-0.0335,-0.123,0.0561,0.49426,IS03:Q8_1,0.8013
+Manager,C-level,Q8_1,Agree,Frequently or occasionally,74,52,0.9189,0.9423,-0.0234,-0.1122,0.0654,0.61576,IS03:Q8_1,0.86286
+Manager,other three levels,Q8_1,Agree,Frequently or occasionally,74,245,0.9189,0.9429,-0.0239,-0.0926,0.0447,0.4566,IS03:Q8_1,0.76709
+Manager,Director,Q8_2,Agree,Frequently,74,151,0.3919,0.457,-0.0651,-0.2018,0.0716,0.35512,IS03:Q8_2,0.72329
+Manager,Vice president,Q8_2,Agree,Frequently,74,42,0.3919,0.3333,0.0586,-0.1223,0.2394,0.53028,IS03:Q8_2,0.80988
+Manager,C-level,Q8_2,Agree,Frequently,74,52,0.3919,0.4231,-0.0312,-0.2056,0.1432,0.72551,IS03:Q8_2,0.90188
+Manager,other three levels,Q8_2,Agree,Frequently,74,245,0.3919,0.4286,-0.0367,-0.164,0.0906,0.57531,IS03:Q8_2,0.84045
+Manager,Director,Q8_2,Agree,Frequently or occasionally,74,151,0.8649,0.8808,-0.0159,-0.1094,0.0776,0.73379,IS03:Q8_2,0.90188
+Manager,Vice president,Q8_2,Agree,Frequently or occasionally,74,42,0.8649,0.881,-0.0161,-0.1412,0.1091,0.804,IS03:Q8_2,0.94471
+Manager,C-level,Q8_2,Agree,Frequently or occasionally,74,52,0.8649,0.9231,-0.0582,-0.1646,0.0482,0.30601,IS03:Q8_2,0.71093
+Manager,other three levels,Q8_2,Agree,Frequently or occasionally,74,245,0.8649,0.8898,-0.0249,-0.1121,0.0623,0.55723,IS03:Q8_2,0.82369
+Manager,Director,Q8_3,Agree,Frequently,74,151,0.2703,0.2053,0.065,-0.055,0.1849,0.27412,IS03:Q8_3,0.71093
+Manager,Vice president,Q8_3,Agree,Frequently,74,42,0.2703,0.1905,0.0798,-0.0762,0.2358,0.33444,IS03:Q8_3,0.71734
+Manager,C-level,Q8_3,Agree,Frequently,74,52,0.2703,0.3654,-0.0951,-0.2606,0.0703,0.25554,IS03:Q8_3,0.71093
+Manager,other three levels,Q8_3,Agree,Frequently,74,245,0.2703,0.2367,0.0335,-0.0808,0.1479,0.55638,IS03:Q8_3,0.82369
+Manager,Director,Q8_3,Agree,Frequently or occasionally,74,151,0.7973,0.7947,0.0026,-0.1094,0.1146,0.96383,IS03:Q8_3,0.98531
+Manager,Vice president,Q8_3,Agree,Frequently or occasionally,74,42,0.7973,0.7143,0.083,-0.0815,0.2475,0.30925,IS03:Q8_3,0.71093
+Manager,C-level,Q8_3,Agree,Frequently or occasionally,74,52,0.7973,0.8654,-0.0681,-0.1985,0.0623,0.32161,IS03:Q8_3,0.71093
+Manager,other three levels,Q8_3,Agree,Frequently or occasionally,74,245,0.7973,0.7959,0.0014,-0.1032,0.106,0.97941,IS03:Q8_3,0.99121
+Manager,Director,Q8_4,Agree,Frequently,74,151,0.2027,0.2649,-0.0622,-0.1777,0.0533,0.30777,IS03:Q8_4,0.71093
+Manager,Vice president,Q8_4,Agree,Frequently,74,42,0.2027,0.119,0.0837,-0.0504,0.2178,0.25166,IS03:Q8_4,0.71093
+Manager,C-level,Q8_4,Agree,Frequently,74,52,0.2027,0.2692,-0.0665,-0.2179,0.0849,0.38243,IS03:Q8_4,0.72833
+Manager,other three levels,Q8_4,Agree,Frequently,74,245,0.2027,0.2408,-0.0381,-0.1442,0.068,0.49604,IS03:Q8_4,0.8013
+Manager,Director,Q8_4,Agree,Frequently or occasionally,74,151,0.7568,0.7417,0.015,-0.1051,0.1352,0.80753,IS03:Q8_4,0.94471
+Manager,Vice president,Q8_4,Agree,Frequently or occasionally,74,42,0.7568,0.881,-0.1242,-0.2626,0.0142,0.10688,IS03:Q8_4,0.56102
+Manager,C-level,Q8_4,Agree,Frequently or occasionally,74,52,0.7568,0.8654,-0.1086,-0.2434,0.0261,0.13226,IS03:Q8_4,0.63096
+Manager,other three levels,Q8_4,Agree,Frequently or occasionally,74,245,0.7568,0.7918,-0.0351,-0.1453,0.0751,0.52066,IS03:Q8_4,0.80988
+Manager,Director,Q8_5,Agree,Frequently,74,151,0.2162,0.2384,-0.0222,-0.138,0.0936,0.71061,IS03:Q8_5,0.90188
+Manager,Vice president,Q8_5,Agree,Frequently,74,42,0.2162,0.119,0.0972,-0.0384,0.2328,0.19147,IS03:Q8_5,0.6888
+Manager,C-level,Q8_5,Agree,Frequently,74,52,0.2162,0.2692,-0.053,-0.2058,0.0997,0.49154,IS03:Q8_5,0.8013
+Manager,other three levels,Q8_5,Agree,Frequently,74,245,0.2162,0.2245,-0.0083,-0.1156,0.0991,0.88081,IS03:Q8_5,0.96125
+Manager,Director,Q8_5,Agree,Frequently or occasionally,74,151,0.9459,0.8013,0.1446,0.0627,0.2265,0.00443,IS03:Q8_5,0.14885
+Manager,Vice president,Q8_5,Agree,Frequently or occasionally,74,42,0.9459,0.8095,0.1364,0.007,0.2659,0.02041,IS03:Q8_5,0.2484
+Manager,C-level,Q8_5,Agree,Frequently or occasionally,74,52,0.9459,0.9038,0.0421,-0.0532,0.1374,0.36633,IS03:Q8_5,0.72329
+Manager,other three levels,Q8_5,Agree,Frequently or occasionally,74,245,0.9459,0.8245,0.1215,0.0513,0.1916,0.00979,IS03:Q8_5,0.23496
+Manager,Director,Q8_6,Agree,Frequently,74,151,0.3378,0.2649,0.0729,-0.0558,0.2017,0.25678,IS03:Q8_6,0.71093
+Manager,Vice president,Q8_6,Agree,Frequently,74,42,0.3378,0.1905,0.1474,-0.013,0.3077,0.0909,IS03:Q8_6,0.50904
+Manager,C-level,Q8_6,Agree,Frequently,74,52,0.3378,0.4423,-0.1045,-0.2772,0.0683,0.2345,IS03:Q8_6,0.71093
+Manager,other three levels,Q8_6,Agree,Frequently,74,245,0.3378,0.2898,0.048,-0.0738,0.1699,0.42974,IS03:Q8_6,0.73586
+Manager,Director,Q8_6,Agree,Frequently or occasionally,74,151,0.8919,0.8609,0.031,-0.0588,0.1207,0.5149,IS03:Q8_6,0.80988
+Manager,Vice president,Q8_6,Agree,Frequently or occasionally,74,42,0.8919,0.7857,0.1062,-0.0367,0.249,0.12018,IS03:Q8_6,0.59383
+Manager,C-level,Q8_6,Agree,Frequently or occasionally,74,52,0.8919,0.8654,0.0265,-0.0902,0.1432,0.65103,IS03:Q8_6,0.8965
+Manager,other three levels,Q8_6,Agree,Frequently or occasionally,74,245,0.8919,0.849,0.0429,-0.0408,0.1267,0.35269,IS03:Q8_6,0.72329
+Manager,Director,Q8_7,Agree,Frequently,74,151,0.2568,0.1854,0.0713,-0.0459,0.1886,0.21628,IS03:Q8_7,0.71093
+Manager,Vice president,Q8_7,Agree,Frequently,74,42,0.2568,0.119,0.1377,-0.0019,0.2773,0.07846,IS03:Q8_7,0.48234
+Manager,C-level,Q8_7,Agree,Frequently,74,52,0.2568,0.3077,-0.0509,-0.2111,0.1092,0.52971,IS03:Q8_7,0.80988
+Manager,other three levels,Q8_7,Agree,Frequently,74,245,0.2568,0.2,0.0568,-0.0547,0.1682,0.29613,IS03:Q8_7,0.71093
+Manager,Director,Q8_7,Agree,Frequently or occasionally,74,151,0.8108,0.7417,0.0691,-0.0442,0.1824,0.25123,IS03:Q8_7,0.71093
+Manager,Vice president,Q8_7,Agree,Frequently or occasionally,74,42,0.8108,0.7381,0.0727,-0.0874,0.2329,0.35999,IS03:Q8_7,0.72329
+Manager,C-level,Q8_7,Agree,Frequently or occasionally,74,52,0.8108,0.9038,-0.093,-0.213,0.0269,0.15079,IS03:Q8_7,0.63096
+Manager,other three levels,Q8_7,Agree,Frequently or occasionally,74,245,0.8108,0.7755,0.0353,-0.0681,0.1387,0.51804,IS03:Q8_7,0.80988
+Manager,Director,Q9,Agree,Frequently,74,151,0.2568,0.1258,0.1309,0.0182,0.2436,0.01379,IS03:Q9,0.2484
+Manager,Vice president,Q9,Agree,Frequently,74,42,0.2568,0.0952,0.1615,0.0281,0.2949,0.036,IS03:Q9,0.34487
+Manager,C-level,Q9,Agree,Frequently,74,52,0.2568,0.1923,0.0644,-0.0818,0.2107,0.39748,IS03:Q9,0.72833
+Manager,other three levels,Q9,Agree,Frequently,74,245,0.2568,0.1347,0.1221,0.0137,0.2304,0.01273,IS03:Q9,0.2484
+Manager,Director,Q9,Agree,Frequently or occasionally,74,151,0.7973,0.8013,-0.004,-0.1156,0.1075,0.94344,IS03:Q9,0.98531
+Manager,Vice president,Q9,Agree,Frequently or occasionally,74,42,0.7973,0.5952,0.2021,0.0276,0.3765,0.01928,IS03:Q9,0.2484
+Manager,C-level,Q9,Agree,Frequently or occasionally,74,52,0.7973,0.8077,-0.0104,-0.1513,0.1305,0.88547,IS03:Q9,0.96125
+Manager,other three levels,Q9,Agree,Frequently or occasionally,74,245,0.7973,0.7673,0.03,-0.0758,0.1357,0.58912,IS03:Q9,0.84592
+Manager,Director,Q10,Agree,Frequently,74,151,0.1622,0.0861,0.0761,-0.0191,0.1712,0.08805,IS03:Q10,0.50904
+Manager,Vice president,Q10,Agree,Frequently,74,42,0.1622,0.0476,0.1145,0.0087,0.2204,0.06876,IS03:Q10,0.48132
+Manager,C-level,Q10,Agree,Frequently,74,52,0.1622,0.1923,-0.0301,-0.1663,0.106,0.66078,IS03:Q10,0.90188
+Manager,other three levels,Q10,Agree,Frequently,74,245,0.1622,0.102,0.0601,-0.032,0.1523,0.15693,IS03:Q10,0.63096
+Manager,Director,Q10,Agree,Frequently or occasionally,74,151,0.7432,0.7682,-0.025,-0.1451,0.0952,0.68034,IS03:Q10,0.90188
+Manager,Vice president,Q10,Agree,Frequently or occasionally,74,42,0.7432,0.7143,0.029,-0.1401,0.198,0.73482,IS03:Q10,0.90188
+Manager,C-level,Q10,Agree,Frequently or occasionally,74,52,0.7432,0.8269,-0.0837,-0.2268,0.0594,0.266,IS03:Q10,0.71093
+Manager,other three levels,Q10,Agree,Frequently or occasionally,74,245,0.7432,0.7714,-0.0282,-0.1408,0.0844,0.61633,IS03:Q10,0.86286
+Manager,Director,Q12_3,Vision,Agree or strongly agree,74,151,0.7027,0.6358,0.0669,-0.0624,0.1963,0.32008,IS03:Q12_3,0.71093
+Manager,Vice president,Q12_3,Vision,Agree or strongly agree,74,42,0.7027,0.5952,0.1075,-0.0739,0.2888,0.239,IS03:Q12_3,0.71093
+Manager,C-level,Q12_3,Vision,Agree or strongly agree,74,52,0.7027,0.6731,0.0296,-0.135,0.1943,0.72323,IS03:Q12_3,0.90188
+Manager,other three levels,Q12_3,Vision,Agree or strongly agree,74,245,0.7027,0.6367,0.066,-0.0543,0.1863,0.29645,IS03:Q12_3,0.71093
+Manager,Director,Q12_3,Vision,Strongly agree,74,151,0.1081,0.0728,0.0353,-0.0467,0.1173,0.3715,IS03:Q12_3,0.72329
+Manager,Vice president,Q12_3,Vision,Strongly agree,74,42,0.1081,0.0476,0.0605,-0.0352,0.1562,0.26461,IS03:Q12_3,0.71093
+Manager,C-level,Q12_3,Vision,Strongly agree,74,52,0.1081,0.2115,-0.1034,-0.2351,0.0282,0.1102,IS03:Q12_3,0.56102
+Manager,other three levels,Q12_3,Vision,Strongly agree,74,245,0.1081,0.098,0.0101,-0.0698,0.0901,0.79897,IS03:Q12_3,0.94471
+Manager,Director,Q12_5,Vision,Agree or strongly agree,74,151,0.6351,0.4967,0.1384,0.0028,0.2741,0.0502,IS03:Q12_5,0.42168
+Manager,Vice president,Q12_5,Vision,Agree or strongly agree,74,42,0.6351,0.4524,0.1828,-0.0035,0.369,0.05611,IS03:Q12_5,0.42848
+Manager,C-level,Q12_5,Vision,Agree or strongly agree,74,52,0.6351,0.6346,0.0005,-0.1702,0.1713,0.99524,IS03:Q12_5,1.0
+Manager,other three levels,Q12_5,Vision,Agree or strongly agree,74,245,0.6351,0.5184,0.1168,-0.0095,0.243,0.07708,IS03:Q12_5,0.48234
+Manager,Director,Q12_5,Vision,Strongly agree,74,151,0.0946,0.053,0.0416,-0.034,0.1173,0.23973,IS03:Q12_5,0.71093
+Manager,Vice president,Q12_5,Vision,Strongly agree,74,42,0.0946,0.0714,0.0232,-0.0794,0.1257,0.66921,IS03:Q12_5,0.90188
+Manager,C-level,Q12_5,Vision,Strongly agree,74,52,0.0946,0.0769,0.0177,-0.0808,0.1161,0.72937,IS03:Q12_5,0.90188
+Manager,other three levels,Q12_5,Vision,Strongly agree,74,245,0.0946,0.0612,0.0334,-0.0398,0.1065,0.32081,IS03:Q12_5,0.71093
+Manager,Director,Q12_6,Vision,Agree or strongly agree,74,151,0.6216,0.457,0.1647,0.0286,0.3008,0.02026,IS03:Q12_6,0.2484
+Manager,Vice president,Q12_6,Vision,Agree or strongly agree,74,42,0.6216,0.3095,0.3121,0.1339,0.4903,0.00123,IS03:Q12_6,0.11536
+Manager,C-level,Q12_6,Vision,Agree or strongly agree,74,52,0.6216,0.6154,0.0062,-0.1661,0.1786,0.94342,IS03:Q12_6,0.98531
+Manager,other three levels,Q12_6,Vision,Agree or strongly agree,74,245,0.6216,0.4653,0.1563,0.0294,0.2832,0.01843,IS03:Q12_6,0.2484
+Manager,Director,Q12_6,Vision,Strongly agree,74,151,0.1216,0.0397,0.0819,0.0012,0.1626,0.0207,IS03:Q12_6,0.2484
+Manager,Vice president,Q12_6,Vision,Strongly agree,74,42,0.1216,0.0476,0.074,-0.0245,0.1725,0.19106,IS03:Q12_6,0.6888
+Manager,C-level,Q12_6,Vision,Strongly agree,74,52,0.1216,0.1154,0.0062,-0.1082,0.1206,0.91524,IS03:Q12_6,0.97652
+Manager,other three levels,Q12_6,Vision,Strongly agree,74,245,0.1216,0.0571,0.0645,-0.0155,0.1444,0.0602,IS03:Q12_6,0.43972
+Manager,Director,Q12_7,Vision,Agree or strongly agree,74,151,0.6081,0.4834,0.1247,-0.0122,0.2615,0.07855,IS03:Q12_7,0.48234
+Manager,Vice president,Q12_7,Vision,Agree or strongly agree,74,42,0.6081,0.3095,0.2986,0.1199,0.4772,0.00199,IS03:Q12_7,0.11536
+Manager,C-level,Q12_7,Vision,Agree or strongly agree,74,52,0.6081,0.5962,0.012,-0.1617,0.1856,0.89259,IS03:Q12_7,0.96125
+Manager,other three levels,Q12_7,Vision,Agree or strongly agree,74,245,0.6081,0.4776,0.1306,0.0029,0.2582,0.04898,IS03:Q12_7,0.42168
+Manager,Director,Q12_7,Vision,Strongly agree,74,151,0.0946,0.0331,0.0615,-0.011,0.134,0.05382,IS03:Q12_7,0.42848
+Manager,Vice president,Q12_7,Vision,Strongly agree,74,42,0.0946,0.0238,0.0708,-0.0103,0.1519,0.14819,IS03:Q12_7,0.63096
+Manager,C-level,Q12_7,Vision,Strongly agree,74,52,0.0946,0.1538,-0.0593,-0.1778,0.0593,0.31197,IS03:Q12_7,0.71093
+Manager,other three levels,Q12_7,Vision,Strongly agree,74,245,0.0946,0.0571,0.0375,-0.0353,0.1102,0.25489,IS03:Q12_7,0.71093
+Manager,Director,Q12_1,Vision,Disagree or strongly disagree (item against the material),74,151,0.4459,0.3709,0.0751,-0.0619,0.2121,0.27919,IS03:Q12_1,0.71093
+Manager,Vice president,Q12_1,Vision,Disagree or strongly disagree (item against the material),74,42,0.4459,0.2381,0.2079,0.0363,0.3794,0.02591,IS03:Q12_1,0.29019
+Manager,C-level,Q12_1,Vision,Disagree or strongly disagree (item against the material),74,52,0.4459,0.4423,0.0036,-0.1726,0.1798,0.96772,IS03:Q12_1,0.98531
+Manager,other three levels,Q12_1,Vision,Disagree or strongly disagree (item against the material),74,245,0.4459,0.3633,0.0827,-0.0456,0.211,0.19964,IS03:Q12_1,0.69874
+Manager,Director,Q12_1,Vision,Strongly disagree (item against the material),74,151,0.0676,0.0331,0.0345,-0.0295,0.0984,0.23871,IS03:Q12_1,0.71093
+Manager,Vice president,Q12_1,Vision,Strongly disagree (item against the material),74,42,0.0676,0.0238,0.0438,-0.0297,0.1172,0.30644,IS03:Q12_1,0.71093
+Manager,C-level,Q12_1,Vision,Strongly disagree (item against the material),74,52,0.0676,0.0962,-0.0286,-0.127,0.0699,0.55893,IS03:Q12_1,0.82369
+Manager,other three levels,Q12_1,Vision,Strongly disagree (item against the material),74,245,0.0676,0.0449,0.0227,-0.0401,0.0855,0.43363,IS03:Q12_1,0.73586
+Manager,Director,Q12_2,Vision,Disagree or strongly disagree (item against the material),74,151,0.2432,0.2517,-0.0084,-0.1282,0.1114,0.89094,IS03:Q12_2,0.96125
+Manager,Vice president,Q12_2,Vision,Disagree or strongly disagree (item against the material),74,42,0.2432,0.2143,0.029,-0.129,0.1869,0.72282,IS03:Q12_2,0.90188
+Manager,C-level,Q12_2,Vision,Disagree or strongly disagree (item against the material),74,52,0.2432,0.3077,-0.0644,-0.2235,0.0946,0.42233,IS03:Q12_2,0.73586
+Manager,other three levels,Q12_2,Vision,Disagree or strongly disagree (item against the material),74,245,0.2432,0.2571,-0.0139,-0.1259,0.0981,0.80975,IS03:Q12_2,0.94471
+Manager,Director,Q12_2,Vision,Strongly disagree (item against the material),74,151,0.0,0.0265,-0.0265,-0.0521,-0.0009,0.15774,IS03:Q12_2,0.63096
+Manager,Vice president,Q12_2,Vision,Strongly disagree (item against the material),74,42,0.0,0.0,0.0,0.0,0.0,1.0,IS03:Q12_2,1.0
+Manager,C-level,Q12_2,Vision,Strongly disagree (item against the material),74,52,0.0,0.0962,-0.0962,-0.1763,-0.016,0.00649,IS03:Q12_2,0.18172
+Manager,other three levels,Q12_2,Vision,Strongly disagree (item against the material),74,245,0.0,0.0367,-0.0367,-0.0603,-0.0132,0.09442,IS03:Q12_2,0.5117
+Manager,Director,Q12_4,Vision,Disagree or strongly disagree (item against the material),74,151,0.2297,0.2384,-0.0087,-0.1262,0.1088,0.88537,IS03:Q12_4,0.96125
+Manager,Vice president,Q12_4,Vision,Disagree or strongly disagree (item against the material),74,42,0.2297,0.2381,-0.0084,-0.1689,0.1522,0.91839,IS03:Q12_4,0.97652
+Manager,C-level,Q12_4,Vision,Disagree or strongly disagree (item against the material),74,52,0.2297,0.3462,-0.1164,-0.2774,0.0445,0.15087,IS03:Q12_4,0.63096
+Manager,other three levels,Q12_4,Vision,Disagree or strongly disagree (item against the material),74,245,0.2297,0.2612,-0.0315,-0.142,0.079,0.5854,IS03:Q12_4,0.84592
+Manager,Director,Q12_4,Vision,Strongly disagree (item against the material),74,151,0.0135,0.0066,0.0069,-0.0224,0.0362,0.60489,IS03:Q12_4,0.8612
+Manager,Vice president,Q12_4,Vision,Strongly disagree (item against the material),74,42,0.0135,0.0238,-0.0103,-0.0634,0.0428,0.68223,IS03:Q12_4,0.90188
+Manager,C-level,Q12_4,Vision,Strongly disagree (item against the material),74,52,0.0135,0.0577,-0.0442,-0.1128,0.0244,0.16376,IS03:Q12_4,0.63981
+Manager,other three levels,Q12_4,Vision,Strongly disagree (item against the material),74,245,0.0135,0.0204,-0.0069,-0.0386,0.0248,0.70201,IS03:Q12_4,0.90188
+Manager,Director,Q12_8,Vision,Disagree or strongly disagree (item against the material),74,151,0.4189,0.4305,-0.0115,-0.1489,0.1258,0.86934,IS03:Q12_8,0.96125
+Manager,Vice president,Q12_8,Vision,Disagree or strongly disagree (item against the material),74,42,0.4189,0.3333,0.0856,-0.096,0.2671,0.36327,IS03:Q12_8,0.72329
+Manager,C-level,Q12_8,Vision,Disagree or strongly disagree (item against the material),74,52,0.4189,0.4038,0.0151,-0.1593,0.1895,0.86565,IS03:Q12_8,0.96125
+Manager,other three levels,Q12_8,Vision,Disagree or strongly disagree (item against the material),74,245,0.4189,0.4082,0.0108,-0.1174,0.1389,0.86908,IS03:Q12_8,0.96125
+Manager,Director,Q12_8,Vision,Strongly disagree (item against the material),74,151,0.0946,0.0596,0.035,-0.0416,0.1116,0.33732,IS03:Q12_8,0.71734
+Manager,Vice president,Q12_8,Vision,Strongly disagree (item against the material),74,42,0.0946,0.0238,0.0708,-0.0103,0.1519,0.14819,IS03:Q12_8,0.63096
+Manager,C-level,Q12_8,Vision,Strongly disagree (item against the material),74,52,0.0946,0.1154,-0.0208,-0.1303,0.0887,0.70565,IS03:Q12_8,0.90188
+Manager,other three levels,Q12_8,Vision,Strongly disagree (item against the material),74,245,0.0946,0.0653,0.0293,-0.0442,0.1028,0.3933,IS03:Q12_8,0.72833
+Manager,Director,Q12_9,Vision,Disagree or strongly disagree (item against the material),74,151,0.4595,0.4371,0.0224,-0.116,0.1608,0.75101,IS03:Q12_9,0.91135
+Manager,Vice president,Q12_9,Vision,Disagree or strongly disagree (item against the material),74,42,0.4595,0.3333,0.1261,-0.0561,0.3084,0.18499,IS03:Q12_9,0.6888
+Manager,C-level,Q12_9,Vision,Disagree or strongly disagree (item against the material),74,52,0.4595,0.3846,0.0748,-0.0995,0.2491,0.40327,IS03:Q12_9,0.72833
+Manager,other three levels,Q12_9,Vision,Disagree or strongly disagree (item against the material),74,245,0.4595,0.4082,0.0513,-0.0779,0.1805,0.43333,IS03:Q12_9,0.73586
+Manager,Director,Q12_9,Vision,Strongly disagree (item against the material),74,151,0.0676,0.0397,0.0278,-0.0373,0.093,0.36304,IS03:Q12_9,0.72329
+Manager,Vice president,Q12_9,Vision,Strongly disagree (item against the material),74,42,0.0676,0.0238,0.0438,-0.0297,0.1172,0.30644,IS03:Q12_9,0.71093
+Manager,C-level,Q12_9,Vision,Strongly disagree (item against the material),74,52,0.0676,0.0769,-0.0094,-0.1016,0.0829,0.84089,IS03:Q12_9,0.96125
+Manager,other three levels,Q12_9,Vision,Strongly disagree (item against the material),74,245,0.0676,0.0449,0.0227,-0.0401,0.0855,0.43363,IS03:Q12_9,0.73586
+Manager,Director,Q14,Vision,options 3–5,74,151,0.4459,0.3841,0.0618,-0.0754,0.1991,0.37456,IS03:Q14,0.72329
+Manager,Vice president,Q14,Vision,options 3–5,74,42,0.4459,0.381,0.065,-0.1205,0.2505,0.49581,IS03:Q14,0.8013
+Manager,C-level,Q14,Vision,options 3–5,74,52,0.4459,0.4231,0.0229,-0.1528,0.1985,0.79886,IS03:Q14,0.94471
+Manager,other three levels,Q14,Vision,options 3–5,74,245,0.4459,0.3918,0.0541,-0.0746,0.1828,0.40587,IS03:Q14,0.72833
+Manager,Director,Q14,Vision,options 4–5,74,151,0.1351,0.1325,0.0027,-0.0921,0.0975,0.95561,IS03:Q14,0.98531
+Manager,Vice president,Q14,Vision,options 4–5,74,42,0.1351,0.1667,-0.0315,-0.1685,0.1055,0.64444,IS03:Q14,0.89476
+Manager,C-level,Q14,Vision,options 4–5,74,52,0.1351,0.1923,-0.0572,-0.1896,0.0753,0.38725,IS03:Q14,0.72833
+Manager,other three levels,Q14,Vision,options 4–5,74,245,0.1351,0.151,-0.0159,-0.1058,0.074,0.73546,IS03:Q14,0.90188
+Manager,Director,Q16,Vision,Frequently,74,151,0.2973,0.2848,0.0125,-0.1141,0.1391,0.84555,IS03:Q16,0.96125
+Manager,Vice president,Q16,Vision,Frequently,74,42,0.2973,0.119,0.1782,0.0353,0.3212,0.02901,IS03:Q16,0.3046
+Manager,C-level,Q16,Vision,Frequently,74,52,0.2973,0.2115,0.0858,-0.0664,0.238,0.28107,IS03:Q16,0.71093
+Manager,other three levels,Q16,Vision,Frequently,74,245,0.2973,0.2408,0.0565,-0.0606,0.1736,0.32793,IS03:Q16,0.71548
+Manager,Director,Q16,Vision,Frequently or occasionally,74,151,0.9054,0.8543,0.0511,-0.0362,0.1384,0.2825,IS03:Q16,0.71093
+Manager,Vice president,Q16,Vision,Frequently or occasionally,74,42,0.9054,0.6905,0.2149,0.06,0.3698,0.00323,IS03:Q16,0.13566
+Manager,C-level,Q16,Vision,Frequently or occasionally,74,52,0.9054,0.8269,0.0785,-0.0441,0.201,0.1927,IS03:Q16,0.6888
+Manager,other three levels,Q16,Vision,Frequently or occasionally,74,245,0.9054,0.8204,0.085,0.0028,0.1672,0.08039,IS03:Q16,0.48234
+Manager,Director,Q18,Case,options 1–3,74,151,0.7027,0.6821,0.0206,-0.1073,0.1485,0.75403,IS03:Q18,0.91135
+Manager,Vice president,Q18,Case,options 1–3,74,42,0.7027,0.6429,0.0598,-0.1186,0.2383,0.50628,IS03:Q18,0.80988
+Manager,C-level,Q18,Case,options 1–3,74,52,0.7027,0.7692,-0.0665,-0.2213,0.0883,0.40752,IS03:Q18,0.72833
+Manager,other three levels,Q18,Case,options 1–3,74,245,0.7027,0.6939,0.0088,-0.1102,0.1279,0.885,IS03:Q18,0.96125
+Manager,Director,Q18,Case,options 1–2,74,151,0.3378,0.3642,-0.0264,-0.1587,0.1059,0.69752,IS03:Q18,0.90188
+Manager,Vice president,Q18,Case,options 1–2,74,42,0.3378,0.3333,0.0045,-0.1742,0.1832,0.96064,IS03:Q18,0.98531
+Manager,C-level,Q18,Case,options 1–2,74,52,0.3378,0.6154,-0.2775,-0.4481,-0.107,0.00206,IS03:Q18,0.11536
+Manager,other three levels,Q18,Case,options 1–2,74,245,0.3378,0.4122,-0.0744,-0.1986,0.0497,0.25118,IS03:Q18,0.71093
+Director,Manager,Q8_1,Agree,Frequently,151,74,0.6954,0.5541,0.1413,0.0063,0.2763,0.03695,IS03:Q8_1,0.2972
+Director,Vice president,Q8_1,Agree,Frequently,151,42,0.6954,0.5714,0.1239,-0.0428,0.2906,0.13129,IS03:Q8_1,0.44113
+Director,C-level,Q8_1,Agree,Frequently,151,52,0.6954,0.5577,0.1377,-0.016,0.2913,0.07067,IS03:Q8_1,0.37102
+Director,other three levels,Q8_1,Agree,Frequently,151,168,0.6954,0.5595,0.1358,0.0308,0.2408,0.0124,IS03:Q8_1,0.24864
+Director,Manager,Q8_1,Agree,Frequently or occasionally,151,74,0.9404,0.9189,0.0215,-0.0513,0.0942,0.54399,IS03:Q8_1,0.81945
+Director,Vice president,Q8_1,Agree,Frequently or occasionally,151,42,0.9404,0.9524,-0.012,-0.0866,0.0627,0.76699,IS03:Q8_1,0.90742
+Director,C-level,Q8_1,Agree,Frequently or occasionally,151,52,0.9404,0.9423,-0.0019,-0.0757,0.0719,0.95982,IS03:Q8_1,0.98135
+Director,other three levels,Q8_1,Agree,Frequently or occasionally,151,168,0.9404,0.9345,0.0059,-0.0473,0.059,0.82894,IS03:Q8_1,0.95785
+Director,Manager,Q8_2,Agree,Frequently,151,74,0.457,0.3919,0.0651,-0.0716,0.2018,0.35512,IS03:Q8_2,0.66289
+Director,Vice president,Q8_2,Agree,Frequently,151,42,0.457,0.3333,0.1236,-0.0396,0.2868,0.15233,IS03:Q8_2,0.50179
+Director,C-level,Q8_2,Agree,Frequently,151,52,0.457,0.4231,0.0339,-0.1222,0.1899,0.67182,IS03:Q8_2,0.8682
+Director,other three levels,Q8_2,Agree,Frequently,151,168,0.457,0.3869,0.07,-0.0383,0.1784,0.20565,IS03:Q8_2,0.59568
+Director,Manager,Q8_2,Agree,Frequently or occasionally,151,74,0.8808,0.8649,0.0159,-0.0776,0.1094,0.73379,IS03:Q8_2,0.90391
+Director,Vice president,Q8_2,Agree,Frequently or occasionally,151,42,0.8808,0.881,-0.0002,-0.1109,0.1106,0.99777,IS03:Q8_2,0.99777
+Director,C-level,Q8_2,Agree,Frequently or occasionally,151,52,0.8808,0.9231,-0.0423,-0.1313,0.0467,0.39758,IS03:Q8_2,0.69577
+Director,other three levels,Q8_2,Agree,Frequently or occasionally,151,168,0.8808,0.8869,-0.0061,-0.0766,0.0644,0.86488,IS03:Q8_2,0.97366
+Director,Manager,Q8_3,Agree,Frequently,151,74,0.2053,0.2703,-0.065,-0.1849,0.055,0.27412,IS03:Q8_3,0.60245
+Director,Vice president,Q8_3,Agree,Frequently,151,42,0.2053,0.1905,0.0148,-0.1203,0.1499,0.83242,IS03:Q8_3,0.95785
+Director,C-level,Q8_3,Agree,Frequently,151,52,0.2053,0.3654,-0.1601,-0.306,-0.0142,0.02084,IS03:Q8_3,0.24965
+Director,other three levels,Q8_3,Agree,Frequently,151,168,0.2053,0.2798,-0.0745,-0.168,0.0191,0.12235,IS03:Q8_3,0.44113
+Director,Manager,Q8_3,Agree,Frequently or occasionally,151,74,0.7947,0.7973,-0.0026,-0.1146,0.1094,0.96383,IS03:Q8_3,0.98135
+Director,Vice president,Q8_3,Agree,Frequently or occasionally,151,42,0.7947,0.7143,0.0804,-0.0706,0.2315,0.26795,IS03:Q8_3,0.60245
+Director,C-level,Q8_3,Agree,Frequently or occasionally,151,52,0.7947,0.8654,-0.0707,-0.1836,0.0423,0.25975,IS03:Q8_3,0.60245
+Director,other three levels,Q8_3,Agree,Frequently or occasionally,151,168,0.7947,0.7976,-0.0029,-0.0915,0.0856,0.94851,IS03:Q8_3,0.98135
+Director,Manager,Q8_4,Agree,Frequently,151,74,0.2649,0.2027,0.0622,-0.0533,0.1777,0.30777,IS03:Q8_4,0.62296
+Director,Vice president,Q8_4,Agree,Frequently,151,42,0.2649,0.119,0.1459,0.0252,0.2665,0.04801,IS03:Q8_4,0.32437
+Director,C-level,Q8_4,Agree,Frequently,151,52,0.2649,0.2692,-0.0043,-0.1439,0.1353,0.9514,IS03:Q8_4,0.98135
+Director,other three levels,Q8_4,Agree,Frequently,151,168,0.2649,0.2024,0.0625,-0.0305,0.1555,0.18655,IS03:Q8_4,0.54983
+Director,Manager,Q8_4,Agree,Frequently or occasionally,151,74,0.7417,0.7568,-0.015,-0.1352,0.1051,0.80753,IS03:Q8_4,0.94871
+Director,Vice president,Q8_4,Agree,Frequently or occasionally,151,42,0.7417,0.881,-0.1392,-0.2595,-0.019,0.05712,IS03:Q8_4,0.34272
+Director,C-level,Q8_4,Agree,Frequently or occasionally,151,52,0.7417,0.8654,-0.1237,-0.2398,-0.0076,0.06619,IS03:Q8_4,0.37066
+Director,other three levels,Q8_4,Agree,Frequently or occasionally,151,168,0.7417,0.8214,-0.0797,-0.1704,0.011,0.08428,IS03:Q8_4,0.38033
+Director,Manager,Q8_5,Agree,Frequently,151,74,0.2384,0.2162,0.0222,-0.0936,0.138,0.71061,IS03:Q8_5,0.88561
+Director,Vice president,Q8_5,Agree,Frequently,151,42,0.2384,0.119,0.1194,0.0001,0.2386,0.09436,IS03:Q8_5,0.38665
+Director,C-level,Q8_5,Agree,Frequently,151,52,0.2384,0.2692,-0.0308,-0.1692,0.1076,0.65641,IS03:Q8_5,0.85486
+Director,other three levels,Q8_5,Agree,Frequently,151,168,0.2384,0.2083,0.0301,-0.0615,0.1217,0.51906,IS03:Q8_5,0.80002
+Director,Manager,Q8_5,Agree,Frequently or occasionally,151,74,0.8013,0.9459,-0.1446,-0.2265,-0.0627,0.00443,IS03:Q8_5,0.19891
+Director,Vice president,Q8_5,Agree,Frequently or occasionally,151,42,0.8013,0.8095,-0.0082,-0.1429,0.1265,0.90591,IS03:Q8_5,0.98135
+Director,C-level,Q8_5,Agree,Frequently or occasionally,151,52,0.8013,0.9038,-0.1025,-0.2048,-0.0002,0.09142,IS03:Q8_5,0.38396
+Director,other three levels,Q8_5,Agree,Frequently or occasionally,151,168,0.8013,0.8988,-0.0975,-0.1758,-0.0192,0.01418,IS03:Q8_5,0.24864
+Director,Manager,Q8_6,Agree,Frequently,151,74,0.2649,0.3378,-0.0729,-0.2017,0.0558,0.25678,IS03:Q8_6,0.60245
+Director,Vice president,Q8_6,Agree,Frequently,151,42,0.2649,0.1905,0.0744,-0.0636,0.2125,0.32366,IS03:Q8_6,0.63227
+Director,C-level,Q8_6,Agree,Frequently,151,52,0.2649,0.4423,-0.1774,-0.3296,-0.0252,0.01708,IS03:Q8_6,0.24965
+Director,other three levels,Q8_6,Agree,Frequently,151,168,0.2649,0.3333,-0.0684,-0.1686,0.0317,0.18335,IS03:Q8_6,0.54983
+Director,Manager,Q8_6,Agree,Frequently or occasionally,151,74,0.8609,0.8919,-0.031,-0.1207,0.0588,0.5149,IS03:Q8_6,0.80002
+Director,Vice president,Q8_6,Agree,Frequently or occasionally,151,42,0.8609,0.7857,0.0752,-0.0606,0.211,0.23407,IS03:Q8_6,0.60245
+Director,C-level,Q8_6,Agree,Frequently or occasionally,151,52,0.8609,0.8654,-0.0045,-0.1124,0.1035,0.93592,IS03:Q8_6,0.98135
+Director,other three levels,Q8_6,Agree,Frequently or occasionally,151,168,0.8609,0.8571,0.0038,-0.0727,0.0802,0.92277,IS03:Q8_6,0.98135
+Director,Manager,Q8_7,Agree,Frequently,151,74,0.1854,0.2568,-0.0713,-0.1886,0.0459,0.21628,IS03:Q8_7,0.60245
+Director,Vice president,Q8_7,Agree,Frequently,151,42,0.1854,0.119,0.0664,-0.0495,0.1823,0.31215,IS03:Q8_7,0.6243
+Director,C-level,Q8_7,Agree,Frequently,151,52,0.1854,0.3077,-0.1223,-0.2622,0.0177,0.06497,IS03:Q8_7,0.37066
+Director,other three levels,Q8_7,Agree,Frequently,151,168,0.1854,0.2381,-0.0527,-0.1421,0.0367,0.25149,IS03:Q8_7,0.60245
+Director,Manager,Q8_7,Agree,Frequently or occasionally,151,74,0.7417,0.8108,-0.0691,-0.1824,0.0442,0.25123,IS03:Q8_7,0.60245
+Director,Vice president,Q8_7,Agree,Frequently or occasionally,151,42,0.7417,0.7381,0.0036,-0.1466,0.1538,0.96215,IS03:Q8_7,0.98135
+Director,C-level,Q8_7,Agree,Frequently or occasionally,151,52,0.7417,0.9038,-0.1621,-0.2684,-0.0558,0.0144,IS03:Q8_7,0.24864
+Director,other three levels,Q8_7,Agree,Frequently or occasionally,151,168,0.7417,0.8214,-0.0797,-0.1704,0.011,0.08428,IS03:Q8_7,0.38033
+Director,Manager,Q9,Agree,Frequently,151,74,0.1258,0.2568,-0.1309,-0.2436,-0.0182,0.01379,IS03:Q9,0.24864
+Director,Vice president,Q9,Agree,Frequently,151,42,0.1258,0.0952,0.0306,-0.0728,0.1339,0.58835,IS03:Q9,0.8412
+Director,C-level,Q9,Agree,Frequently,151,52,0.1258,0.1923,-0.0665,-0.186,0.053,0.23738,IS03:Q9,0.60245
+Director,other three levels,Q9,Agree,Frequently,151,168,0.1258,0.1964,-0.0706,-0.1506,0.0094,0.08829,IS03:Q9,0.38033
+Director,Manager,Q9,Agree,Frequently or occasionally,151,74,0.8013,0.7973,0.004,-0.1075,0.1156,0.94344,IS03:Q9,0.98135
+Director,Vice president,Q9,Agree,Frequently or occasionally,151,42,0.8013,0.5952,0.2061,0.0446,0.3676,0.00592,IS03:Q9,0.19891
+Director,C-level,Q9,Agree,Frequently or occasionally,151,52,0.8013,0.8077,-0.0064,-0.131,0.1182,0.92069,IS03:Q9,0.98135
+Director,other three levels,Q9,Agree,Frequently or occasionally,151,168,0.8013,0.75,0.0513,-0.04,0.1426,0.27359,IS03:Q9,0.60245
+Director,Manager,Q10,Agree,Frequently,151,74,0.0861,0.1622,-0.0761,-0.1712,0.0191,0.08805,IS03:Q10,0.38033
+Director,Vice president,Q10,Agree,Frequently,151,42,0.0861,0.0476,0.0385,-0.0399,0.1169,0.41008,IS03:Q10,0.70131
+Director,C-level,Q10,Agree,Frequently,151,52,0.0861,0.1923,-0.1062,-0.2223,0.0099,0.03715,IS03:Q10,0.2972
+Director,other three levels,Q10,Agree,Frequently,151,168,0.0861,0.1429,-0.0568,-0.1261,0.0125,0.11391,IS03:Q10,0.43493
+Director,Manager,Q10,Agree,Frequently or occasionally,151,74,0.7682,0.7432,0.025,-0.0952,0.1451,0.68034,IS03:Q10,0.8725
+Director,Vice president,Q10,Agree,Frequently or occasionally,151,42,0.7682,0.7143,0.0539,-0.0984,0.2062,0.47139,IS03:Q10,0.77641
+Director,C-level,Q10,Agree,Frequently or occasionally,151,52,0.7682,0.8269,-0.0587,-0.1816,0.0642,0.37551,IS03:Q10,0.66406
+Director,other three levels,Q10,Agree,Frequently or occasionally,151,168,0.7682,0.7619,0.0063,-0.0868,0.0995,0.89448,IS03:Q10,0.98135
+Director,Manager,Q12_3,Vision,Agree or strongly agree,151,74,0.6358,0.7027,-0.0669,-0.1963,0.0624,0.32008,IS03:Q12_3,0.63227
+Director,Vice president,Q12_3,Vision,Agree or strongly agree,151,42,0.6358,0.5952,0.0405,-0.1266,0.2076,0.63099,IS03:Q12_3,0.8412
+Director,C-level,Q12_3,Vision,Agree or strongly agree,151,52,0.6358,0.6731,-0.0373,-0.1861,0.1115,0.62761,IS03:Q12_3,0.8412
+Director,other three levels,Q12_3,Vision,Agree or strongly agree,151,168,0.6358,0.6667,-0.0309,-0.1357,0.0738,0.56286,IS03:Q12_3,0.82384
+Director,Manager,Q12_3,Vision,Strongly agree,151,74,0.0728,0.1081,-0.0353,-0.1173,0.0467,0.3715,IS03:Q12_3,0.66406
+Director,Vice president,Q12_3,Vision,Strongly agree,151,42,0.0728,0.0476,0.0252,-0.0514,0.1018,0.56394,IS03:Q12_3,0.82384
+Director,C-level,Q12_3,Vision,Strongly agree,151,52,0.0728,0.2115,-0.1387,-0.2572,-0.0202,0.00552,IS03:Q12_3,0.19891
+Director,other three levels,Q12_3,Vision,Strongly agree,151,168,0.0728,0.125,-0.0522,-0.1171,0.0128,0.1216,IS03:Q12_3,0.44113
+Director,Manager,Q12_5,Vision,Agree or strongly agree,151,74,0.4967,0.6351,-0.1384,-0.2741,-0.0028,0.0502,IS03:Q12_5,0.32437
+Director,Vice president,Q12_5,Vision,Agree or strongly agree,151,42,0.4967,0.4524,0.0443,-0.126,0.2147,0.61135,IS03:Q12_5,0.8412
+Director,C-level,Q12_5,Vision,Agree or strongly agree,151,52,0.4967,0.6346,-0.1379,-0.2912,0.0153,0.08559,IS03:Q12_5,0.38033
+Director,other three levels,Q12_5,Vision,Agree or strongly agree,151,168,0.4967,0.5893,-0.0926,-0.2017,0.0165,0.09725,IS03:Q12_5,0.389
+Director,Manager,Q12_5,Vision,Strongly agree,151,74,0.053,0.0946,-0.0416,-0.1173,0.034,0.23973,IS03:Q12_5,0.60245
+Director,Vice president,Q12_5,Vision,Strongly agree,151,42,0.053,0.0714,-0.0184,-0.1041,0.0672,0.64827,IS03:Q12_5,0.85085
+Director,C-level,Q12_5,Vision,Strongly agree,151,52,0.053,0.0769,-0.0239,-0.1047,0.0568,0.52778,IS03:Q12_5,0.80606
+Director,other three levels,Q12_5,Vision,Strongly agree,151,168,0.053,0.0833,-0.0304,-0.0853,0.0246,0.28543,IS03:Q12_5,0.60245
+Director,Manager,Q12_6,Vision,Agree or strongly agree,151,74,0.457,0.6216,-0.1647,-0.3008,-0.0286,0.02026,IS03:Q12_6,0.24965
+Director,Vice president,Q12_6,Vision,Agree or strongly agree,151,42,0.457,0.3095,0.1474,-0.0134,0.3082,0.08733,IS03:Q12_6,0.38033
+Director,C-level,Q12_6,Vision,Agree or strongly agree,151,52,0.457,0.6154,-0.1584,-0.3127,-0.0042,0.04876,IS03:Q12_6,0.32437
+Director,other three levels,Q12_6,Vision,Agree or strongly agree,151,168,0.457,0.5417,-0.0847,-0.1942,0.0248,0.13082,IS03:Q12_6,0.44113
+Director,Manager,Q12_6,Vision,Strongly agree,151,74,0.0397,0.1216,-0.0819,-0.1626,-0.0012,0.0207,IS03:Q12_6,0.24965
+Director,Vice president,Q12_6,Vision,Strongly agree,151,42,0.0397,0.0476,-0.0079,-0.0794,0.0637,0.82064,IS03:Q12_6,0.95741
+Director,C-level,Q12_6,Vision,Strongly agree,151,52,0.0397,0.1154,-0.0756,-0.1679,0.0166,0.04605,IS03:Q12_6,0.32437
+Director,other three levels,Q12_6,Vision,Strongly agree,151,168,0.0397,0.1012,-0.0615,-0.1167,-0.0062,0.03411,IS03:Q12_6,0.2972
+Director,Manager,Q12_7,Vision,Agree or strongly agree,151,74,0.4834,0.6081,-0.1247,-0.2615,0.0122,0.07855,IS03:Q12_7,0.38033
+Director,Vice president,Q12_7,Vision,Agree or strongly agree,151,42,0.4834,0.3095,0.1739,0.013,0.3349,0.04487,IS03:Q12_7,0.32437
+Director,C-level,Q12_7,Vision,Agree or strongly agree,151,52,0.4834,0.5962,-0.1127,-0.2681,0.0427,0.1608,IS03:Q12_7,0.50971
+Director,other three levels,Q12_7,Vision,Agree or strongly agree,151,168,0.4834,0.5298,-0.0463,-0.1561,0.0635,0.40869,IS03:Q12_7,0.70131
+Director,Manager,Q12_7,Vision,Strongly agree,151,74,0.0331,0.0946,-0.0615,-0.134,0.011,0.05382,IS03:Q12_7,0.33488
+Director,Vice president,Q12_7,Vision,Strongly agree,151,42,0.0331,0.0238,0.0093,-0.0449,0.0635,0.75864,IS03:Q12_7,0.90391
+Director,C-level,Q12_7,Vision,Strongly agree,151,52,0.0331,0.1538,-0.1207,-0.2229,-0.0186,0.00216,IS03:Q12_7,0.18144
+Director,other three levels,Q12_7,Vision,Strongly agree,151,168,0.0331,0.0952,-0.0621,-0.1149,-0.0094,0.02548,IS03:Q12_7,0.26754
+Director,Manager,Q12_1,Vision,Disagree or strongly disagree (item against the material),151,74,0.3709,0.4459,-0.0751,-0.2121,0.0619,0.27919,IS03:Q12_1,0.60245
+Director,Vice president,Q12_1,Vision,Disagree or strongly disagree (item against the material),151,42,0.3709,0.2381,0.1328,-0.0173,0.2829,0.10863,IS03:Q12_1,0.42441
+Director,C-level,Q12_1,Vision,Disagree or strongly disagree (item against the material),151,52,0.3709,0.4423,-0.0714,-0.2269,0.084,0.3621,IS03:Q12_1,0.66294
+Director,other three levels,Q12_1,Vision,Disagree or strongly disagree (item against the material),151,168,0.3709,0.3929,-0.022,-0.1287,0.0847,0.68649,IS03:Q12_1,0.87371
+Director,Manager,Q12_1,Vision,Strongly disagree (item against the material),151,74,0.0331,0.0676,-0.0345,-0.0984,0.0295,0.23871,IS03:Q12_1,0.60245
+Director,Vice president,Q12_1,Vision,Strongly disagree (item against the material),151,42,0.0331,0.0238,0.0093,-0.0449,0.0635,0.75864,IS03:Q12_1,0.90391
+Director,C-level,Q12_1,Vision,Strongly disagree (item against the material),151,52,0.0331,0.0962,-0.063,-0.1481,0.022,0.07003,IS03:Q12_1,0.37102
+Director,other three levels,Q12_1,Vision,Strongly disagree (item against the material),151,168,0.0331,0.0655,-0.0324,-0.0794,0.0147,0.18608,IS03:Q12_1,0.54983
+Director,Manager,Q12_2,Vision,Disagree or strongly disagree (item against the material),151,74,0.2517,0.2432,0.0084,-0.1114,0.1282,0.89094,IS03:Q12_2,0.98135
+Director,Vice president,Q12_2,Vision,Disagree or strongly disagree (item against the material),151,42,0.2517,0.2143,0.0374,-0.1047,0.1795,0.61771,IS03:Q12_2,0.8412
+Director,C-level,Q12_2,Vision,Disagree or strongly disagree (item against the material),151,52,0.2517,0.3077,-0.056,-0.1993,0.0872,0.43028,IS03:Q12_2,0.71571
+Director,other three levels,Q12_2,Vision,Disagree or strongly disagree (item against the material),151,168,0.2517,0.256,-0.0043,-0.0999,0.0913,0.92985,IS03:Q12_2,0.98135
+Director,Manager,Q12_2,Vision,Strongly disagree (item against the material),151,74,0.0265,0.0,0.0265,0.0009,0.0521,0.15774,IS03:Q12_2,0.50962
+Director,Vice president,Q12_2,Vision,Strongly disagree (item against the material),151,42,0.0265,0.0,0.0265,0.0009,0.0521,0.28647,IS03:Q12_2,0.60245
+Director,C-level,Q12_2,Vision,Strongly disagree (item against the material),151,52,0.0265,0.0962,-0.0697,-0.1538,0.0145,0.0353,IS03:Q12_2,0.2972
+Director,other three levels,Q12_2,Vision,Strongly disagree (item against the material),151,168,0.0265,0.0298,-0.0033,-0.0396,0.033,0.86013,IS03:Q12_2,0.97366
+Director,Manager,Q12_4,Vision,Disagree or strongly disagree (item against the material),151,74,0.2384,0.2297,0.0087,-0.1088,0.1262,0.88537,IS03:Q12_4,0.98135
+Director,Vice president,Q12_4,Vision,Disagree or strongly disagree (item against the material),151,42,0.2384,0.2381,0.0003,-0.1453,0.146,0.99661,IS03:Q12_4,0.99777
+Director,C-level,Q12_4,Vision,Disagree or strongly disagree (item against the material),151,52,0.2384,0.3462,-0.1077,-0.2538,0.0383,0.1294,IS03:Q12_4,0.44113
+Director,other three levels,Q12_4,Vision,Disagree or strongly disagree (item against the material),151,168,0.2384,0.2679,-0.0294,-0.1249,0.066,0.5463,IS03:Q12_4,0.81945
+Director,Manager,Q12_4,Vision,Strongly disagree (item against the material),151,74,0.0066,0.0135,-0.0069,-0.0362,0.0224,0.60489,IS03:Q12_4,0.8412
+Director,Vice president,Q12_4,Vision,Strongly disagree (item against the material),151,42,0.0066,0.0238,-0.0172,-0.0651,0.0307,0.33061,IS03:Q12_4,0.63842
+Director,C-level,Q12_4,Vision,Strongly disagree (item against the material),151,52,0.0066,0.0577,-0.0511,-0.1158,0.0136,0.02229,IS03:Q12_4,0.24965
+Director,other three levels,Q12_4,Vision,Strongly disagree (item against the material),151,168,0.0066,0.0298,-0.0231,-0.0519,0.0056,0.12878,IS03:Q12_4,0.44113
+Director,Manager,Q12_8,Vision,Disagree or strongly disagree (item against the material),151,74,0.4305,0.4189,0.0115,-0.1258,0.1489,0.86934,IS03:Q12_8,0.97366
+Director,Vice president,Q12_8,Vision,Disagree or strongly disagree (item against the material),151,42,0.4305,0.3333,0.0971,-0.0659,0.2601,0.25749,IS03:Q12_8,0.60245
+Director,C-level,Q12_8,Vision,Disagree or strongly disagree (item against the material),151,52,0.4305,0.4038,0.0266,-0.1284,0.1816,0.73762,IS03:Q12_8,0.90391
+Director,other three levels,Q12_8,Vision,Disagree or strongly disagree (item against the material),151,168,0.4305,0.3929,0.0376,-0.0705,0.1457,0.49544,IS03:Q12_8,0.7927
+Director,Manager,Q12_8,Vision,Strongly disagree (item against the material),151,74,0.0596,0.0946,-0.035,-0.1116,0.0416,0.33732,IS03:Q12_8,0.64397
+Director,Vice president,Q12_8,Vision,Strongly disagree (item against the material),151,42,0.0596,0.0238,0.0358,-0.0238,0.0954,0.35461,IS03:Q12_8,0.66289
+Director,C-level,Q12_8,Vision,Strongly disagree (item against the material),151,52,0.0596,0.1154,-0.0558,-0.1505,0.0389,0.18478,IS03:Q12_8,0.54983
+Director,other three levels,Q12_8,Vision,Strongly disagree (item against the material),151,168,0.0596,0.0833,-0.0237,-0.0801,0.0326,0.41327,IS03:Q12_8,0.70131
+Director,Manager,Q12_9,Vision,Disagree or strongly disagree (item against the material),151,74,0.4371,0.4595,-0.0224,-0.1608,0.116,0.75101,IS03:Q12_9,0.90391
+Director,Vice president,Q12_9,Vision,Disagree or strongly disagree (item against the material),151,42,0.4371,0.3333,0.1038,-0.0593,0.2668,0.22733,IS03:Q12_9,0.60245
+Director,C-level,Q12_9,Vision,Disagree or strongly disagree (item against the material),151,52,0.4371,0.3846,0.0525,-0.1016,0.2066,0.50899,IS03:Q12_9,0.80002
+Director,other three levels,Q12_9,Vision,Disagree or strongly disagree (item against the material),151,168,0.4371,0.4048,0.0323,-0.0762,0.1408,0.55921,IS03:Q12_9,0.82384
+Director,Manager,Q12_9,Vision,Strongly disagree (item against the material),151,74,0.0397,0.0676,-0.0278,-0.093,0.0373,0.36304,IS03:Q12_9,0.66294
+Director,Vice president,Q12_9,Vision,Strongly disagree (item against the material),151,42,0.0397,0.0238,0.0159,-0.0397,0.0716,0.62534,IS03:Q12_9,0.8412
+Director,C-level,Q12_9,Vision,Strongly disagree (item against the material),151,52,0.0397,0.0769,-0.0372,-0.116,0.0417,0.2852,IS03:Q12_9,0.60245
+Director,other three levels,Q12_9,Vision,Strongly disagree (item against the material),151,168,0.0397,0.0595,-0.0198,-0.0672,0.0277,0.41881,IS03:Q12_9,0.7036
+Director,Manager,Q14,Vision,options 3–5,151,74,0.3841,0.4459,-0.0618,-0.1991,0.0754,0.37456,IS03:Q14,0.66406
+Director,Vice president,Q14,Vision,options 3–5,151,42,0.3841,0.381,0.0032,-0.1629,0.1693,0.97034,IS03:Q14,0.98203
+Director,C-level,Q14,Vision,options 3–5,151,52,0.3841,0.4231,-0.039,-0.1941,0.1161,0.61989,IS03:Q14,0.8412
+Director,other three levels,Q14,Vision,options 3–5,151,168,0.3841,0.4226,-0.0385,-0.1462,0.0692,0.48405,IS03:Q14,0.78193
+Director,Manager,Q14,Vision,options 4–5,151,74,0.1325,0.1351,-0.0027,-0.0975,0.0921,0.95561,IS03:Q14,0.98135
+Director,Vice president,Q14,Vision,options 4–5,151,42,0.1325,0.1667,-0.0342,-0.1592,0.0908,0.57177,IS03:Q14,0.82808
+Director,C-level,Q14,Vision,options 4–5,151,52,0.1325,0.1923,-0.0599,-0.1799,0.0601,0.29418,IS03:Q14,0.61015
+Director,other three levels,Q14,Vision,options 4–5,151,168,0.1325,0.1607,-0.0283,-0.1058,0.0492,0.47701,IS03:Q14,0.77804
+Director,Manager,Q16,Vision,Frequently,151,74,0.2848,0.2973,-0.0125,-0.1391,0.1141,0.84555,IS03:Q16,0.96634
+Director,Vice president,Q16,Vision,Frequently,151,42,0.2848,0.119,0.1657,0.0442,0.2873,0.02797,IS03:Q16,0.27641
+Director,C-level,Q16,Vision,Frequently,151,52,0.2848,0.2115,0.0732,-0.0591,0.2055,0.30268,IS03:Q16,0.62012
+Director,other three levels,Q16,Vision,Frequently,151,168,0.2848,0.2262,0.0586,-0.0373,0.1544,0.23008,IS03:Q16,0.60245
+Director,Manager,Q16,Vision,Frequently or occasionally,151,74,0.8543,0.9054,-0.0511,-0.1384,0.0362,0.2825,IS03:Q16,0.60245
+Director,Vice president,Q16,Vision,Frequently or occasionally,151,42,0.8543,0.6905,0.1638,0.0131,0.3145,0.0148,IS03:Q16,0.24864
+Director,C-level,Q16,Vision,Frequently or occasionally,151,52,0.8543,0.8269,0.0274,-0.0898,0.1446,0.63591,IS03:Q16,0.8412
+Director,other three levels,Q16,Vision,Frequently or occasionally,151,168,0.8543,0.8274,0.0269,-0.0533,0.1071,0.51239,IS03:Q16,0.80002
+Director,Manager,Q18,Case,options 1–3,151,74,0.6821,0.7027,-0.0206,-0.1485,0.1073,0.75403,IS03:Q18,0.90391
+Director,Vice president,Q18,Case,options 1–3,151,42,0.6821,0.6429,0.0393,-0.1236,0.2021,0.63124,IS03:Q18,0.8412
+Director,C-level,Q18,Case,options 1–3,151,52,0.6821,0.7692,-0.0871,-0.2236,0.0494,0.2351,IS03:Q18,0.60245
+Director,other three levels,Q18,Case,options 1–3,151,168,0.6821,0.7083,-0.0262,-0.1274,0.075,0.61133,IS03:Q18,0.8412
+Director,Manager,Q18,Case,options 1–2,151,74,0.3642,0.3378,0.0264,-0.1059,0.1587,0.69752,IS03:Q18,0.88108
+Director,Vice president,Q18,Case,options 1–2,151,42,0.3642,0.3333,0.0309,-0.131,0.1928,0.71165,IS03:Q18,0.88561
+Director,C-level,Q18,Case,options 1–2,151,52,0.3642,0.6154,-0.2511,-0.404,-0.0983,0.0016,IS03:Q18,0.18144
+Director,other three levels,Q18,Case,options 1–2,151,168,0.3642,0.4226,-0.0584,-0.1655,0.0487,0.28688,IS03:Q18,0.60245
+Vice president,Manager,Q8_1,Agree,Frequently,42,74,0.5714,0.5541,0.0174,-0.1703,0.2051,0.85622,IS03:Q8_1,0.92208
+Vice president,Director,Q8_1,Agree,Frequently,42,151,0.5714,0.6954,-0.1239,-0.2906,0.0428,0.13129,IS03:Q8_1,0.40846
+Vice president,C-level,Q8_1,Agree,Frequently,42,52,0.5714,0.5577,0.0137,-0.1878,0.2153,0.89379,IS03:Q8_1,0.95641
+Vice president,other three levels,Q8_1,Agree,Frequently,42,277,0.5714,0.6318,-0.0603,-0.2204,0.0997,0.45191,IS03:Q8_1,0.66018
+Vice president,Manager,Q8_1,Agree,Frequently or occasionally,42,74,0.9524,0.9189,0.0335,-0.0561,0.123,0.49426,IS03:Q8_1,0.69413
+Vice president,Director,Q8_1,Agree,Frequently or occasionally,42,151,0.9524,0.9404,0.012,-0.0627,0.0866,0.76699,IS03:Q8_1,0.87064
+Vice president,C-level,Q8_1,Agree,Frequently or occasionally,42,52,0.9524,0.9423,0.0101,-0.0803,0.1004,0.82871,IS03:Q8_1,0.90224
+Vice president,other three levels,Q8_1,Agree,Frequently or occasionally,42,277,0.9524,0.935,0.0174,-0.0533,0.088,0.66535,IS03:Q8_1,0.82064
+Vice president,Manager,Q8_2,Agree,Frequently,42,74,0.3333,0.3919,-0.0586,-0.2394,0.1223,0.53028,IS03:Q8_2,0.71844
+Vice president,Director,Q8_2,Agree,Frequently,42,151,0.3333,0.457,-0.1236,-0.2868,0.0396,0.15233,IS03:Q8_2,0.43042
+Vice president,C-level,Q8_2,Agree,Frequently,42,52,0.3333,0.4231,-0.0897,-0.2856,0.1061,0.37353,IS03:Q8_2,0.61523
+Vice president,other three levels,Q8_2,Agree,Frequently,42,277,0.3333,0.4332,-0.0999,-0.2539,0.0542,0.22168,IS03:Q8_2,0.50143
+Vice president,Manager,Q8_2,Agree,Frequently or occasionally,42,74,0.881,0.8649,0.0161,-0.1091,0.1412,0.804,IS03:Q8_2,0.89452
+Vice president,Director,Q8_2,Agree,Frequently or occasionally,42,151,0.881,0.8808,0.0002,-0.1106,0.1109,0.99777,IS03:Q8_2,1.0
+Vice president,C-level,Q8_2,Agree,Frequently or occasionally,42,52,0.881,0.9231,-0.0421,-0.1639,0.0797,0.49015,IS03:Q8_2,0.69413
+Vice president,other three levels,Q8_2,Agree,Frequently or occasionally,42,277,0.881,0.8845,-0.0035,-0.1085,0.1014,0.94701,IS03:Q8_2,0.98208
+Vice president,Manager,Q8_3,Agree,Frequently,42,74,0.1905,0.2703,-0.0798,-0.2358,0.0762,0.33444,IS03:Q8_3,0.57333
+Vice president,Director,Q8_3,Agree,Frequently,42,151,0.1905,0.2053,-0.0148,-0.1499,0.1203,0.83242,IS03:Q8_3,0.90224
+Vice president,C-level,Q8_3,Agree,Frequently,42,52,0.1905,0.3654,-0.1749,-0.3516,0.0018,0.06242,IS03:Q8_3,0.30139
+Vice president,other three levels,Q8_3,Agree,Frequently,42,277,0.1905,0.2527,-0.0622,-0.1915,0.0671,0.3819,IS03:Q8_3,0.61692
+Vice president,Manager,Q8_3,Agree,Frequently or occasionally,42,74,0.7143,0.7973,-0.083,-0.2475,0.0815,0.30925,IS03:Q8_3,0.55201
+Vice president,Director,Q8_3,Agree,Frequently or occasionally,42,151,0.7143,0.7947,-0.0804,-0.2315,0.0706,0.26795,IS03:Q8_3,0.51742
+Vice president,C-level,Q8_3,Agree,Frequently or occasionally,42,52,0.7143,0.8654,-0.1511,-0.3162,0.014,0.06974,IS03:Q8_3,0.30778
+Vice president,other three levels,Q8_3,Agree,Frequently or occasionally,42,277,0.7143,0.8087,-0.0944,-0.2386,0.0499,0.15707,IS03:Q8_3,0.43259
+Vice president,Manager,Q8_4,Agree,Frequently,42,74,0.119,0.2027,-0.0837,-0.2178,0.0504,0.25166,IS03:Q8_4,0.50892
+Vice president,Director,Q8_4,Agree,Frequently,42,151,0.119,0.2649,-0.1459,-0.2665,-0.0252,0.04801,IS03:Q8_4,0.26018
+Vice president,C-level,Q8_4,Agree,Frequently,42,52,0.119,0.2692,-0.1502,-0.3055,0.0051,0.07145,IS03:Q8_4,0.30778
+Vice president,other three levels,Q8_4,Agree,Frequently,42,277,0.119,0.2491,-0.13,-0.2404,-0.0197,0.06279,IS03:Q8_4,0.30139
+Vice president,Manager,Q8_4,Agree,Frequently or occasionally,42,74,0.881,0.7568,0.1242,-0.0142,0.2626,0.10688,IS03:Q8_4,0.36229
+Vice president,Director,Q8_4,Agree,Frequently or occasionally,42,151,0.881,0.7417,0.1392,0.019,0.2595,0.05712,IS03:Q8_4,0.29079
+Vice president,C-level,Q8_4,Agree,Frequently or occasionally,42,52,0.881,0.8654,0.0156,-0.1193,0.1505,0.82209,IS03:Q8_4,0.90224
+Vice president,other three levels,Q8_4,Agree,Frequently or occasionally,42,277,0.881,0.769,0.112,0.0022,0.2218,0.10043,IS03:Q8_4,0.3515
+Vice president,Manager,Q8_5,Agree,Frequently,42,74,0.119,0.2162,-0.0972,-0.2328,0.0384,0.19147,IS03:Q8_5,0.46591
+Vice president,Director,Q8_5,Agree,Frequently,42,151,0.119,0.2384,-0.1194,-0.2386,-0.0001,0.09436,IS03:Q8_5,0.33729
+Vice president,C-level,Q8_5,Agree,Frequently,42,52,0.119,0.2692,-0.1502,-0.3055,0.0051,0.07145,IS03:Q8_5,0.30778
+Vice president,other three levels,Q8_5,Agree,Frequently,42,277,0.119,0.2383,-0.1192,-0.2293,-0.0092,0.08348,IS03:Q8_5,0.33392
+Vice president,Manager,Q8_5,Agree,Frequently or occasionally,42,74,0.8095,0.9459,-0.1364,-0.2659,-0.007,0.02041,IS03:Q8_5,0.22697
+Vice president,Director,Q8_5,Agree,Frequently or occasionally,42,151,0.8095,0.8013,0.0082,-0.1265,0.1429,0.90591,IS03:Q8_5,0.96325
+Vice president,C-level,Q8_5,Agree,Frequently or occasionally,42,52,0.8095,0.9038,-0.0943,-0.2376,0.0489,0.18783,IS03:Q8_5,0.46591
+Vice president,other three levels,Q8_5,Agree,Frequently or occasionally,42,277,0.8095,0.8592,-0.0497,-0.1753,0.0759,0.39728,IS03:Q8_5,0.6263
+Vice president,Manager,Q8_6,Agree,Frequently,42,74,0.1905,0.3378,-0.1474,-0.3077,0.013,0.0909,IS03:Q8_6,0.33729
+Vice president,Director,Q8_6,Agree,Frequently,42,151,0.1905,0.2649,-0.0744,-0.2125,0.0636,0.32366,IS03:Q8_6,0.5664
+Vice president,C-level,Q8_6,Agree,Frequently,42,52,0.1905,0.4423,-0.2518,-0.4316,-0.072,0.00982,IS03:Q8_6,0.13748
+Vice president,other three levels,Q8_6,Agree,Frequently,42,277,0.1905,0.3177,-0.1272,-0.258,0.0036,0.09394,IS03:Q8_6,0.33729
+Vice president,Manager,Q8_6,Agree,Frequently or occasionally,42,74,0.7857,0.8919,-0.1062,-0.249,0.0367,0.12018,IS03:Q8_6,0.38142
+Vice president,Director,Q8_6,Agree,Frequently or occasionally,42,151,0.7857,0.8609,-0.0752,-0.211,0.0606,0.23407,IS03:Q8_6,0.50143
+Vice president,C-level,Q8_6,Agree,Frequently or occasionally,42,52,0.7857,0.8654,-0.0797,-0.2346,0.0753,0.30686,IS03:Q8_6,0.55201
+Vice president,other three levels,Q8_6,Agree,Frequently or occasionally,42,277,0.7857,0.87,-0.0843,-0.2146,0.0459,0.14349,IS03:Q8_6,0.42924
+Vice president,Manager,Q8_7,Agree,Frequently,42,74,0.119,0.2568,-0.1377,-0.2773,0.0019,0.07846,IS03:Q8_7,0.32149
+Vice president,Director,Q8_7,Agree,Frequently,42,151,0.119,0.1854,-0.0664,-0.1823,0.0495,0.31215,IS03:Q8_7,0.55201
+Vice president,C-level,Q8_7,Agree,Frequently,42,52,0.119,0.3077,-0.1886,-0.3478,-0.0295,0.02903,IS03:Q8_7,0.22697
+Vice president,other three levels,Q8_7,Agree,Frequently,42,277,0.119,0.2274,-0.1084,-0.2181,0.0013,0.10998,IS03:Q8_7,0.36229
+Vice president,Manager,Q8_7,Agree,Frequently or occasionally,42,74,0.7381,0.8108,-0.0727,-0.2329,0.0874,0.35999,IS03:Q8_7,0.60425
+Vice president,Director,Q8_7,Agree,Frequently or occasionally,42,151,0.7381,0.7417,-0.0036,-0.1538,0.1466,0.96215,IS03:Q8_7,0.98562
+Vice president,C-level,Q8_7,Agree,Frequently or occasionally,42,52,0.7381,0.9038,-0.1658,-0.321,-0.0105,0.03351,IS03:Q8_7,0.22697
+Vice president,other three levels,Q8_7,Agree,Frequently or occasionally,42,277,0.7381,0.7906,-0.0525,-0.1939,0.0888,0.4411,IS03:Q8_7,0.65004
+Vice president,Manager,Q9,Agree,Frequently,42,74,0.0952,0.2568,-0.1615,-0.2949,-0.0281,0.036,IS03:Q9,0.22697
+Vice president,Director,Q9,Agree,Frequently,42,151,0.0952,0.1258,-0.0306,-0.1339,0.0728,0.58835,IS03:Q9,0.77829
+Vice president,C-level,Q9,Agree,Frequently,42,52,0.0952,0.1923,-0.0971,-0.2362,0.0421,0.18878,IS03:Q9,0.46591
+Vice president,other three levels,Q9,Agree,Frequently,42,277,0.0952,0.1733,-0.078,-0.1774,0.0213,0.20195,IS03:Q9,0.47785
+Vice president,Manager,Q9,Agree,Frequently or occasionally,42,74,0.5952,0.7973,-0.2021,-0.3765,-0.0276,0.01928,IS03:Q9,0.22697
+Vice president,Director,Q9,Agree,Frequently or occasionally,42,151,0.5952,0.8013,-0.2061,-0.3676,-0.0446,0.00592,IS03:Q9,0.1097
+Vice president,C-level,Q9,Agree,Frequently or occasionally,42,52,0.5952,0.8077,-0.2125,-0.3955,-0.0294,0.02362,IS03:Q9,0.22697
+Vice president,other three levels,Q9,Agree,Frequently or occasionally,42,277,0.5952,0.8014,-0.2062,-0.3619,-0.0505,0.00289,IS03:Q9,0.10853
+Vice president,Manager,Q10,Agree,Frequently,42,74,0.0476,0.1622,-0.1145,-0.2204,-0.0087,0.06876,IS03:Q10,0.30778
+Vice president,Director,Q10,Agree,Frequently,42,151,0.0476,0.0861,-0.0385,-0.1169,0.0399,0.41008,IS03:Q10,0.6263
+Vice president,C-level,Q10,Agree,Frequently,42,52,0.0476,0.1923,-0.1447,-0.2697,-0.0197,0.03663,IS03:Q10,0.22697
+Vice president,other three levels,Q10,Agree,Frequently,42,277,0.0476,0.1264,-0.0787,-0.1541,-0.0034,0.13757,IS03:Q10,0.42021
+Vice president,Manager,Q10,Agree,Frequently or occasionally,42,74,0.7143,0.7432,-0.029,-0.198,0.1401,0.73482,IS03:Q10,0.8631
+Vice president,Director,Q10,Agree,Frequently or occasionally,42,151,0.7143,0.7682,-0.0539,-0.2062,0.0984,0.47139,IS03:Q10,0.6827
+Vice president,C-level,Q10,Agree,Frequently or occasionally,42,52,0.7143,0.8269,-0.1126,-0.2836,0.0584,0.19241,IS03:Q10,0.46591
+Vice president,other three levels,Q10,Agree,Frequently or occasionally,42,277,0.7143,0.7726,-0.0583,-0.2035,0.087,0.40659,IS03:Q10,0.6263
+Vice president,Manager,Q12_3,Vision,Agree or strongly agree,42,74,0.5952,0.7027,-0.1075,-0.2888,0.0739,0.239,IS03:Q12_3,0.50143
+Vice president,Director,Q12_3,Vision,Agree or strongly agree,42,151,0.5952,0.6358,-0.0405,-0.2076,0.1266,0.63099,IS03:Q12_3,0.79736
+Vice president,C-level,Q12_3,Vision,Agree or strongly agree,42,52,0.5952,0.6731,-0.0778,-0.2735,0.1178,0.43489,IS03:Q12_3,0.64656
+Vice president,other three levels,Q12_3,Vision,Agree or strongly agree,42,277,0.5952,0.6606,-0.0654,-0.224,0.0932,0.40692,IS03:Q12_3,0.6263
+Vice president,Manager,Q12_3,Vision,Strongly agree,42,74,0.0476,0.1081,-0.0605,-0.1562,0.0352,0.26461,IS03:Q12_3,0.51691
+Vice president,Director,Q12_3,Vision,Strongly agree,42,151,0.0476,0.0728,-0.0252,-0.1018,0.0514,0.56394,IS03:Q12_3,0.75794
+Vice president,C-level,Q12_3,Vision,Strongly agree,42,52,0.0476,0.2115,-0.1639,-0.2923,-0.0356,0.02209,IS03:Q12_3,0.22697
+Vice president,other three levels,Q12_3,Vision,Strongly agree,42,277,0.0476,0.1083,-0.0607,-0.1348,0.0134,0.22251,IS03:Q12_3,0.50143
+Vice president,Manager,Q12_5,Vision,Agree or strongly agree,42,74,0.4524,0.6351,-0.1828,-0.369,0.0035,0.05611,IS03:Q12_5,0.29079
+Vice president,Director,Q12_5,Vision,Agree or strongly agree,42,151,0.4524,0.4967,-0.0443,-0.2147,0.126,0.61135,IS03:Q12_5,0.79618
+Vice president,C-level,Q12_5,Vision,Agree or strongly agree,42,52,0.4524,0.6346,-0.1822,-0.3817,0.0172,0.07726,IS03:Q12_5,0.32149
+Vice president,other three levels,Q12_5,Vision,Agree or strongly agree,42,277,0.4524,0.5596,-0.1072,-0.2687,0.0543,0.19361,IS03:Q12_5,0.46591
+Vice president,Manager,Q12_5,Vision,Strongly agree,42,74,0.0714,0.0946,-0.0232,-0.1257,0.0794,0.66921,IS03:Q12_5,0.82064
+Vice president,Director,Q12_5,Vision,Strongly agree,42,151,0.0714,0.053,0.0184,-0.0672,0.1041,0.64827,IS03:Q12_5,0.80674
+Vice president,C-level,Q12_5,Vision,Strongly agree,42,52,0.0714,0.0769,-0.0055,-0.1119,0.1009,0.91964,IS03:Q12_5,0.96562
+Vice president,other three levels,Q12_5,Vision,Strongly agree,42,277,0.0714,0.0686,0.0028,-0.0805,0.0862,0.9461,IS03:Q12_5,0.98208
+Vice president,Manager,Q12_6,Vision,Agree or strongly agree,42,74,0.3095,0.6216,-0.3121,-0.4903,-0.1339,0.00123,IS03:Q12_6,0.10853
+Vice president,Director,Q12_6,Vision,Agree or strongly agree,42,151,0.3095,0.457,-0.1474,-0.3082,0.0134,0.08733,IS03:Q12_6,0.33729
+Vice president,C-level,Q12_6,Vision,Agree or strongly agree,42,52,0.3095,0.6154,-0.3059,-0.4983,-0.1134,0.00316,IS03:Q12_6,0.10853
+Vice president,other three levels,Q12_6,Vision,Agree or strongly agree,42,277,0.3095,0.5307,-0.2212,-0.3728,-0.0695,0.00756,IS03:Q12_6,0.11546
+Vice president,Manager,Q12_6,Vision,Strongly agree,42,74,0.0476,0.1216,-0.074,-0.1725,0.0245,0.19106,IS03:Q12_6,0.46591
+Vice president,Director,Q12_6,Vision,Strongly agree,42,151,0.0476,0.0397,0.0079,-0.0637,0.0794,0.82064,IS03:Q12_6,0.90224
+Vice president,C-level,Q12_6,Vision,Strongly agree,42,52,0.0476,0.1154,-0.0678,-0.1759,0.0403,0.24176,IS03:Q12_6,0.50143
+Vice president,other three levels,Q12_6,Vision,Strongly agree,42,277,0.0476,0.0758,-0.0282,-0.0997,0.0434,0.51037,IS03:Q12_6,0.7028
+Vice president,Manager,Q12_7,Vision,Agree or strongly agree,42,74,0.3095,0.6081,-0.2986,-0.4772,-0.1199,0.00199,IS03:Q12_7,0.10853
+Vice president,Director,Q12_7,Vision,Agree or strongly agree,42,151,0.3095,0.4834,-0.1739,-0.3349,-0.013,0.04487,IS03:Q12_7,0.25127
+Vice president,C-level,Q12_7,Vision,Agree or strongly agree,42,52,0.3095,0.5962,-0.2866,-0.4799,-0.0934,0.00563,IS03:Q12_7,0.1097
+Vice president,other three levels,Q12_7,Vision,Agree or strongly agree,42,277,0.3095,0.5379,-0.2284,-0.38,-0.0767,0.0058,IS03:Q12_7,0.1097
+Vice president,Manager,Q12_7,Vision,Strongly agree,42,74,0.0238,0.0946,-0.0708,-0.1519,0.0103,0.14819,IS03:Q12_7,0.42924
+Vice president,Director,Q12_7,Vision,Strongly agree,42,151,0.0238,0.0331,-0.0093,-0.0635,0.0449,0.75864,IS03:Q12_7,0.86702
+Vice president,C-level,Q12_7,Vision,Strongly agree,42,52,0.0238,0.1538,-0.13,-0.2384,-0.0217,0.03315,IS03:Q12_7,0.22697
+Vice president,other three levels,Q12_7,Vision,Strongly agree,42,277,0.0238,0.0722,-0.0484,-0.1037,0.0069,0.23861,IS03:Q12_7,0.50143
+Vice president,Manager,Q12_1,Vision,Disagree or strongly disagree (item against the material),42,74,0.2381,0.4459,-0.2079,-0.3794,-0.0363,0.02591,IS03:Q12_1,0.22697
+Vice president,Director,Q12_1,Vision,Disagree or strongly disagree (item against the material),42,151,0.2381,0.3709,-0.1328,-0.2829,0.0173,0.10863,IS03:Q12_1,0.36229
+Vice president,C-level,Q12_1,Vision,Disagree or strongly disagree (item against the material),42,52,0.2381,0.4423,-0.2042,-0.3908,-0.0176,0.03918,IS03:Q12_1,0.22697
+Vice president,other three levels,Q12_1,Vision,Disagree or strongly disagree (item against the material),42,277,0.2381,0.4043,-0.1662,-0.3074,-0.0251,0.03885,IS03:Q12_1,0.22697
+Vice president,Manager,Q12_1,Vision,Strongly disagree (item against the material),42,74,0.0238,0.0676,-0.0438,-0.1172,0.0297,0.30644,IS03:Q12_1,0.55201
+Vice president,Director,Q12_1,Vision,Strongly disagree (item against the material),42,151,0.0238,0.0331,-0.0093,-0.0635,0.0449,0.75864,IS03:Q12_1,0.86702
+Vice president,C-level,Q12_1,Vision,Strongly disagree (item against the material),42,52,0.0238,0.0962,-0.0723,-0.1648,0.0201,0.15372,IS03:Q12_1,0.43042
+Vice president,other three levels,Q12_1,Vision,Strongly disagree (item against the material),42,277,0.0238,0.0542,-0.0303,-0.0836,0.0229,0.40118,IS03:Q12_1,0.6263
+Vice president,Manager,Q12_2,Vision,Disagree or strongly disagree (item against the material),42,74,0.2143,0.2432,-0.029,-0.1869,0.129,0.72282,IS03:Q12_2,0.85517
+Vice president,Director,Q12_2,Vision,Disagree or strongly disagree (item against the material),42,151,0.2143,0.2517,-0.0374,-0.1795,0.1047,0.61771,IS03:Q12_2,0.79736
+Vice president,C-level,Q12_2,Vision,Disagree or strongly disagree (item against the material),42,52,0.2143,0.3077,-0.0934,-0.2699,0.0831,0.3082,IS03:Q12_2,0.55201
+Vice president,other three levels,Q12_2,Vision,Disagree or strongly disagree (item against the material),42,277,0.2143,0.2599,-0.0456,-0.1801,0.0888,0.52655,IS03:Q12_2,0.71844
+Vice president,Manager,Q12_2,Vision,Strongly disagree (item against the material),42,74,0.0,0.0,0.0,0.0,0.0,1.0,IS03:Q12_2,1.0
+Vice president,Director,Q12_2,Vision,Strongly disagree (item against the material),42,151,0.0,0.0265,-0.0265,-0.0521,-0.0009,0.28647,IS03:Q12_2,0.54075
+Vice president,C-level,Q12_2,Vision,Strongly disagree (item against the material),42,52,0.0,0.0962,-0.0962,-0.1763,-0.016,0.0389,IS03:Q12_2,0.22697
+Vice president,other three levels,Q12_2,Vision,Strongly disagree (item against the material),42,277,0.0,0.0325,-0.0325,-0.0534,-0.0116,0.23602,IS03:Q12_2,0.50143
+Vice president,Manager,Q12_4,Vision,Disagree or strongly disagree (item against the material),42,74,0.2381,0.2297,0.0084,-0.1522,0.1689,0.91839,IS03:Q12_4,0.96562
+Vice president,Director,Q12_4,Vision,Disagree or strongly disagree (item against the material),42,151,0.2381,0.2384,-0.0003,-0.146,0.1453,0.99661,IS03:Q12_4,1.0
+Vice president,C-level,Q12_4,Vision,Disagree or strongly disagree (item against the material),42,52,0.2381,0.3462,-0.1081,-0.2906,0.0745,0.25473,IS03:Q12_4,0.50892
+Vice president,other three levels,Q12_4,Vision,Disagree or strongly disagree (item against the material),42,277,0.2381,0.2563,-0.0182,-0.1569,0.1205,0.8004,IS03:Q12_4,0.89452
+Vice president,Manager,Q12_4,Vision,Strongly disagree (item against the material),42,74,0.0238,0.0135,0.0103,-0.0428,0.0634,0.68223,IS03:Q12_4,0.82457
+Vice president,Director,Q12_4,Vision,Strongly disagree (item against the material),42,151,0.0238,0.0066,0.0172,-0.0307,0.0651,0.33061,IS03:Q12_4,0.5726
+Vice president,C-level,Q12_4,Vision,Strongly disagree (item against the material),42,52,0.0238,0.0577,-0.0339,-0.1123,0.0445,0.41844,IS03:Q12_4,0.63331
+Vice president,other three levels,Q12_4,Vision,Strongly disagree (item against the material),42,277,0.0238,0.0181,0.0058,-0.0429,0.0545,0.79794,IS03:Q12_4,0.89452
+Vice president,Manager,Q12_8,Vision,Disagree or strongly disagree (item against the material),42,74,0.3333,0.4189,-0.0856,-0.2671,0.096,0.36327,IS03:Q12_8,0.60425
+Vice president,Director,Q12_8,Vision,Disagree or strongly disagree (item against the material),42,151,0.3333,0.4305,-0.0971,-0.2601,0.0659,0.25749,IS03:Q12_8,0.50892
+Vice president,C-level,Q12_8,Vision,Disagree or strongly disagree (item against the material),42,52,0.3333,0.4038,-0.0705,-0.2657,0.1247,0.48201,IS03:Q12_8,0.69212
+Vice president,other three levels,Q12_8,Vision,Disagree or strongly disagree (item against the material),42,277,0.3333,0.4224,-0.089,-0.243,0.0649,0.27433,IS03:Q12_8,0.52372
+Vice president,Manager,Q12_8,Vision,Strongly disagree (item against the material),42,74,0.0238,0.0946,-0.0708,-0.1519,0.0103,0.14819,IS03:Q12_8,0.42924
+Vice president,Director,Q12_8,Vision,Strongly disagree (item against the material),42,151,0.0238,0.0596,-0.0358,-0.0954,0.0238,0.35461,IS03:Q12_8,0.60176
+Vice president,C-level,Q12_8,Vision,Strongly disagree (item against the material),42,52,0.0238,0.1154,-0.0916,-0.1899,0.0067,0.09269,IS03:Q12_8,0.33729
+Vice president,other three levels,Q12_8,Vision,Strongly disagree (item against the material),42,277,0.0238,0.0794,-0.0556,-0.1116,0.0004,0.19413,IS03:Q12_8,0.46591
+Vice president,Manager,Q12_9,Vision,Disagree or strongly disagree (item against the material),42,74,0.3333,0.4595,-0.1261,-0.3084,0.0561,0.18499,IS03:Q12_9,0.46591
+Vice president,Director,Q12_9,Vision,Disagree or strongly disagree (item against the material),42,151,0.3333,0.4371,-0.1038,-0.2668,0.0593,0.22733,IS03:Q12_9,0.50143
+Vice president,C-level,Q12_9,Vision,Disagree or strongly disagree (item against the material),42,52,0.3333,0.3846,-0.0513,-0.2457,0.1432,0.60694,IS03:Q12_9,0.79618
+Vice president,other three levels,Q12_9,Vision,Disagree or strongly disagree (item against the material),42,277,0.3333,0.4332,-0.0999,-0.2539,0.0542,0.22168,IS03:Q12_9,0.50143
+Vice president,Manager,Q12_9,Vision,Strongly disagree (item against the material),42,74,0.0238,0.0676,-0.0438,-0.1172,0.0297,0.30644,IS03:Q12_9,0.55201
+Vice president,Director,Q12_9,Vision,Strongly disagree (item against the material),42,151,0.0238,0.0397,-0.0159,-0.0716,0.0397,0.62534,IS03:Q12_9,0.79736
+Vice president,C-level,Q12_9,Vision,Strongly disagree (item against the material),42,52,0.0238,0.0769,-0.0531,-0.139,0.0327,0.25395,IS03:Q12_9,0.50892
+Vice president,other three levels,Q12_9,Vision,Strongly disagree (item against the material),42,277,0.0238,0.0542,-0.0303,-0.0836,0.0229,0.40118,IS03:Q12_9,0.6263
+Vice president,Manager,Q14,Vision,options 3–5,42,74,0.381,0.4459,-0.065,-0.2505,0.1205,0.49581,IS03:Q14,0.69413
+Vice president,Director,Q14,Vision,options 3–5,42,151,0.381,0.3841,-0.0032,-0.1693,0.1629,0.97034,IS03:Q14,0.98798
+Vice president,C-level,Q14,Vision,options 3–5,42,52,0.381,0.4231,-0.0421,-0.2411,0.1569,0.67906,IS03:Q14,0.82457
+Vice president,other three levels,Q14,Vision,options 3–5,42,277,0.381,0.4079,-0.027,-0.1849,0.1309,0.7398,IS03:Q14,0.8631
+Vice president,Manager,Q14,Vision,options 4–5,42,74,0.1667,0.1351,0.0315,-0.1055,0.1685,0.64444,IS03:Q14,0.80674
+Vice president,Director,Q14,Vision,options 4–5,42,151,0.1667,0.1325,0.0342,-0.0908,0.1592,0.57177,IS03:Q14,0.76236
+Vice president,C-level,Q14,Vision,options 4–5,42,52,0.1667,0.1923,-0.0256,-0.1811,0.1299,0.74813,IS03:Q14,0.8668
+Vice president,other three levels,Q14,Vision,options 4–5,42,277,0.1667,0.1444,0.0223,-0.0978,0.1423,0.70446,IS03:Q14,0.84535
+Vice president,Manager,Q16,Vision,Frequently,42,74,0.119,0.2973,-0.1782,-0.3212,-0.0353,0.02901,IS03:Q16,0.22697
+Vice president,Director,Q16,Vision,Frequently,42,151,0.119,0.2848,-0.1657,-0.2873,-0.0442,0.02797,IS03:Q16,0.22697
+Vice president,C-level,Q16,Vision,Frequently,42,52,0.119,0.2115,-0.0925,-0.2405,0.0555,0.23552,IS03:Q16,0.50143
+Vice president,other three levels,Q16,Vision,Frequently,42,277,0.119,0.2744,-0.1553,-0.2665,-0.0442,0.03116,IS03:Q16,0.22697
+Vice president,Manager,Q16,Vision,Frequently or occasionally,42,74,0.6905,0.9054,-0.2149,-0.3698,-0.06,0.00323,IS03:Q16,0.10853
+Vice president,Director,Q16,Vision,Frequently or occasionally,42,151,0.6905,0.8543,-0.1638,-0.3145,-0.0131,0.0148,IS03:Q16,0.19126
+Vice president,C-level,Q16,Vision,Frequently or occasionally,42,52,0.6905,0.8269,-0.1364,-0.31,0.0371,0.12033,IS03:Q16,0.38142
+Vice president,other three levels,Q16,Vision,Frequently or occasionally,42,277,0.6905,0.8628,-0.1723,-0.3179,-0.0268,0.00451,IS03:Q16,0.1097
+Vice president,Manager,Q18,Case,options 1–3,42,74,0.6429,0.7027,-0.0598,-0.2383,0.1186,0.50628,IS03:Q18,0.7028
+Vice president,Director,Q18,Case,options 1–3,42,151,0.6429,0.6821,-0.0393,-0.2021,0.1236,0.63124,IS03:Q18,0.79736
+Vice president,C-level,Q18,Case,options 1–3,42,52,0.6429,0.7692,-0.1264,-0.3111,0.0583,0.17822,IS03:Q18,0.46591
+Vice president,other three levels,Q18,Case,options 1–3,42,277,0.6429,0.704,-0.0611,-0.2157,0.0935,0.42238,IS03:Q18,0.63357
+Vice president,Manager,Q18,Case,options 1–2,42,74,0.3333,0.3378,-0.0045,-0.1832,0.1742,0.96064,IS03:Q18,0.98562
+Vice president,Director,Q18,Case,options 1–2,42,151,0.3333,0.3642,-0.0309,-0.1928,0.131,0.71165,IS03:Q18,0.84792
+Vice president,C-level,Q18,Case,options 1–2,42,52,0.3333,0.6154,-0.2821,-0.4765,-0.0876,0.00653,IS03:Q18,0.1097
+Vice president,other three levels,Q18,Case,options 1–2,42,277,0.3333,0.4043,-0.071,-0.2248,0.0828,0.38043,IS03:Q18,0.61692
+C-level,Manager,Q8_1,Agree,Frequently,52,74,0.5577,0.5541,0.0036,-0.1726,0.1798,0.96772,IS03:Q8_1,0.97351
+C-level,Director,Q8_1,Agree,Frequently,52,151,0.5577,0.6954,-0.1377,-0.2913,0.016,0.07067,IS03:Q8_1,0.27785
+C-level,Vice president,Q8_1,Agree,Frequently,52,42,0.5577,0.5714,-0.0137,-0.2153,0.1878,0.89379,IS03:Q8_1,0.96254
+C-level,other three levels,Q8_1,Agree,Frequently,52,267,0.5577,0.6367,-0.079,-0.2258,0.0678,0.28191,IS03:Q8_1,0.55071
+C-level,Manager,Q8_1,Agree,Frequently or occasionally,52,74,0.9423,0.9189,0.0234,-0.0654,0.1122,0.61576,IS03:Q8_1,0.8073
+C-level,Director,Q8_1,Agree,Frequently or occasionally,52,151,0.9423,0.9404,0.0019,-0.0719,0.0757,0.95982,IS03:Q8_1,0.97351
+C-level,Vice president,Q8_1,Agree,Frequently or occasionally,52,42,0.9423,0.9524,-0.0101,-0.1004,0.0803,0.82871,IS03:Q8_1,0.93438
+C-level,other three levels,Q8_1,Agree,Frequently or occasionally,52,267,0.9423,0.9363,0.006,-0.0638,0.0758,0.87076,IS03:Q8_1,0.96242
+C-level,Manager,Q8_2,Agree,Frequently,52,74,0.4231,0.3919,0.0312,-0.1432,0.2056,0.72551,IS03:Q8_2,0.86904
+C-level,Director,Q8_2,Agree,Frequently,52,151,0.4231,0.457,-0.0339,-0.1899,0.1222,0.67182,IS03:Q8_2,0.83604
+C-level,Vice president,Q8_2,Agree,Frequently,52,42,0.4231,0.3333,0.0897,-0.1061,0.2856,0.37353,IS03:Q8_2,0.60839
+C-level,other three levels,Q8_2,Agree,Frequently,52,267,0.4231,0.4195,0.0036,-0.1431,0.1504,0.96161,IS03:Q8_2,0.97351
+C-level,Manager,Q8_2,Agree,Frequently or occasionally,52,74,0.9231,0.8649,0.0582,-0.0482,0.1646,0.30601,IS03:Q8_2,0.5628
+C-level,Director,Q8_2,Agree,Frequently or occasionally,52,151,0.9231,0.8808,0.0423,-0.0467,0.1313,0.39758,IS03:Q8_2,0.61846
+C-level,Vice president,Q8_2,Agree,Frequently or occasionally,52,42,0.9231,0.881,0.0421,-0.0797,0.1639,0.49015,IS03:Q8_2,0.69394
+C-level,other three levels,Q8_2,Agree,Frequently or occasionally,52,267,0.9231,0.8764,0.0467,-0.0358,0.1292,0.33626,IS03:Q8_2,0.57062
+C-level,Manager,Q8_3,Agree,Frequently,52,74,0.3654,0.2703,0.0951,-0.0703,0.2606,0.25554,IS03:Q8_3,0.52355
+C-level,Director,Q8_3,Agree,Frequently,52,151,0.3654,0.2053,0.1601,0.0142,0.306,0.02084,IS03:Q8_3,0.18381
+C-level,Vice president,Q8_3,Agree,Frequently,52,42,0.3654,0.1905,0.1749,-0.0018,0.3516,0.06242,IS03:Q8_3,0.27785
+C-level,other three levels,Q8_3,Agree,Frequently,52,267,0.3654,0.221,0.1444,0.0044,0.2844,0.02665,IS03:Q8_3,0.19466
+C-level,Manager,Q8_3,Agree,Frequently or occasionally,52,74,0.8654,0.7973,0.0681,-0.0623,0.1985,0.32161,IS03:Q8_3,0.56874
+C-level,Director,Q8_3,Agree,Frequently or occasionally,52,151,0.8654,0.7947,0.0707,-0.0423,0.1836,0.25975,IS03:Q8_3,0.52576
+C-level,Vice president,Q8_3,Agree,Frequently or occasionally,52,42,0.8654,0.7143,0.1511,-0.014,0.3162,0.06974,IS03:Q8_3,0.27785
+C-level,other three levels,Q8_3,Agree,Frequently or occasionally,52,267,0.8654,0.7828,0.0826,-0.0225,0.1877,0.17603,IS03:Q8_3,0.45597
+C-level,Manager,Q8_4,Agree,Frequently,52,74,0.2692,0.2027,0.0665,-0.0849,0.2179,0.38243,IS03:Q8_4,0.61189
+C-level,Director,Q8_4,Agree,Frequently,52,151,0.2692,0.2649,0.0043,-0.1353,0.1439,0.9514,IS03:Q8_4,0.97351
+C-level,Vice president,Q8_4,Agree,Frequently,52,42,0.2692,0.119,0.1502,-0.0051,0.3055,0.07145,IS03:Q8_4,0.27785
+C-level,other three levels,Q8_4,Agree,Frequently,52,267,0.2692,0.2247,0.0445,-0.086,0.1751,0.48661,IS03:Q8_4,0.69394
+C-level,Manager,Q8_4,Agree,Frequently or occasionally,52,74,0.8654,0.7568,0.1086,-0.0261,0.2434,0.13226,IS03:Q8_4,0.40399
+C-level,Director,Q8_4,Agree,Frequently or occasionally,52,151,0.8654,0.7417,0.1237,0.0076,0.2398,0.06619,IS03:Q8_4,0.27785
+C-level,Vice president,Q8_4,Agree,Frequently or occasionally,52,42,0.8654,0.881,-0.0156,-0.1505,0.1193,0.82209,IS03:Q8_4,0.93318
+C-level,other three levels,Q8_4,Agree,Frequently or occasionally,52,267,0.8654,0.7678,0.0976,-0.0081,0.2033,0.11786,IS03:Q8_4,0.38078
+C-level,Manager,Q8_5,Agree,Frequently,52,74,0.2692,0.2162,0.053,-0.0997,0.2058,0.49154,IS03:Q8_5,0.69394
+C-level,Director,Q8_5,Agree,Frequently,52,151,0.2692,0.2384,0.0308,-0.1076,0.1692,0.65641,IS03:Q8_5,0.82844
+C-level,Vice president,Q8_5,Agree,Frequently,52,42,0.2692,0.119,0.1502,-0.0051,0.3055,0.07145,IS03:Q8_5,0.27785
+C-level,other three levels,Q8_5,Agree,Frequently,52,267,0.2692,0.2135,0.0557,-0.0744,0.1859,0.37662,IS03:Q8_5,0.60839
+C-level,Manager,Q8_5,Agree,Frequently or occasionally,52,74,0.9038,0.9459,-0.0421,-0.1374,0.0532,0.36633,IS03:Q8_5,0.60839
+C-level,Director,Q8_5,Agree,Frequently or occasionally,52,151,0.9038,0.8013,0.1025,0.0002,0.2048,0.09142,IS03:Q8_5,0.32441
+C-level,Vice president,Q8_5,Agree,Frequently or occasionally,52,42,0.9038,0.8095,0.0943,-0.0489,0.2376,0.18783,IS03:Q8_5,0.45597
+C-level,other three levels,Q8_5,Agree,Frequently or occasionally,52,267,0.9038,0.8427,0.0611,-0.0301,0.1524,0.25504,IS03:Q8_5,0.52355
+C-level,Manager,Q8_6,Agree,Frequently,52,74,0.4423,0.3378,0.1045,-0.0683,0.2772,0.2345,IS03:Q8_6,0.52355
+C-level,Director,Q8_6,Agree,Frequently,52,151,0.4423,0.2649,0.1774,0.0252,0.3296,0.01708,IS03:Q8_6,0.17934
+C-level,Vice president,Q8_6,Agree,Frequently,52,42,0.4423,0.1905,0.2518,0.072,0.4316,0.00982,IS03:Q8_6,0.1269
+C-level,other three levels,Q8_6,Agree,Frequently,52,267,0.4423,0.2734,0.1689,0.0237,0.3141,0.01513,IS03:Q8_6,0.16946
+C-level,Manager,Q8_6,Agree,Frequently or occasionally,52,74,0.8654,0.8919,-0.0265,-0.1432,0.0902,0.65103,IS03:Q8_6,0.82844
+C-level,Director,Q8_6,Agree,Frequently or occasionally,52,151,0.8654,0.8609,0.0045,-0.1035,0.1124,0.93592,IS03:Q8_6,0.97351
+C-level,Vice president,Q8_6,Agree,Frequently or occasionally,52,42,0.8654,0.7857,0.0797,-0.0753,0.2346,0.30686,IS03:Q8_6,0.5628
+C-level,other three levels,Q8_6,Agree,Frequently or occasionally,52,267,0.8654,0.8577,0.0077,-0.0941,0.1095,0.88387,IS03:Q8_6,0.96254
+C-level,Manager,Q8_7,Agree,Frequently,52,74,0.3077,0.2568,0.0509,-0.1092,0.2111,0.52971,IS03:Q8_7,0.72056
+C-level,Director,Q8_7,Agree,Frequently,52,151,0.3077,0.1854,0.1223,-0.0177,0.2622,0.06497,IS03:Q8_7,0.27785
+C-level,Vice president,Q8_7,Agree,Frequently,52,42,0.3077,0.119,0.1886,0.0295,0.3478,0.02903,IS03:Q8_7,0.20321
+C-level,other three levels,Q8_7,Agree,Frequently,52,267,0.3077,0.1948,0.1129,-0.0212,0.2471,0.06887,IS03:Q8_7,0.27785
+C-level,Manager,Q8_7,Agree,Frequently or occasionally,52,74,0.9038,0.8108,0.093,-0.0269,0.213,0.15079,IS03:Q8_7,0.44385
+C-level,Director,Q8_7,Agree,Frequently or occasionally,52,151,0.9038,0.7417,0.1621,0.0558,0.2684,0.0144,IS03:Q8_7,0.16946
+C-level,Vice president,Q8_7,Agree,Frequently or occasionally,52,42,0.9038,0.7381,0.1658,0.0105,0.321,0.03351,IS03:Q8_7,0.21233
+C-level,other three levels,Q8_7,Agree,Frequently or occasionally,52,267,0.9038,0.7603,0.1435,0.0485,0.2386,0.02144,IS03:Q8_7,0.18381
+C-level,Manager,Q9,Agree,Frequently,52,74,0.1923,0.2568,-0.0644,-0.2107,0.0818,0.39748,IS03:Q9,0.61846
+C-level,Director,Q9,Agree,Frequently,52,151,0.1923,0.1258,0.0665,-0.053,0.186,0.23738,IS03:Q9,0.52355
+C-level,Vice president,Q9,Agree,Frequently,52,42,0.1923,0.0952,0.0971,-0.0421,0.2362,0.18878,IS03:Q9,0.45597
+C-level,other three levels,Q9,Agree,Frequently,52,267,0.1923,0.1573,0.035,-0.0807,0.1507,0.53184,IS03:Q9,0.72056
+C-level,Manager,Q9,Agree,Frequently or occasionally,52,74,0.8077,0.7973,0.0104,-0.1305,0.1513,0.88547,IS03:Q9,0.96254
+C-level,Director,Q9,Agree,Frequently or occasionally,52,151,0.8077,0.8013,0.0064,-0.1182,0.131,0.92069,IS03:Q9,0.96672
+C-level,Vice president,Q9,Agree,Frequently or occasionally,52,42,0.8077,0.5952,0.2125,0.0294,0.3955,0.02362,IS03:Q9,0.18381
+C-level,other three levels,Q9,Agree,Frequently or occasionally,52,267,0.8077,0.7678,0.0399,-0.0786,0.1584,0.52889,IS03:Q9,0.72056
+C-level,Manager,Q10,Agree,Frequently,52,74,0.1923,0.1622,0.0301,-0.106,0.1663,0.66078,IS03:Q10,0.82844
+C-level,Director,Q10,Agree,Frequently,52,151,0.1923,0.0861,0.1062,-0.0099,0.2223,0.03715,IS03:Q10,0.21233
+C-level,Vice president,Q10,Agree,Frequently,52,42,0.1923,0.0476,0.1447,0.0197,0.2697,0.03663,IS03:Q10,0.21233
+C-level,other three levels,Q10,Agree,Frequently,52,267,0.1923,0.1011,0.0912,-0.0219,0.2042,0.06029,IS03:Q10,0.27785
+C-level,Manager,Q10,Agree,Frequently or occasionally,52,74,0.8269,0.7432,0.0837,-0.0594,0.2268,0.266,IS03:Q10,0.532
+C-level,Director,Q10,Agree,Frequently or occasionally,52,151,0.8269,0.7682,0.0587,-0.0642,0.1816,0.37551,IS03:Q10,0.60839
+C-level,Vice president,Q10,Agree,Frequently or occasionally,52,42,0.8269,0.7143,0.1126,-0.0584,0.2836,0.19241,IS03:Q10,0.45597
+C-level,other three levels,Q10,Agree,Frequently or occasionally,52,267,0.8269,0.7528,0.0741,-0.041,0.1892,0.24891,IS03:Q10,0.52355
+C-level,Manager,Q12_3,Vision,Agree or strongly agree,52,74,0.6731,0.7027,-0.0296,-0.1943,0.135,0.72323,IS03:Q12_3,0.86904
+C-level,Director,Q12_3,Vision,Agree or strongly agree,52,151,0.6731,0.6358,0.0373,-0.1115,0.1861,0.62761,IS03:Q12_3,0.81107
+C-level,Vice president,Q12_3,Vision,Agree or strongly agree,52,42,0.6731,0.5952,0.0778,-0.1178,0.2735,0.43489,IS03:Q12_3,0.64089
+C-level,other three levels,Q12_3,Vision,Agree or strongly agree,52,267,0.6731,0.6479,0.0251,-0.1146,0.1649,0.72773,IS03:Q12_3,0.86904
+C-level,Manager,Q12_3,Vision,Strongly agree,52,74,0.2115,0.1081,0.1034,-0.0282,0.2351,0.1102,IS03:Q12_3,0.36301
+C-level,Director,Q12_3,Vision,Strongly agree,52,151,0.2115,0.0728,0.1387,0.0202,0.2572,0.00552,IS03:Q12_3,0.09142
+C-level,Vice president,Q12_3,Vision,Strongly agree,52,42,0.2115,0.0476,0.1639,0.0356,0.2923,0.02209,IS03:Q12_3,0.18381
+C-level,other three levels,Q12_3,Vision,Strongly agree,52,267,0.2115,0.0787,0.1329,0.0173,0.2485,0.00352,IS03:Q12_3,0.08448
+C-level,Manager,Q12_5,Vision,Agree or strongly agree,52,74,0.6346,0.6351,-0.0005,-0.1713,0.1702,0.99524,IS03:Q12_5,0.99524
+C-level,Director,Q12_5,Vision,Agree or strongly agree,52,151,0.6346,0.4967,0.1379,-0.0153,0.2912,0.08559,IS03:Q12_5,0.31259
+C-level,Vice president,Q12_5,Vision,Agree or strongly agree,52,42,0.6346,0.4524,0.1822,-0.0172,0.3817,0.07726,IS03:Q12_5,0.28844
+C-level,other three levels,Q12_5,Vision,Agree or strongly agree,52,267,0.6346,0.5281,0.1065,-0.0374,0.2505,0.15813,IS03:Q12_5,0.44385
+C-level,Manager,Q12_5,Vision,Strongly agree,52,74,0.0769,0.0946,-0.0177,-0.1161,0.0808,0.72937,IS03:Q12_5,0.86904
+C-level,Director,Q12_5,Vision,Strongly agree,52,151,0.0769,0.053,0.0239,-0.0568,0.1047,0.52778,IS03:Q12_5,0.72056
+C-level,Vice president,Q12_5,Vision,Strongly agree,52,42,0.0769,0.0714,0.0055,-0.1009,0.1119,0.91964,IS03:Q12_5,0.96672
+C-level,other three levels,Q12_5,Vision,Strongly agree,52,267,0.0769,0.0674,0.0095,-0.0689,0.0879,0.8045,IS03:Q12_5,0.91943
+C-level,Manager,Q12_6,Vision,Agree or strongly agree,52,74,0.6154,0.6216,-0.0062,-0.1786,0.1661,0.94342,IS03:Q12_6,0.97351
+C-level,Director,Q12_6,Vision,Agree or strongly agree,52,151,0.6154,0.457,0.1584,0.0042,0.3127,0.04876,IS03:Q12_6,0.24823
+C-level,Vice president,Q12_6,Vision,Agree or strongly agree,52,42,0.6154,0.3095,0.3059,0.1134,0.4983,0.00316,IS03:Q12_6,0.08448
+C-level,other three levels,Q12_6,Vision,Agree or strongly agree,52,267,0.6154,0.4794,0.136,-0.0092,0.2812,0.07277,IS03:Q12_6,0.27785
+C-level,Manager,Q12_6,Vision,Strongly agree,52,74,0.1154,0.1216,-0.0062,-0.1206,0.1082,0.91524,IS03:Q12_6,0.96672
+C-level,Director,Q12_6,Vision,Strongly agree,52,151,0.1154,0.0397,0.0756,-0.0166,0.1679,0.04605,IS03:Q12_6,0.24176
+C-level,Vice president,Q12_6,Vision,Strongly agree,52,42,0.1154,0.0476,0.0678,-0.0403,0.1759,0.24176,IS03:Q12_6,0.52355
+C-level,other three levels,Q12_6,Vision,Strongly agree,52,267,0.1154,0.0637,0.0517,-0.0399,0.1434,0.18716,IS03:Q12_6,0.45597
+C-level,Manager,Q12_7,Vision,Agree or strongly agree,52,74,0.5962,0.6081,-0.012,-0.1856,0.1617,0.89259,IS03:Q12_7,0.96254
+C-level,Director,Q12_7,Vision,Agree or strongly agree,52,151,0.5962,0.4834,0.1127,-0.0427,0.2681,0.1608,IS03:Q12_7,0.44385
+C-level,Vice president,Q12_7,Vision,Agree or strongly agree,52,42,0.5962,0.3095,0.2866,0.0934,0.4799,0.00563,IS03:Q12_7,0.09142
+C-level,other three levels,Q12_7,Vision,Agree or strongly agree,52,267,0.5962,0.4906,0.1055,-0.0407,0.2517,0.1638,IS03:Q12_7,0.44385
+C-level,Manager,Q12_7,Vision,Strongly agree,52,74,0.1538,0.0946,0.0593,-0.0593,0.1778,0.31197,IS03:Q12_7,0.56356
+C-level,Director,Q12_7,Vision,Strongly agree,52,151,0.1538,0.0331,0.1207,0.0186,0.2229,0.00216,IS03:Q12_7,0.07258
+C-level,Vice president,Q12_7,Vision,Strongly agree,52,42,0.1538,0.0238,0.13,0.0217,0.2384,0.03315,IS03:Q12_7,0.21233
+C-level,other three levels,Q12_7,Vision,Strongly agree,52,267,0.1538,0.0487,0.1052,0.0037,0.2066,0.00515,IS03:Q12_7,0.09142
+C-level,Manager,Q12_1,Vision,Disagree or strongly disagree (item against the material),52,74,0.4423,0.4459,-0.0036,-0.1798,0.1726,0.96772,IS03:Q12_1,0.97351
+C-level,Director,Q12_1,Vision,Disagree or strongly disagree (item against the material),52,151,0.4423,0.3709,0.0714,-0.084,0.2269,0.3621,IS03:Q12_1,0.60833
+C-level,Vice president,Q12_1,Vision,Disagree or strongly disagree (item against the material),52,42,0.4423,0.2381,0.2042,0.0176,0.3908,0.03918,IS03:Q12_1,0.21233
+C-level,other three levels,Q12_1,Vision,Disagree or strongly disagree (item against the material),52,267,0.4423,0.3708,0.0715,-0.0754,0.2184,0.3316,IS03:Q12_1,0.57062
+C-level,Manager,Q12_1,Vision,Strongly disagree (item against the material),52,74,0.0962,0.0676,0.0286,-0.0699,0.127,0.55893,IS03:Q12_1,0.7512
+C-level,Director,Q12_1,Vision,Strongly disagree (item against the material),52,151,0.0962,0.0331,0.063,-0.022,0.1481,0.07003,IS03:Q12_1,0.27785
+C-level,Vice president,Q12_1,Vision,Strongly disagree (item against the material),52,42,0.0962,0.0238,0.0723,-0.0201,0.1648,0.15372,IS03:Q12_1,0.44385
+C-level,other three levels,Q12_1,Vision,Strongly disagree (item against the material),52,267,0.0962,0.0412,0.055,-0.0286,0.1386,0.0967,IS03:Q12_1,0.32491
+C-level,Manager,Q12_2,Vision,Disagree or strongly disagree (item against the material),52,74,0.3077,0.2432,0.0644,-0.0946,0.2235,0.42233,IS03:Q12_2,0.63349
+C-level,Director,Q12_2,Vision,Disagree or strongly disagree (item against the material),52,151,0.3077,0.2517,0.056,-0.0872,0.1993,0.43028,IS03:Q12_2,0.63971
+C-level,Vice president,Q12_2,Vision,Disagree or strongly disagree (item against the material),52,42,0.3077,0.2143,0.0934,-0.0831,0.2699,0.3082,IS03:Q12_2,0.5628
+C-level,other three levels,Q12_2,Vision,Disagree or strongly disagree (item against the material),52,267,0.3077,0.2434,0.0642,-0.0714,0.1998,0.33015,IS03:Q12_2,0.57062
+C-level,Manager,Q12_2,Vision,Strongly disagree (item against the material),52,74,0.0962,0.0,0.0962,0.016,0.1763,0.00649,IS03:Q12_2,0.09142
+C-level,Director,Q12_2,Vision,Strongly disagree (item against the material),52,151,0.0962,0.0265,0.0697,-0.0145,0.1538,0.0353,IS03:Q12_2,0.21233
+C-level,Vice president,Q12_2,Vision,Strongly disagree (item against the material),52,42,0.0962,0.0,0.0962,0.016,0.1763,0.0389,IS03:Q12_2,0.21233
+C-level,other three levels,Q12_2,Vision,Strongly disagree (item against the material),52,267,0.0962,0.015,0.0812,-0.0003,0.1626,0.00122,IS03:Q12_2,0.07258
+C-level,Manager,Q12_4,Vision,Disagree or strongly disagree (item against the material),52,74,0.3462,0.2297,0.1164,-0.0445,0.2774,0.15087,IS03:Q12_4,0.44385
+C-level,Director,Q12_4,Vision,Disagree or strongly disagree (item against the material),52,151,0.3462,0.2384,0.1077,-0.0383,0.2538,0.1294,IS03:Q12_4,0.40258
+C-level,Vice president,Q12_4,Vision,Disagree or strongly disagree (item against the material),52,42,0.3462,0.2381,0.1081,-0.0745,0.2906,0.25473,IS03:Q12_4,0.52355
+C-level,other three levels,Q12_4,Vision,Disagree or strongly disagree (item against the material),52,267,0.3462,0.236,0.1102,-0.0288,0.2492,0.09486,IS03:Q12_4,0.32491
+C-level,Manager,Q12_4,Vision,Strongly disagree (item against the material),52,74,0.0577,0.0135,0.0442,-0.0244,0.1128,0.16376,IS03:Q12_4,0.44385
+C-level,Director,Q12_4,Vision,Strongly disagree (item against the material),52,151,0.0577,0.0066,0.0511,-0.0136,0.1158,0.02229,IS03:Q12_4,0.18381
+C-level,Vice president,Q12_4,Vision,Strongly disagree (item against the material),52,42,0.0577,0.0238,0.0339,-0.0445,0.1123,0.41844,IS03:Q12_4,0.63331
+C-level,other three levels,Q12_4,Vision,Strongly disagree (item against the material),52,267,0.0577,0.0112,0.0465,-0.0182,0.1111,0.02407,IS03:Q12_4,0.18381
+C-level,Manager,Q12_8,Vision,Disagree or strongly disagree (item against the material),52,74,0.4038,0.4189,-0.0151,-0.1895,0.1593,0.86565,IS03:Q12_8,0.96242
+C-level,Director,Q12_8,Vision,Disagree or strongly disagree (item against the material),52,151,0.4038,0.4305,-0.0266,-0.1816,0.1284,0.73762,IS03:Q12_8,0.87268
+C-level,Vice president,Q12_8,Vision,Disagree or strongly disagree (item against the material),52,42,0.4038,0.3333,0.0705,-0.1247,0.2657,0.48201,IS03:Q12_8,0.69394
+C-level,other three levels,Q12_8,Vision,Disagree or strongly disagree (item against the material),52,267,0.4038,0.412,-0.0081,-0.154,0.1377,0.91309,IS03:Q12_8,0.96672
+C-level,Manager,Q12_8,Vision,Strongly disagree (item against the material),52,74,0.1154,0.0946,0.0208,-0.0887,0.1303,0.70565,IS03:Q12_8,0.86532
+C-level,Director,Q12_8,Vision,Strongly disagree (item against the material),52,151,0.1154,0.0596,0.0558,-0.0389,0.1505,0.18478,IS03:Q12_8,0.45597
+C-level,Vice president,Q12_8,Vision,Strongly disagree (item against the material),52,42,0.1154,0.0238,0.0916,-0.0067,0.1899,0.09269,IS03:Q12_8,0.32441
+C-level,other three levels,Q12_8,Vision,Strongly disagree (item against the material),52,267,0.1154,0.0637,0.0517,-0.0399,0.1434,0.18716,IS03:Q12_8,0.45597
+C-level,Manager,Q12_9,Vision,Disagree or strongly disagree (item against the material),52,74,0.3846,0.4595,-0.0748,-0.2491,0.0995,0.40327,IS03:Q12_9,0.62155
+C-level,Director,Q12_9,Vision,Disagree or strongly disagree (item against the material),52,151,0.3846,0.4371,-0.0525,-0.2066,0.1016,0.50899,IS03:Q12_9,0.71259
+C-level,Vice president,Q12_9,Vision,Disagree or strongly disagree (item against the material),52,42,0.3846,0.3333,0.0513,-0.1432,0.2457,0.60694,IS03:Q12_9,0.80288
+C-level,other three levels,Q12_9,Vision,Disagree or strongly disagree (item against the material),52,267,0.3846,0.427,-0.0424,-0.1873,0.1026,0.57134,IS03:Q12_9,0.76179
+C-level,Manager,Q12_9,Vision,Strongly disagree (item against the material),52,74,0.0769,0.0676,0.0094,-0.0829,0.1016,0.84089,IS03:Q12_9,0.9418
+C-level,Director,Q12_9,Vision,Strongly disagree (item against the material),52,151,0.0769,0.0397,0.0372,-0.0417,0.116,0.2852,IS03:Q12_9,0.55073
+C-level,Vice president,Q12_9,Vision,Strongly disagree (item against the material),52,42,0.0769,0.0238,0.0531,-0.0327,0.139,0.25395,IS03:Q12_9,0.52355
+C-level,other three levels,Q12_9,Vision,Strongly disagree (item against the material),52,267,0.0769,0.0449,0.032,-0.0446,0.1086,0.33375,IS03:Q12_9,0.57062
+C-level,Manager,Q14,Vision,options 3–5,52,74,0.4231,0.4459,-0.0229,-0.1985,0.1528,0.79886,IS03:Q14,0.91924
+C-level,Director,Q14,Vision,options 3–5,52,151,0.4231,0.3841,0.039,-0.1161,0.1941,0.61989,IS03:Q14,0.8073
+C-level,Vice president,Q14,Vision,options 3–5,52,42,0.4231,0.381,0.0421,-0.1569,0.2411,0.67906,IS03:Q14,0.83884
+C-level,other three levels,Q14,Vision,options 3–5,52,267,0.4231,0.4007,0.0223,-0.1243,0.1689,0.76407,IS03:Q14,0.89142
+C-level,Manager,Q14,Vision,options 4–5,52,74,0.1923,0.1351,0.0572,-0.0753,0.1896,0.38725,IS03:Q14,0.61375
+C-level,Director,Q14,Vision,options 4–5,52,151,0.1923,0.1325,0.0599,-0.0601,0.1799,0.29418,IS03:Q14,0.56162
+C-level,Vice president,Q14,Vision,options 4–5,52,42,0.1923,0.1667,0.0256,-0.1299,0.1811,0.74813,IS03:Q14,0.87892
+C-level,other three levels,Q14,Vision,options 4–5,52,267,0.1923,0.1386,0.0537,-0.0611,0.1686,0.31726,IS03:Q14,0.56702
+C-level,Manager,Q16,Vision,Frequently,52,74,0.2115,0.2973,-0.0858,-0.238,0.0664,0.28107,IS03:Q16,0.55071
+C-level,Director,Q16,Vision,Frequently,52,151,0.2115,0.2848,-0.0732,-0.2055,0.0591,0.30268,IS03:Q16,0.5628
+C-level,Vice president,Q16,Vision,Frequently,52,42,0.2115,0.119,0.0925,-0.0555,0.2405,0.23552,IS03:Q16,0.52355
+C-level,other three levels,Q16,Vision,Frequently,52,267,0.2115,0.2622,-0.0506,-0.1735,0.0723,0.4428,IS03:Q16,0.64687
+C-level,Manager,Q16,Vision,Frequently or occasionally,52,74,0.8269,0.9054,-0.0785,-0.201,0.0441,0.1927,IS03:Q16,0.45597
+C-level,Director,Q16,Vision,Frequently or occasionally,52,151,0.8269,0.8543,-0.0274,-0.1446,0.0898,0.63591,IS03:Q16,0.81552
+C-level,Vice president,Q16,Vision,Frequently or occasionally,52,42,0.8269,0.6905,0.1364,-0.0371,0.31,0.12033,IS03:Q16,0.38142
+C-level,other three levels,Q16,Vision,Frequently or occasionally,52,267,0.8269,0.8427,-0.0158,-0.1275,0.0959,0.77645,IS03:Q16,0.89961
+C-level,Manager,Q18,Case,options 1–3,52,74,0.7692,0.7027,0.0665,-0.0883,0.2213,0.40752,IS03:Q18,0.62239
+C-level,Director,Q18,Case,options 1–3,52,151,0.7692,0.6821,0.0871,-0.0494,0.2236,0.2351,IS03:Q18,0.52355
+C-level,Vice president,Q18,Case,options 1–3,52,42,0.7692,0.6429,0.1264,-0.0583,0.3111,0.17822,IS03:Q18,0.45597
+C-level,other three levels,Q18,Case,options 1–3,52,267,0.7692,0.6816,0.0876,-0.0398,0.215,0.2091,IS03:Q18,0.4879
+C-level,Manager,Q18,Case,options 1–2,52,74,0.6154,0.3378,0.2775,0.107,0.4481,0.00206,IS03:Q18,0.07258
+C-level,Director,Q18,Case,options 1–2,52,151,0.6154,0.3642,0.2511,0.0983,0.404,0.0016,IS03:Q18,0.07258
+C-level,Vice president,Q18,Case,options 1–2,52,42,0.6154,0.3333,0.2821,0.0876,0.4765,0.00653,IS03:Q18,0.09142
+C-level,other three levels,Q18,Case,options 1–2,52,267,0.6154,0.3521,0.2633,0.1192,0.4074,0.00038,IS03:Q18,0.06384

@@ -1,0 +1,13 @@
+question,costly,cheap,share_costly,share_cheap,costly_minus_cheap,worst_case_se,robust,combo_id
+Q11,Q11_1,Q11_6,0.5423,0.1599,0.3824,0.0484,True,DS07:Q11_1+Q11_6
+Q11,Q11_3,Q11_6,0.6144,0.1599,0.4545,0.0478,True,DS07:Q11_3+Q11_6
+Q11,Q11_4,Q11_6,0.4922,0.1599,0.3323,0.0485,True,DS07:Q11_4+Q11_6
+Q11,Q11_5,Q11_6,0.3417,0.1599,0.1818,0.0471,True,DS07:Q11_5+Q11_6
+Q8,Q8_3,Q8_1,0.2445,0.6238,-0.3793,0.0512,True,DS07:Q8_1__topbox+Q8_3__topbox
+Q8,Q8_3,Q8_7,0.2445,0.2132,0.0313,0.047,False,DS07:Q8_3__topbox+Q8_7__topbox
+Q8,Q8_4,Q8_1,0.232,0.6238,-0.3918,0.0508,True,DS07:Q8_1__topbox+Q8_4__topbox
+Q8,Q8_4,Q8_7,0.232,0.2132,0.0188,0.0466,False,DS07:Q8_4__topbox+Q8_7__topbox
+Q8,Q8_5,Q8_1,0.2226,0.6238,-0.4012,0.0504,True,DS07:Q8_1__topbox+Q8_5__topbox
+Q8,Q8_5,Q8_7,0.2226,0.2132,0.0094,0.0462,False,DS07:Q8_5__topbox+Q8_7__topbox
+Q8,Q8_6,Q8_1,0.3009,0.6238,-0.3229,0.0528,True,DS07:Q8_1__topbox+Q8_6__topbox
+Q8,Q8_6,Q8_7,0.3009,0.2132,0.0877,0.0486,False,DS07:Q8_6__topbox+Q8_7__topbox

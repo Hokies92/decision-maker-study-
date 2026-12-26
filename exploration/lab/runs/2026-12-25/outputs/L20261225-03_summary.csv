@@ -1,0 +1,13 @@
+output_id,metric,value,note
+L20261225-03,bases,"1–4,999 employees 96; 5,000–19,999 94; 20,000+ 129",revenue robustness: $750–999.9M 31; $1–4.9B 79; $5–9.9B 37; $10B+ 117 (bands below 25 shown only)
+L20261225-03,tests_reported,5,of 18 (9 items × 2 lines); not reported (R15): Q13_2 employees (min exp 0.29); Q13_3 employees (min exp 2.36); Q13_6 employees (min exp 2.95); Q13_7 employees (min exp 3.24); Q13_1 revenue (min exp 2.58); Q13_2 revenue (min exp 0.12); Q13_3 revenue (min exp 0.94); Q13_4 revenue (min exp 2.58); Q13_5 revenue (min exp 2.35); Q13_6 revenue (min exp 1.06); Q13_7 revenue (min exp 1.29); Q13_8 revenue (min exp 3.88); Q13_9 revenue (min exp 1.76)
+L20261225-03,bh_below_05,0,none
+L20261225-03,p_below_05,2,Q13_3 employees p 0.0392; Q13_3 revenue p 0.0029
+L20261225-03,verdicts,not reported (R15) 10; direction against 2; direction as predicted 2,7 predictions × 2 lines (borne out / reversed need BH; 'direction' any p)
+L20261225-03,binary_exploratory,reported 18 of 18; p < 0.05 4; beyond BH 1,Q13_1 employees p 0.0465; Q13_3 employees p 0.0213; Q13_2 revenue p 0.0356; Q13_3 revenue p 0.0012
+L20261225-03,employees_differentiator,Q13_1 0.22→0.29 (none; p 0.156); Q13_2 0.70→0.78 (falling; p 0.208); Q13_3 0.56→0.72 (none; p 0.039); Q13_4 0.47→0.44 (rising; p 0.552); Q13_5 0.46→0.50 (rising; p 0.313); Q13_6 0.50→0.42 (rising; p 0.823); Q13_7 0.49→0.48 (falling; p 0.991); Q13_8 0.34→0.42 (rising; p 0.747); Q13_9 0.47→0.44 (rising; p 0.457),"differentiator share, smallest → largest band"
+L20261225-03,revenue_differentiator,Q13_1 0.10→0.31 (p 0.225); Q13_2 0.58→0.76 (p 0.115); Q13_3 0.32→0.71 (p 0.003); Q13_4 0.39→0.44 (p 0.650); Q13_5 0.52→0.48 (p 0.934); Q13_6 0.42→0.44 (p 0.993); Q13_7 0.35→0.51 (p 0.779); Q13_8 0.42→0.37 (p 0.858); Q13_9 0.45→0.44 (p 0.133),$750–999.9M → $10B+
+L20261225-03,top_item,"1,0000 to 4,999 employees: Q13_2 0.70; 5,000 to 19,999 employees: Q13_2 0.67; 20,000+ employees: Q13_2 0.78",all 319: Q13_2 0.72
+L20261225-03,rank_agreement,0.692,"Spearman rho of the differentiator order, smallest vs largest employee band (descriptive)"
+L20261225-03,detectable_w_employees,0.193–0.193,smallest Cramér's V the employee tests detect with 80% power
+L20261225-03,important_any_min,0.88,"lowest share calling any item at least important, any employee band"
