@@ -1,0 +1,14 @@
+output_id,metric,value,note
+L20261225-02,comparisons,3705,"57 pairs × 65 items of L20261224-04, read unchanged"
+L20261225-02,uniform,2186 / 1368 / 151,"same (BF01 >= 3) / inconclusive / different (BF01 <= 1/3), Beta(1, 1)"
+L20261225-02,jeffreys,2663 / 915 / 127,"same / inconclusive / different, Beta(1/2, 1/2)"
+L20261225-02,share_same_uniform,0.59,Jeffreys 0.7188
+L20261225-02,strong,same 24; different 58,"BF01 >= 10 / <= 1/10, uniform prior"
+L20261225-02,by_gate_same,Access 0.566 (Jeffreys 0.675; TOST 0.022); Agree 0.577 (Jeffreys 0.690; TOST 0.000); Vision 0.611 (Jeffreys 0.758; TOST 0.000); Case 0.599 (Jeffreys 0.740; TOST 0.000),share of comparisons 'same'
+L20261225-02,by_gate_different,Access 0.049; Agree 0.041; Vision 0.037; Case 0.035,share 'different' (uniform)
+L20261225-02,by_line_same,Function (IT vs business) 0.63; Level — IT decision-makers 0.52; Level — business decision-makers 0.50; Level — combined 0.56; Company revenue 0.61; Company employees 0.81; Headquarters country 0.48; Headquarters region 0.49; Frequency of contact with salespeople 0.67; Company's own customers (B2B/B2C) 0.65; Industry — 7 groups 0.57,share 'same' (uniform) per line
+L20261225-02,vs_tost,BF same & TOST equivalent: 21; BF same & TOST inconclusive: 2165; BF same & TOST different: 0; BF inconclusive & TOST equivalent: 0; BF inconclusive & TOST inconclusive: 1368; BF inconclusive & TOST different: 0; BF different & TOST equivalent: 0; BF different & TOST inconclusive: 137; BF different & TOST different: 14,"cross-tabulation with the TOST classes of 2026-12-24 (±0.10, BH)"
+L20261225-02,same_but_tost_inconclusive,2165,comparisons the Bayes factor calls 'same' that the ±0.10 TOST could not
+L20261225-02,same_abs_difference,median 0.034; max 0.086,observed gap among comparisons called 'same' (uniform)
+L20261225-02,by_smaller_n,"n 25–49: 2145 comparisons, same 0.557 (Jeffreys 0.710); n 50–99: 1365 comparisons, same 0.637 (Jeffreys 0.733); n 100–199: 195 comparisons, same 0.626 (Jeffreys 0.708)","Lindley property shown, not tested"
+L20261225-02,different_uniform_list,151,Q16 France vs United Kingdom +0.52 (BF01 2.16e-07); Q7_3 ITDM vs BDM +0.30 (BF01 1.91e-06); Q16 France vs United States +0.40 (BF01 3.38e-06); Q3_6 North America vs Europe -0.23 (BF01 3.99e-05); Q3_6 France vs United States +0.31 (BF01 0.000178); Q7_5 France vs United States +0.34 (BF01 0.000315); Q9 France vs United Kingdom +0.31 (BF01 0.000593); Q16 France vs Germany +0.39 (BF01 0.000887)

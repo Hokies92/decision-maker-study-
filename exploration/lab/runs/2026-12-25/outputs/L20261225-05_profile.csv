@@ -1,0 +1,7 @@
+gate,code,share_none_class,share_rest,share_meeting_class,share_other_class,none_minus_rest,null_lo,null_hi,p,p_bh,combo_id
+Access,G-ACCESS,0.0235,0.009,0.0069,0.0106,0.0145,-0.0155,0.0284,0.439,0.878,QL01:CODE:gate
+Agree (the meeting),G-AGREE,0.1294,0.1982,0.2828,0.133,-0.0688,-0.0907,0.0983,0.1614,0.878,QL01:CODE:gate
+Vision,G-VISION,0.0471,0.0541,0.0276,0.0745,-0.007,-0.0519,0.0601,0.8236,0.9042,QL01:CODE:gate
+Case,G-CASE,0.0471,0.0511,0.0483,0.0532,-0.004,-0.0492,0.0565,0.9042,0.9042,QL01:CODE:gate
+After the case,G-RELATIONSHIP,0.5882,0.5646,0.5586,0.5691,0.0237,-0.0966,0.0975,0.6491,0.9042,QL01:CODE:gate
+No single gate,G-NONE,0.1765,0.1411,0.0828,0.1862,0.0353,-0.0801,0.0856,0.4119,0.878,QL01:CODE:gate

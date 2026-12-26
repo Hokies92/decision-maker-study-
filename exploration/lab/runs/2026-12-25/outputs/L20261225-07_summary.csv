@@ -1,0 +1,11 @@
+output_id,metric,value,note
+L20261225-07,specifications,672,42 readings × 4 comparators × 4 focal levels
+L20261225-07,vp_vs_rest,worse 0.881; median -0.062,p < 0.05 worse 6 / better 0; beyond BH worse 0
+L20261225-07,vp_all168,worse 0.857; median -0.072,p < 0.05 worse 31 / better 0; beyond BH worse 0 / better 0
+L20261225-07,vp_by_gate,Agree 0.89 worse of 18; Case 1.00 worse of 2; Vision 0.86 worse of 22,"vice presidents vs the other three, share of readings on the worse side"
+L20261225-07,vp_by_comparator,vs C-level 0.93; vs Director 0.81; vs Manager 0.81; vs other three levels 0.88,"share worse, 42 readings each"
+L20261225-07,curves_vs_rest,Manager worse 0.33 (median +0.030; BH worse 0 / better 0); Director worse 0.71 (median -0.027; BH worse 0 / better 0); Vice president worse 0.88 (median -0.062; BH worse 0 / better 0); C-level worse 0.12 (median +0.055; BH worse 0 / better 0),"each level against the other three summed, 42 readings"
+L20261225-07,curves_all168,Manager worse 0.36 (BH worse 0 / better 0); Director worse 0.61 (BH worse 0 / better 0); Vice president worse 0.86 (BH worse 0 / better 0); C-level worse 0.17 (BH worse 0 / better 0),each level against every comparator
+L20261225-07,vp_rank_among_levels,1,rank of vice presidents' share of worse readings among the four levels (1 = most often worse)
+L20261225-07,vp_worst_readings,Q12_7 Agree or strongly ag -0.23; Q12_6 Agree or strongly ag -0.22; Q9 Frequently or occasi -0.21; Q16 Frequently or occasi -0.17,"largest gaps on the worse side, vs other three"
+L20261225-07,vp_best_readings,Q8_4 Frequently or occasi +0.11; Q14 options 4–5 +0.02; Q8_1 Frequently or occasi +0.02,largest gaps on the better side

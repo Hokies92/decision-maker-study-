@@ -1,0 +1,15 @@
+output_id,metric,value,note
+L20261225-01,bases,Vice president 42; other levels 277,"Manager 74 + Director 151 + C-level 52, summed within one item only (R01)"
+L20261225-01,q8_tests,7,"IS03 vice president vs other levels, 'Frequently', BH across 7"
+L20261225-01,q8_bh_below_05,0,none
+L20261225-01,q8_p_below_05,0,none
+L20261225-01,q8_vp_lower,7,of 7 Q8 items where vice presidents' 'Frequently' share is below the other levels' (direction only)
+L20261225-01,q8_by_item,Q8_1 VP 0.57 [0.42–0.71] / others 0.63; Q8_2 VP 0.33 [0.21–0.48] / others 0.43; Q8_3 VP 0.19 [0.10–0.33] / others 0.25; Q8_4 VP 0.12 [0.05–0.25] / others 0.25; Q8_5 VP 0.12 [0.05–0.25] / others 0.24; Q8_6 VP 0.19 [0.10–0.33] / others 0.32; Q8_7 VP 0.12 [0.05–0.25] / others 0.23,"'Frequently', Wilson 95% for vice presidents"
+L20261225-01,q11_by_item,Q11_1 VP 0.50 [0.36–0.64] / others 0.55; Q11_2 VP 0.26 [0.15–0.41] / others 0.42; Q11_3 VP 0.76 [0.61–0.87] / others 0.59; Q11_4 VP 0.57 [0.42–0.71] / others 0.48; Q11_5 VP 0.31 [0.19–0.46] / others 0.35; Q11_6 VP 0.10 [0.04–0.22] / others 0.17,share selecting (tested 2026-12-24; shown only)
+L20261225-01,order_q8_vp,Q8_1 > Q8_2 > Q8_3 > Q8_6 > Q8_4 > Q8_5 > Q8_7,"robust steps (worst-case bound, n 42): none"
+L20261225-01,order_q8_others,Q8_1 > Q8_2 > Q8_6 > Q8_3 > Q8_4 > Q8_5 > Q8_7,other levels
+L20261225-01,order_q11_vp,Q11_3 > Q11_4 > Q11_1 > Q11_5 > Q11_2 > Q11_6,"vice presidents, valued"
+L20261225-01,rank_agreement,Q8 rho 0.954; Q11 rho 0.886,"Spearman between vice presidents' and other levels' item orders, inside each question (descriptive)"
+L20261225-01,link_A,Q11_3 VP rank 1 of 6 (0.76); others rank 1 (0.59) | Q8_5 VP rank 6 of 7 (0.12); others rank 6 (0.24); Q8_3 VP rank 3 of 7 (0.19); others rank 4 (0.25),understanding my business issues: valued (Q11) beside received (Q8) — ranks inside each question only
+L20261225-01,link_B,Q11_5 VP rank 4 of 6 (0.31); others rank 5 (0.35) | Q8_4 VP rank 5 of 7 (0.12); others rank 5 (0.25),my role
+L20261225-01,link_C,Q11_6 VP rank 6 of 6 (0.10); others rank 6 (0.17) | Q8_1 VP rank 1 of 7 (0.57); others rank 1 (0.63); Q8_7 VP rank 7 of 7 (0.12); others rank 7 (0.23),the vendor's own story

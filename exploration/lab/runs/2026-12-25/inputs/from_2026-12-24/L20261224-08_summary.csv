@@ -1,0 +1,16 @@
+output_id,metric,value,note
+L20261224-08,groups,39,39 groups; 5 indicators: Q8_3 (Agree); Q9 (Agree); Q12_5 (Vision); Q14 (Vision); Q18 (Case)
+L20261224-08,all_319,Q8_3 0.244; Q9 0.163; Q12_5 0.545; Q14 0.147; Q18 0.696,"share better served, all respondents"
+L20261224-08,comparable_pairs,197 of 741,share 0.266; incomparable 544
+L20261224-08,null,mean 49.7; 95% 16–97,"restricted permutation within dimension, 9999 draws; p(more) 0.0001; p(fewer) 1.0000"
+L20261224-08,ratio_to_null,3.962,observed ÷ null mean comparable pairs
+L20261224-08,height,5,longest chain of groups each better served than the next at every indicator
+L20261224-08,maximal,8,C-level · IT level; Manager · bus. level; C-level · level; $5 billion to $9.9 billio…; France · country; Once a week or more often…; Consumers and businesses…; Utilities and Telecommuni…
+L20261224-08,minimal,12,"Director · IT level; Vice president · level; Director · level; $1 billion to $4.9 billio…; $5 billion to $9.9 billio…; United Kingdom · country; United States · country; North America · region; Exclusively consumers · s…; Mostly consumers, but som…; Exclusively businesses ·…; Public Sector · industry"
+L20261224-08,isolated,1,$5 billion to $9.9 billio… — comparable with no other group (both maximal and minimal)
+L20261224-08,most_dominating,C-level · IT level 28; C-level · level 24; Manager · bus. level 18; Europe · region 18; Utilities and Telecommuni… 16,groups below it at every indicator
+L20261224-08,above_all_everywhere,8,C-level · IT level; Manager · bus. level; C-level · level; France · country; Germany · country; Europe · region; Consumers and businesses…; Utilities and Telecommuni…
+L20261224-08,below_all_everywhere,4,Director · level; United States · country; North America · region; Public Sector · industry
+L20261224-08,level,C-level dominates 24 / dominated by 0; Vice president dominates 0 / dominated by 10; Director dominates 0 / dominated by 14; Manager dominates 6 / dominated by 1,combined level
+L20261224-08,sensitivity_37,168 of 666 comparable (share 0.252); null mean 53.5; p(more) 0.0001,without BDM and North America
+L20261224-08,cover_edges,110,edges of the Hasse diagram
