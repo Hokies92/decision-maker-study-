@@ -1,0 +1,11 @@
+output_id,metric,value,note
+L20261226-08,networks,"DESIGN 25 nodes, 80 edges; READINGS-THEN 25 nodes, 178 edges; READINGS-NOW 25 nodes, 187 edges","readings cells used: then 185 (dropped 60), now 328 (dropped 92); patterns: then 50, now 75"
+L20261226-08,brokers_now,Q8 0.188 (null 0.036; p 0.004); Q12 0.105 (null 0.010; p 0.006); Q18 0.052 (null 0.003; p 0.012); Q13 0.011 (null 0.004; p 0.099); Q3 0.009 (null 0.000; p 0.007),"betweenness, READINGS-NOW, against the curveball null"
+L20261226-08,brokers_design,Q8 0.176; Q24 0.103; Q22 0.086; Q23 0.086; Q18 0.072,"betweenness, DESIGN"
+L20261226-08,hubs_now,Q22 85; Q23 85; Q24 84; Q25 84; Q8 81,"weighted degree (patterns × links), READINGS-NOW"
+L20261226-08,beyond_degree,4,Q3 p_BH 0.044; Q5 p_BH 0.044; Q8 p_BH 0.044; Q12 p_BH 0.044
+L20261226-08,p_below_05,7,Q3 0.007; Q5 0.006; Q8 0.004; Q12 0.006; Q16 0.018; Q17 0.011; Q18 0.012
+L20261226-08,design_vs_now,"strength rho +0.66 (p 0.000, 25 questions); betweenness rho +0.08 (p 0.700, 25 questions)",Spearman over shared questions
+L20261226-08,design_vs_then,strength rho +0.59 (p 0.002); betweenness rho +0.02 (p 0.941),Spearman over shared questions
+L20261226-08,then_vs_now,strength rho +0.91 (p 0.000); betweenness rho +0.68 (p 0.000),Spearman over shared questions
+L20261226-08,by_gate_betweenness,Agree 0.194; Vision 0.125; Case 0.052; Access 0.012; Baseline 0.000; Written 0.000,"sum of betweenness by gate, READINGS-NOW"

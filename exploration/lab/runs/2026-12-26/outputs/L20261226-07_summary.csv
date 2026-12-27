@@ -1,0 +1,11 @@
+output_id,metric,value,note
+L20261226-07,questions,7,Q1 (10 items); Q7 (7 items); Q8 (7 items); Q11 (6 items); Q13 (9 items); Q15 (6 items); Q19 (5 items)
+L20261226-07,condorcet_winners,Q1 Q1_3; Q7 Q7_1; Q8 Q8_1; Q11 Q11_3; Q13 Q13_2; Q15 Q15_1; Q19 Q19_6,item a majority of the 39 groups put above every other item
+L20261226-07,kemeny_equals_all319,5,"Q1 0.022; Q7 0.000; Q8 0.000; Q11 0.000; Q13 0.014; Q15 0.000; Q19 0.000 (Kendall distance, Kemeny vs all 319)"
+L20261226-07,cycles,0,Q1 0; Q7 0; Q8 0; Q11 0; Q13 0; Q15 0; Q19 0 (3-cycles in the strict majority tournament)
+L20261226-07,distance_vs_sampling,Q1 0.124 vs 0.118 (p 0.233); Q7 0.098 vs 0.080 (p 0.018); Q8 0.132 vs 0.158 (p 0.980); Q11 0.087 vs 0.074 (p 0.110); Q13 0.136 vs 0.151 (p 0.935); Q15 0.090 vs 0.110 (p 0.957); Q19 0.221 vs 0.261 (p 0.957),"mean Kendall distance of the 39 groups from the all-319 order, against binomial redraws at each group's base"
+L20261226-07,beyond_sampling,1,Q7
+L20261226-07,same_top,Q1 22/39 (Q1_3); Q7 31/39 (Q7_1); Q8 36/39 (Q8_1); Q11 31/39 (Q11_3); Q13 36/39 (Q13_2); Q15 32/39 (Q15_1); Q19 21/39 (Q19_6),groups whose own top item is the all-319 top item
+L20261226-07,same_top3,Q1 25/39; Q7 20/39; Q8 28/39; Q11 26/39; Q13 15/39; Q15 26/39; Q19 18/39,groups whose top three (as a set) are the all-319 top three
+L20261226-07,least_typical,$750 million to $999.9 mi… 0.335; France · country 0.241; Manager · IT level 0.223; C-level · IT level 0.222; Utilities and Telecommuni… 0.193,mean distance from the all-319 order over the seven questions
+L20261226-07,most_typical,"Between once a quarter or… 0.039; Director · level 0.047; 5,000 to 19,999 employees… 0.049; Manufacturing and HighTec… 0.057; Europe · region 0.064",closest to the all-319 order

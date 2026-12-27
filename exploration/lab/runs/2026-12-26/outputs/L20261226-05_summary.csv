@@ -1,0 +1,10 @@
+output_id,metric,value,note
+L20261226-05,answers,76,46 respondents; questions: Q1 1; Q7 4; Q8 19; Q12 11; Q13 13; Q15 15; Q18 1; Q19 12
+L20261226-05,codable,39,29 respondents; not codable 37
+L20261226-05,classes,RESTATES 19; EXTENDS 8; MOVES 11; UNNAMED 1; NOT CODABLE 37,"rule fixed before results, stem citations added after the first run (INFERRED: rests on Phase 5 codes and the lexicon's citations)"
+L20261226-05,share_not_restating,0.51,codable answers that add a concept their question does not offer (20 of 39)
+L20261226-05,gate_shift,other gate 20; same gate 18,codable answers with a gate code; moved to: Case 10; Agree 6; Vision 3; Access 1
+L20261226-05,behaviours,B-KNOWS-BUSINESS 5; B-COMMUNICATES 5; B-PRICE 4; B-QUANTIFIES-VALUE 4; B-FIT 3; B-FOLLOW-THROUGH 2; B-HONEST 2; B-CUSTOMER-FIRST 2,behaviour codes on codable answers (answers can carry several)
+L20261226-05,lexicon_written,L23 Not yes 14; L20 Building the case 8; L11 Preparation 6; L16 Vendor material 5; L15 Seeing the path to value 5; L22 Authority 3; L21 Risk 2; L09 Meeting granted 2,lexicon codes on codable answers
+L20261226-05,q15_walked_away,extends: budget constraint; extends: cost; restates: did not believe they vendor could deliver on promises; restates: Did not suit the required solutions; extends: funding; extends: Kosten; extends: lack of available budget; restates: Lost faith in the sales person's ability to deliver as prom…; extends: project could not be accomplished at proposed budgetarty co…; restates: RFP; extends: TOO EXPENSIVE; restates: too pushy; restates: vendor became to 'pushy' and expected the business; restates: vendor did not really have what I needed already in product…,"Q15_Other, codable answers (VERBATIM, abridged)"
+L20261226-05,price_written,4,codable answers coded B-PRICE; questions: Q15

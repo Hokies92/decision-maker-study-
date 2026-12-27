@@ -1,0 +1,77 @@
+answer_id,respid,question,question_gate,n_words,text_VERBATIM,lexicon_codes,lexicon_concepts,offered_by_question,behaviour_codes,answer_gates,class_INFERRED,gate_shift
+Q1_Other-R346,623,Q1,Baseline,9,Quality of their products and knowledge of our indusrty,L03,What makes a vendor worth it,L03,B-KNOWS-BUSINESS; B-PRODUCT-QUALITY,,RESTATES,
+Q12_Other-R038,566,Q12,Vision,1,o,,,L02; L08; L16; L17,,,NOT CODABLE,
+Q12_Other-R051,628,Q12,Vision,1,sss,,,L02; L08; L16; L17,,,NOT CODABLE,
+Q12_Other-R080,811,Q12,Vision,1,na,,,L02; L08; L16; L17,,,NOT CODABLE,
+Q12_Other-R112,1063,Q12,Vision,1,SHIT,L16,Vendor material,L02; L08; L16; L17,,Vision,RESTATES,same gate
+Q12_Other-R127,1196,Q12,Vision,1,none,,,L02; L08; L16; L17,,,NOT CODABLE,
+Q12_Other-R141,1306,Q12,Vision,12,to much information is presented before they know what my needs are,L16,Vendor material,L02; L08; L16; L17,B-KNOWS-BUSINESS; B-LISTENS,Vision,RESTATES,same gate
+Q12_Other-R185,1785,Q12,Vision,1,n/a,,,L02; L08; L16; L17,,,NOT CODABLE,
+Q12_Other-R191,1887,Q12,Vision,3,its normally generic,L02; L16,Message fit; Vendor material,L02; L08; L16; L17,B-FLEXIBLE,Vision,RESTATES,same gate
+Q12_Other-R220,2150,Q12,Vision,7,Quality of technical specifications shared by vendor,L16,Vendor material,L02; L08; L16; L17,B-COMMUNICATES,Vision,RESTATES,same gate
+Q12_Other-R227,2196,Q12,Vision,1,[unintelligible],,,L02; L08; L16; L17,,,NOT CODABLE,
+Q12_Other-R299,3129,Q12,Vision,1,na,,,L02; L08; L16; L17,,,NOT CODABLE,
+Q13_Other-R038,566,Q13,Vision,1,o,,,L12; L13,,,NOT CODABLE,
+Q13_Other-R051,628,Q13,Vision,1,adsdas,,,L12; L13,,,NOT CODABLE,
+Q13_Other-R080,811,Q13,Vision,1,na,,,L12; L13,,,NOT CODABLE,
+Q13_Other-R112,1063,Q13,Vision,1,NONE,,,L12; L13,,,NOT CODABLE,
+Q13_Other-R127,1196,Q13,Vision,1,nomne,,,L12; L13,,,NOT CODABLE,
+Q13_Other-R131,1243,Q13,Vision,1,Or,,,L12; L13,,,NOT CODABLE,
+Q13_Other-R141,1306,Q13,Vision,9,get to the point without a lot of fluff,L12,Being presented to,L12; L13,B-COMMUNICATES,Agree,RESTATES,other gate
+Q13_Other-R185,1785,Q13,Vision,1,n/a,,,L12; L13,,,NOT CODABLE,
+Q13_Other-R186,1787,Q13,Vision,2,thoroughly prepared,L11,Preparation,L12; L13,B-PREPARED,Agree,MOVES,other gate
+Q13_Other-R205,2061,Q13,Vision,1,ajajja,,,L12; L13,,,NOT CODABLE,
+Q13_Other-R220,2150,Q13,Vision,2,distinctive approach,,,L12; L13,B-INSIGHT,Agree,UNNAMED,other gate
+Q13_Other-R227,2196,Q13,Vision,1,[unintelligible],,,L12; L13,,,NOT CODABLE,
+Q13_Other-R252,2436,Q13,Vision,1,time,L08,The moment of need,L12; L13,B-RESPONSIVE,Agree,MOVES,other gate
+Q15_Other-R346,623,Q15,Vision,2,budget constraint,L22; L23,Authority; Not yes,L15; L17; L18; L19; L21; L23; L24,,Case,EXTENDS,other gate
+Q15_Other-R347,792,Q15,Vision,1,cost,L20; L23,Building the case; Not yes,L15; L17; L18; L19; L21; L23; L24,B-PRICE,Case,EXTENDS,other gate
+Q15_Other-R348,1896,Q15,Vision,9,did not believe they vendor could deliver on promises,L21; L23,Risk; Not yes,L15; L17; L18; L19; L21; L23; L24,B-FOLLOW-THROUGH,Case,RESTATES,other gate
+Q15_Other-R349,1185,Q15,Vision,6,Did not suit the required solutions,L15; L23,Seeing the path to value; Not yes,L15; L17; L18; L19; L21; L23; L24,B-FIT,Vision,RESTATES,same gate
+Q15_Other-R350,892,Q15,Vision,1,funding,L22; L23,Authority; Not yes,L15; L17; L18; L19; L21; L23; L24,,Case,EXTENDS,other gate
+Q15_Other-R351,895,Q15,Vision,4,I do not purchases,,,L15; L17; L18; L19; L21; L23; L24,,,NOT CODABLE,
+Q15_Other-R352,711,Q15,Vision,1,Kosten,L20; L23,Building the case; Not yes,L15; L17; L18; L19; L21; L23; L24,B-PRICE,Case,EXTENDS,other gate
+Q15_Other-R353,2819,Q15,Vision,4,lack of available budget,L22; L23,Authority; Not yes,L15; L17; L18; L19; L21; L23; L24,,Case,EXTENDS,other gate
+Q15_Other-R354,550,Q15,Vision,11,Lost faith in the sales person's ability to deliver as promised.,L21; L23,Risk; Not yes,L15; L17; L18; L19; L21; L23; L24,B-FOLLOW-THROUGH; B-HONEST,Case,RESTATES,other gate
+Q15_Other-R355,624,Q15,Vision,9,project could not be accomplished at proposed budgetarty costs,L20; L23,Building the case; Not yes,L15; L17; L18; L19; L21; L23; L24,B-PRICE,Case,EXTENDS,other gate
+Q15_Other-R356,1218,Q15,Vision,1,RFP,L23,Not yes,L15; L17; L18; L19; L21; L23; L24,,Case,RESTATES,other gate
+Q15_Other-R357,1136,Q15,Vision,2,TOO EXPENSIVE,L20; L23,Building the case; Not yes,L15; L17; L18; L19; L21; L23; L24,B-PRICE,Case,EXTENDS,other gate
+Q15_Other-R358,1670,Q15,Vision,2,too pushy,L23,Not yes,L15; L17; L18; L19; L21; L23; L24,B-CUSTOMER-FIRST,Agree,RESTATES,other gate
+Q15_Other-R359,931,Q15,Vision,8,vendor became to 'pushy' and expected the business,L23,Not yes,L15; L17; L18; L19; L21; L23; L24,B-CUSTOMER-FIRST; B-RESPECT,Agree,RESTATES,other gate
+Q15_Other-R360,1758,Q15,Vision,14,"vendor did not really have what I needed already in production- showed me ""vaporware""",L15; L23,Seeing the path to value; Not yes,L15; L17; L18; L19; L21; L23; L24,B-FIT; B-HONEST,Vision,RESTATES,same gate
+Q18_Other-R356,1218,Q18,Case,2,quantified ROI,L20,Building the case,L20,B-QUANTIFIES-VALUE,Case,RESTATES,same gate
+Q19_Other-R051,628,Q19,Case,1,klkk,,,L19,,,NOT CODABLE,
+Q19_Other-R112,1063,Q19,Case,1,DTC,,,L19,,,NOT CODABLE,
+Q19_Other-R127,1196,Q19,Case,1,none,,,L19,,,NOT CODABLE,
+Q19_Other-R141,1306,Q19,Case,2,clear details,L15,Seeing the path to value,L19,B-COMMUNICATES,Vision,MOVES,other gate
+Q19_Other-R185,1785,Q19,Case,1,n/a,,,L19,,,NOT CODABLE,
+Q19_Other-R191,1887,Q19,Case,3,ROI clear articulated,L20,Building the case,L19,B-COMMUNICATES; B-QUANTIFIES-VALUE,Case,MOVES,same gate
+Q19_Other-R204,2055,Q19,Case,2,detailed documents,L15; L16,Seeing the path to value; Vendor material,L19,B-COMMUNICATES,Vision,MOVES,other gate
+Q19_Other-R220,2150,Q19,Case,3,good responsive design,L15,Seeing the path to value,L19,B-FIT,Vision,MOVES,other gate
+Q19_Other-R227,2196,Q19,Case,1,[unintelligible],,,L19,,,NOT CODABLE,
+Q19_Other-R263,2626,Q19,Case,1,[unintelligible],,,L19,,,NOT CODABLE,
+Q19_Other-R274,2734,Q19,Case,1,roi,L20,Building the case,L19,B-QUANTIFIES-VALUE,Case,MOVES,same gate
+Q19_Other-R346,623,Q19,Case,5,project plan  and cost estimate,L19; L20,Who will carry it out; Building the case,L19,B-QUANTIFIES-VALUE,Case,EXTENDS,same gate
+Q7_Other-R104,966,Q7,Access,2,Professional behavior,L09,Meeting granted,L07; L08,B-PROFESSIONAL,Access,MOVES,same gate
+Q7_Other-R110,1010,Q7,Access,5,Only a current preferred vendor,L09,Meeting granted,L07; L08,B-RELATIONSHIP,Access,MOVES,same gate
+Q7_Other-R142,1308,Q7,Access,2,promotional activity,L05,Being contacted,L07; L08,,Access,MOVES,same gate
+Q7_Other-R351,895,Q7,Access,6,Never - I work at home,,,L07; L08,,,NOT CODABLE,
+Q8_Other-R035,552,Q8,Agree,1,ghdhgdfgh,,,L02; L11,,,NOT CODABLE,
+Q8_Other-R038,566,Q8,Agree,1,o,,,L02; L11,,,NOT CODABLE,
+Q8_Other-R096,910,Q8,Agree,2,courtsey call,L05,Being contacted,L02; L11,B-COMMITTED,Access,MOVES,other gate
+Q8_Other-R103,959,Q8,Agree,2,knows me,L11,Preparation,L02; L11,B-KNOWS-BUSINESS,Agree,RESTATES,same gate
+Q8_Other-R112,1063,Q8,Agree,1,COOL,,,L02; L11,,,NOT CODABLE,
+Q8_Other-R118,1107,Q8,Agree,2,New product,L11,Preparation,L02; L11,B-PRODUCT-EXPERTISE,Agree,RESTATES,same gate
+Q8_Other-R127,1196,Q8,Agree,1,nonf,,,L02; L11,,,NOT CODABLE,
+Q8_Other-R137,1273,Q8,Agree,1,presentable,L11,Preparation,L02; L11,B-PROFESSIONAL,Agree,RESTATES,same gate
+Q8_Other-R141,1306,Q8,Agree,2,My Budget,L11,Preparation,L02; L11,B-KNOWS-BUSINESS,Agree,RESTATES,same gate
+Q8_Other-R160,1475,Q8,Agree,1,[unintelligible],,,L02; L11,,,NOT CODABLE,
+Q8_Other-R161,1517,Q8,Agree,1,123,,,L02; L11,,,NOT CODABLE,
+Q8_Other-R185,1785,Q8,Agree,1,none,,,L02; L11,,,NOT CODABLE,
+Q8_Other-R195,1944,Q8,Agree,1,unsure,,,L02; L11,,,NOT CODABLE,
+Q8_Other-R204,2055,Q8,Agree,1,[unintelligible],,,L02; L11,,,NOT CODABLE,
+Q8_Other-R214,2114,Q8,Agree,1,n/a,,,L02; L11,,,NOT CODABLE,
+Q8_Other-R220,2150,Q8,Agree,3,approach to client,L11,Preparation,L02; L11,B-KNOWS-BUSINESS,Agree,RESTATES,same gate
+Q8_Other-R227,2196,Q8,Agree,1,[unintelligible],,,L02; L11,,,NOT CODABLE,
+Q8_Other-R249,2388,Q8,Agree,1,nk,,,L02; L11,,,NOT CODABLE,
+Q8_Other-R263,2626,Q8,Agree,1,[unintelligible],,,L02; L11,,,NOT CODABLE,

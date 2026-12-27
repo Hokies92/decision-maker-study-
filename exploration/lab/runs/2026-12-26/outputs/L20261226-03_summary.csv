@@ -1,0 +1,12 @@
+output_id,metric,value,note
+L20261226-03,classes,Q13_1 table stakes; Q13_2 differentiator; Q13_3 differentiator; Q13_4 split; Q13_5 split; Q13_6 split; Q13_7 split; Q13_8 table stakes; Q13_9 split,all 319; table stakes = important and the 95% interval of ln(D/I) below 0
+L20261226-03,table_stakes,2,Q13_1 D 0.30 / I 0.61; Q13_8 D 0.39 / I 0.51
+L20261226-03,differentiators,2,Q13_2 D 0.72 / I 0.27; Q13_3 D 0.63 / I 0.34
+L20261226-03,split,5,Q13_4 D 0.45 / I 0.47; Q13_5 D 0.48 / I 0.45; Q13_6 D 0.45 / I 0.51; Q13_7 D 0.49 / I 0.47; Q13_9 D 0.45 / I 0.50
+L20261226-03,order_b_diff,Q13_2 +0.69; Q13_3 +0.43; Q13_5 +0.05; Q13_7 +0.03; Q13_4 -0.03; Q13_9 -0.08; Q13_6 -0.09; Q13_8 -0.19; Q13_1 -0.51,"differentiation balance sqrt(1/2) ln(D/I), all 319"
+L20261226-03,not_important_max,0.107,Q13_8 (highest share 'Not important')
+L20261226-03,cells,351,39 groups × 9 items
+L20261226-03,cells_p_below_05,8,expected by chance about 18; by item: Q13_1 1; Q13_2 0; Q13_3 3; Q13_4 0; Q13_5 2; Q13_6 1; Q13_7 1; Q13_8 0; Q13_9 0
+L20261226-03,cells_beyond_bh,0,none
+L20261226-03,raw_by_dimension,contact 2; level 2; IT level 2; bus. level 1; revenue 1,cells with p < 0.05 by dimension (before correction)
+L20261226-03,level_b_diff_q13_3,C-level 0.46 (p 0.031); Vice president 0.69 (p 0.797); Director 0.65 (p 0.553); Manager 0.68 (p 0.822),"share 'a differentiator', combined level, Q13_3"

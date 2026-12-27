@@ -1,0 +1,12 @@
+output_id,metric,value,note
+L20261226-04,classes,UNNAMED 14; PERFORMANCE 7; WORK ON THE CUSTOMER 5; VISION 1,items placed by the lexicon entry that cites them (INFERRED class of each vendor term)
+L20261226-04,q8_received,UNNAMED 0.39 (4 items); WORK ON THE CUSTOMER 0.23 (3 items),"Q8 'Frequently', all 319"
+L20261226-04,q11_valued,UNNAMED 0.50 (3 items); VISION 0.40 (1 items); PERFORMANCE 0.33 (2 items),"Q11 share selecting, all 319"
+L20261226-04,q13_valued,UNNAMED 0.52 (6 items); PERFORMANCE 0.41 (3 items),"Q13 share 'a differentiator', all 319"
+L20261226-04,q14_agenda,PERFORMANCE 0.60 (sum of options); UNNAMED 0.26 (sum of options); WORK ON THE CUSTOMER 0.15 (sum of options),Q14 option shares summed by class
+L20261226-04,top_item_each,Q8 Q8_1 0.62 (UNNAMED); Q11 Q11_3 0.61 (UNNAMED); Q13 Q13_2 0.72 (UNNAMED); Q14 Q14:opt2 0.39 (PERFORMANCE),the most frequent item of each question and its class
+L20261226-04,unnamed_items,14,Q8_1 0.62 (rank 1); Q8_2 0.42 (rank 2); Q8_6 0.30 (rank 3); Q8_7 0.21 (rank 7); Q11_1 0.54 (rank 2); Q11_3 0.61 (rank 1); Q11_5 0.34 (rank 5); Q13_2 0.72 (rank 1); Q13_3 0.63 (rank 2); Q13_6 0.45 (rank 5); Q13_7 0.49 (rank 3); Q13_8 0.39 (rank 8); Q13_9 0.45 (rank 7); Q14:opt3 0.26 (rank 2)
+L20261226-04,robust_pairs,23,"of 41 cross-class pairs inside Q8, Q11, Q13 beyond the worst-case bound"
+L20261226-04,performance_robust,"Q11: in 6 robust pairs, higher in 1; Q13: in 9 robust pairs, higher in 0",PERFORMANCE against the other classes
+L20261226-04,unnamed_robust,"Q8: in 6 robust pairs, higher in 6; Q11: in 7 robust pairs, higher in 6; Q13: in 9 robust pairs, higher in 9",UNNAMED against the other classes
+L20261226-04,work_robust,"Q8: in 6 robust pairs, higher in 0; Q11: in 0 robust pairs, higher in 0; Q13: in 0 robust pairs, higher in 0",WORK ON THE CUSTOMER against the other classes
