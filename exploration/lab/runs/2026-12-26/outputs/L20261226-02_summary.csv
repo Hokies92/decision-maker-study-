@@ -1,0 +1,10 @@
+output_id,metric,value,note
+L20261226-02,primary_q13_3_employees,z +2.53; p 0.0113; p_BH 0.10161,"1–4,999 < 5,000–19,999 < 20,000+: 0.562 → 0.721; departure chi2 1.2781 (p 0.25825); R15 True"
+L20261226-02,q13_3_revenue,z +3.48; p 0.0005; p_BH 0.00918,$750–999.9M < $1–4.9B < $5–9.9B < $10B+: 0.323 → 0.709; R15 True
+L20261226-02,bf01_q13_3,"employees: uniform 0.306, Jeffreys 0.447; revenue: uniform 0.002, Jeffreys 0.003","employees 20,000+ 93/129 vs 1–4,999 54/96; revenue $10B+ 83/117 vs $750–999.9M 10/31 (BF01 < 1/3 = evidence for a difference)"
+L20261226-02,tests_reported,18,of 18 (R15: every expected count >= 5)
+L20261226-02,bh_below_05,1,revenue Q13_3 z +3.48
+L20261226-02,p_below_05,3,employees Q13_3 z +2.53; revenue Q13_2 z +2.39; revenue Q13_3 z +3.48
+L20261226-02,teaching_items,up 5; down 5; beyond BH 0,"Q13_4, Q13_5, Q13_6, Q13_8, Q13_9 × 2 lines (reported tests)"
+L20261226-02,directions,up 12; down 6,all reported tests
+L20261226-02,q13_3_by_band,"1–4,999 0.56 (n 96); 5,000–19,999 0.57 (n 94); 20,000+ 0.72 (n 129); <$50M 0.75 (n 8, not tested); $50–99.9M 0.62 (n 8, not tested); $100–499.9M 0.47 (n 15, not tested); $500–749.9M 0.75 (n 24, not tested); $750–999.9M 0.32 (n 31); $1–4.9B 0.61 (n 79); $5–9.9B 0.65 (n 37); $10B+ 0.71 (n 117)","share 'Important, and a differentiator'"

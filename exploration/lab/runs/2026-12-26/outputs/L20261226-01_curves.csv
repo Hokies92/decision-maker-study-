@@ -1,0 +1,13 @@
+function,focal,scope,n_focal,specifications,share_worse,share_better,median_difference,p_below_05_worse,p_below_05_better,bh_worse,bh_better,predicted_worse
+Business,Manager,all 126,30,126,0.1508,0.8016,0.0653,0,12,0,0,False
+Business,Manager,vs other usable levels summed (42),30,42,0.1429,0.8571,0.0477,0,4,0,0,False
+Business,Director,all 126,81,126,0.4762,0.5238,0.0012,7,2,0,0,True
+Business,Director,vs other usable levels summed (42),81,42,0.4286,0.5714,0.0024,2,0,0,0,True
+Business,Vice president,all 126,30,126,0.7937,0.1587,-0.0667,9,1,0,0,True
+Business,Vice president,vs other usable levels summed (42),30,42,0.8333,0.1667,-0.0554,3,0,0,0,True
+IT,Manager,all 126,44,126,0.5635,0.4127,-0.0207,6,3,0,0,False
+IT,Manager,vs other usable levels summed (42),44,42,0.5238,0.4762,-0.0136,1,0,0,0,False
+IT,Director,all 126,70,126,0.7937,0.1905,-0.0492,22,0,2,0,True
+IT,Director,vs other usable levels summed (42),70,42,0.8571,0.1429,-0.0469,7,0,1,0,True
+IT,C-level,all 126,34,126,0.1111,0.881,0.0882,0,28,0,5,False
+IT,C-level,vs other usable levels summed (42),34,42,0.0952,0.9048,0.0946,0,11,0,3,False

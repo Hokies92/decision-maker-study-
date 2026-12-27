@@ -1,0 +1,28 @@
+question,item,wording_VERBATIM,reading,n,share,lexicon_entries,vendor_term,class_INFERRED,combo_id,rank_in_question
+Q8,Q8_1,Knowledgeable about their company and products,received: 'Frequently',319,0.6238,none,(no vendor term),UNNAMED,EC04:Q8_1,1
+Q8,Q8_2,Knowledgeable about my industry,received: 'Frequently',319,0.4201,none,(no vendor term),UNNAMED,EC04:Q8_2,2
+Q8,Q8_3,Knowledgeable about my specific business,received: 'Frequently',319,0.2445,L11,account research; call prep,WORK ON THE CUSTOMER,EC04:Q8_3,4
+Q8,Q8_4,Can relate to my role and responsibilities in the organization,received: 'Frequently',319,0.232,L02,messaging; personalization; relevance,WORK ON THE CUSTOMER,EC04:Q8_4,5
+Q8,Q8_5,Understands my issues and where they can help,received: 'Frequently',319,0.2226,L11,account research; call prep,WORK ON THE CUSTOMER,EC04:Q8_5,6
+Q8,Q8_6,Prepared for the questions that I ask,received: 'Frequently',319,0.3009,none,(no vendor term),UNNAMED,EC04:Q8_6,3
+Q8,Q8_7,Has relevant examples or case studies to share with me,received: 'Frequently',319,0.2132,none,(no vendor term),UNNAMED,EC04:Q8_7,7
+Q11,Q11_1,The meeting helps me think about how to solve a business problem.,valued: share selecting,319,0.5423,none,(no vendor term),UNNAMED,EC04:Q11_1,2
+Q11,Q11_2,The meeting paints a clear picture for a future vision I'd like to achieve.,valued: share selecting,319,0.4013,L15,solution; value proposition; vision selling,VISION,EC04:Q11_2,4
+Q11,Q11_3,The sales person clearly shows they understand my business issues and can clearly articulate to me how to solve them.,valued: share selecting,319,0.6144,none,(no vendor term),UNNAMED,EC04:Q11_3,1
+Q11,Q11_4,The sales person shares insights with me that I did not consider before.,valued: share selecting,319,0.4922,L13,insight selling; thought leadership,PERFORMANCE,EC04:Q11_4,3
+Q11,Q11_5,It's clear that the sales person understands my role and my problems.,valued: share selecting,319,0.3417,none,(no vendor term),UNNAMED,EC04:Q11_5,5
+Q11,Q11_6,The presentation or demo was compelling.,valued: share selecting,319,0.1599,L12,pitch; demo; presentation,PERFORMANCE,EC04:Q11_6,6
+Q13,Q13_1,"Is structured as a conversation, not a PowerPoint presentation.","valued: 'Important, and a differentiator'",319,0.2978,L12,pitch; demo; presentation,PERFORMANCE,DS01:Q13_1,9
+Q13,Q13_2,Is well structured and to the point.,"valued: 'Important, and a differentiator'",319,0.7241,none,(no vendor term),UNNAMED,DS01:Q13_2,1
+Q13,Q13_3,"Addresses not only their product, but my business problems.","valued: 'Important, and a differentiator'",319,0.6301,none,(no vendor term),UNNAMED,DS01:Q13_3,2
+Q13,Q13_4,Leaves me with new knowledge about my industry or business.,"valued: 'Important, and a differentiator'",319,0.4545,L13,insight selling; thought leadership,PERFORMANCE,DS01:Q13_4,5
+Q13,Q13_5,Teaches me a new way of approaching my problems.,"valued: 'Important, and a differentiator'",319,0.4828,L13,insight selling; thought leadership,PERFORMANCE,DS01:Q13_5,4
+Q13,Q13_6,Provides insights outside the scope of their products and services that help me solve my problem.,"valued: 'Important, and a differentiator'",319,0.4545,none,(no vendor term),UNNAMED,DS01:Q13_6,5
+Q13,Q13_7,The information is what I was looking for at that point in time.,"valued: 'Important, and a differentiator'",319,0.4922,none,(no vendor term),UNNAMED,DS01:Q13_7,3
+Q13,Q13_8,Changes my mind or teaches me.,"valued: 'Important, and a differentiator'",319,0.3856,none,(no vendor term),UNNAMED,DS01:Q13_8,8
+Q13,Q13_9,Provides me with a new or better way to approach my problem.,"valued: 'Important, and a differentiator'",319,0.4451,none,(no vendor term),UNNAMED,DS01:Q13_9,7
+Q14,Q14:opt1,They only want to tell me about their products and services and present what they do.,received agenda: share choosing,319,0.2069,L12,pitch; demo; presentation,PERFORMANCE,DS01:Q14,3
+Q14,Q14:opt2,They listen for a key word or two so they can launch into a prepared pitch about how they relate to that topic.,received agenda: share choosing,319,0.3887,L12,pitch; demo; presentation,PERFORMANCE,DS01:Q14,1
+Q14,Q14:opt3,They are legitimately interested in trying to help us understand how their products or services would work...,received agenda: share choosing,319,0.2571,none,(no vendor term),UNNAMED,DS01:Q14,2
+Q14,Q14:opt4,They try to understand our challenges and offer suggestions (even if they don't sell those products and services)...,received agenda: share choosing,319,0.1034,L14,consultative selling; partnership,WORK ON THE CUSTOMER,DS01:Q14,4
+Q14,Q14:opt5,They are genuinely interested in partnering with us to make sure our initiative is successful.,received agenda: share choosing,319,0.0439,L14,consultative selling; partnership,WORK ON THE CUSTOMER,DS01:Q14,5
