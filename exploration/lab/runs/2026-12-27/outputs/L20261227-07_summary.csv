@@ -1,0 +1,11 @@
+output_id,metric,value,note
+L20261227-07,runs,24,2026-12-03 to 2026-12-26; cells 577 (P6.S10 and Phase 5 left out)
+L20261227-07,supported,"observed 98; Chao2 330.9 [216.6, 555.5]","Q1 80, Q2 12; coverage 0.368; observed/estimate 0.30; added in the last six runs 23"
+L20261227-07,touched,"observed 100; Chao2 108.5 [102.9, 124.8]","Q1 22, Q2 25; coverage 0.948; observed/estimate 0.92; added in the last six runs 23"
+L20261227-07,contrasted,"observed 47; Chao2 60.5 [51.9, 84.2]","Q1 23, Q2 17; coverage 0.762; observed/estimate 0.78; added in the last six runs 13"
+L20261227-07,new_patterns_halves,first twelve runs 47; last twelve 53,new patterns by first_seen (2026-12-03 includes the founding set)
+L20261227-07,new_per_run_last6,12-21 4; 12-22 4; 12-23 2; 12-24 6; 12-25 2; 12-26 5,new patterns in each of the last six runs
+L20261227-07,contrast_share_halves,first twelve 0.210; last twelve 0.139,share of each half's cells that are contrasts
+L20261227-07,supports_per_run_halves,first twelve 5.8; last twelve 6.0,mean SUPPORTS cells per run
+L20261227-07,robustness_per_run_halves,first twelve 8.1; last twelve 17.2,mean ROBUSTNESS cells per run
+L20261227-07,emerging_after_12_26,23,PT01; PT02; PT03; PT04; PT07; PT10; PT11; PT12; PT13; PT15; PT23; PT29; PT35; PT39; PT42; PT43; PT48; PT54; PT57; PT62; PT73; PT79; PT81

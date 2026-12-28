@@ -1,0 +1,10 @@
+output_id,metric,value,note
+L20261227-01,classes,"Q1: named Q1_2, Q1_3 of 10; Q7: named Q7_1, Q7_4, Q7_5 of 7; Q19: named Q19_3 of 5",rule fixed before results: item cited by a lexicon entry = NAMED
+L20261227-01,named_terms,Q1_2 (value proposition; differentiation); Q1_3 (value proposition; differentiation); Q7_1 (intent signal; in-market; buying window); Q7_4 (warm intro; referral); Q7_5 (intent signal; in-market; buying window); Q19_3 (implementation handoff; onboarding),vendor_term of each citing entry
+L20261227-01,top_items,Q1 Q1_3 0.50 (NAMED); Q7 Q7_1 0.63 (NAMED); Q19 Q19_6 0.39 (UNNAMED),"most chosen item of each question, all 319"
+L20261227-01,robust_pairs,"Q1: 15 of 16 robust, unnamed higher in 0; Q7: 10 of 12 robust, unnamed higher in 5; Q19: 1 of 4 robust, unnamed higher in 1",worst-case bound inside one question
+L20261227-01,robust_total,6 of 26,robust cross-class pairs where the unnamed item is higher (of 32 cross-class pairs)
+L20261227-01,class_means,Q1: named 0.47 / unnamed 0.24; Q7: named 0.42 / unnamed 0.41; Q19: named 0.28 / unnamed 0.35,"mean share by class inside one question (side by side, not subtracted across questions)"
+L20261227-01,prediction,Q1 not as predicted; Q7 not as predicted; Q19 as predicted,PT97 prediction: unnamed above named in most robust pairs and top item unnamed
+L20261227-01,groups_top_named,Q1 36 of 39; Q7 32 of 39; Q19 1 of 39,groups whose most chosen item is named (descriptive)
+L20261227-01,groups_top_items,"Q1: Q1_1 2, Q1_2 14, Q1_3 22, Q1_6 1; Q7: Q7_1 31, Q7_2 4, Q7_3 3, Q7_5 1; Q19: Q19_1 3, Q19_2 8, Q19_3 1, Q19_5 6, Q19_6 21","which item is the top item, count of groups"

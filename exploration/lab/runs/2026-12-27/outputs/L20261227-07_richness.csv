@@ -1,0 +1,4 @@
+set,roles,runs,observed,Q1,Q2,incidences,chao2,chao2_lo,chao2_hi,share_of_estimate_observed,coverage,added_last_6_runs,mean_runs_per_pattern
+SUPPORTED,SUPPORTS,24,98,80,12,125,330.95,216.6,555.53,0.2961,0.3682,23,1.276
+TOUCHED,SUPPORTS+ROBUSTNESS+CONTRASTS,24,100,22,25,385,108.51,102.93,124.75,0.9215,0.948,23,3.85
+CONTRASTED,CONTRASTS,24,47,23,17,91,60.47,51.87,84.22,0.7772,0.7625,13,1.936

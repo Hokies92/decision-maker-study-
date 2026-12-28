@@ -1,0 +1,61 @@
+question,gate,item,label,attention,share
+Q1,Baseline,Q1_1,Sales goals are aligned with our success factors,0,0.2445
+Q1,Baseline,Q1_2,Focus on helping us realize an end result,1,0.4514
+Q1,Baseline,Q1_3,"Understand our business, culture, and how to help us execute",1,0.4953
+Q1,Baseline,Q1_4,Easy to do business with,0,0.2915
+Q1,Baseline,Q1_5,Strategic influence (both ways),0,0.2476
+Q1,Baseline,Q1_6,Responsive,0,0.3699
+Q1,Baseline,Q1_7,Flexible and reasonable,0,0.2759
+Q1,Baseline,Q1_8,Global understanding of our business and corresponding capabilities,0,0.2602
+Q1,Baseline,Q1_9,Strong ability to communicate in our language,0,0.0502
+Q1,Baseline,Q1_10,Accountable,0,0.1442
+Q3,Access,Q3_1,Phone,0,0.3918
+Q3,Access,Q3_2,Voicemail,0,0.1787
+Q3,Access,Q3_3,Email,0,0.5329
+Q3,Access,Q3_4,LinkedIn,0,0.0596
+Q3,Access,Q3_5,Twitter,0,0.0282
+Q3,Access,Q3_6,Letter/mail,0,0.232
+Q4,Access,Q4_1,Referral from a colleague in the company,0,0.2821
+Q4,Access,Q4_2,Referral from a colleague outside of the company,0,0.1379
+Q4,Access,Q4_3,Referral from a subordinate,0,0.1975
+Q4,Access,Q4_4,Referral from a superior,0,0.4671
+Q7,Access,Q7_1,I was already actively looking for the product that the vendor provides.,1,0.627
+Q7,Access,Q7_2,The vendor addressed a business problem that I currently have.,0,0.5705
+Q7,Access,Q7_3,The vendor addressed an IT problem that I currently have.,0,0.442
+Q7,Access,Q7_4,The appointment was made through a referral from a trusted colleague.,1,0.2978
+Q7,Access,Q7_5,The timing worked out well.,1,0.3354
+Q7,Access,Q7_6,I have met with this vendor in the past.,0,0.4138
+Q7,Access,Q7_7,I had a compelling conversation with the sales person who scheduled the meeting.,0,0.1944
+Q8,Agree,Q8_1,Knowledgeable about their company and products,0,0.6238
+Q8,Agree,Q8_2,Knowledgeable about my industry,0,0.4201
+Q8,Agree,Q8_3,Knowledgeable about my specific business,1,0.2445
+Q8,Agree,Q8_4,Can relate to my role and responsibilities in the organization,1,0.232
+Q8,Agree,Q8_5,Understands my issues and where they can help,1,0.2226
+Q8,Agree,Q8_6,Prepared for the questions that I ask,0,0.3009
+Q8,Agree,Q8_7,Has relevant examples or case studies to share with me,0,0.2132
+Q11,Agree,Q11_1,The meeting helps me think about how to solve a business problem.,0,0.5423
+Q11,Agree,Q11_2,The meeting paints a clear picture for a future vision I'd like to achieve.,1,0.4013
+Q11,Agree,Q11_3,The sales person clearly shows they understand my business issues and can clearly articulate to me how to solve them.,0,0.6144
+Q11,Agree,Q11_4,The sales person shares insights with me that I did not consider before.,1,0.4922
+Q11,Agree,Q11_5,It's clear that the sales person understands my role and my problems.,0,0.3417
+Q11,Agree,Q11_6,The presentation or demo was compelling.,1,0.1599
+Q13,Vision,Q13_1,"Is structured as a conversation, not a PowerPoint presentation.",1,0.2978
+Q13,Vision,Q13_2,Is well structured and to the point.,0,0.7241
+Q13,Vision,Q13_3,"Addresses not only their product, but my business problems.",0,0.6301
+Q13,Vision,Q13_4,Leaves me with new knowledge about my industry or business.,1,0.4545
+Q13,Vision,Q13_5,Teaches me a new way of approaching my problems.,1,0.4828
+Q13,Vision,Q13_6,Provides insights outside the scope of their products and services that help me solve my problem.,0,0.4545
+Q13,Vision,Q13_7,The information is what I was looking for at that point in time.,0,0.4922
+Q13,Vision,Q13_8,Changes my mind or teaches me.,0,0.3856
+Q13,Vision,Q13_9,Provides me with a new or better way to approach my problem.,0,0.4451
+Q15,Vision,Q15_1,I pursued the opportunity with a different vendor.,1,0.4734
+Q15,Vision,Q15_2,I could not envision how the value would be delivered.,1,0.4232
+Q15,Vision,Q15_3,It became too risky of a purchase.,1,0.2727
+Q15,Vision,Q15_4,Others internally got involved and the effort to keep the momentum became too great.,1,0.2571
+Q15,Vision,Q15_5,I struggled to get others on board internally.,1,0.2382
+Q15,Vision,Q15_6,I didn't have a clear path in my mind on who I'd delegate this assignment to for successful execution.,1,0.1191
+Q19,Case,Q19_1,A conceptual model or framework to see how the pieces all fit together,0,0.3323
+Q19,Case,Q19_2,A process map outlining all the things your people must accomplish,0,0.3668
+Q19,Case,Q19_3,A set of recommendations for the required skills needed to successfully execute the initiative,1,0.2759
+Q19,Case,Q19_5,A technical schematic or framework that shows how the pieces all fit together,0,0.3229
+Q19,Case,Q19_6,"A clear way to make sure the initiative continuously adds value, with reporting and measurement programs factored in",0,0.3918

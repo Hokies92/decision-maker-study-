@@ -1,0 +1,11 @@
+output_id,metric,value,note
+L20261227-09,nodes_pairs,45 measures; 701 engine-valid pairs,CM04 combinations in valid.csv (Q14 and Q18 as five-option items left out; Q18 read as Q18__self_built)
+L20261227-09,beyond_bh,59,positive 38; negative 21; p < 0.05 before correction 168 (expected by chance about 35)
+L20261227-09,within_gate,0.158,share of positive edges inside one gate (all valid pairs: 0.163)
+L20261227-09,within_side,0.316,share of positive edges inside one side (all valid pairs: 0.214)
+L20261227-09,communities,5,"C1: Q3_1, Q3_3, Q3_4, Q4_2, Q8_6, Q8_7, Q12_6, Q12_7; C2: Q3_6, Q8_2, Q8_3, Q8_5, Q12_5; C3: Q4_4, Q8_1, Q13_2d, Q18__self_built; C4: Q12_1, Q12_4, Q13_3d; C5: Q3_5, Q4_3, Q13_7d (modularity 0.363; measures with no positive link left out)"
+L20261227-09,ari,gate +0.021; side +0.034,agreement of the 23 connected measures' communities with each label (0 = chance)
+L20261227-09,hubs,Q8_7__topbox 9; Q8_6__topbox 8; Q12_5__top2 7; Q3_6__topbox 7; Q12_6__top2 5; Q3_1__topbox 5,most positive links beyond BH
+L20261227-09,isolates,20,Q3_2__topbox; Q11_1; Q11_3; Q11_5; Q11_6; Q12_2__top2; Q12_3__top2; Q12_8__top2; Q12_9__top2; Q13_1__differentiator; Q13_4__differentiator; Q13_5__differentiator; Q13_6__differentiator; Q13_8__differentiator; Q13_9__differentiator; Q19_1__top2; Q19_2__top2; Q19_3__top2; Q19_5__top2; Q19_6__top2
+L20261227-09,strongest,Q3_1__topbox×Q8_6__topbox +0.76; Q8_6__topbox×Q12_6__top2 +0.72; Q8_6__topbox×Q12_5__top2 +0.72; Q3_6__topbox×Q8_6__topbox +0.71; Q4_4__topbox×Q8_1__topbox +0.70; Q3_1__topbox×Q13_3__differentiator -0.70,largest |r| beyond BH
+L20261227-09,cross_side_edges,Q3_1__topbox×Q8_6__topbox +0.76; Q3_6__topbox×Q8_6__topbox +0.71; Q4_4__topbox×Q8_1__topbox +0.70; Q3_1__topbox×Q13_3__differentiator -0.70; Q3_5__topbox×Q13_3__differentiator -0.68; Q3_6__topbox×Q13_3__differentiator -0.66; Q3_3__topbox×Q8_7__topbox +0.66; Q8_6__topbox×Q13_3__differentiator -0.65,"edges joining door, received and valued"
