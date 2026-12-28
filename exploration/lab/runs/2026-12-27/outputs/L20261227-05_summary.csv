@@ -1,0 +1,11 @@
+output_id,metric,value,note
+L20261227-05,respondents,sales team 75; contact 83,respondents with a codable best and a codable worst answer in the pair
+L20261227-05,total_separation,sales team 2.15 (null 0.95; p 0.0002); contact 1.48 (null 0.70; p 0.0002),sum of |best − worst| over 30 codes against the within-person swap
+L20261227-05,codes_for_half,sales team 7 (null median 7); contact 5 (null median 6),codes carrying half of the separation
+L20261227-05,codes_for_four_fifths,sales team 15 (null median 15; p fewer 0.6690); contact 10 (null median 14; p fewer 0.0054),codes carrying four-fifths
+L20261227-05,gini,sales team 0.434 (null 0.432; p 0.4772); contact 0.600 (null 0.490; p 0.0128),concentration of |separation|
+L20261227-05,top3_share,sales team 0.29 (null 0.27); contact 0.39 (null 0.31),share of all separation carried by the three largest
+L20261227-05,vital_team,Puts my needs before their sale -0.23 *; Brings insight and ideas +0.20 *; Solves my problem +0.19 *; Knows my business +0.13; Product quality +0.13 *; Flexible -0.11,"largest separations, sales team (+ = named more in the best; * = beyond BH)"
+L20261227-05,vital_contact,Puts my needs before their sale -0.28 *; Continuity and long relationship +0.18 *; Brings the vendor's organisation +0.12; Knows my business +0.12; Competent people -0.11; Treats me with respect -0.10,"largest separations, contact"
+L20261227-05,beyond_bh,sales team 4; contact 2,codes beyond BH within each pair
+L20261227-05,both_pairs,Puts my needs before their sale,codes beyond BH in both pairs

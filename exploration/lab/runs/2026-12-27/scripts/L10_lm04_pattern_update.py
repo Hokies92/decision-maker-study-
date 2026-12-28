@@ -1,0 +1,455 @@
+#!/usr/bin/env python3
+"""L20261227-10 — LM04 conceptually ordered meta-matrix, updated: which readings now recur from another vantage point, on other
+questions, after today's analyses — and which met a contrast?
+
+Method: LM04 (method candidate, exploration/lab/method_candidates.csv), unchanged since 2026-12-04 so that status is comparable
+across runs (Miles, Huberman & Saldaña 2014, ch. 7–8). Carried from L20261226-10 (commit 54854e8) with today's cells. Patterns are
+rows, outputs are columns; each cell holds the evidence (read from the output's committed summary file) and a role fixed in advance:
+    SUPPORTS    the output's own data show the pattern's direction
+    ROBUSTNESS  the same answers as an earlier supporting cell, seen another way — strengthens, does not count as recurrence
+    MIRROR      the valued side beside a pattern about what is received — shown, never subtracted (R01), never counted
+    COLOUR      written answers beside a structured pattern, or structured beside a written one — never counts (Scott, 2026-12-03)
+    CONTRASTS   a limit or the opposite; a contrast between answer forms is signal, not refutation
+    WITHDRAWN   founding claim withdrawn at review
+Same answers (strict, since 2026-12-05): a new cell is ROBUSTNESS, not SUPPORTS, when the items it reads already support the same
+pattern in an earlier cell (today: also when an earlier cell of today's run reads them; and, conservatively, when a broad earlier cell
+such as 'Q2–Q20' covers them — the open question carried for Scott). Written cells name their questions as one block ('Q21–Q25' or
+'Q22–Q25'); 'please specify' answers are written beside the structured options and are COLOUR by rule.
+Status rule (2026-12-04, unchanged): EMERGING when SUPPORTS cells come from >= 2 outputs that differ in (operation, line of
+demarcation) AND rest on >= 2 different source questions; WITHDRAWN when the founding claim was withdrawn; else CANDIDATE.
+'tested' column (since 2026-12-06, reported, not used for status).
+Earlier cells are read unchanged from inputs/from_2026-12-26/L20261226-10_meta_matrix.csv (source commit in inputs/inputs_manifest.csv).
+Today (INFERRED): five new patterns (PT101–PT105); roles of every new cell are authored below with the evidence read from today's summary
+files. Statements are INFERRED.
+Writes outputs/L20261227-10_meta_matrix.csv, outputs/L20261227-10_meta_matrix.svg, outputs/L20261227-10_summary.csv and
+exploration/lab/patterns.csv.
+Usage: python3 -I exploration/lab/runs/2026-12-27/scripts/L10_lm04_pattern_update.py  (after L01–L09)
+"""
+import re
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import lab_common as lc  # noqa: E402
+import matplotlib.pyplot as plt  # noqa: E402
+import pandas as pd  # noqa: E402
+
+OID = "L20261227-10"
+INP = "exploration/lab/runs/2026-12-27/inputs/from_2026-12-26/"
+TD = "exploration/lab/runs/2026-12-27/outputs/"
+PREV_META = "L20261226-10_meta_matrix.csv"
+_A = pd.read_csv(lc.RUNDIR / "analyses.csv", keep_default_na=False)
+TODAY = {r.output_id: (r.operation, r.line_of_demarcation, r.outputs.split("; ")[0]) for r in _A.itertuples() if r.output_id.startswith("L") and r.output_id != OID and r.lane in ("analytical", "holistic")}
+NEW_PATTERNS = {
+    "PT101": "The vendor's vocabulary follows the customer to the door and loses them in the room: at Baseline and Access the items decision-makers choose most are ones the vendor has words for (value proposition, intent / in-market), while from the meeting to the case the items they choose most are ones it has no word for — the same split in every one of the 39 kinds of decision-maker",
+    "PT102": "Kinds of decision-maker differ along one connected axis from the door to the case — how reachable they are and how often the salesperson who reaches them arrives prepared, with material that fits — while what they value floats free of it; the one valued answer that moves, the business problem as what sets a vendor apart, moves against it",
+    "PT103": "The vendor's process serves the signer, not the chooser: decision-makers who authorize purchases sit on the better side of those who do not in about eight readings of ten from the meeting to the case, while those who choose or recommend vendors sit even with the rest",
+    "PT104": "One behaviour marks the worst on both counts — putting the sale before the decision-maker's needs — and for the person who carries the relationship a few behaviours carry most of what separates the best from the worst (continuity above all), more concentrated than chance; for the sales team the separation is spread across many behaviours",
+    "PT105": "The lab finds its readings once and then re-reads them rather than finding them again: four in five supported readings rest on a single run, the second twelve runs doubled the re-reading of answers already behind a pattern while support per run stayed flat and contrasts became rarer — the same vantages would go on producing new one-off readings",
+}
+WRITTEN_ONLY = {"PT08", "PT09", "PT14", "PT17", "PT20", "PT22", "PT25", "PT27", "PT33", "PT38", "PT40", "PT44", "PT46", "PT50", "PT56", "PT61", "PT66", "PT67", "PT71", "PT75", "PT86", "PT90", "PT93", "PT98", "PT104"}
+TESTED_PRIOR = {("PT01", "L20261204-02"), ("PT02", "S10 IS04"), ("PT02", "V01 (12-03 review)"), ("PT02", "L20261204-05"), ("PT02", "L20261204-08"),
+                ("PT02", "L20261205-01"), ("PT04", "L20261204-05"), ("PT05", "V01 (12-03 review)"), ("PT07", "V01 (12-03 review)"), ("PT07", "L20261204-01"),
+                ("PT07", "L20261204-08"), ("PT10", "L20261204-08"), ("PT11", "V01 (12-03 review)"), ("PT14", "L20261205-06"),
+                ("PT10", "L20261206-07"), ("PT13", "L20261206-07"), ("PT02", "L20261206-07"), ("PT07", "L20261206-02"), ("PT18", "L20261206-04"), ("PT18", "L20261206-07"),
+                ("PT17", "L20261206-05"), ("PT17", "L20261206-06"), ("PT08", "L20261206-06"),
+                ("PT03", "L20261207-03"), ("PT14", "L20261207-05"), ("PT20", "L20261207-04"),
+                ("PT05", "L20261208-02"), ("PT21", "L20261208-01"),
+                ("PT23", "L20261209-01"), ("PT23", "L20261208-02"), ("PT24", "L20261209-02"), ("PT02", "L20261209-06"),
+                ("PT02", "L20261210-07"), ("PT02", "L20261210-03"), ("PT02", "L20261210-08"), ("PT02", "L20261210-09"), ("PT07", "L20261210-07"),
+                ("PT07", "L20261210-09"), ("PT01", "L20261210-04"), ("PT26", "L20261210-01"), ("PT27", "L20261210-05"), ("PT28", "L20261210-03"),
+                ("PT29", "L20261210-04"), ("PT25", "L20261210-06"), ("PT11", "L20261210-01"),
+                # carried from 2026-12-11 (TESTED_TODAY of L20261211-10)
+                ("PT29", "L20261211-01"), ("PT01", "L20261211-01"), ("PT11", "L20261211-02"), ("PT02", "L20261211-07"), ("PT30", "L20261211-08"),
+                ("PT30", "L20261211-09"), ("PT32", "L20261211-04"), ("PT33", "L20261211-06"), ("PT05", "L20261211-04"),
+                # carried from 2026-12-12 (TESTED_TODAY of L20261212-10)
+                ("PT35", "L20261212-01"), ("PT36", "L20261212-02"), ("PT32", "L20261212-02"), ("PT10", "L20261212-03"),
+                ("PT13", "L20261212-03"), ("PT37", "L20261212-04"), ("PT16", "L20261212-05"), ("PT02", "L20261212-05"), ("PT30", "L20261212-07"),
+                ("PT07", "L20261212-07"), ("PT34", "L20261212-07"), ("PT38", "L20261212-08"), ("PT02", "L20261212-09"), ("PT07", "L20261212-09"),
+                # carried from 2026-12-13 (TESTED_TODAY of L20261213-10)
+                ("PT35", "L20261213-01"), ("PT36", "L20261213-02"), ("PT02", "L20261213-02"), ("PT02", "L20261213-03"), ("PT39", "L20261213-03"),
+                ("PT01", "L20261213-04"), ("PT40", "L20261213-05"), ("PT09", "L20261213-05"), ("PT02", "L20261213-06"), ("PT07", "L20261213-06"),
+                ("PT02", "L20261213-07"), ("PT07", "L20261213-07"), ("PT32", "L20261213-07"), ("PT41", "L20261213-08"), ("PT34", "L20261213-08"),
+                ("PT02", "L20261213-09"), ("PT07", "L20261213-09"),
+                # carried from 2026-12-14 (TESTED_TODAY of L20261214-09)
+                ("PT42", "L20261214-01"), ("PT43", "L20261214-03"), ("PT12", "L20261214-04"), ("PT01", "L20261214-04"), ("PT29", "L20261214-04"),
+                ("PT25", "L20261214-05"), ("PT20", "L20261214-05"), ("PT44", "L20261214-05"), ("PT44", "L20261214-07"), ("PT30", "L20261214-06"),
+                ("PT34", "L20261214-06"), ("PT45", "L20261214-06"),
+                # carried from 2026-12-15 (TESTED_TODAY of L20261215-10)
+                ("PT48", "L20261215-01"), ("PT48", "L20261205-04"), ("PT42", "L20261215-01"), ("PT43", "L20261215-02"), ("PT10", "L20261215-02"),
+                ("PT13", "L20261215-02"), ("PT49", "L20261215-03"), ("PT16", "L20261215-03"), ("PT42", "L20261215-03"), ("PT50", "L20261215-04"),
+                ("PT33", "L20261215-04"), ("PT46", "L20261215-05"), ("PT51", "L20261215-06"), ("PT42", "L20261215-06"), ("PT45", "L20261215-07"),
+                ("PT02", "L20261215-08"), ("PT11", "L20261215-08"), ("PT52", "L20261215-09"), ("PT07", "L20261215-09"), ("PT02", "L20261215-09"),
+                ("PT32", "L20261215-09"),
+                # carried from 2026-12-16 (TESTED_TODAY of L20261216-10)
+                ("PT53", "L20261216-01"), ("PT32", "L20261216-01"), ("PT54", "L20261216-02"), ("PT32", "L20261216-02"), ("PT02", "L20261216-02"),
+                ("PT53", "L20261216-02"), ("PT56", "L20261216-03"), ("PT17", "L20261216-03"), ("PT20", "L20261216-03"), ("PT50", "L20261216-03"),
+                ("PT57", "L20261216-05"), ("PT02", "L20261216-05"), ("PT07", "L20261216-05"), ("PT58", "L20261216-06"), ("PT02", "L20261216-06"),
+                ("PT59", "L20261216-09"),
+                # carried from 2026-12-17 (TESTED_TODAY of L20261217-10)
+                ("PT24", "L20261217-01"), ("PT18", "L20261217-02"), ("PT02", "L20261217-02"), ("PT57", "L20261217-02"), ("PT28", "L20261217-02"),
+                ("PT02", "L20261217-04"), ("PT54", "L20261217-04"), ("PT62", "L20261217-05"), ("PT02", "L20261217-05"), ("PT07", "L20261217-05"),
+                ("PT61", "L20261217-06"), ("PT10", "L20261217-08"), ("PT43", "L20261217-08"), ("PT55", "L20261217-08"), ("PT13", "L20261217-08"),
+                ("PT62", "L20261217-09"), ("PT37", "L20261217-09"), ("PT04", "L20261217-09"),
+                # carried from 2026-12-18 (TESTED_TODAY of L20261218-10)
+                ("PT24", "L20261218-01"), ("PT64", "L20261218-01"), ("PT29", "L20261218-02"), ("PT65", "L20261218-02"),
+                ("PT13", "L20261218-04"), ("PT58", "L20261218-04"), ("PT02", "L20261218-04"), ("PT35", "L20261218-06"), ("PT01", "L20261218-06"),
+                ("PT07", "L20261218-07"), ("PT62", "L20261218-07"), ("PT65", "L20261218-07"), ("PT44", "L20261218-08"), ("PT67", "L20261218-08"),
+                ("PT62", "L20261218-09"), ("PT43", "L20261218-09"),
+                # carried from 2026-12-19 (TESTED_TODAY of L20261219-10)
+                ("PT03", "L20261219-01"), ("PT68", "L20261219-01"), ("PT69", "L20261219-02"), ("PT07", "L20261219-02"), ("PT05", "L20261219-02"),
+                ("PT70", "L20261219-03"), ("PT07", "L20261219-03"), ("PT02", "L20261219-03"), ("PT03", "L20261219-05"), ("PT68", "L20261219-05"),
+                ("PT39", "L20261219-05"), ("PT35", "L20261219-06"), ("PT32", "L20261219-07"), ("PT62", "L20261219-07"), ("PT07", "L20261219-07"),
+                ("PT69", "L20261219-07"), ("PT62", "L20261219-08"), ("PT39", "L20261219-08"), ("PT55", "L20261219-08"), ("PT72", "L20261219-09"),
+                ("PT41", "L20261219-09"),
+                # carried from 2026-12-20 (TESTED_TODAY of L20261220-10)
+                ("PT73", "L20261220-01"), ("PT29", "L20261220-01"), ("PT70", "L20261220-01"), ("PT73", "L20261220-02"), ("PT70", "L20261220-02"),
+                ("PT76", "L20261220-04"), ("PT62", "L20261220-04"), ("PT69", "L20261220-04"), ("PT11", "L20261220-05"), ("PT26", "L20261220-05"),
+                ("PT31", "L20261220-05"), ("PT73", "L20261220-06"), ("PT70", "L20261220-06"), ("PT07", "L20261220-06"), ("PT74", "L20261220-07"),
+                ("PT72", "L20261220-08"), ("PT77", "L20261220-09"), ("PT07", "L20261220-09"), ("PT39", "L20261220-09")}
+TESTED_PRIOR |= {("PT73", "L20261221-01"), ("PT01", "L20261221-01"), ("PT78", "L20261221-02"), ("PT73", "L20261221-02"), ("PT77", "L20261221-06"),
+                 ("PT07", "L20261221-06"), ("PT80", "L20261221-06"), ("PT43", "L20261221-07"), ("PT39", "L20261221-07"), ("PT81", "L20261221-07"),
+                 ("PT59", "L20261221-09")}  # carried from 2026-12-21 (TESTED_TODAY of L20261221-10)
+
+TESTED_PRIOR |= {("PT81", "L20261222-01"), ("PT05", "L20261222-02"), ("PT69", "L20261222-02"), ("PT23", "L20261222-04")}  # carried from 2026-12-22 (TESTED_TODAY of L20261222-10)
+
+TESTED_PRIOR |= {("PT02", "L20261223-01"), ("PT04", "L20261223-01"), ("PT27", "L20261223-02"), ("PT20", "L20261223-02"), ("PT44", "L20261223-02"),
+                 ("PT86", "L20261223-02"), ("PT02", "L20261223-05"), ("PT16", "L20261223-05"), ("PT02", "L20261223-06"), ("PT07", "L20261223-06"),
+                 ("PT20", "L20261223-07"), ("PT44", "L20261223-07"), ("PT30", "L20261223-08"), ("PT34", "L20261223-08"), ("PT84", "L20261223-08")}  # carried from 2026-12-23 (TESTED_TODAY of L20261223-10)
+
+TESTED_PRIOR |= {("PT88", "L20261224-01"), ("PT11", "L20261224-01"), ("PT02", "L20261224-02"), ("PT03", "L20261224-02"), ("PT54", "L20261224-03"),
+                ("PT59", "L20261224-03"), ("PT21", "L20261224-03"), ("PT89", "L20261224-04"), ("PT07", "L20261224-04"), ("PT90", "L20261224-05"),
+                ("PT14", "L20261224-05"), ("PT20", "L20261224-05"), ("PT25", "L20261224-05"), ("PT30", "L20261224-07"), ("PT92", "L20261224-08"),
+                ("PT43", "L20261224-08"), ("PT39", "L20261224-08"), ("PT07", "L20261224-08"), ("PT93", "L20261224-09"), ("PT50", "L20261224-09"),
+                ("PT33", "L20261224-09"), ("PT38", "L20261224-09")}  # carried from 2026-12-24 (TESTED_TODAY of L20261224-10)
+
+TESTED_PRIOR |= {("PT39", "L20261225-01"), ("PT88", "L20261225-01"), ("PT02", "L20261225-02"), ("PT07", "L20261225-02"), ("PT62", "L20261225-03"),
+                ("PT11", "L20261225-03"), ("PT94", "L20261225-03"), ("PT59", "L20261225-03"), ("PT29", "L20261225-04"), ("PT73", "L20261225-04"),
+                ("PT01", "L20261225-04"), ("PT23", "L20261225-04"), ("PT36", "L20261225-04"), ("PT93", "L20261225-05"), ("PT77", "L20261225-06"),
+                ("PT39", "L20261225-07"), ("PT43", "L20261225-07"), ("PT95", "L20261225-07"), ("PT59", "L20261225-08"), ("PT41", "L20261225-09")}  # carried from 2026-12-25 (TESTED_TODAY of L20261225-10)
+
+TESTED_PRIOR |= {("PT95", "L20261226-01"), ("PT43", "L20261226-01"), ("PT96", "L20261226-01"), ("PT94", "L20261226-02"), ("PT11", "L20261226-03"),
+                ("PT26", "L20261226-03"), ("PT62", "L20261226-03"), ("PT97", "L20261226-04"), ("PT29", "L20261226-04"), ("PT23", "L20261226-04"),
+                ("PT73", "L20261226-04"), ("PT99", "L20261226-06"), ("PT92", "L20261226-06"), ("PT10", "L20261226-06"), ("PT62", "L20261226-07"),
+                ("PT02", "L20261226-07"), ("PT100", "L20261226-08")}  # carried from 2026-12-26 (TESTED_TODAY of L20261226-10)
+
+TESTED_TODAY = {("PT101", "L20261227-01"), ("PT29", "L20261227-01"), ("PT62", "L20261227-02"), ("PT81", "L20261227-02"), ("PT62", "L20261227-04"),
+                ("PT104", "L20261227-05"), ("PT20", "L20261227-05"), ("PT44", "L20261227-05"), ("PT99", "L20261227-06"), ("PT92", "L20261227-06"),
+                ("PT102", "L20261227-09"), ("PT99", "L20261227-09"), ("PT74", "L20261227-09"), ("PT35", "L20261227-09")}
+
+
+def summ(oid, folder=TD):
+    s = pd.read_csv(lc.ROOT / f"{folder}{oid}_summary.csv", keep_default_na=False, dtype=str)
+    return {r.metric: (r.value, r.note) for r in s.itertuples()}
+
+
+def today_cells():
+    C = []
+    s = {i: summ(f"L20261227-{i:02d}") for i in range(1, 10)}
+    # L01 — DS07 with lexicon classes, Baseline → Access → Case
+    C.append(("PT101", "L20261227-01", "SUPPORTS", "Q1; Q7; Q19", f"top items: {s[1]['top_items'][0]}; robust pairs {s[1]['robust_pairs'][0]}"))
+    C.append(("PT97", "L20261227-01", "CONTRASTS", "Q1; Q7", f"at Baseline and Access the vendor names the top items ({s[1]['named_terms'][0][:150]}); prediction {s[1]['prediction'][0]}"))
+    C.append(("PT29", "L20261227-01", "ROBUSTNESS", "Q1", f"understanding the business leads what makes a vendor strategic: {s[1]['top_items'][0].split('; ')[0]}; groups' top item {s[1]['groups_top_items'][0].split('; ')[0]}"))
+    # L02 — LM35 proportional odds, Q9, Q10, Q16
+    C.append(("PT62", "L20261227-02", "ROBUSTNESS", "Q9; Q10; Q16", f"on the whole scale no line shifts beyond BH: {s[2]['beyond_bh'][0]} of {s[2]['models'][0]}; p < 0.05 {s[2]['p_below_05'][0]}"))
+    C.append(("PT76", "L20261227-02", "CONTRASTS", "Q10; Q16", f"read on the whole scale, follow-ons and the vision-led vendor shift up with contact (before correction): {s[2]['contact'][0]}"))
+    C.append(("PT81", "L20261227-02", "ROBUSTNESS", "Q16", f"the vision-led vendor chosen more often with more contact: {s[2]['contact'][0].split('; ')[2]}"))
+    C.append(("PT43", "L20261227-02", "CONTRASTS", "Q16", f"C-level do not choose the vision-led vendor more often: {s[2]['level'][0].split('; ')[2]} (linear fit rejected: {s[2]['fit_rejected'][1][:60]})"))
+    # L03 — BY01 decision stages (identity: the buying-committee map)
+    C.append(("PT103", "L20261227-03", "SUPPORTS", "Q8; Q9; Q10; Q12; Q14; Q16; Q18", f"{s[3]['authorizers'][0]}; S5: {s[3]['s5_stages'][0][:230]}"))
+    C.append(("PT59", "L20261227-03", "ROBUSTNESS", "(lab evidence)", "one more identity cell (L20261227-03) that does not contrast the reading it bears on: the vendor's map holds for the signer (direction only)"))
+    # L04 — LM34 compositions of Q14 and Q18
+    C.append(("PT01", "L20261227-04", "ROBUSTNESS", "Q14", f"the agenda leans to the vendor in every group: toward-the-customer balance {s[4]['toward_customer_range'][0]} ({s[4]['toward_customer_range'][1]})"))
+    C.append(("PT62", "L20261227-04", "ROBUSTNESS", "Q14; Q18", f"compositions depart as often as sampling gives: {s[4]['distance_p05'][0]} cells p < 0.05 ({s[4]['distance_p05'][1][:40]}); beyond BH {s[4]['distance_bh'][0]}"))
+    C.append(("PT43", "L20261227-04", "ROBUSTNESS", "Q18", f"C-level material carries the case: {s[4]['case_up'][0]}"))
+    C.append(("PT03", "L20261227-04", "ROBUSTNESS", "Q18", f"case composition, all 319: {s[4]['all319_q18'][0]}"))
+    # L05 — QL02 the vital few
+    C.append(("PT104", "L20261227-05", "SUPPORTS", "Q22–Q25", f"{s[5]['both_pairs'][1]}: {s[5]['both_pairs'][0]}; contact four-fifths {s[5]['codes_for_four_fifths'][0].split('; ')[1]}; Gini {s[5]['gini'][0]}"))
+    C.append(("PT20", "L20261227-05", "ROBUSTNESS", "Q22–Q25", f"the worst is marked by one behaviour the best does not mirror: {s[5]['vital_team'][0].split('; ')[0]} / {s[5]['vital_contact'][0].split('; ')[0]}"))
+    C.append(("PT44", "L20261227-05", "ROBUSTNESS", "Q24; Q25", f"the person wins by continuity: {s[5]['vital_contact'][0].split('; ')[1]}; {s[5]['vital_contact'][0].split('; ')[2]}"))
+    # L06 — LM30 reachability with the reading fixed in advance
+    C.append(("PT99", "L20261227-06", "SUPPORTS", "Q6", f"appointments accepted (the door read another way) against the later order: {s[6]['appointments_each'][0].split('; ')[0]}"))
+    C.append(("PT99", "L20261227-06", "ROBUSTNESS", "Q3; Q8; Q9; Q12; Q14; Q18", f"channels × later, fixed in advance: {s[6]['primary'][0]} ({s[6]['primary'][1]})"))
+    C.append(("PT77", "L20261227-06", "CONTRASTS", "Q3; Q6; Q8; Q9; Q12; Q18", f"with the reading fixed in advance the door order is the later order: beyond BH {s[6]['beyond_bh'][0]} of 12"))
+    C.append(("PT92", "L20261227-06", "ROBUSTNESS", "Q8; Q9; Q12; Q14; Q18", f"the later order as the comparator, unchanged; Q14 does not follow the door: {s[6]['channels_each'][0].split('; ')[4]}"))
+    C.append(("PT10", "L20261227-06", "ROBUSTNESS", "Q6", f"C-level among the groups accepting most appointments: {s[6]['appointments_top'][0]}"))
+    # L07 — LM36 saturation of the lab's readings
+    C.append(("PT105", "L20261227-07", "SUPPORTS", "(lab evidence)", f"supported: {s[7]['supported'][0]} ({s[7]['supported'][1][:60]}); robustness per run {s[7]['robustness_per_run_halves'][0]}; contrast share {s[7]['contrast_share_halves'][0]}"))
+    # L08 — DS06 vendor attention against customer priority
+    C.append(("PT101", "L20261227-08", "SUPPORTS", "Q8; Q11; Q13", f"by gate {s[8]['by_gate'][0]}; groups {s[8]['groups_split'][0]}"))
+    C.append(("PT97", "L20261227-08", "ROBUSTNESS", "Q8; Q11; Q13", f"from the meeting on the attended items rank lower: {s[8]['by_question'][0]}"))
+    C.append(("PT62", "L20261227-08", "ROBUSTNESS", "Q1; Q7; Q8; Q11; Q13; Q19", f"every group splits the same way: {s[8]['groups_split'][0]}"))
+    # L09 — CM04 co-movement network
+    C.append(("PT102", "L20261227-09", "SUPPORTS", "Q3; Q4; Q8; Q12; Q13", f"hubs {s[9]['hubs'][0][:90]}; valued isolates {s[9]['isolates'][0]}; strongest {s[9]['strongest'][0][:120]}"))
+    C.append(("PT99", "L20261227-09", "ROBUSTNESS", "Q3; Q8; Q12", f"door and received answers move together across groups: {s[9]['cross_side_edges'][0][:120]}"))
+    C.append(("PT74", "L20261227-09", "ROBUSTNESS", "Q8; Q12", f"preparation and material in one community: {s[9]['communities'][1].split('; ')[1][:70]}"))
+    C.append(("PT35", "L20261227-09", "ROBUSTNESS", "Q3; Q8; Q13", "the business problem as differentiator falls where reach and preparation rise: " + "; ".join(x for x in s[9]['strongest'][0].split('; ') if 'Q13_3' in x)))
+    C.append(("PT62", "L20261227-09", "ROBUSTNESS", "Q11; Q13; Q19", f"valued answers move with nothing across groups: isolates {s[9]['isolates'][0]}"))
+    C.append(("PT34", "L20261227-09", "ROBUSTNESS", "Q3; Q4; Q8; Q12", f"communities follow neither gate nor side: {s[9]['ari'][0]}; positive edges inside one gate {s[9]['within_gate'][0]} ({s[9]['within_gate'][1][-28:]})"))
+    return C
+
+
+def main():
+    prev = lc.rd(INP + PREV_META)
+    pats_prev = lc.rd(INP + "patterns.csv").set_index("pattern_id")
+    new = pd.DataFrame(today_cells(), columns=["pattern_id", "output_id", "role", "questions", "evidence"])
+    new["run"] = lc.RUN
+    new["operation"] = new.output_id.map(lambda o: TODAY[o][0])
+    new["line_of_demarcation"] = new.output_id.map(lambda o: TODAY[o][1])
+    new["data_file"] = new.output_id.map(lambda o: TODAY[o][2])
+    M = pd.concat([prev, new], ignore_index=True)
+    lc.write_csv(M, f"{OID}_meta_matrix.csv")
+
+    statements = {p: (pats_prev.loc[p, "statement_INFERRED"], pats_prev.loc[p, "first_seen"]) for p in pats_prev.index}
+    statements.update({p: (s, lc.RUN) for p, s in NEW_PATTERNS.items()})
+    tested = TESTED_PRIOR | TESTED_TODAY
+    rows = []
+    for pid, (stmt, first) in statements.items():
+        m = M[M.pattern_id == pid]
+        sup = m[m.role == "SUPPORTS"]
+        vantages = {(r.operation, r.line_of_demarcation) for r in sup.itertuples()}
+        qs = {q.strip() for r in sup.itertuples() for q in r.questions.split(";")}
+        if (m.role == "WITHDRAWN").any():
+            status, why = "withdrawn", "founding claim withdrawn at the 2026-12-03 review"
+        elif len(sup) >= 2 and len(vantages) >= 2 and len(qs) >= 2:
+            status, why = "emerging", f"{len(sup)} supporting outputs, {len(vantages)} vantages, {len(qs)} source questions"
+        else:
+            status = "candidate"
+            why = (f"{len(sup)} supporting output(s), {len(vantages)} vantage(s), {len(qs)} source question(s)"
+                   + ("; every supporting output reads the same written answers" if pid in WRITTEN_ONLY else ""))
+        if pid == "PT23":
+            why += "; assembled across runs on 2026-12-09 (one cell re-reads L20261208-02) — for Scott's eye"
+        if pid in ("PT30", "PT34"):
+            why += "; rests on one day's group maps (L20261211-08), read again by L20261212-07"
+        if pid == "PT35":
+            why += "; three CM04 outputs across groups: two on Q8 × Q13 (2026-12-12, -13) and, from 2026-12-18, Q11 × Q14 (valued beside received, mirrored: what is scarce is valued) — all ecological (R07); limited on 2026-12-19 at Case (Q12 × Q19: no correlation across groups) — for Scott's eye"
+        if pid in ("PT41", "PT47"):
+            why += "; a reading about the lab's own evidence, not about decision-makers"
+        if pid == "PT43":
+            why += "; rests on the same reconstructed counts as PT39 and PT13, read with each level as the focal group; the Access cell re-reads PT10's answers (Q3, Q4, Q6) — for Scott's eye"
+        if pid == "PT48":
+            why += "; assembled across runs on 2026-12-15 (one cell re-reads L20261205-04) — a reading about the publisher's tables, for Scott's eye"
+        if pid == "PT42":
+            why += "; the S6 cell holds below the top only (business C-level, 18, not compared), and Q20 contrasts (PT49)"
+        if pid == "PT54":
+            why += "; both supporting outputs are from one run (2026-12-16), a stratified test and a map of the same published cross groups — for Scott's eye"
+        if pid == "PT57":
+            why += "; assembled across runs on 2026-12-17 (one cell re-reads L20261215-09) — for Scott's eye"
+        if pid == "PT59":
+            why += "; a reading about the lab's own evidence, not about decision-makers (roles authored by the lab)"
+        if pid == "PT60":
+            why += "; structured beside written, joined by concept only — the price row has no structured item"
+        if pid == "PT62":
+            why += "; supported on 2026-12-17 (entropy, clustering on Q15) and 2026-12-18 (clustering on Q17, Q18); contrasted on 2026-12-18 by the Q1 map, on 2026-12-19 by the Q7 map on 2026-12-20 by the Q8 map and on 2026-12-21 by the Q12 map (segments do differ on what makes a vendor strategic, on why they take a meeting, on what salespeople arrive with and on what they make of vendor material); the 2026-12-19 clustering on Q12 and Q19 and the 2026-12-20 contact-frequency trends are robustness under the strict same-answers rule — for Scott's eye"
+        if pid == "PT63":
+            why += "; a reading about the lab's own evidence and the instrument's design, not about decision-makers"
+        if pid == "PT68":
+            why += "; both supporting outputs read Q12 on 2026-12-19 (Fréchet bounds and beta posteriors): one source question"
+        if pid == "PT73":
+            why += ("; Q8 (Fréchet bounds, 2026-12-20) and, translated to the agenda, Q14 (DS01, 2026-12-21); Q14 already supports PT01 (S10 IN01) — PT73 and PT01 now rest on the "
+                    "same two questions: for Scott's eye (merge proposed)")
+        if pid == "PT74":
+            why += "; one output, two source questions read across groups (CM04, ecological, R07); limited on 2026-12-21: inside ordered lines (level, size, revenue) the two do not move together beyond chance"
+        if pid == "PT75":
+            why += "; term classes fixed before reading; the third-party reading of each hit authored after the concordance (INFERRED)"
+        if pid == "PT76":
+            why += "; one output over 70 measures (Cochran–Armitage, BH); the contact-frequency groups are three of the 39; limited on 2026-12-21: choosing the vendor who turned a vision into a path (Q16) rises with contact (DS03, Wilson rule, not a trend test)"
+        if pid == "PT77":
+            why += "; one output reading the IN02 cells of L20261213-09 as a matrix (NODF against a fixed-margins null)"
+        if pid == "PT78":
+            why += "; one output (Cochran–Armitage along size and revenue, BH); the same Q8 answers support PT73 — PT78 adds the direction along company size"
+        if pid == "PT79":
+            why += "; two interpretive lenses (EC01 on 2026-12-21, EC02 on 2026-12-22; R12): measured shares side by side, nothing joined within a person (R04)"
+        if pid == "PT80":
+            why += "; one output re-reading the IN02 cells of L20261213-09 by family (the same cells as PT77)"
+        if pid == "PT81":
+            why += ("; first two supporting outputs from one run (2026-12-21: a descriptive step on Q16 that clears the Wilson rule only just, and an axis of the Q12 map carried by the "
+                    "weekly group — assembled after seeing both results)")
+        if pid == "PT59":
+            why += "; re-read on 2026-12-21 (LM22, cells through 2026-12-20): the direction holds beyond BH, but one identity cell now contrasts — 'never' becomes 'rarely'"
+        if pid == "PT69":
+            why += "; rests on Q7 only (BY02 and the CM03 map of the same answers)"
+        if pid == "PT70":
+            why += "; one output (IN02 by gate); the regions repeat the countries' answers"
+        if pid == "PT71":
+            why += "; word counts by exact token, no test; terms fixed before reading"
+        if pid == "PT72":
+            why += "; a reading about the lab's own evidence, not about decision-makers; re-read on 2026-12-20 with the cells through 2026-12-19 (robustness)"
+        if pid == "PT64":
+            why += "; rests on the same Q4 answers as PT24, read for the order of all four sources"
+        if pid == "PT65":
+            why += "; classes of the Q1 qualities authored before results (INFERRED); the Q1 map shows where segments lean toward the vendor's positioning"
+        if pid == "PT66":
+            why += "; word counts by exact token, no test; meanings read from concordance lines (INFERRED)"
+        if pid == "PT67":
+            why += "; one concept (L03) carries most of the network; links are not beyond the relabelled null either way"
+        if pid == "PT79":
+            why += ("; the 2026-12-22 cell reads access held back (Q5), not information — the lead was named on 2026-12-21 before results ('the decision-maker's other held-back resource'); "
+                    "whether access belongs in the reading is for Scott's eye (cooling-off proposal applies)")
+        if pid == "PT81":
+            why += "; the 2026-12-22 consensus reading adds items beyond BH outside Q12 and Q16 (Q3_5, Q13_5, Q17, Q19_5)"
+        if pid == "PT82":
+            why += "; one output (Bayesian surprise is a weighting, not a test); S5 is the Target gate, so part of the reading sits at the door"
+        if pid == "PT83":
+            why += "; one output, no test (counts far below R15); S5 'Don't know' was a screen-out and is left out of the reading"
+        if pid == "PT84":
+            why += "; one output: Ward k = 3 (k = 4 robustness) per question, ARI per pair; contrasts PT45's distance decay"
+        if pid == "PT85":
+            why += "; a reading about the lab's own evidence, not about decision-makers; links by lexicon id only"
+        if pid == "PT39":
+            why += ("; the 2026-12-23 supporting cell is a correspondence map (CM01, descriptive null) whose level read-out was added after the first run; the Q10 and Q16 "
+                    "answers already support PT13 (vice presidents least seen) — emergence assembled after seeing the map, for Scott's eye (cooling-off proposal applies); "
+                    "contrasted the same day on the internal sale (L20261223-03)")
+        if pid == "PT86":
+            why += "; one output on lexicon codes (MK02, worst-case bound); codes INFERRED; L25 is partly built into the person questions (Q24, Q25 ask who the primary contact is)"
+        if pid == "PT87":
+            why += "; one output (EC03 lens, shares only); the same Q15 answers read for vice presidents on 2026-12-22 (L20261222-05, robustness of PT80); vice president n 42"
+        if pid == "PT84":
+            why += "; contrasted on 2026-12-23: distances between groups are alike across most question pairs (Mantel, restricted null) — structure partly built in by overlapping groups and complements"
+        if pid == "PT88":
+            why += "; one output (IS03 and LM16, BH, fixed in advance): a null read as 'no difference shown' — L20261224-04 shows such nulls rarely amount to equivalence"
+        if pid == "PT89":
+            why += "; a reading about the lab's own evidence and the published bases, not about decision-makers; TOST margin ±0.10 fixed in advance"
+        if pid == "PT90":
+            why += "; one output on means–end codes (MK02, worst-case bound); codes INFERRED; the same layer was read by frame on 2026-12-07 (L20261207-05, robustness of PT14)"
+        if pid == "PT91":
+            why += "; one output (BY02 posteriors, no correction across 27 comparisons); the S5 answers already support PT42; business vice presidents n 30"
+        if pid == "PT92":
+            why += "; one output (product order, restricted permutation null); the orientation of the five indicators is INFERRED; the same answers support PT43, PT39 and PT07"
+        if pid == "PT93":
+            why += "; one output on gate codes (NS03, within-question permutation null, BH); codes INFERRED; one link (Q21 × Q22) beyond correction"
+        if pid == "PT02":
+            why += "; limited on 2026-12-24 (L20261224-04): no Agree–Case comparison is shown equivalent within ten points — 'largely the same' reads as 'not shown different'"
+        if pid == "PT84":
+            why += "; contrasted again on 2026-12-24: the shared distances survive with complements and nested groups removed (median r 0.23 → 0.20)"
+        if pid == "PT94":
+            why += "; one output; rests on a binary reading added after the first run (R15 left the three-answer tables mostly unreported) and on one item (Q13_3) beyond BH on the revenue line — exploratory, for Scott's eye"
+        if pid == "PT95":
+            why += "; one output (specification curve, 42 readings × comparators; BH within focal level, none beyond); no joint test (R04); the same answers support PT39 and PT43"
+        if pid == "PT89":
+            why += "; contrasted on 2026-12-25 (L20261225-02): read with Bayes factors instead of a margin, about six in ten comparisons show moderate evidence for one common share under a uniform prior (seven in ten under Jeffreys), strong evidence in 24 — 'silence' holds for strong evidence and for the ten-point margin, not for every way of asking"
+        if pid == "PT92":
+            why += "; contrasted on 2026-12-25 (L20261225-06): with the door indicators added the order collapses to chance (8 of 741 comparable), and the door order alone is not beyond chance"
+        if pid == "PT41":
+            why += "; re-read on 2026-12-25 (NS02, readings through 2026-12-24): the two worlds hold (structured | written); among the structured questions the joins now lean slightly to the gates (exploratory)"
+        if pid == "PT39":
+            why += "; 2026-12-25: at the meeting too (Q8, 7 of 7 lower, direction only) and in 37 of 42 readings of the specification curve (none beyond BH)"
+        if pid == "PT96":
+            why += "; one output (specification curve inside function, BH within focal level: IT C-level better beyond BH, IT directors worse beyond BH in 2 of 126); the same answers support PT39, PT43 and PT95 — sibling patterns, for Scott's eye; business C-level (18) and IT vice presidents (12) not compared"
+        if pid == "PT97":
+            why += "; one output (worst-case bound inside each question); the classes rest on which items the asymmetry lexicon cites (INFERRED, authored in P1.S10a), not on a test; 'unnamed' mixes the vendor's side (Q8_1) and the customer's (Q11_3, Q13_2)"
+        if pid == "PT98":
+            why += "; one output on 76 'please specify' answers (39 codable), no test; codes INFERRED (Phase 5); stem citations counted as offered after the first run"
+        if pid == "PT99":
+            why += "; one output (product order, restricted permutation null); the agreement with the later order was added after the first run (the fixed door × later reading left one pair comparable) — exploratory, for Scott's eye; the same Q3 answers support PT10 and PT58, the later answers PT92"
+        if pid == "PT100":
+            why += "; a reading about the lab's own evidence and the instrument's design, not about decision-makers (curveball null, BH)"
+        if pid == "PT95":
+            why += "; 2026-12-26: rotated into each function the middle holds in 4 of 6 predictions — business vice presidents and IT directors worse, business managers and IT C-level better; business directors and IT managers not (PT96)"
+        if pid == "PT94":
+            why += "; 2026-12-26: with the reading fixed in advance the business problem in the room rises along revenue beyond BH and along employees before correction (primary p 0.011, BH 0.10); robustness on the same Q13 answers, so status unchanged"
+        if pid == "PT77":
+            why += "; contrasted on 2026-12-26 (L20261226-06, exploratory): read by channel, the groups above at the door are the groups above from the meeting to the case"
+        if pid == "PT62":
+            why += "; 2026-12-26: three more readings that segments answer as the average does (compositions, rankings, typical answers), one exception along revenue (Q13_3)"
+        if pid == "PT97":
+            why += "; contrasted on 2026-12-27 (L20261227-01): at Baseline and Access the vendor names the top items (value proposition; intent / in-market) — the silence begins at the meeting (PT101)"
+        if pid == "PT101":
+            why += "; both supporting outputs from one run (2026-12-27): a worst-case-bound reading on Q1, Q7, Q19 and a stratified permutation over every ranked question (overall S cancels, p 0.71; the 39-of-39 split is descriptive) — same-run emergence, cooling-off proposal applies; the meeting answers (Q8, Q11, Q13) also support PT97 — sibling patterns, for Scott's eye; lexicon citations INFERRED"
+        if pid == "PT102":
+            why += "; one output (CM04 across groups, ecological, restricted null, BH): describes groups, not people (R07); communities follow neither gate nor side (ARI near 0)"
+        if pid == "PT103":
+            why += "; one output, descriptive only (stage groups overlap, R06: no test); 'outside' groups derived within one item; medians about +0.02; involvement in more stages may explain part of it"
+        if pid == "PT104":
+            why += "; one output on behaviour codes (QL02, within-person swap null, BH within pair); codes INFERRED; the same layer was read by frame on 2026-12-03 and 2026-12-12 (PT20, PT44)"
+        if pid == "PT105":
+            why += "; a reading about the lab's own evidence, not about decision-makers (runs as sampling units; patterns authored by the lab)"
+        if pid == "PT99":
+            why += "; 2026-12-27: with the reading fixed in advance the channels order agrees with the later order beyond BH (44 of 47 pairs), and so does a second door indicator, appointments accepted (Q6) — the later answers are the same as on 2026-12-26; emergence rests on the new door indicator, for Scott's eye"
+        if pid == "PT77":
+            why += "; contrasted again on 2026-12-27 with the reading fixed in advance (L20261227-06): by channel and by appointments accepted, the groups above at the door are above later"
+        if pid == "PT76":
+            why += "; limited on 2026-12-27 (L20261227-02): read on the whole four-point scale, follow-ons (Q10) and the vision-led vendor (Q16) shift up with contact before correction (BH 0.06–0.09)"
+        if pid == "PT43":
+            why += "; 2026-12-27: C-level material carries the case (Q18 composition), but C-level do not more often choose the vision-led vendor (Q16, proportional odds down, linear fit rejected)"
+        if pid == "PT62":
+            why += "; 2026-12-27: four more readings that segments answer as the average does (proportional odds, compositions, attention ranks, valued answers isolated in the co-movement network)"
+        runs = [r for r in m.run if r[:2] == "20"]
+        prev_status = pats_prev.loc[pid, "status"] if pid in pats_prev.index else "new"
+        has_test = any((pid, o) in tested for o in m[m.role.isin(["SUPPORTS", "ROBUSTNESS"])].output_id)
+        rows.append({"pattern_id": pid, "statement_INFERRED": stmt, "status": status, "status_reason": why, "status_previous": prev_status,
+                     "tested_INFERRED": "yes" if has_test else "direction only",
+                     "output_ids_supporting": "; ".join(sup.output_id), "output_ids_robustness": "; ".join(m[m.role == "ROBUSTNESS"].output_id),
+                     "output_ids_contrasting": "; ".join(m[m.role == "CONTRASTS"].output_id), "output_ids_colour": "; ".join(m[m.role == "COLOUR"].output_id),
+                     "output_ids_mirror": "; ".join(m[m.role == "MIRROR"].output_id),
+                     "lines_vantages_holding": " | ".join(f"{op}: {ln}" for op, ln in sorted(vantages)),
+                     "source_questions": "; ".join(sorted(qs)), "first_seen": first, "last_seen": max(runs) if runs else first,
+                     "new_cells_today": int((m.run == lc.RUN).sum())})
+    P = pd.DataFrame(rows)
+    P.to_csv(lc.ROOT / "exploration/lab/patterns.csv", index=False, lineterminator="\n")
+    changed = P[(P.status != P.status_previous)]
+    em = P[P.status == "emerging"]
+    lc.write_summary(OID, [
+        ["patterns", len(P), ""],
+        ["emerging", len(em), "; ".join(em.pattern_id)],
+        ["candidate", int((P.status == "candidate").sum()), "; ".join(P[P.status == "candidate"].pattern_id)],
+        ["withdrawn", int((P.status == "withdrawn").sum()), "; ".join(P[P.status == "withdrawn"].pattern_id)],
+        ["status_changes", len(changed), "; ".join(f"{r.pattern_id} {r.status_previous} → {r.status}" for r in changed.itertuples()) or "none"],
+        ["emerging_direction_only", int((em.tested_INFERRED == "direction only").sum()), "; ".join(em[em.tested_INFERRED == "direction only"].pattern_id) or "none"],
+        ["cells_total", len(M), "; ".join(f"{k} {v}" for k, v in M.role.value_counts().items())],
+        ["cells_today", len(new), "; ".join(f"{k} {v}" for k, v in new.role.value_counts().items())],
+        ["patterns_touched_today", new.pattern_id.nunique(), "; ".join(sorted(new.pattern_id.unique()))],
+        ["contrasts_today", int((new.role == "CONTRASTS").sum()), "; ".join(f"{r.pattern_id} ({r.output_id})" for r in new[new.role == "CONTRASTS"].itertuples())],
+        ["outputs", M.output_id.nunique(), f"across: {', '.join(sorted(M.run.unique()))}"],
+    ])
+
+    # ---- visual: patterns × outputs, one glyph per cell (letters, not colour alone)
+    lc.setup_plot()
+    runs = ["P6.S10", "Phase 5", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", lc.RUN]
+    cols = []
+    for rn in runs:
+        cols += [c for c in sorted(M[M.run == rn].output_id.unique()) if c not in cols]
+    fig, ax = plt.subplots(figsize=(47, 27))
+    sty = {"SUPPORTS": ("S", lc.C1, "white"), "ROBUSTNESS": ("R", "#9ecae1", lc.INK), "COLOUR": ("c", "#f0f0f0", lc.INK), "MIRROR": ("M", "#c7e9c0", lc.INK),
+           "CONTRASTS": ("×", "#fdd0a2", lc.INK), "WITHDRAWN": ("W", "#bdbdbd", lc.INK)}
+    for yi, r in enumerate(P.itertuples()):
+        for xi, o in enumerate(cols):
+            m = M[(M.pattern_id == r.pattern_id) & (M.output_id == o)]
+            for k, cell in enumerate(m.itertuples()):
+                ch, fc, tc = sty[cell.role]
+                w = 1 / len(m)
+                ax.add_patch(plt.Rectangle((xi - 0.45 + k * 0.9 * w, yi - 0.4), 0.9 * w, 0.8, color=fc, ec=lc.MUTED, lw=0.4))
+                ax.text(xi - 0.45 + (k + 0.5) * 0.9 * w, yi, ch, ha="center", va="center", fontsize=7, color=tc, fontweight="bold")
+        tag = r.status.upper() + ("" if r.status == r.status_previous else f" (was {r.status_previous})") + (" · direction only" if r.tested_INFERRED != "yes" and r.status != "withdrawn" else "")
+        ax.text(len(cols) - 0.2, yi, tag, va="center", fontsize=7.6, fontweight="bold" if r.status == "emerging" else "normal",
+                color=lc.INK if r.status != "withdrawn" else lc.MUTED)
+    first_run = {c: M[M.output_id == c].run.iloc[0] for c in cols}
+    x0 = -0.5
+    for rn in runs:
+        k = sum(1 for c in cols if first_run[c] == rn)
+        if k:
+            ax.text(x0 + k / 2, len(P) + 0.05, rn if rn != lc.RUN else f"today ({rn})", ha="center", va="top", fontsize=7.5, color=lc.MUTED)
+            x0 += k
+            ax.axvline(x0, color=lc.INK, lw=0.5, ls=":")
+    ax.set_xlim(-0.6, len(cols) + 3.6)
+    ax.set_ylim(len(P) + 0.3, -0.6)
+    ax.set_xticks(range(len(cols)))
+    ax.set_xticklabels(cols, rotation=55, ha="left", rotation_mode="anchor", fontsize=6.4)
+    ax.xaxis.tick_top()
+    ax.set_yticks(range(len(P)))
+    ax.set_yticklabels([f"{r.pattern_id} · {lc.short(r.statement_INFERRED, 62)}" for r in P.itertuples()], fontsize=7.4)
+    for sp in ax.spines.values():
+        sp.set_visible(False)
+    ax.tick_params(length=0)
+    ax.set_title(f"Patterns × outputs after twenty-five runs: {len(em)} of {len(P)} readings recur from another vantage on other questions (emerging)", loc="left", fontsize=10.5, pad=80)
+    fig.text(0.01, 0.025, "S supports (own data)   R robustness (same answers, another view)   M mirror (valued side; not counted)   c colour (written beside structured; never counts)   "
+             "× contrasts / limits (signal)   W withdrawn at review   · 'direction only': no supporting or robustness cell rests on a corrected test or worst-case bound (INFERRED)",
+             fontsize=8)
+    lc.footer(fig, f"{OID} · LM04 conceptually ordered meta-matrix (Miles, Huberman & Saldaña 2014) — method candidate, status rule unchanged from 2026-12-04 · earlier cells "
+              f"read unchanged from inputs/from_2026-12-26/ · every cell's evidence is in outputs/{OID}_meta_matrix.csv · statements INFERRED", y=0.008)
+    lc.save(fig, f"{OID}_meta_matrix.svg")
+    print(P[["pattern_id", "status", "status_previous", "tested_INFERRED", "status_reason"]].to_string())
+
+
+if __name__ == "__main__":
+    main()

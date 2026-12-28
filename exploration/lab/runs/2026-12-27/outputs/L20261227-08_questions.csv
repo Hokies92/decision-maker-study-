@@ -1,0 +1,10 @@
+question,gate,items,attended,informative,pairs_untied,kendall_S,S_per_pair,p_perm,top_item,top_attention,combo_id
+Q1,Baseline,10,2,True,16,16.0,1.0,0.0452,Q1_3,1,DS06:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11
+Q3,Access,6,0,False,0,0.0,,,Q3_3,0,DS06:Q3_1+Q3_2+Q3_3+Q3_4+Q3_5+Q3_6
+Q4,Access,4,0,False,0,0.0,,,Q4_4,0,DS06:Q4_1+Q4_2+Q4_3+Q4_4
+Q7,Access,7,3,True,12,0.0,0.0,1.0,Q7_1,1,DS06:Q7_1+Q7_2+Q7_3+Q7_4+Q7_5+Q7_6+Q7_7+Q7_8
+Q8,Agree,7,3,True,12,-6.0,-0.5,0.4031,Q8_1,0,DS06:Q8_1+Q8_2+Q8_3+Q8_4+Q8_5+Q8_6+Q8_7
+Q11,Agree,6,3,True,9,-5.0,-0.5556,0.3976,Q11_3,0,DS06:Q11_1+Q11_2+Q11_3+Q11_4+Q11_5+Q11_6+Q11_7
+Q13,Vision,9,3,True,18,-7.0,-0.3889,0.4058,Q13_2,0,DS06:Q13_1+Q13_2+Q13_3+Q13_4+Q13_5+Q13_6+Q13_7+Q13_8+Q13_9
+Q15,Vision,6,6,False,0,0.0,,,Q15_1,1,DS06:Q15_1+Q15_2+Q15_3+Q15_4+Q15_5+Q15_6+Q15_7+Q15_8
+Q19,Case,5,1,True,4,-4.0,-1.0,0.395,Q19_6,0,DS06:Q19_1+Q19_2+Q19_3+Q19_5+Q19_6

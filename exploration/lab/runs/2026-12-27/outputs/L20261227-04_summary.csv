@@ -1,0 +1,14 @@
+output_id,metric,value,note
+L20261227-04,all319_q14,opt1 0.207; opt2 0.389; opt3 0.257; opt4 0.103; opt5 0.044,agenda composition; toward the customer -1.538; pitch over product +0.446
+L20261227-04,all319_q18,opt1 0.099; opt2 0.303; opt3 0.307; opt4 0.240; opt5 0.051,"case composition (Other, DK left out); material carries the case +0.700"
+L20261227-04,cells,78,39 groups × 2 items; Aitchison distance against the multinomial null
+L20261227-04,distance_p05,4,"expected by chance about 3.9; Q14 0, Q18 4"
+L20261227-04,distance_bh,0,none
+L20261227-04,toward_customer_up,$5 billion to $9.9 billio… -0.64,groups whose agenda leans more toward the customer than all 319 (balance p < 0.05)
+L20261227-04,toward_customer_down,none,groups whose agenda leans less toward the customer
+L20261227-04,pitch_up,none,more keyword-pitch than product-dump
+L20261227-04,pitch_down,none,more product-dump than keyword-pitch
+L20261227-04,case_up,C-level · level +1.79; Consumers and businesses… +1.53,material carries the case more than for all 319
+L20261227-04,case_down,Public Sector · industry -0.51,material carries the case less
+L20261227-04,level_balances,C-level: agenda -1.13; Vice president: agenda -1.28; Director: agenda -1.73; Manager: agenda -2.09 | C-level: case +1.79; Vice president: case +0.78; Director: case +0.33; Manager: case +0.86,combined level
+L20261227-04,toward_customer_range,-2.61 to -0.64,across 39 groups (all 319 -1.54)

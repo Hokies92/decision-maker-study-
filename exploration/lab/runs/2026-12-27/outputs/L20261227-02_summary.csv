@@ -1,0 +1,12 @@
+output_id,metric,value,note
+L20261227-02,models,15,3 items × 5 ordered lines; likelihood ratio for the trend; BH across 15
+L20261227-02,beyond_bh,0,none
+L20261227-02,p_below_05,4,"Q10 employees OR 0.71 (p 0.013, BH 0.091); Q10 contact frequency OR 1.44 (p 0.020, BH 0.091); Q16 level OR 0.78 (p 0.024, BH 0.091); Q16 contact frequency OR 1.53 (p 0.004, BH 0.062)"
+L20261227-02,by_item,"Q9: level 0.88, employees 0.78, revenue 1.05, contact 1.04, sells 1.21; Q10: level 1.10, employees 0.71, revenue 1.00, contact 1.44, sells 1.14; Q16: level 0.78, employees 1.02, revenue 1.15, contact 1.53, sells 1.07",odds ratio per step along each line (>1 = toward 'Frequently')
+L20261227-02,level,"Q9 OR 0.88 [0.70, 1.10] p 0.270; Q10 OR 1.10 [0.87, 1.39] p 0.431; Q16 OR 0.78 [0.62, 0.97] p 0.024",Manager < Director < Vice president < C-level
+L20261227-02,contact,"Q9 OR 1.04 [0.77, 1.40] p 0.807; Q10 OR 1.44 [1.06, 1.97] p 0.020; Q16 OR 1.53 [1.14, 2.06] p 0.004",quarterly–monthly < monthly–weekly < weekly+
+L20261227-02,size,Q9 employees OR 0.78 p 0.058; Q9 revenue OR 1.05 p 0.682; Q10 employees OR 0.71 p 0.013; Q10 revenue OR 1.00 p 0.988; Q16 employees OR 1.02 p 0.901; Q16 revenue OR 1.15 p 0.218,employees and revenue
+L20261227-02,sellsto,Q9 OR 1.21 p 0.053; Q10 OR 1.14 p 0.187; Q16 OR 1.07 p 0.491,consumers → businesses
+L20261227-02,fit_rejected,2,Q9 level dev 19.1 on 8 (p 0.014); Q16 level dev 16.0 on 8 (p 0.042)
+L20261227-02,all_319,Q9: 3 / 69 / 195 / 52; Q10: 3 / 72 / 207 / 37; Q16: 4 / 47 / 187 / 81,"counts Never / Rarely / Occasionally / Frequently, all respondents"
+L20261227-02,directions,up 11; down 4,sign of beta across the 15 models
