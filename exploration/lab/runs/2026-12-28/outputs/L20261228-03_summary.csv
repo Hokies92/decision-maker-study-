@@ -1,0 +1,10 @@
+output_id,metric,value,note
+L20261228-03,primary,"referrals × later: concordant 13, discordant 16 of 29 ordered in both",null mean (con − dis) -0.0; p 0.6068; BH 0.9103 (named in advance)
+L20261228-03,referrals_each,"LATER 13/16 of 29 (p 0.6068, BH 0.9103); Q8_3 88/80 of 168 (p 0.4005, BH 0.9103); Q9 66/103 of 169 (p 0.9184, BH 0.9184); Q12_5 75/95 of 170 (p 0.7157, BH 0.9103); Q14 105/65 of 170 (p 0.1014, BH 0.9103); Q18 76/94 of 170 (p 0.7076, BH 0.9103)",referrals order (Q4) against the later order and each later indicator (concordant / discordant)
+L20261228-03,screening_each,"LATER 77/120 of 197 (p 0.8214, BH 0.9103); Q8_3 354/379 of 733 (p 0.6124, BH 0.9103); Q9 357/380 of 737 (p 0.5882, BH 0.9103); Q12_5 333/406 of 739 (p 0.8006, BH 0.9103); Q14 315/419 of 734 (p 0.8344, BH 0.9103); Q18 353/385 of 738 (p 0.6526, BH 0.9103)",Q5 'staff screen out 40% or fewer' against the later order and each later indicator
+L20261228-03,beyond_bh,0,none
+L20261228-03,p_below_05,0,of 12 readings named before results
+L20261228-03,concordant_share,REFE×LATER 0.45; REFE×Q8_3 0.52; REFE×Q9 0.39; REFE×Q12_5 0.44; REFE×Q14 0.62; REFE×Q18 0.45; SCRE×LATER 0.39; SCRE×Q8_3 0.48; SCRE×Q9 0.48; SCRE×Q12_5 0.45; SCRE×Q14 0.43; SCRE×Q18 0.48,share of pairs ordered in both that agree
+L20261228-03,all_319,Q4_1 0.282; Q4_2 0.138; Q4_3 0.198; Q4_4 0.467; Q5 0.530; Q8_3 0.244; Q9 0.163; Q12_5 0.545; Q14 0.147; Q18 0.696,"share on each indicator, all respondents"
+L20261228-03,screening_top,Utilities and Telecommuni… 0.72; $1 billion to $4.9 billio… 0.65; Exclusively consumers · s… 0.64; Manager · IT level 0.64,groups least screened (share with 40% or fewer screened out)
+L20261228-03,screening_bottom,United Kingdom · country 0.35; Vice president · level 0.36; C-level · level 0.37; Vice president · bus. lev… 0.37,most screened

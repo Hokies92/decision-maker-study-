@@ -1,0 +1,7 @@
+output_id,metric,value,note
+L20261228-07,pairs,"M1 r -0.300 (one-sided p 0.0386, BH 0.0579; null 95% -0.33 to +0.18) — direction only; M2 r -0.316 (one-sided p 0.0192, BH 0.0576; null 95% -0.30 to +0.30) — direction only; M3 r -0.025 (one-sided p 0.4387, BH 0.4387; null 95% -0.33 to +0.35) — direction only; M4 r -0.480 (one-sided p 0.0024; null 95% -0.37 to +0.37) — anchor negative",r across the 39 groups; prediction from PT35: r < 0
+L20261228-07,primary,M1 r -0.300; one-sided p 0.0386; BH 0.0579,"identical wording, received ↔ valued — direction only"
+L20261228-07,replications_held,0,of M1–M3 (sign negative and BH < 0.05)
+L20261228-07,negative_direction,3,of M1–M3 with r < 0
+L20261228-07,within_sign,M1: negative in 6 of 9 lines; M2: negative in 7 of 9 lines; M3: negative in 6 of 9 lines; M4: negative in 8 of 9 lines,r inside each segment line with >= 3 groups (descriptive)
+L20261228-07,all_319,M1 received 0.508 / valued 0.492; M2 received 0.223 / valued 0.614; M3 received 0.232 / valued 0.342; M4 received 0.244 / valued 0.630,each share on its own question; never differenced (R01)

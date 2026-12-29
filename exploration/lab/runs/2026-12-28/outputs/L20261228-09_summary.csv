@@ -1,0 +1,12 @@
+output_id,metric,value,note
+L20261228-09,all_319,"mean 2.85 a week [2.37, 3.50]; appointments 908 from 319 people","without the one answer of 80: mean 2.60, appointments 828"
+L20261228-09,top10,"0.415 [0.330, 0.513]",share of all appointments accepted by the 10% who accept most; without 80: 0.364
+L20261228-09,top20,"0.577 [0.510, 0.650]",top 20%; without 80: 0.540
+L20261228-09,top50,0.841,top half; without 80: 0.827
+L20261228-09,gini,"0.532 [0.461, 0.609]",without 80: 0.492
+L20261228-09,one_or_none,0.458 of people; 0.129 of appointments,those who accept one or none in a typical week; without 80: 0.141 of appointments
+L20261228-09,groups_top20_range,0.447 to 0.727,lowest Vice president · bus. lev…; highest United Kingdom · country; median 0.533
+L20261228-09,groups_top20_without_80,0.447 to 0.651,median 0.520
+L20261228-09,groups_above_40pct,39,of 39 groups where the top 20% accept at least 40% of the group's appointments (without 80)
+L20261228-09,groups_mean_range,1.57 to 4.44,lowest Vice president · bus. lev…; highest C-level · level (without 80)
+L20261228-09,has_80,"ITDM · function; Manager · IT level; Manager · level; 20,000+ employees · emplo…; United Kingdom · country; Europe · region; Between once a quarter or…; Mostly consumers, but som…; Services · industry",groups containing the single answer of 80

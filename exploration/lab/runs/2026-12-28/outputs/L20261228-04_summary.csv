@@ -1,0 +1,9 @@
+output_id,metric,value,note
+L20261228-04,respondents,sales team 75; contact 83,respondents with a codable best and a codable worst answer in the pair
+L20261228-04,team,"Reliability best 0.11 / worst 0.13 (-0.03, p 0.7915); Responsiveness best 0.16 / worst 0.17 (-0.01, p 1.0000); Assurance best 0.48 / worst 0.17 (+0.31, p 0.0001, BH 0.0012); Empathy best 0.47 / worst 0.59 (-0.12, p 0.1226); Tangibles best 0.03 / worst 0.07 (-0.04, p 0.3730); No SERVQUAL dimension best 0.08 / worst 0.09 (-0.01, p 1.0000)",Q22 best / Q23 worst: share naming each dimension (same people)
+L20261228-04,contact,"Reliability best 0.04 / worst 0.02 (+0.01, p 1.0000); Responsiveness best 0.28 / worst 0.18 (+0.10, p 0.1457); Assurance best 0.28 / worst 0.22 (+0.06, p 0.4488); Empathy best 0.54 / worst 0.63 (-0.08, p 0.3025); Tangibles best 0.00 / worst 0.01 (-0.01, p 1.0000); No SERVQUAL dimension best 0.00 / worst 0.04 (-0.04, p 0.2569)",Q24 best / Q25 worst
+L20261228-04,beyond_bh,1,sales team Assurance +0.31
+L20261228-04,same_sign_both,Assurance (+0.31 / +0.06); Empathy (-0.12 / -0.08); Tangibles (-0.04 / -0.01); No SERVQUAL dimension (-0.01 / -0.04),dimensions separating best from worst in the same direction for team and contact (team / contact)
+L20261228-04,opposite_sign,Reliability (-0.03 / +0.01); Responsiveness (-0.01 / +0.10),dimensions that separate in opposite directions (team / contact) — rotation
+L20261228-04,q21_abstract,Reliability 0.08; Responsiveness 0.10; Assurance 0.32; Empathy 0.46; Tangibles 0.03; No SERVQUAL dimension 0.14,share of 289 codable Q21 answers naming each dimension (descriptive; never differenced against the pairs)
+L20261228-04,empathy,team best 0.47 / worst 0.59; contact best 0.54 / worst 0.63,the most-named dimension
