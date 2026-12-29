@@ -1,0 +1,13 @@
+object,best_item,worst_item,dimension,label,respondents,share_best,share_worst,separation,best_only,worst_only,both,p_perm,combo_id,p_bh,q21_share_descriptive
+sales team,Q22,Q23,S-RELIABILITY,Reliability,75,0.1067,0.1333,-0.0267,6,8,2,0.7915,MK03:CODE:servqual,1.0,0.0761
+sales team,Q22,Q23,S-RESPONSIVENESS,Responsiveness,75,0.16,0.1733,-0.0133,8,9,4,1.0,MK03:CODE:servqual,1.0,0.1003
+sales team,Q22,Q23,S-ASSURANCE,Assurance,75,0.48,0.1733,0.3067,28,5,8,0.0001,MK03:CODE:servqual,0.0012,0.3183
+sales team,Q22,Q23,S-EMPATHY,Empathy,75,0.4667,0.5867,-0.12,9,18,26,0.1226,MK03:CODE:servqual,0.5828,0.4637
+sales team,Q22,Q23,S-TANGIBLES,Tangibles,75,0.0267,0.0667,-0.04,1,4,1,0.373,MK03:CODE:servqual,0.746,0.0311
+sales team,Q22,Q23,S-NONE,No SERVQUAL dimension,75,0.08,0.0933,-0.0133,5,6,1,1.0,MK03:CODE:servqual,1.0,0.1419
+contact,Q24,Q25,S-RELIABILITY,Reliability,83,0.0361,0.0241,0.012,3,2,0,1.0,MK03:CODE:servqual,1.0,0.0761
+contact,Q24,Q25,S-RESPONSIVENESS,Responsiveness,83,0.2771,0.1807,0.0964,16,8,7,0.1457,MK03:CODE:servqual,0.5828,0.1003
+contact,Q24,Q25,S-ASSURANCE,Assurance,83,0.2771,0.2169,0.0602,16,11,7,0.4488,MK03:CODE:servqual,0.76937,0.3183
+contact,Q24,Q25,S-EMPATHY,Empathy,83,0.5422,0.6265,-0.0843,14,21,31,0.3025,MK03:CODE:servqual,0.726,0.4637
+contact,Q24,Q25,S-TANGIBLES,Tangibles,83,0.0,0.012,-0.012,0,1,0,1.0,MK03:CODE:servqual,1.0,0.0311
+contact,Q24,Q25,S-NONE,No SERVQUAL dimension,83,0.0,0.0361,-0.0361,0,3,0,0.2569,MK03:CODE:servqual,0.726,0.1419

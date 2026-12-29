@@ -1,0 +1,12 @@
+output_id,metric,value,note
+L20261228-06,all_319,"no limit 145; limit, will share 23; limit, will not share 138; don't know 13",of 319
+L20261228-06,has_limit_all,0.526,161 of 306 who answered yes or no
+L20261228-06,keeps_back_all,0.857,138 of 161 with a limit will not say it
+L20261228-06,tests_A,Function (IT vs business): χ² 0.1 df 1 p 0.7402 BH 0.7972; Level — IT decision-makers: χ² 6.8 df 2 p 0.0331 BH 0.2314; Level — business decision-makers: χ² 3.9 df 2 p 0.1439 BH 0.3300; Level — combined: χ² 11.9 df 3 p 0.0076 BH 0.1068; Company revenue: χ² 1.4 df 3 p 0.7143 BH 0.7972; Company employees: χ² 1.8 df 2 p 0.4059 BH 0.5683; Headquarters country: χ² 2.6 df 3 p 0.4502 BH 0.5730; Headquarters region: χ² 2.3 df 1 p 0.1303 BH 0.3300; Frequency of contact with salespeople: χ² 5.1 df 2 p 0.0797 BH 0.3300; Company's own customers (B2B/B2C): χ² 6.5 df 4 p 0.1650 BH 0.3300; Industry — 7 groups: χ² 7.4 df 5 p 0.1920 BH 0.3361,"has a limit, along each line"
+L20261228-06,tests_B,Function (IT vs business): χ² 2.0 df 1 p 0.1567 BH 0.3300; Level — IT decision-makers: χ² 2.2 df 2 p 0.3315 (not reported: min expected 1.2); Level — business decision-makers: χ² 3.6 df 2 p 0.1620 (not reported: min expected 2.2); Level — combined: χ² 6.7 df 3 p 0.0813 (not reported: min expected 2.4); Company revenue: χ² 3.5 df 3 p 0.3250 (not reported: min expected 1.8); Company employees: χ² 2.0 df 2 p 0.3599 BH 0.5598; Headquarters country: χ² 2.8 df 3 p 0.4239 (not reported: min expected 3.5); Headquarters region: χ² 0.0 df 1 p 0.9486 BH 0.9486; Frequency of contact with salespeople: χ² 2.6 df 2 p 0.2731 (not reported: min expected 3.1); Company's own customers (B2B/B2C): χ² 5.3 df 4 p 0.2611 (not reported: min expected 2.1); Industry — 7 groups: χ² 3.9 df 5 p 0.5678 (not reported: min expected 1.7),"keeps it back, among those with a limit, along each line"
+L20261228-06,reported,14 of 22,tests with every expected count >= 5 (R15)
+L20261228-06,beyond_bh,0,none
+L20261228-06,keeps_back_range,0.733 to 1.000,lowest Exclusively consumers · s…; highest Vice president · bus. lev… (of 39 group rows)
+L20261228-06,groups_majority_tell,0,none — in every group most of those with a limit keep it back
+L20261228-06,level_has_limit,C-level · level 0.34; Vice president · level 0.42; Director · level 0.59; Manager · level 0.58,combined level (PT49's line)
+L20261228-06,level_keeps_back,C-level · level 0.76; Vice president · level 1.00; Director · level 0.82; Manager · level 0.93,combined level

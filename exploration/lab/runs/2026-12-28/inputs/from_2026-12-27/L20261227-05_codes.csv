@@ -1,0 +1,61 @@
+object,best_item,worst_item,code,label,respondents,share_best,share_worst,separation,best_only,worst_only,both,p_perm,p_bh,combo_id
+sales team,Q22,Q23,B-ACCESS-TO-RESOURCES,Brings the vendor's organisation,75,0.0267,0.0533,-0.0267,1,3,1,0.631,0.82304,QL02:CODE:behaviour
+sales team,Q22,Q23,B-COMMITTED,Committed to us,75,0.0533,0.1067,-0.0533,3,7,1,0.3376,0.56267,QL02:CODE:behaviour
+sales team,Q22,Q23,B-COMMUNICATES,Communicates clearly,75,0.04,0.1333,-0.0933,2,9,1,0.0672,0.168,QL02:CODE:behaviour
+sales team,Q22,Q23,B-COMPETENT,Competent people,75,0.12,0.0533,0.0667,9,4,0,0.262,0.46235,QL02:CODE:behaviour
+sales team,Q22,Q23,B-CUSTOMER-FIRST,Puts my needs before their sale,75,0.04,0.2667,-0.2267,2,19,1,0.0004,0.006,QL02:CODE:behaviour
+sales team,Q22,Q23,B-EASY,Easy to deal with,75,0.0267,0.0933,-0.0667,1,6,1,0.124,0.26571,QL02:CODE:behaviour
+sales team,Q22,Q23,B-EMPOWERED,Empowered to decide,75,0.0133,0.0,0.0133,1,0,0,1.0,1.0,QL02:CODE:behaviour
+sales team,Q22,Q23,B-FIT,Fits our environment,75,0.08,0.0667,0.0133,6,5,0,1.0,1.0,QL02:CODE:behaviour
+sales team,Q22,Q23,B-FLEXIBLE,Flexible,75,0.0667,0.1733,-0.1067,2,10,3,0.036,0.15429,QL02:CODE:behaviour
+sales team,Q22,Q23,B-FOLLOW-THROUGH,Keeps promises; delivers,75,0.12,0.1067,0.0133,8,7,1,1.0,1.0,QL02:CODE:behaviour
+sales team,Q22,Q23,B-HELPS-SELL-INTERNALLY,Helps me sell it internally,75,0.0,0.0,0.0,0,0,0,1.0,1.0,QL02:CODE:behaviour
+sales team,Q22,Q23,B-HONEST,Honest and trustworthy,75,0.0267,0.08,-0.0533,1,5,1,0.2156,0.40425,QL02:CODE:behaviour
+sales team,Q22,Q23,B-INSIGHT,Brings insight and ideas,75,0.24,0.04,0.2,17,2,1,0.001,0.01,QL02:CODE:behaviour
+sales team,Q22,Q23,B-KNOWS-BUSINESS,Knows my business,75,0.2933,0.16,0.1333,13,3,9,0.0208,0.104,QL02:CODE:behaviour
+sales team,Q22,Q23,B-LISTENS,Listens,75,0.0267,0.0667,-0.04,2,5,0,0.4548,0.71811,QL02:CODE:behaviour
+sales team,Q22,Q23,B-PARTNERSHIP,Partners with us,75,0.12,0.0267,0.0933,9,2,0,0.0656,0.168,QL02:CODE:behaviour
+sales team,Q22,Q23,B-PERSONAL,Personal attention,75,0.0533,0.0267,0.0267,3,1,1,0.6304,0.82304,QL02:CODE:behaviour
+sales team,Q22,Q23,B-PREPARED,Prepared,75,0.0933,0.0267,0.0667,6,1,1,0.115,0.26538,QL02:CODE:behaviour
+sales team,Q22,Q23,B-PRICE,Price and value for money,75,0.1333,0.1467,-0.0133,7,8,3,1.0,1.0,QL02:CODE:behaviour
+sales team,Q22,Q23,B-PRODUCT-EXPERTISE,Knows the product,75,0.12,0.0133,0.1067,9,1,0,0.0182,0.104,QL02:CODE:behaviour
+sales team,Q22,Q23,B-PRODUCT-QUALITY,Product quality,75,0.16,0.0267,0.1333,11,1,1,0.0062,0.0465,QL02:CODE:behaviour
+sales team,Q22,Q23,B-PROFESSIONAL,Professional,75,0.0667,0.0,0.0667,5,0,0,0.0586,0.168,QL02:CODE:behaviour
+sales team,Q22,Q23,B-PROVEN,Proven track record,75,0.04,0.0133,0.0267,3,1,0,0.616,0.82304,QL02:CODE:behaviour
+sales team,Q22,Q23,B-QUANTIFIES-VALUE,Quantifies the value,75,0.0133,0.0267,-0.0133,1,2,0,1.0,1.0,QL02:CODE:behaviour
+sales team,Q22,Q23,B-RELATIONSHIP,Continuity and long relationship,75,0.12,0.0267,0.0933,9,2,0,0.0664,0.168,QL02:CODE:behaviour
+sales team,Q22,Q23,B-RESPECT,Treats me with respect,75,0.0267,0.12,-0.0933,2,9,0,0.0626,0.168,QL02:CODE:behaviour
+sales team,Q22,Q23,B-RESPONSIVE,Responsive,75,0.1067,0.1467,-0.04,6,9,2,0.6136,0.82304,QL02:CODE:behaviour
+sales team,Q22,Q23,B-SOLVES-PROBLEMS,Solves my problem,75,0.2,0.0133,0.1867,14,0,1,0.0004,0.006,QL02:CODE:behaviour
+sales team,Q22,Q23,B-STABILITY,"A stable, established vendor",75,0.0933,0.0267,0.0667,7,2,0,0.1812,0.3624,QL02:CODE:behaviour
+sales team,Q22,Q23,B-SUPPORT,Support after the sale,75,0.0667,0.0533,0.0133,4,3,1,1.0,1.0,QL02:CODE:behaviour
+contact,Q24,Q25,B-ACCESS-TO-RESOURCES,Brings the vendor's organisation,83,0.1446,0.0241,0.1205,12,2,0,0.0124,0.093,QL02:CODE:behaviour
+contact,Q24,Q25,B-COMMITTED,Committed to us,83,0.1205,0.1325,-0.012,6,7,4,1.0,1.0,QL02:CODE:behaviour
+contact,Q24,Q25,B-COMMUNICATES,Communicates clearly,83,0.0361,0.012,0.0241,3,1,0,0.6126,1.0,QL02:CODE:behaviour
+contact,Q24,Q25,B-COMPETENT,Competent people,83,0.0361,0.1446,-0.1084,2,11,1,0.0214,0.1284,QL02:CODE:behaviour
+contact,Q24,Q25,B-CUSTOMER-FIRST,Puts my needs before their sale,83,0.0482,0.3253,-0.2771,2,25,2,0.0002,0.003,QL02:CODE:behaviour
+contact,Q24,Q25,B-EASY,Easy to deal with,83,0.0241,0.0361,-0.012,2,3,0,1.0,1.0,QL02:CODE:behaviour
+contact,Q24,Q25,B-EMPOWERED,Empowered to decide,83,0.0964,0.0361,0.0602,6,1,2,0.1266,0.422,QL02:CODE:behaviour
+contact,Q24,Q25,B-FIT,Fits our environment,83,0.0482,0.0602,-0.012,2,3,2,1.0,1.0,QL02:CODE:behaviour
+contact,Q24,Q25,B-FLEXIBLE,Flexible,83,0.0361,0.0361,0.0,2,2,1,1.0,1.0,QL02:CODE:behaviour
+contact,Q24,Q25,B-FOLLOW-THROUGH,Keeps promises; delivers,83,0.0361,0.0241,0.012,3,2,0,1.0,1.0,QL02:CODE:behaviour
+contact,Q24,Q25,B-HELPS-SELL-INTERNALLY,Helps me sell it internally,83,0.0,0.0,0.0,0,0,0,1.0,1.0,QL02:CODE:behaviour
+contact,Q24,Q25,B-HONEST,Honest and trustworthy,83,0.0482,0.0361,0.012,3,2,1,1.0,1.0,QL02:CODE:behaviour
+contact,Q24,Q25,B-INSIGHT,Brings insight and ideas,83,0.012,0.0361,-0.0241,1,3,0,0.6208,1.0,QL02:CODE:behaviour
+contact,Q24,Q25,B-KNOWS-BUSINESS,Knows my business,83,0.2892,0.1687,0.1205,20,10,4,0.0992,0.372,QL02:CODE:behaviour
+contact,Q24,Q25,B-LISTENS,Listens,83,0.0361,0.0482,-0.012,1,2,2,1.0,1.0,QL02:CODE:behaviour
+contact,Q24,Q25,B-PARTNERSHIP,Partners with us,83,0.0361,0.012,0.0241,3,1,0,0.6284,1.0,QL02:CODE:behaviour
+contact,Q24,Q25,B-PERSONAL,Personal attention,83,0.0361,0.0723,-0.0361,2,5,1,0.4576,1.0,QL02:CODE:behaviour
+contact,Q24,Q25,B-PREPARED,Prepared,83,0.0,0.012,-0.012,0,1,0,1.0,1.0,QL02:CODE:behaviour
+contact,Q24,Q25,B-PRICE,Price and value for money,83,0.012,0.0241,-0.012,1,2,0,1.0,1.0,QL02:CODE:behaviour
+contact,Q24,Q25,B-PRODUCT-EXPERTISE,Knows the product,83,0.1446,0.0602,0.0843,10,3,2,0.092,0.372,QL02:CODE:behaviour
+contact,Q24,Q25,B-PRODUCT-QUALITY,Product quality,83,0.0,0.0,0.0,0,0,0,1.0,1.0,QL02:CODE:behaviour
+contact,Q24,Q25,B-PROFESSIONAL,Professional,83,0.012,0.0,0.012,1,0,0,1.0,1.0,QL02:CODE:behaviour
+contact,Q24,Q25,B-PROVEN,Proven track record,83,0.0361,0.0,0.0361,3,0,0,0.25,0.68182,QL02:CODE:behaviour
+contact,Q24,Q25,B-QUANTIFIES-VALUE,Quantifies the value,83,0.0241,0.0,0.0241,2,0,0,0.5072,1.0,QL02:CODE:behaviour
+contact,Q24,Q25,B-RELATIONSHIP,Continuity and long relationship,83,0.2048,0.0241,0.1807,15,0,2,0.0002,0.003,QL02:CODE:behaviour
+contact,Q24,Q25,B-RESPECT,Treats me with respect,83,0.0,0.0964,-0.0964,0,8,0,0.0074,0.074,QL02:CODE:behaviour
+contact,Q24,Q25,B-RESPONSIVE,Responsive,83,0.1687,0.0964,0.0723,10,4,4,0.1842,0.5526,QL02:CODE:behaviour
+contact,Q24,Q25,B-SOLVES-PROBLEMS,Solves my problem,83,0.1084,0.0241,0.0843,9,2,0,0.0632,0.316,QL02:CODE:behaviour
+contact,Q24,Q25,B-STABILITY,"A stable, established vendor",83,0.0,0.0,0.0,0,0,0,1.0,1.0,QL02:CODE:behaviour
+contact,Q24,Q25,B-SUPPORT,Support after the sale,83,0.0241,0.0241,0.0,2,2,0,1.0,1.0,QL02:CODE:behaviour

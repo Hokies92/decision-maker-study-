@@ -1,0 +1,13 @@
+output_id,metric,value,note
+L20261228-02,models,15,3 items × 5 ordered lines; likelihood ratio for the trend; BH across 15
+L20261228-02,beyond_bh,2,"Q2 contact frequency OR 1.78 (p 0.0000, BH 0.0006); Q5 level OR 1.44 (p 0.0002, BH 0.0016)"
+L20261228-02,p_below_05,3,"Q2 contact frequency OR 1.78 (p 0.0000, BH 0.0006); Q5 level OR 1.44 (p 0.0002, BH 0.0016); Q17 level OR 0.78 (p 0.0202, BH 0.1010)"
+L20261228-02,predictions,"P1 up (PT18): Q2 along contact frequency OR 1.78 [1.35, 2.35] p 0.0000 BH 0.0006 — held; P2 up (PT10; PT13): Q5 along level OR 1.44 [1.19, 1.75] p 0.0002 BH 0.0016 — held; P3 down (PT43): Q17 along level OR 0.78 [0.63, 0.96] p 0.0202 BH 0.1010 — direction only",fixed before results; held = sign matches and BH < 0.05
+L20261228-02,by_item,"Q2: level 1.03, employees 1.17, revenue 1.14, contact 1.78, sells 1.17; Q5: level 1.44, employees 1.20, revenue 1.09, contact 1.14, sells 1.04; Q17: level 0.78, employees 1.07, revenue 1.01, contact 1.17, sells 1.13",odds ratio per step along each line (> 1 = toward more spend with strategic providers / more screened out / harder case)
+L20261228-02,level,"Q2 OR 1.03 [0.84, 1.25] p 0.7934; Q5 OR 1.44 [1.19, 1.75] p 0.0002; Q17 OR 0.78 [0.63, 0.96] p 0.0202",Manager < Director < Vice president < C-level
+L20261228-02,contact,"Q2 OR 1.78 [1.35, 2.35] p 0.0000; Q5 OR 1.14 [0.87, 1.49] p 0.3426; Q17 OR 1.17 [0.88, 1.56] p 0.2907",quarterly–monthly < monthly–weekly < weekly+
+L20261228-02,size,Q2 employees OR 1.17 p 0.1783; Q2 revenue OR 1.14 p 0.1780; Q5 employees OR 1.20 p 0.1332; Q5 revenue OR 1.09 p 0.3755; Q17 employees OR 1.07 p 0.5935; Q17 revenue OR 1.01 p 0.9601,employees and revenue
+L20261228-02,sellsto,Q2 OR 1.17 p 0.0851; Q5 OR 1.04 p 0.6216; Q17 OR 1.13 p 0.1780,consumers → businesses
+L20261228-02,fit_rejected,4,Q5 level dev 29.2 on 11 (p 0.002); Q5 employees dev 24.4 on 7 (p 0.001); Q5 revenue dev 31.5 on 11 (p 0.001); Q5 contact frequency dev 26.4 on 7 (p 0.000)
+L20261228-02,all_319,Q2: 3 / 10 / 55 / 69 / 97 / 85; Q5: 94 / 75 / 94 / 43 / 13; Q17: 32 / 158 / 96 / 23 / 6,"counts low → high in the stated order, all respondents"
+L20261228-02,directions,up 14; down 1,sign of beta across the 15 models
