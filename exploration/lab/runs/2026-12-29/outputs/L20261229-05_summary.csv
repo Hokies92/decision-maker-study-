@@ -1,0 +1,13 @@
+output_id,metric,value,note
+L20261229-05,all319,opt1 0.102; opt2 0.502; opt3 0.305; opt4 0.073; opt5 0.019,Q17 composition (DK left out); can build it +1.205; routine -1.129
+L20261229-05,cells,39,39 groups; Aitchison distance against the multinomial null
+L20261229-05,distance_p05,1,expected by chance about 2.0
+L20261229-05,distance_bh,0,none
+L20261229-05,p1_alike,held,P1 (PT62): no group departs beyond BH
+L20261229-05,p2_c_level,held,P2 (PT43): C-level can-build-it +1.76 against all 319 +1.21 (null 95% +0.27 to +2.06; p 0.1936)
+L20261229-05,can_build_up,none,groups whose organisation builds the case more easily than all 319 (balance p < 0.05)
+L20261229-05,can_build_down,Exclusively businesses ·… -0.28,groups whose organisation finds it harder
+L20261229-05,routine_up,none,more 'we do it all the time' than 'sometimes challenging'
+L20261229-05,routine_down,Exclusively businesses ·… -2.67,fewer
+L20261229-05,range,can build it -0.28 to +1.94,across 39 groups (all 319 +1.21)
+L20261229-05,level,C-level +1.76; Vice president +1.53; Director +0.97; Manager +1.20,can-build-it balance by level

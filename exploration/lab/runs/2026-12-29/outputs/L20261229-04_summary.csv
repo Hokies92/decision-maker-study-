@@ -1,0 +1,8 @@
+output_id,metric,value,note
+L20261229-04,readings,12,6 reasons × 2 keys; 'clear' = P(A > B) > 0.975 or < 0.025 (about 0.6 clear by chance)
+L20261229-04,all319,Q15_1 0.473; Q15_2 0.423; Q15_3 0.273; Q15_4 0.257; Q15_5 0.238; Q15_6 0.119,share of all 319 choosing each reason
+L20261229-04,function,Q15_1 0.42 vs 0.52 (P 0.042); Q15_2 0.39 vs 0.46 (P 0.098); Q15_3 0.32 vs 0.23 (P 0.968); Q15_4 0.26 vs 0.25 (P 0.588); Q15_5 0.25 vs 0.23 (P 0.688); Q15_6 0.15 vs 0.09 (P 0.955),IT (A) vs business (B): shares and P(IT > business)
+L20261229-04,region,Q15_1 0.52 vs 0.43 (P 0.957); Q15_2 0.43 vs 0.41 (P 0.638); Q15_3 0.27 vs 0.28 (P 0.419); Q15_4 0.25 vs 0.26 (P 0.464); Q15_5 0.29 vs 0.19 (P 0.988); Q15_6 0.15 vs 0.09 (P 0.930),North America (A) vs Europe (B): shares and P(North America > Europe)
+L20261229-04,clear,1,"Q15_5 region: North America 0.29 vs Europe 0.19 (diff +0.11, 95% +0.01 to +0.20)"
+L20261229-04,prediction_pt04,not held,PT04: no inside-the-company reason clear on either key — 1 of 6 clear
+L20261229-04,largest_gap,Q15_5 region +0.11; Q15_1 function -0.10; Q15_1 region +0.09,largest posterior mean differences

@@ -1,0 +1,14 @@
+family,door_order,against,ordered_in_both,concordant,discordant,con_minus_dis,null_mean,null_hi95,p_more,combo_id,p_bh
+S1,decision-maker's doors,LATER (5),44,43,1,42,0.28,6.0,0.0001,IS03:Q3_1; IS03:Q3_2; IS03:Q3_3; IS03:Q3_4; IS03:Q3_5; IS03:Q3_6; IS03:Q6; IS03:Q8_3; IS03:Q9; IS03:Q12_5; IS03:Q14; IS03:Q18,0.00033
+S1,decision-maker's doors,Q8_3 knows my business (Agree),172,137,35,102,-0.05,12.0,0.0001,IS03:Q3_1; IS03:Q3_2; IS03:Q3_3; IS03:Q3_4; IS03:Q3_5; IS03:Q3_6; IS03:Q6; IS03:Q8_3,0.00033
+S1,decision-maker's doors,Q9 meetings valuable (Agree),172,126,46,80,0.33,12.0,0.0001,IS03:Q3_1; IS03:Q3_2; IS03:Q3_3; IS03:Q3_4; IS03:Q3_5; IS03:Q3_6; IS03:Q6; IS03:Q9,0.00033
+S1,decision-maker's doors,Q12_5 material relevant (Vision),172,155,17,138,1.35,13.0,0.0001,IS03:Q3_1; IS03:Q3_2; IS03:Q3_3; IS03:Q3_4; IS03:Q3_5; IS03:Q3_6; IS03:Q6; IS03:Q12_5,0.00033
+S1,decision-maker's doors,Q14 agenda about our challenges (Vision),172,93,79,14,-0.85,11.0,0.0327,IS03:Q3_1; IS03:Q3_2; IS03:Q3_3; IS03:Q3_4; IS03:Q3_5; IS03:Q3_6; IS03:Q6; IS03:Q14,0.06073
+S1,decision-maker's doors,Q18 material lets me quantify (Case),172,110,62,48,2.41,15.0,0.0002,IS03:Q3_1; IS03:Q3_2; IS03:Q3_3; IS03:Q3_4; IS03:Q3_5; IS03:Q3_6; IS03:Q6; IS03:Q18,0.00052
+S2,others' doors,LATER (5),7,1,6,-5,-0.12,14.0,0.7707,IS03:Q4_1; IS03:Q4_2; IS03:Q4_3; IS03:Q4_4; IS03:Q5; IS03:Q8_3; IS03:Q9; IS03:Q12_5; IS03:Q14; IS03:Q18,0.8116
+S2,others' doors,Q8_3 knows my business (Agree),60,30,30,0,0.34,28.0,0.523,IS03:Q4_1; IS03:Q4_2; IS03:Q4_3; IS03:Q4_4; IS03:Q5; IS03:Q8_3,0.8116
+S2,others' doors,Q9 meetings valuable (Agree),60,24,36,-12,1.52,30.0,0.8061,IS03:Q4_1; IS03:Q4_2; IS03:Q4_3; IS03:Q4_4; IS03:Q5; IS03:Q9,0.8116
+S2,others' doors,Q12_5 material relevant (Vision),61,23,38,-15,-2.37,24.0,0.8116,IS03:Q4_1; IS03:Q4_2; IS03:Q4_3; IS03:Q4_4; IS03:Q5; IS03:Q12_5,0.8116
+S2,others' doors,Q14 agenda about our challenges (Vision),61,28,33,-5,1.0,28.0,0.6724,IS03:Q4_1; IS03:Q4_2; IS03:Q4_3; IS03:Q4_4; IS03:Q5; IS03:Q14,0.8116
+S2,others' doors,Q18 material lets me quantify (Case),61,24,37,-13,-2.46,22.0,0.7787,IS03:Q4_1; IS03:Q4_2; IS03:Q4_3; IS03:Q4_4; IS03:Q5; IS03:Q18,0.8116
+S3,decision-maker's doors,OTHERS' DOORS,13,10,3,7,-0.3,2.0,0.0006,IS03:Q3_1; IS03:Q3_2; IS03:Q3_3; IS03:Q3_4; IS03:Q3_5; IS03:Q3_6; IS03:Q6; IS03:Q4_1; IS03:Q4_2; IS03:Q4_3; IS03:Q4_4; IS03:Q5,0.0013

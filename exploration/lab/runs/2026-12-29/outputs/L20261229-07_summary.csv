@@ -1,0 +1,10 @@
+output_id,metric,value,note
+L20261229-07,s1_primary,"decision-maker's doors × later: concordant 43, discordant 1 of 44 ordered in both",null mean 0.3; p 0.0001; BH 0.0003 — prediction (beyond BH) held
+L20261229-07,s2_others,"others' doors × later: concordant 1, discordant 6 of 7",p 0.7707; BH 0.8116 — prediction (not beyond BH) held
+L20261229-07,s3_split,"decision-maker's doors × others' doors: concordant 10, discordant 3 of 13",p 0.0006; BH 0.0013 — prediction (not beyond BH) not held
+L20261229-07,own_each,"LATER 43/1 of 44 (p 0.0001, BH 0.0003); Q8_3 137/35 of 172 (p 0.0001, BH 0.0003); Q9 126/46 of 172 (p 0.0001, BH 0.0003); Q12_5 155/17 of 172 (p 0.0001, BH 0.0003); Q14 93/79 of 172 (p 0.0327, BH 0.0607); Q18 110/62 of 172 (p 0.0002, BH 0.0005)",decision-maker's doors against the later order and each later indicator
+L20261229-07,others_each,"LATER 1/6 of 7 (p 0.7707, BH 0.8116); Q8_3 30/30 of 60 (p 0.5230, BH 0.8116); Q9 24/36 of 60 (p 0.8061, BH 0.8116); Q12_5 23/38 of 61 (p 0.8116, BH 0.8116); Q14 28/33 of 61 (p 0.6724, BH 0.8116); Q18 24/37 of 61 (p 0.7787, BH 0.8116)",others' doors against the later order and each later indicator
+L20261229-07,comparable_pairs,OWN 172 of 741; OTHERS 61 of 741; LATER 197 of 741,pairs of the 39 groups ordered by each product order
+L20261229-07,beyond_bh,6,decision-maker's doors × LATER (5); decision-maker's doors × Q8_3 knows my business (Agree); decision-maker's doors × Q9 meetings valuable (Agree); decision-maker's doors × Q12_5 material relevant (Vision); decision-maker's doors × Q18 material lets me quantify (Case); decision-maker's doors × OTHERS' DOORS
+L20261229-07,top_own,Once a week or more often… +24; C-level · level +21; C-level · IT level +20; $750 million to $999.9 mi… +20,groups above most others on the decision-maker's doors (above − below)
+L20261229-07,bottom_own,"20,000+ employees · emplo… -16; $10 billion or greater ·… -16; Finance and Insurance · i… -15; Between once a quarter or… -10",groups below most others

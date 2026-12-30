@@ -1,0 +1,15 @@
+output_id,metric,value,note
+L20261229-09,groups,39,39 groups × 5 screening bands (counts round(share × base))
+L20261229-09,all319,0%–20% 0.295; 21%–40% 0.235; 41%–60% 0.295; 61%–80% 0.135; 81%–100% 0.041,share of all 319 in each band
+L20261229-09,inertia,0.08652,"subsample null mean 0.03781, 95th pct 0.04526; beyond: True; p 0.0033"
+L20261229-09,axis_shares,axis 1 0.449; axis 2 0.243; axis 3 0.190; axis 4 0.119,share of inertia by axis
+L20261229-09,band_order_axis1,0%–20% +0.243; 21%–40% -0.158; 41%–60% -0.193; 61%–80% +0.057; 81%–100% +0.312,column coordinates on axis 1 (orientation rule fixed in advance: bands 4–5 positive)
+L20261229-09,band_order_axis2,0%–20% -0.098; 21%–40% -0.152; 41%–60% +0.085; 61%–80% +0.178; 81%–100% +0.397,column coordinates on axis 2 (added after results: the screening gradient)
+L20261229-09,axis1_open_door_low,C-level · IT level -0.604 (0%–20% 0.06); C-level · level -0.502 (0%–20% 0.06); $750 million to $999.9 mi… -0.417 (0%–20% 0.16); United Kingdom · country -0.399 (0%–20% 0.09); Germany · country -0.363 (0%–20% 0.19),groups furthest from the open door (axis 1 negative: few with 0%–20% screened)
+L20261229-09,axis1_open_door_high,$5 billion to $9.9 billio… +0.260 (0%–20% 0.41); Director · bus. level +0.251 (0%–20% 0.36); United States · country +0.236 (0%–20% 0.39); Director · level +0.208 (0%–20% 0.38); North America · region +0.206 (0%–20% 0.38),groups toward the open door and the shut door (axis 1 positive)
+L20261229-09,axis2_heavy,Vice president · level +0.334 (41%+ 0.64); Once a week or more often… +0.304 (41%+ 0.62); Vice president · bus. lev… +0.278 (41%+ 0.63); United Kingdom · country +0.228 (41%+ 0.65); C-level · level +0.209 (41%+ 0.63),groups furthest toward heavy screening on the gradient (axis 2)
+L20261229-09,axis2_light,Utilities and Telecommuni… -0.408 (41%+ 0.28); Manager · IT level -0.279 (41%+ 0.36); $1 billion to $4.9 billio… -0.250 (41%+ 0.35); Retail and Wholesale Trad… -0.203 (41%+ 0.39); Manager · level -0.194 (41%+ 0.41),groups furthest toward light screening (axis 2)
+L20261229-09,levels,C-level axis 1 -0.502 / axis 2 +0.209; Vice president axis 1 -0.133 / axis 2 +0.334; Director axis 1 +0.208 / axis 2 -0.061; Manager axis 1 -0.038 / axis 2 -0.194,level groups on both axes
+L20261229-09,p_levels,not held,"PT13 / PT10 as fixed (axis 1): top two levels Director, Manager"
+L20261229-09,p_levels_axis2,held,"the same reading on axis 2 (after results): top two levels Vice president, C-level"
+L20261229-09,p_countries,not held,PT07 as fixed (axis 1): range countries 0.635 against levels 0.711; axis 2 (after results): countries 0.410 against levels 0.528
