@@ -1,0 +1,10 @@
+output_id,metric,value,note
+L20261229-06,respondents,119,"respondents with a codable Q21, a codable best (Q22 or Q24) and a codable worst (Q23 or Q25)"
+L20261229-06,margins,"Reliability: said 0.07, credited 0.11, found 0.10; Responsiveness: said 0.10, credited 0.30, found 0.23; Assurance: said 0.29, credited 0.46, found 0.26; Empathy: said 0.56, credited 0.62, found 0.66; Tangibles: said 0.02, credited 0.02, found 0.05",share of the same people naming each dimension in each frame
+L20261229-06,types,none,"configurations more frequent than independence, beyond BH across 40"
+L20261229-06,antitypes,none,"configurations rarer than independence, beyond BH"
+L20261229-06,uncorrected,Assurance 111 type 11 vs 4.1 (p 0.0056); Assurance 100 antitype 6 vs 13.5 (p 0.0287); Assurance 000 type 45 vs 33.8 (p 0.0333),p < 0.05 before correction only
+L20261229-06,p1_assurance_credited_only,not held,"P1 (PT106): assurance 010 observed 24 vs expected 29.1 (p 0.8837, BH 0.9471)"
+L20261229-06,p2_said_only,not held,P2 (PT08): 'said only' (100) a type in 0 of 5 dimensions — Reliability 6 vs 6.4; Responsiveness 7 vs 6.5; Assurance 6 vs 13.5; Empathy 8 vs 8.7; Tangibles 2 vs 1.9
+L20261229-06,coherent_110,Reliability 0 vs 0.8 (n.s.); Responsiveness 1 vs 2.8 (n.s.); Assurance 13 vs 11.6 (n.s.); Empathy 9 vs 14.4 (n.s.); Tangibles 0 vs 0.0 (n.s.),"said and credited, not found in the worst — the win/loss interview's coherent case"
+L20261229-06,all_three_111,Reliability 1 vs 0.1 (n.s.); Responsiveness 3 vs 0.8 (n.s.); Assurance 11 vs 4.1 (type (uncorrected)); Empathy 36 vs 27.3 (n.s.); Tangibles 0 vs 0.0 (n.s.),named in all three answers
