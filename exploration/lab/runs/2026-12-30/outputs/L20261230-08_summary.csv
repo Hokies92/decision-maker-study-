@@ -1,0 +1,9 @@
+output_id,metric,value,note
+L20261230-08,groups,39,39 groups n >= 25; six reasons (Q15_1 … Q15_6)
+L20261230-08,eigen,PC1 0.38; PC2 0.28; PC3 0.18,share of between-group variance per component
+L20261230-08,pc1_vs_null,λ1 0.00810 vs null 95th 0.00833 (p 0.0720),PC2 λ 0.00600 vs null 95th 0.00597 (p 0.0470)
+L20261230-08,p1_no_structure,held,P1 (PT62): eigenvalue 1 not beyond the sampling null's 95th percentile
+L20261230-08,p2_vendor_vs_inside,not held,P2 (PT04): PC1 loadings — went with a different vendor +0.79; could not envision the value +0.25; too risky -0.44; others got involved; momentum lost -0.16; could not get others on board -0.27; no one to delegate execution to -0.17
+L20261230-08,pc2_loadings,went with a different vendor +0.41; could not envision the value -0.37; too risky -0.09; others got involved; momentum lost +0.49; could not get others on board +0.67; no one to delegate execution to +0.04,PC2
+L20261230-08,pc1_ends,low: Manager · IT level; Manager · level; Services · industry · high: Vice president · bus. lev…; Exclusively consumers · s…; Vice president · level,groups at the two ends of PC1
+L20261230-08,pc1_spread_by_dimension,bus. level 0.363 (3); level 0.286 (4); sells to 0.234 (5); industry 0.215 (6); IT level 0.197 (3); country 0.174 (4); function 0.153 (2); revenue 0.140 (4); employees 0.067 (3); contact 0.054 (3); region 0.048 (2),"range of PC1 scores among each dimension's groups (number of groups), descriptive"

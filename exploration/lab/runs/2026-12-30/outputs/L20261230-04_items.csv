@@ -1,0 +1,49 @@
+item,gate,text,K,n,A,ci_lo,ci_hi,modal_option,modal_share,shares,groups_min_A,groups_max_A,combo_id,groups_departing_bh
+Q2,Baseline,Does your firm generally spend more money with strategic providers th…,6,319,0.5423,0.458,0.6391,"Yes, moderately more",0.3041,0.266 | 0.304 | 0.216 | 0.172 | 0.031 | 0.009,0.4,0.7829,DS01:Q2,0
+Q3_1,Access,Phone,4,319,0.4827,0.4167,0.5845,Frequently,0.3918,0.060 | 0.188 | 0.361 | 0.392,0.2846,0.7937,DS01:Q3_1,0
+Q3_2,Access,Voicemail,4,319,0.4894,0.3749,0.5845,Occasionally,0.395,0.125 | 0.301 | 0.395 | 0.179,0.0741,0.7368,DS01:Q3_2,0
+Q3_3,Access,Email,4,319,0.7078,0.6383,0.7677,Frequently,0.5329,0.025 | 0.107 | 0.335 | 0.533,0.5926,0.8167,DS01:Q3_3,0
+Q3_4,Access,LinkedIn,4,319,0.4087,0.3109,0.5219,Never,0.3605,0.361 | 0.326 | 0.254 | 0.060,0.1491,0.7222,DS01:Q3_4,0
+Q3_5,Access,Twitter,4,319,0.7737,0.7187,0.8221,Never,0.5956,0.596 | 0.260 | 0.116 | 0.028,0.2424,0.9143,DS01:Q3_5,0
+Q3_6,Access,Letter/mail,4,319,0.4322,0.2908,0.5457,Occasionally,0.3699,0.110 | 0.288 | 0.370 | 0.232,0.2051,0.7255,DS01:Q3_6,0
+Q4_1,Access,Referral from a colleague in the company,4,319,0.7737,0.7187,0.8196,Occasionally,0.5956,0.013 | 0.110 | 0.596 | 0.282,0.6111,0.8596,DS01:Q4_1,0
+Q4_2,Access,Referral from a colleague outside of the company,4,319,0.7647,0.7078,0.8146,Occasionally,0.5862,0.022 | 0.254 | 0.586 | 0.138,0.5897,0.8986,DS01:Q4_2,0
+Q4_3,Access,Referral from a subordinate,4,319,0.7677,0.7115,0.8146,Occasionally,0.5893,0.028 | 0.185 | 0.589 | 0.197,0.5238,0.8596,DS01:Q4_3,0
+Q4_4,Access,Referral from a superior,4,319,0.6197,0.605,0.6966,Frequently,0.4671,0.006 | 0.066 | 0.461 | 0.467,0.6047,0.7895,DS01:Q4_4,0
+Q5,Access,"In your best estimate, what percentage of the requests to meet with y…",5,319,0.2837,0.2527,0.4938,0%-20%,0.2947,0.295 | 0.235 | 0.295 | 0.135 | 0.041,0.2635,0.7656,DS01:Q5,0
+Q8_1,Agree,Knowledgeable about their company and products,4,319,0.799,0.7491,0.8433,Frequently,0.6238,0.003 | 0.060 | 0.313 | 0.624,0.5385,0.8854,DS01:Q8_1,0
+Q8_2,Agree,Knowledgeable about my industry,4,319,0.6149,0.5683,0.6928,Occasionally,0.4639,0.003 | 0.113 | 0.464 | 0.420,0.5185,0.7963,DS01:Q8_2,0
+Q8_3,Agree,Knowledgeable about my specific business,4,319,0.7292,0.6603,0.7824,Occasionally,0.5517,0.013 | 0.191 | 0.552 | 0.245,0.4638,0.8519,DS01:Q8_3,0
+Q8_4,Agree,Can relate to my role and responsibilities in the organization,4,319,0.7292,0.6603,0.7852,Occasionally,0.5517,0.013 | 0.204 | 0.552 | 0.232,0.6036,0.8986,DS01:Q8_4,0
+Q8_5,Agree,Understands my issues and where they can help,4,319,0.8043,0.7584,0.8456,Occasionally,0.6301,0.003 | 0.144 | 0.630 | 0.223,0.641,0.8788,DS01:Q8_5,0
+Q8_6,Agree,Prepared for the questions that I ask,4,319,0.736,0.6687,0.7908,Occasionally,0.558,0.006 | 0.135 | 0.558 | 0.301,0.5385,0.8235,DS01:Q8_6,0
+Q8_7,Agree,Has relevant examples or case studies to share with me,4,319,0.7491,0.6889,0.8017,Occasionally,0.5705,0.022 | 0.194 | 0.571 | 0.213,0.5217,0.8455,DS01:Q8_7,0
+Q9,Agree,How often would you say that your meetings with sales people are valu…,4,319,0.788,0.736,0.8318,Occasionally,0.6113,0.009 | 0.216 | 0.611 | 0.163,0.6154,0.8611,DS01:Q9,0
+Q10,Agree,"Only thinking about your initial meeting with a vendor sales person,…",4,319,0.8196,0.7737,0.8565,Occasionally,0.6489,0.009 | 0.226 | 0.649 | 0.116,0.6889,0.8571,DS01:Q10,0
+Q12_1,Vision,Much of the material is useless.,4,319,0.7187,0.6429,0.7737,Agree,0.5423,0.050 | 0.332 | 0.542 | 0.075,0.5238,0.8596,DS01:Q12_1,0
+Q12_2,Vision,Vendors give me too much material to sort through.,4,319,0.7677,0.7115,0.8172,Agree,0.5893,0.028 | 0.226 | 0.589 | 0.157,0.5867,0.8276,DS01:Q12_2,0
+Q12_3,Vision,I can easily share the material with others inside my company.,4,319,0.7292,0.6603,0.7824,Agree,0.5517,0.013 | 0.335 | 0.552 | 0.100,0.4615,0.7917,DS01:Q12_3,0
+Q12_4,Vision,The material is more focused on style than substance.,4,319,0.7292,0.6646,0.7824,Agree,0.5517,0.019 | 0.235 | 0.552 | 0.194,0.5104,0.8455,DS01:Q12_4,0
+Q12_5,Vision,The materials provided are relevant and useful to me.,4,319,0.6338,0.5949,0.7078,Agree,0.4765,0.013 | 0.442 | 0.476 | 0.069,0.5556,0.7901,DS01:Q12_5,0
+Q12_6,Vision,The content feels like it's written for people like me.,4,319,0.6197,0.5792,0.6966,Disagree,0.4671,0.031 | 0.467 | 0.429 | 0.072,0.5641,0.7949,DS01:Q12_6,0
+Q12_7,Vision,The information is what I was looking for at that point in time.,4,319,0.6149,0.5845,0.6928,Disagree,0.4639,0.028 | 0.464 | 0.442 | 0.066,0.4848,0.8444,DS01:Q12_7,0
+Q12_8,Vision,I usually scan the information then throw it in the trash.,4,319,0.6197,0.5338,0.6928,Agree,0.4671,0.072 | 0.339 | 0.467 | 0.122,0.5,0.8413,DS01:Q12_8,0
+Q12_9,Vision,"I get most of my information from other sources (analysts, trade rags…",4,319,0.6561,0.5738,0.7259,Agree,0.4922,0.050 | 0.370 | 0.492 | 0.088,0.5333,0.7593,DS01:Q12_9,0
+Q13_1,Vision,"Is structured as a conversation, not a PowerPoint presentation.",3,319,0.6862,0.6089,0.7512,"Important, but not a differentiator",0.6144,0.088 | 0.614 | 0.298,0.4231,0.8958,DS01:Q13_1,0
+Q13_2,Vision,Is well structured and to the point.,3,319,0.8095,0.7547,0.8516,"Important, and a differentiator",0.7241,0.003 | 0.273 | 0.724,0.625,0.9167,DS01:Q13_2,0
+Q13_3,Vision,"Addresses not only their product, but my business problems.",3,319,0.7065,0.6284,0.765,"Important, and a differentiator",0.6301,0.025 | 0.345 | 0.630,0.5357,0.8182,DS01:Q13_3,0
+Q13_4,Vision,Leaves me with new knowledge about my industry or business.,3,319,0.4437,0.4075,0.5618,"Important, but not a differentiator",0.4734,0.072 | 0.473 | 0.455,0.3906,0.6389,DS01:Q13_4,0
+Q13_5,Vision,Teaches me a new way of approaching my problems.,3,319,0.4643,0.415,0.5673,"Important, and a differentiator",0.4828,0.069 | 0.448 | 0.483,0.3846,0.675,DS01:Q13_5,0
+Q13_6,Vision,Provides insights outside the scope of their products and services th…,3,319,0.5274,0.4643,0.6236,"Important, but not a differentiator",0.5141,0.031 | 0.514 | 0.455,0.45,0.7143,DS01:Q13_6,0
+Q13_7,Vision,The information is what I was looking for at that point in time.,3,319,0.4841,0.4575,0.5938,"Important, and a differentiator",0.4922,0.034 | 0.473 | 0.492,0.4231,0.7778,DS01:Q13_7,0
+Q13_8,Vision,Changes my mind or teaches me.,3,319,0.5154,0.4,0.6089,"Important, but not a differentiator",0.5078,0.107 | 0.508 | 0.386,0.3438,0.7059,DS01:Q13_8,0
+Q13_9,Vision,Provides me with a new or better way to approach my problem.,3,319,0.5031,0.4367,0.6039,"Important, but not a differentiator",0.5016,0.053 | 0.502 | 0.445,0.3929,0.6463,DS01:Q13_9,0
+Q14,Vision,"Thinking of a typical meeting with a vendor sales team (or person), h…",5,319,0.6069,0.5116,0.6844,They listen for a key word or two so th…,0.3887,0.207 | 0.389 | 0.257 | 0.103 | 0.044,0.3667,0.75,DS01:Q14,0
+Q16,Vision,How often do you choose a vendor who has worked with you to turn a vi…,4,319,0.7647,0.7113,0.8121,Occasionally,0.5862,0.013 | 0.147 | 0.586 | 0.254,0.6667,0.8833,DS01:Q16,0
+Q17,Vision,Which of the following best describes the process of developing a bus…,5,318,0.7531,0.6901,0.8008,Sometimes challenging,0.5031,0.101 | 0.503 | 0.305 | 0.072 | 0.019,0.6176,0.8529,DS01:Q17,0
+Q18,Case,"Considering the materials that vendors typically provide you with, wh…",5,319,0.4362,0.3832,0.5684,"I can quantify specific impacts, but no…",0.3072,0.100 | 0.304 | 0.307 | 0.238 | 0.050,0.2857,0.72,DS01:Q18,0
+Q19_1,Case,A conceptual model or framework to see how the pieces all fit together,4,319,0.7426,0.681,0.7937,Somewhat important,0.5643,0.332 | 0.564 | 0.091 | 0.013,0.6,0.92,DS01:Q19_1,0
+Q19_2,Case,A process map outlining all the things your people must accomplish,4,319,0.6429,0.5572,0.7151,Somewhat important,0.4828,0.367 | 0.483 | 0.138 | 0.013,0.4333,0.8095,DS01:Q19_2,0
+Q19_3,Case,A set of recommendations for the required skills needed to successful…,4,319,0.7426,0.681,0.7963,Somewhat important,0.5643,0.276 | 0.564 | 0.147 | 0.013,0.4,0.85,DS01:Q19_3,0
+Q19_5,Case,A technical schematic or framework that shows how the pieces all fit…,4,319,0.6383,0.5515,0.7115,Somewhat important,0.4796,0.323 | 0.480 | 0.194 | 0.003,0.4333,0.7333,DS01:Q19_5,0
+Q19_6,Case,"A clear way to make sure the initiative continuously adds value, with…",4,319,0.6244,0.5572,0.7041,Somewhat important,0.4702,0.392 | 0.470 | 0.132 | 0.006,0.5,0.7593,DS01:Q19_6,0

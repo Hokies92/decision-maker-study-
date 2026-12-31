@@ -1,0 +1,13 @@
+output_id,metric,value,note
+L20261230-03,all319,opt1 0.099; opt2 0.303; opt3 0.307; opt4 0.240; opt5 0.051,Q18 composition (Other and DK left out); carries +0.700; travels -0.466
+L20261230-03,cells,39,39 groups; Aitchison distance against the multinomial null
+L20261230-03,distance_p05,3,expected by chance about 2.0
+L20261230-03,distance_bh,0,none
+L20261230-03,p1_exclusively_businesses,direction only (within sampling),P1 (fixed 2026-12-29): exclusively businesses carries +0.53 against all 319 +0.70 (null 95% -0.16 to +1.75; p 0.7012; n 43)
+L20261230-03,p2_alike,held,P2 (PT62): no group departs beyond BH
+L20261230-03,sellsto_trend,"z +0.25, p 0.8054","Cochran–Armitage, share choosing options 1–3 along exclusively consumers → exclusively businesses: Exclusively consumers 0.59; Mostly consumers, but s… 0.69; Consumers and businesse… 0.79; Mostly businesses 0.67; Exclusively businesses 0.67; departure from trend p 0.099; expected >= 5: True"
+L20261230-03,carries_up,C-level · level +1.79; Consumers and businesses… +1.53,groups for whom vendor material carries the case more than for all 319 (balance p < 0.05)
+L20261230-03,carries_down,Public Sector · industry -0.51,groups for whom it carries it less
+L20261230-03,travels_up,C-level · IT level +0.77; C-level · level +0.56; Germany · country +0.15,material quantifies impact across environments more often than needing significant customisation
+L20261230-03,travels_down,Manager · IT level -1.38; United Kingdom · country -1.30; Director · IT level -1.10,fewer
+L20261230-03,range,carries -0.51 to +1.79,across 39 groups (all 319 +0.70)

@@ -1,0 +1,41 @@
+question,item,text,n,topbox_cut,share_topbox,rank_topbox,top2_cut,share_top2,rank_top2,rank_shift,combo_id
+Q3,Q3_1,Phone,319,Frequently,0.3918,2.0,Frequently or occasionally,0.7523,2.0,0.0,DS03:Q3_1
+Q3,Q3_2,Voicemail,319,Frequently,0.1787,4.0,Frequently or occasionally,0.5737,4.0,0.0,DS03:Q3_2
+Q3,Q3_3,Email,319,Frequently,0.5329,1.0,Frequently or occasionally,0.8683,1.0,0.0,DS03:Q3_3
+Q3,Q3_4,LinkedIn,319,Frequently,0.0596,5.0,Frequently or occasionally,0.3135,5.0,0.0,DS03:Q3_4
+Q3,Q3_5,Twitter,319,Frequently,0.0282,6.0,Frequently or occasionally,0.1442,6.0,0.0,DS03:Q3_5
+Q3,Q3_6,Letter/mail,319,Frequently,0.232,3.0,Frequently or occasionally,0.6019,3.0,0.0,DS03:Q3_6
+Q4,Q4_1,Referral from a colleague in the company,319,Frequently,0.2821,2.0,Frequently or occasionally,0.8777,2.0,0.0,DS03:Q4_1
+Q4,Q4_2,Referral from a colleague outside of the company,319,Frequently,0.1379,4.0,Frequently or occasionally,0.7241,4.0,0.0,DS03:Q4_2
+Q4,Q4_3,Referral from a subordinate,319,Frequently,0.1975,3.0,Frequently or occasionally,0.7868,3.0,0.0,DS03:Q4_3
+Q4,Q4_4,Referral from a superior,319,Frequently,0.4671,1.0,Frequently or occasionally,0.9279,1.0,0.0,DS03:Q4_4
+Q8,Q8_1,Knowledgeable about their company and products,319,Frequently,0.6238,1.0,Frequently or occasionally,0.9373,1.0,0.0,DS03:Q8_1
+Q8,Q8_2,Knowledgeable about my industry,319,Frequently,0.4201,2.0,Frequently or occasionally,0.884,2.0,0.0,DS03:Q8_2
+Q8,Q8_3,Knowledgeable about my specific business,319,Frequently,0.2445,4.0,Frequently or occasionally,0.7962,5.0,1.0,DS03:Q8_3
+Q8,Q8_4,Can relate to my role and responsibilities in the organization,319,Frequently,0.232,5.0,Frequently or occasionally,0.7837,7.0,2.0,DS03:Q8_4
+Q8,Q8_5,Understands my issues and where they can help,319,Frequently,0.2226,6.0,Frequently or occasionally,0.8527,4.0,-2.0,DS03:Q8_5
+Q8,Q8_6,Prepared for the questions that I ask,319,Frequently,0.3009,3.0,Frequently or occasionally,0.8589,3.0,0.0,DS03:Q8_6
+Q8,Q8_7,Has relevant examples or case studies to share with me,319,Frequently,0.2132,7.0,Frequently or occasionally,0.7837,6.0,-1.0,DS03:Q8_7
+Q12,Q12_1,Much of the material is useless.,319,Strongly agree,0.0752,6.0,Agree or strongly agree,0.6175,4.0,-2.0,DS03:Q12_1
+Q12,Q12_2,Vendors give me too much material to sort through.,319,Strongly agree,0.1567,2.0,Agree or strongly agree,0.746,2.0,0.0,DS03:Q12_2
+Q12,Q12_3,I can easily share the material with others inside my company.,319,Strongly agree,0.1003,4.0,Agree or strongly agree,0.652,3.0,-1.0,DS03:Q12_3
+Q12,Q12_4,The material is more focused on style than substance.,319,Strongly agree,0.1944,1.0,Agree or strongly agree,0.7461,1.0,0.0,DS03:Q12_4
+Q12,Q12_5,The materials provided are relevant and useful to me.,319,Strongly agree,0.069,8.0,Agree or strongly agree,0.5455,7.0,-1.0,DS03:Q12_5
+Q12,Q12_6,The content feels like it's written for people like me.,319,Strongly agree,0.0721,7.0,Agree or strongly agree,0.5016,9.0,2.0,DS03:Q12_6
+Q12,Q12_7,The information is what I was looking for at that point in time.,319,Strongly agree,0.0658,9.0,Agree or strongly agree,0.5078,8.0,-1.0,DS03:Q12_7
+Q12,Q12_8,I usually scan the information then throw it in the trash.,319,Strongly agree,0.1223,3.0,Agree or strongly agree,0.5894,5.0,2.0,DS03:Q12_8
+Q12,Q12_9,"I get most of my information from other sources (analysts, trade rags, etc.,) s…",319,Strongly agree,0.0878,5.0,Agree or strongly agree,0.58,6.0,1.0,DS03:Q12_9
+Q13,Q13_1,"Is structured as a conversation, not a PowerPoint presentation.",319,"Important, and a differentiator",0.2978,9.0,Important (either),0.9122,8.0,-1.0,DS03:Q13_1
+Q13,Q13_2,Is well structured and to the point.,319,"Important, and a differentiator",0.7241,1.0,Important (either),0.9968,1.0,0.0,DS03:Q13_2
+Q13,Q13_3,"Addresses not only their product, but my business problems.",319,"Important, and a differentiator",0.6301,2.0,Important (either),0.9749,2.0,0.0,DS03:Q13_3
+Q13,Q13_4,Leaves me with new knowledge about my industry or business.,319,"Important, and a differentiator",0.4545,5.5,Important (either),0.9279,7.0,1.5,DS03:Q13_4
+Q13,Q13_5,Teaches me a new way of approaching my problems.,319,"Important, and a differentiator",0.4828,4.0,Important (either),0.9311,6.0,2.0,DS03:Q13_5
+Q13,Q13_6,Provides insights outside the scope of their products and services that help me…,319,"Important, and a differentiator",0.4545,5.5,Important (either),0.9686,3.0,-2.5,DS03:Q13_6
+Q13,Q13_7,The information is what I was looking for at that point in time.,319,"Important, and a differentiator",0.4922,3.0,Important (either),0.9656,4.0,1.0,DS03:Q13_7
+Q13,Q13_8,Changes my mind or teaches me.,319,"Important, and a differentiator",0.3856,8.0,Important (either),0.8934,9.0,1.0,DS03:Q13_8
+Q13,Q13_9,Provides me with a new or better way to approach my problem.,319,"Important, and a differentiator",0.4451,7.0,Important (either),0.9467,5.0,-2.0,DS03:Q13_9
+Q19,Q19_1,A conceptual model or framework to see how the pieces all fit together,319,Very important,0.3323,3.0,Very or somewhat important,0.8966,1.0,-2.0,DS03:Q19_1
+Q19,Q19_2,A process map outlining all the things your people must accomplish,319,Very important,0.3668,2.0,Very or somewhat important,0.8496,3.0,1.0,DS03:Q19_2
+Q19,Q19_3,A set of recommendations for the required skills needed to successfully execute…,319,Very important,0.2759,5.0,Very or somewhat important,0.8402,4.0,-1.0,DS03:Q19_3
+Q19,Q19_5,A technical schematic or framework that shows how the pieces all fit together,319,Very important,0.3229,4.0,Very or somewhat important,0.8025,5.0,1.0,DS03:Q19_5
+Q19,Q19_6,"A clear way to make sure the initiative continuously adds value, with reporting…",319,Very important,0.3918,1.0,Very or somewhat important,0.862,2.0,1.0,DS03:Q19_6

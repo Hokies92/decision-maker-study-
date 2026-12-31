@@ -1,0 +1,11 @@
+output_id,metric,value,note
+L20261230-01,readings,12,"12 Baseline readings (Q1_1 … Q1_10 chosen; Q2 at two cuts) × 6 industries n >= 25 (media 14 shown raw, not compared)"
+L20261230-01,tau_positive,4,"Q1_1 chosen τ 0.045; Q1_8 chosen τ 0.051; Q1_10 chosen τ 0.010; Q2 Yes, more (any) τ 0.088"
+L20261230-01,share_tau_positive,0.3333,share of readings with spread beyond sampling (2026-12-28 room: 16 of 42 = 0.381; 2026-12-29 door: 9 of 22 = 0.409)
+L20261230-01,p1_public_sector,held,P1 (fixed 2026-12-29): public sector pooled below the mean in 3 of 4 readings with tau > 0
+L20261230-01,public_sector_raw,above 5 of 12; median raw minus mean -0.010,"public sector (n 26), raw shares against the pooled mean, all 12 readings"
+L20261230-01,heterogeneity,p < 0.05: 1; beyond BH: 0,"Q2 Yes, more (any) Q 16.3 (p 0.0059, BH 0.0712)"
+L20261230-01,ranges,raw median 0.168,median over 12 of the spread between the highest and lowest industry (raw)
+L20261230-01,industries,Retail and Wholesale Trade: raw above 7/12 (median +0.009); pooled above 4 / below 0; Services: raw above 8/12 (median +0.007); pooled above 2 / below 2; Finance and Insurance: raw above 7/12 (median +0.005); pooled above 2 / below 2; Manufacturing and HighTech: raw above 6/12 (median -0.002); pooled above 2 / below 2; Public Sector: raw above 5/12 (median -0.010); pooled above 1 / below 3; Utilities and Telecommunications: raw above 2/12 (median -0.029); pooled above 1 / below 3,raw share above the pooled mean (of 12) and median raw minus mean; pooled above / below where tau > 0
+L20261230-01,public_where_spread,"Q1_1 chosen: public 0.19 raw → 0.24 pooled vs mean 0.25; Q1_8 chosen: public 0.15 raw → 0.23 pooled vs mean 0.26; Q1_10 chosen: public 0.19 raw → 0.15 pooled vs mean 0.14; Q2 Yes, more (any): public 0.50 raw → 0.63 pooled vs mean 0.79",the readings that decide P1
+L20261230-01,small_group,"Media, Entertainment, and Leisure",shown raw only (R05)
