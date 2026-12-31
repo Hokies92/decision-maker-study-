@@ -1,0 +1,11 @@
+output_id,metric,value,note
+L20261230-02,respondents,119,"respondents with a codable Q21, a codable best (Q22 or Q24) and a codable worst (Q23 or Q25)"
+L20261230-02,margins,"Knows my business: said 0.37, credited 0.36, found 0.23; Solves my problem: said 0.19, credited 0.20, found 0.03; Price and value for money: said 0.11, credited 0.13, found 0.10; Responsive: said 0.10, credited 0.20, found 0.14; Puts my needs before their sale: said 0.11, credited 0.06, found 0.33",share of the same people naming each behaviour in each frame
+L20261230-02,types,none,"configurations more frequent than independence, beyond BH across 40"
+L20261230-02,antitypes,none,"configurations rarer than independence, beyond BH"
+L20261230-02,uncorrected,Price and value for money 110 type 5 vs 1.5 (p 0.0333),p < 0.05 before correction only
+L20261230-02,top_codes,Knows my business (111 respondents); Solves my problem (65 respondents); Price and value for money (61 respondents); Responsive (60 respondents); Puts my needs before their sale (58 respondents),the five behaviours named by the most respondents in any codable Q21–Q25 answer (rule fixed before results)
+L20261230-02,p1_knows_business_all_three,direction only,"P1 (PT111 rotated): knows my business 111 observed 6 vs expected 3.6 (p 0.1539, BH 0.7859)"
+L20261230-02,p2_no_coherent_type,held,"P2 (PT111): 'said and credited, not found' (110) a type in 0 of 5 — Knows my business 15 vs 12.3; Solves my problem 8 vs 4.5; Price and value for money 5 vs 1.5; Responsive 1 vs 2.1; Puts my needs before their sale 1 vs 0.5"
+L20261230-02,coherent_110,Knows my business 15 vs 12.3 (n.s.); Solves my problem 8 vs 4.5 (n.s.); Price and value for money 5 vs 1.5 (type (uncorrected)); Responsive 1 vs 2.1 (n.s.); Puts my needs before their sale 1 vs 0.5 (n.s.),"said and credited, not found in the worst — the win/loss interview's coherent case"
+L20261230-02,all_three_111,Knows my business 6 vs 3.6 (n.s.); Solves my problem 0 vs 0.1 (n.s.); Price and value for money 0 vs 0.2 (n.s.); Responsive 2 vs 0.3 (n.s.); Puts my needs before their sale 1 vs 0.3 (n.s.),named in all three answers
