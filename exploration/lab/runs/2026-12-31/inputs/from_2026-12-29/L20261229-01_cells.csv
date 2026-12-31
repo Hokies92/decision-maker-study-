@@ -1,0 +1,155 @@
+item,cut,cohort,industry,n,x_reconstructed,raw_share,shrinkage_B,pooled_share,pooled_mean,compared,raw_minus_mean,above_mean,below_mean
+Q3_1,Frequently,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance,60,19,0.3167,1.0,0.3836,0.3836,True,-0.0669,False,False
+Q3_1,Frequently,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech,97,39,0.4021,1.0,0.3836,0.3836,True,0.0185,False,False
+Q3_1,Frequently,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector,26,10,0.3846,1.0,0.3836,0.3836,True,0.001,False,False
+Q3_1,Frequently,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade,33,15,0.4545,1.0,0.3836,0.3836,True,0.0709,False,False
+Q3_1,Frequently,C-INDUSTRY7-SERVICES,Services,60,25,0.4167,1.0,0.3836,0.3836,True,0.0331,False,False
+Q3_1,Frequently,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications,29,9,0.3103,1.0,0.3836,0.3836,True,-0.0733,False,False
+Q3_1,Frequently,C-INDUSTRY7-MEDIA-ENTERTAINMENT-AND-LEIS,"Media, Entertainment, and Leisure",14,8,0.5714,,,0.3836,False,0.1878,False,False
+Q3_1,Frequently or occasionally,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance,60,40,0.6667,1.0,0.7475,0.7475,True,-0.0808,False,False
+Q3_1,Frequently or occasionally,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech,97,78,0.8041,1.0,0.7475,0.7475,True,0.0566,False,False
+Q3_1,Frequently or occasionally,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector,26,18,0.6923,1.0,0.7475,0.7475,True,-0.0552,False,False
+Q3_1,Frequently or occasionally,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade,33,24,0.7273,1.0,0.7475,0.7475,True,-0.0202,False,False
+Q3_1,Frequently or occasionally,C-INDUSTRY7-SERVICES,Services,60,47,0.7833,1.0,0.7475,0.7475,True,0.0358,False,False
+Q3_1,Frequently or occasionally,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications,29,21,0.7241,1.0,0.7475,0.7475,True,-0.0234,False,False
+Q3_1,Frequently or occasionally,C-INDUSTRY7-MEDIA-ENTERTAINMENT-AND-LEIS,"Media, Entertainment, and Leisure",14,12,0.8571,,,0.7475,False,0.1096,False,False
+Q3_2,Frequently,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance,60,7,0.1167,0.6724,0.1529,0.1705,True,-0.0538,False,True
+Q3_2,Frequently,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech,97,17,0.1753,0.5594,0.1726,0.1705,True,0.0048,True,False
+Q3_2,Frequently,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector,26,2,0.0769,0.8257,0.1542,0.1705,True,-0.0936,False,True
+Q3_2,Frequently,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade,33,6,0.1818,0.7887,0.1729,0.1705,True,0.0113,True,False
+Q3_2,Frequently,C-INDUSTRY7-SERVICES,Services,60,11,0.1833,0.6724,0.1747,0.1705,True,0.0128,True,False
+Q3_2,Frequently,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications,29,9,0.3103,0.8094,0.1971,0.1705,True,0.1398,True,False
+Q3_2,Frequently,C-INDUSTRY7-MEDIA-ENTERTAINMENT-AND-LEIS,"Media, Entertainment, and Leisure",14,5,0.3571,,,0.1705,False,0.1866,False,False
+Q3_2,Frequently or occasionally,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance,60,33,0.55,1.0,0.5607,0.5607,True,-0.0107,False,False
+Q3_2,Frequently or occasionally,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech,97,56,0.5773,1.0,0.5607,0.5607,True,0.0166,False,False
+Q3_2,Frequently or occasionally,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector,26,12,0.4615,1.0,0.5607,0.5607,True,-0.0992,False,False
+Q3_2,Frequently or occasionally,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade,33,18,0.5455,1.0,0.5607,0.5607,True,-0.0152,False,False
+Q3_2,Frequently or occasionally,C-INDUSTRY7-SERVICES,Services,60,36,0.6,1.0,0.5607,0.5607,True,0.0393,False,False
+Q3_2,Frequently or occasionally,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications,29,16,0.5517,1.0,0.5607,0.5607,True,-0.009,False,False
+Q3_2,Frequently or occasionally,C-INDUSTRY7-MEDIA-ENTERTAINMENT-AND-LEIS,"Media, Entertainment, and Leisure",14,12,0.8571,,,0.5607,False,0.2964,False,False
+Q3_3,Frequently,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance,60,24,0.4,0.7122,0.4934,0.5311,True,-0.1311,False,True
+Q3_3,Frequently,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech,97,54,0.5567,0.6049,0.5412,0.5311,True,0.0256,True,False
+Q3_3,Frequently,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector,26,16,0.6154,0.851,0.5437,0.5311,True,0.0843,True,False
+Q3_3,Frequently,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade,33,21,0.6364,0.8182,0.5503,0.5311,True,0.1053,True,False
+Q3_3,Frequently,C-INDUSTRY7-SERVICES,Services,60,32,0.5333,0.7122,0.5318,0.5311,True,0.0022,True,False
+Q3_3,Frequently,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications,29,15,0.5172,0.8366,0.5289,0.5311,True,-0.0139,False,True
+Q3_3,Frequently,C-INDUSTRY7-MEDIA-ENTERTAINMENT-AND-LEIS,"Media, Entertainment, and Leisure",14,8,0.5714,,,0.5311,False,0.0403,False,False
+Q3_3,Frequently or occasionally,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance,60,51,0.85,1.0,0.8721,0.8721,True,-0.0221,False,False
+Q3_3,Frequently or occasionally,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech,97,84,0.866,1.0,0.8721,0.8721,True,-0.0061,False,False
+Q3_3,Frequently or occasionally,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector,26,22,0.8462,1.0,0.8721,0.8721,True,-0.0259,False,False
+Q3_3,Frequently or occasionally,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade,33,31,0.9394,1.0,0.8721,0.8721,True,0.0673,False,False
+Q3_3,Frequently or occasionally,C-INDUSTRY7-SERVICES,Services,60,51,0.85,1.0,0.8721,0.8721,True,-0.0221,False,False
+Q3_3,Frequently or occasionally,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications,29,27,0.931,1.0,0.8721,0.8721,True,0.0589,False,False
+Q3_3,Frequently or occasionally,C-INDUSTRY7-MEDIA-ENTERTAINMENT-AND-LEIS,"Media, Entertainment, and Leisure",14,11,0.7857,,,0.8721,False,-0.0864,False,False
+Q3_4,Frequently,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance,60,2,0.0333,0.2575,0.0399,0.059,True,-0.0257,False,True
+Q3_4,Frequently,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech,97,3,0.0309,0.1766,0.0359,0.059,True,-0.0281,False,True
+Q3_4,Frequently,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector,26,1,0.0385,0.4446,0.0476,0.059,True,-0.0205,False,True
+Q3_4,Frequently,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade,33,2,0.0606,0.3867,0.06,0.059,True,0.0016,True,False
+Q3_4,Frequently,C-INDUSTRY7-SERVICES,Services,60,10,0.1667,0.2575,0.1389,0.059,True,0.1077,True,False
+Q3_4,Frequently,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications,29,0,0.0,0.4178,0.0247,0.059,True,-0.059,False,True
+Q3_4,Frequently,C-INDUSTRY7-MEDIA-ENTERTAINMENT-AND-LEIS,"Media, Entertainment, and Leisure",14,1,0.0714,,,0.059,False,0.0124,False,False
+Q3_4,Frequently or occasionally,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance,60,20,0.3333,0.281,0.3253,0.3049,True,0.0284,True,False
+Q3_4,Frequently or occasionally,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech,97,23,0.2371,0.1947,0.2503,0.3049,True,-0.0678,False,True
+Q3_4,Frequently or occasionally,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector,26,8,0.3077,0.4742,0.3064,0.3049,True,0.0028,True,False
+Q3_4,Frequently or occasionally,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade,33,9,0.2727,0.4154,0.2861,0.3049,True,-0.0322,False,True
+Q3_4,Frequently or occasionally,C-INDUSTRY7-SERVICES,Services,60,29,0.4833,0.281,0.4332,0.3049,True,0.1784,True,False
+Q3_4,Frequently or occasionally,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications,29,4,0.1379,0.447,0.2126,0.3049,True,-0.167,False,True
+Q3_4,Frequently or occasionally,C-INDUSTRY7-MEDIA-ENTERTAINMENT-AND-LEIS,"Media, Entertainment, and Leisure",14,7,0.5,,,0.3049,False,0.1951,False,False
+Q3_5,Frequently,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance,60,1,0.0167,0.4253,0.0221,0.0295,True,-0.0128,False,True
+Q3_5,Frequently,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech,97,1,0.0103,0.314,0.0163,0.0295,True,-0.0192,False,True
+Q3_5,Frequently,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector,26,0,0.0,0.6307,0.0186,0.0295,True,-0.0295,False,True
+Q3_5,Frequently,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade,33,2,0.0606,0.5736,0.0428,0.0295,True,0.0311,True,False
+Q3_5,Frequently,C-INDUSTRY7-SERVICES,Services,60,5,0.0833,0.4253,0.0604,0.0295,True,0.0538,True,False
+Q3_5,Frequently,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications,29,0,0.0,0.6049,0.0178,0.0295,True,-0.0295,False,True
+Q3_5,Frequently,C-INDUSTRY7-MEDIA-ENTERTAINMENT-AND-LEIS,"Media, Entertainment, and Leisure",14,0,0.0,,,0.0295,False,-0.0295,False,False
+Q3_5,Frequently or occasionally,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance,60,7,0.1167,0.3475,0.1217,0.1311,True,-0.0144,False,True
+Q3_5,Frequently or occasionally,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech,97,10,0.1031,0.2478,0.11,0.1311,True,-0.028,False,True
+Q3_5,Frequently or occasionally,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector,26,2,0.0769,0.5513,0.1068,0.1311,True,-0.0542,False,True
+Q3_5,Frequently or occasionally,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade,33,3,0.0909,0.4919,0.1107,0.1311,True,-0.0402,False,True
+Q3_5,Frequently or occasionally,C-INDUSTRY7-SERVICES,Services,60,16,0.2667,0.3475,0.2196,0.1311,True,0.1356,True,False
+Q3_5,Frequently or occasionally,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications,29,2,0.069,0.5242,0.1016,0.1311,True,-0.0621,False,True
+Q3_5,Frequently or occasionally,C-INDUSTRY7-MEDIA-ENTERTAINMENT-AND-LEIS,"Media, Entertainment, and Leisure",14,6,0.4286,,,0.1311,False,0.2975,False,False
+Q3_6,Frequently,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance,60,13,0.2167,1.0,0.2295,0.2295,True,-0.0128,False,False
+Q3_6,Frequently,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech,97,23,0.2371,1.0,0.2295,0.2295,True,0.0076,False,False
+Q3_6,Frequently,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector,26,3,0.1154,1.0,0.2295,0.2295,True,-0.1141,False,False
+Q3_6,Frequently,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade,33,9,0.2727,1.0,0.2295,0.2295,True,0.0432,False,False
+Q3_6,Frequently,C-INDUSTRY7-SERVICES,Services,60,15,0.25,1.0,0.2295,0.2295,True,0.0205,False,False
+Q3_6,Frequently,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications,29,7,0.2414,1.0,0.2295,0.2295,True,0.0119,False,False
+Q3_6,Frequently,C-INDUSTRY7-MEDIA-ENTERTAINMENT-AND-LEIS,"Media, Entertainment, and Leisure",14,4,0.2857,,,0.2295,False,0.0562,False,False
+Q3_6,Frequently or occasionally,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance,60,36,0.6,1.0,0.6,0.6,True,0.0,False,False
+Q3_6,Frequently or occasionally,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech,97,56,0.5773,1.0,0.6,0.6,True,-0.0227,False,False
+Q3_6,Frequently or occasionally,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector,26,15,0.5769,1.0,0.6,0.6,True,-0.0231,False,False
+Q3_6,Frequently or occasionally,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade,33,21,0.6364,1.0,0.6,0.6,True,0.0364,False,False
+Q3_6,Frequently or occasionally,C-INDUSTRY7-SERVICES,Services,60,39,0.65,1.0,0.6,0.6,True,0.05,False,False
+Q3_6,Frequently or occasionally,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications,29,16,0.5517,1.0,0.6,0.6,True,-0.0483,False,False
+Q3_6,Frequently or occasionally,C-INDUSTRY7-MEDIA-ENTERTAINMENT-AND-LEIS,"Media, Entertainment, and Leisure",14,9,0.6429,,,0.6,False,0.0429,False,False
+Q4_1,Frequently,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance,60,20,0.3333,1.0,0.2852,0.2852,True,0.0481,False,False
+Q4_1,Frequently,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech,97,26,0.268,1.0,0.2852,0.2852,True,-0.0172,False,False
+Q4_1,Frequently,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector,26,10,0.3846,1.0,0.2852,0.2852,True,0.0994,False,False
+Q4_1,Frequently,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade,33,11,0.3333,1.0,0.2852,0.2852,True,0.0481,False,False
+Q4_1,Frequently,C-INDUSTRY7-SERVICES,Services,60,14,0.2333,1.0,0.2852,0.2852,True,-0.0519,False,False
+Q4_1,Frequently,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications,29,6,0.2069,1.0,0.2852,0.2852,True,-0.0783,False,False
+Q4_1,Frequently,C-INDUSTRY7-MEDIA-ENTERTAINMENT-AND-LEIS,"Media, Entertainment, and Leisure",14,3,0.2143,,,0.2852,False,-0.0709,False,False
+Q4_1,Frequently or occasionally,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance,60,50,0.8333,0.9322,0.8695,0.8721,True,-0.0388,False,True
+Q4_1,Frequently or occasionally,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech,97,87,0.8969,0.8948,0.8747,0.8721,True,0.0248,True,False
+Q4_1,Frequently or occasionally,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector,26,25,0.9615,0.9695,0.8749,0.8721,True,0.0894,True,False
+Q4_1,Frequently or occasionally,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade,33,30,0.9091,0.9616,0.8736,0.8721,True,0.037,True,False
+Q4_1,Frequently or occasionally,C-INDUSTRY7-SERVICES,Services,60,49,0.8167,0.9322,0.8684,0.8721,True,-0.0554,False,True
+Q4_1,Frequently or occasionally,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications,29,25,0.8621,0.9661,0.8718,0.8721,True,-0.01,False,True
+Q4_1,Frequently or occasionally,C-INDUSTRY7-MEDIA-ENTERTAINMENT-AND-LEIS,"Media, Entertainment, and Leisure",14,14,1.0,,,0.8721,False,0.1279,False,False
+Q4_2,Frequently,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance,60,7,0.1167,1.0,0.1377,0.1377,True,-0.021,False,False
+Q4_2,Frequently,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech,97,14,0.1443,1.0,0.1377,0.1377,True,0.0066,False,False
+Q4_2,Frequently,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector,26,4,0.1538,1.0,0.1377,0.1377,True,0.0161,False,False
+Q4_2,Frequently,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade,33,8,0.2424,1.0,0.1377,0.1377,True,0.1047,False,False
+Q4_2,Frequently,C-INDUSTRY7-SERVICES,Services,60,5,0.0833,1.0,0.1377,0.1377,True,-0.0544,False,False
+Q4_2,Frequently,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications,29,4,0.1379,1.0,0.1377,0.1377,True,0.0002,False,False
+Q4_2,Frequently,C-INDUSTRY7-MEDIA-ENTERTAINMENT-AND-LEIS,"Media, Entertainment, and Leisure",14,2,0.1429,,,0.1377,False,0.0052,False,False
+Q4_2,Frequently or occasionally,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance,60,48,0.8,0.394,0.7664,0.7148,True,0.0852,True,False
+Q4_2,Frequently or occasionally,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech,97,62,0.6392,0.2868,0.6609,0.7148,True,-0.0756,False,True
+Q4_2,Frequently or occasionally,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector,26,22,0.8462,0.6,0.7673,0.7148,True,0.1314,True,False
+Q4_2,Frequently or occasionally,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade,33,27,0.8182,0.5417,0.7622,0.7148,True,0.1034,True,False
+Q4_2,Frequently or occasionally,C-INDUSTRY7-SERVICES,Services,60,42,0.7,0.394,0.7058,0.7148,True,-0.0148,False,True
+Q4_2,Frequently or occasionally,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications,29,17,0.5862,0.5736,0.6599,0.7148,True,-0.1286,False,True
+Q4_2,Frequently or occasionally,C-INDUSTRY7-MEDIA-ENTERTAINMENT-AND-LEIS,"Media, Entertainment, and Leisure",14,13,0.9286,,,0.7148,False,0.2138,False,False
+Q4_3,Frequently,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance,60,7,0.1167,1.0,0.1902,0.1902,True,-0.0735,False,False
+Q4_3,Frequently,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech,97,22,0.2268,1.0,0.1902,0.1902,True,0.0366,False,False
+Q4_3,Frequently,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector,26,6,0.2308,1.0,0.1902,0.1902,True,0.0406,False,False
+Q4_3,Frequently,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade,33,6,0.1818,1.0,0.1902,0.1902,True,-0.0084,False,False
+Q4_3,Frequently,C-INDUSTRY7-SERVICES,Services,60,11,0.1833,1.0,0.1902,0.1902,True,-0.0069,False,False
+Q4_3,Frequently,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications,29,6,0.2069,1.0,0.1902,0.1902,True,0.0167,False,False
+Q4_3,Frequently,C-INDUSTRY7-MEDIA-ENTERTAINMENT-AND-LEIS,"Media, Entertainment, and Leisure",14,5,0.3571,,,0.1902,False,0.1669,False,False
+Q4_3,Frequently or occasionally,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance,60,46,0.7667,1.0,0.7803,0.7803,True,-0.0136,False,False
+Q4_3,Frequently or occasionally,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech,97,74,0.7629,1.0,0.7803,0.7803,True,-0.0174,False,False
+Q4_3,Frequently or occasionally,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector,26,22,0.8462,1.0,0.7803,0.7803,True,0.0659,False,False
+Q4_3,Frequently or occasionally,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade,33,26,0.7879,1.0,0.7803,0.7803,True,0.0076,False,False
+Q4_3,Frequently or occasionally,C-INDUSTRY7-SERVICES,Services,60,48,0.8,1.0,0.7803,0.7803,True,0.0197,False,False
+Q4_3,Frequently or occasionally,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications,29,22,0.7586,1.0,0.7803,0.7803,True,-0.0217,False,False
+Q4_3,Frequently or occasionally,C-INDUSTRY7-MEDIA-ENTERTAINMENT-AND-LEIS,"Media, Entertainment, and Leisure",14,13,0.9286,,,0.7803,False,0.1483,False,False
+Q4_4,Frequently,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance,60,34,0.5667,1.0,0.4721,0.4721,True,0.0946,False,False
+Q4_4,Frequently,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech,97,43,0.4433,1.0,0.4721,0.4721,True,-0.0288,False,False
+Q4_4,Frequently,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector,26,12,0.4615,1.0,0.4721,0.4721,True,-0.0106,False,False
+Q4_4,Frequently,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade,33,16,0.4848,1.0,0.4721,0.4721,True,0.0127,False,False
+Q4_4,Frequently,C-INDUSTRY7-SERVICES,Services,60,25,0.4167,1.0,0.4721,0.4721,True,-0.0554,False,False
+Q4_4,Frequently,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications,29,14,0.4828,1.0,0.4721,0.4721,True,0.0107,False,False
+Q4_4,Frequently,C-INDUSTRY7-MEDIA-ENTERTAINMENT-AND-LEIS,"Media, Entertainment, and Leisure",14,5,0.3571,,,0.4721,False,-0.115,False,False
+Q4_4,Frequently or occasionally,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance,60,55,0.9167,1.0,0.9279,0.9279,True,-0.0112,False,False
+Q4_4,Frequently or occasionally,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech,97,88,0.9072,1.0,0.9279,0.9279,True,-0.0207,False,False
+Q4_4,Frequently or occasionally,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector,26,25,0.9615,1.0,0.9279,0.9279,True,0.0336,False,False
+Q4_4,Frequently or occasionally,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade,33,33,1.0,1.0,0.9279,0.9279,True,0.0721,False,False
+Q4_4,Frequently or occasionally,C-INDUSTRY7-SERVICES,Services,60,56,0.9333,1.0,0.9279,0.9279,True,0.0054,False,False
+Q4_4,Frequently or occasionally,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications,29,26,0.8966,1.0,0.9279,0.9279,True,-0.0313,False,False
+Q4_4,Frequently or occasionally,C-INDUSTRY7-MEDIA-ENTERTAINMENT-AND-LEIS,"Media, Entertainment, and Leisure",14,13,0.9286,,,0.9279,False,0.0007,False,False
+Q5,0%–20% screened out,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance,60,21,0.35,1.0,0.3016,0.3016,True,0.0484,False,False
+Q5,0%–20% screened out,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech,97,30,0.3093,1.0,0.3016,0.3016,True,0.0077,False,False
+Q5,0%–20% screened out,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector,26,7,0.2692,1.0,0.3016,0.3016,True,-0.0324,False,False
+Q5,0%–20% screened out,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade,33,11,0.3333,1.0,0.3016,0.3016,True,0.0317,False,False
+Q5,0%–20% screened out,C-INDUSTRY7-SERVICES,Services,60,14,0.2333,1.0,0.3016,0.3016,True,-0.0683,False,False
+Q5,0%–20% screened out,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications,29,9,0.3103,1.0,0.3016,0.3016,True,0.0087,False,False
+Q5,0%–20% screened out,C-INDUSTRY7-MEDIA-ENTERTAINMENT-AND-LEIS,"Media, Entertainment, and Leisure",14,2,0.1429,,,0.3016,False,-0.1587,False,False
+Q5,40% or fewer screened out,C-INDUSTRY7-FINANCE-AND-INSURANCE,Finance and Insurance,60,32,0.5333,0.4775,0.5339,0.5344,True,-0.0011,False,True
+Q5,40% or fewer screened out,C-INDUSTRY7-MANUFACTURING-AND-HIGHTECH,Manufacturing and HighTech,97,53,0.5464,0.3612,0.5421,0.5344,True,0.012,True,False
+Q5,40% or fewer screened out,C-INDUSTRY7-PUBLIC-SECTOR,Public Sector,26,13,0.5,0.6784,0.5234,0.5344,True,-0.0344,False,True
+Q5,40% or fewer screened out,C-INDUSTRY7-RETAIL-AND-WHOLESALE-TRADE,Retail and Wholesale Trade,33,20,0.6061,0.6243,0.5613,0.5344,True,0.0717,True,False
+Q5,40% or fewer screened out,C-INDUSTRY7-SERVICES,Services,60,24,0.4,0.4775,0.4642,0.5344,True,-0.1344,False,True
+Q5,40% or fewer screened out,C-INDUSTRY7-UTILITIES-AND-TELECOMMUNICAT,Utilities and Telecommunications,29,21,0.7241,0.6541,0.6,0.5344,True,0.1897,True,False
+Q5,40% or fewer screened out,C-INDUSTRY7-MEDIA-ENTERTAINMENT-AND-LEIS,"Media, Entertainment, and Leisure",14,6,0.4286,,,0.5344,False,-0.1058,False,False
