@@ -1,0 +1,10 @@
+output_id,metric,value,note
+L20261231-01,readings,29,"readings with tau > 0 in L20261228-05 (16), L20261229-01 (9), L20261230-01 (4)"
+L20261231-01,public_lower,24 of 29,readings in which the public sector's raw share is below the other five industries pooled
+L20261231-01,by_gate,room (Agree → Case): lower in 16 of 16 (median difference -0.130); door (Access): lower in 5 of 9 (median difference -0.022); Baseline: lower in 3 of 4 (median difference -0.090),"tau > 0 readings, by gate"
+L20261231-01,pooled_p,0.6723,Vovk–Wang twice the arithmetic mean of 29 one-sided Fisher p (valid under any dependence) — the decision
+L20261231-01,p1_pooled,not held,P1 (fixed 2026-12-30): pooled p < 0.05 -> PT107 gains its first corrected cell; pooled p 0.6723 (e×GM 0.4429; Bonferroni 0.0157)
+L20261231-01,sensitivities,Fisher 0.0001; sign test 0.0003; Cauchy 0.0141,Fisher's combination and the sign test assume independent readings (they share the same 26 respondents) — not the decision
+L20261231-01,robustness_all,lower in 54 of 76; pooled p 0.8841; sign test 0.0002,"every reading of the three files, tau > 0 or not"
+L20261231-01,strongest,"Q2 Yes, more (any) (Baseline): 0.50 vs 0.82, p 0.001; Q12_4 Disagree or strongly… (room (Agree → Case)): 0.08 vs 0.28, p 0.017; Q18 options 1–3 (room (Agree → Case)): 0.50 vs 0.71, p 0.024",three smallest one-sided p among the 29
+L20261231-01,below_05,7 of 29,readings with one-sided p < 0.05 before any correction

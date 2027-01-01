@@ -1,0 +1,49 @@
+line,item,label,cohort,level,n,k_frequently,share_frequently,compared
+combined,Q4_1,Referral from a colleague in the company,C-LEVEL-MANAGER,Manager,74,18,0.2432,True
+combined,Q4_1,Referral from a colleague in the company,C-LEVEL-DIRECTOR,Director,151,39,0.2583,True
+combined,Q4_1,Referral from a colleague in the company,C-LEVEL-VICE-PRESIDENT,Vice president,42,14,0.3333,True
+combined,Q4_1,Referral from a colleague in the company,C-LEVEL-C-LEVEL,C-level,52,19,0.3654,True
+combined,Q4_2,Referral from a colleague outside of the company,C-LEVEL-MANAGER,Manager,74,8,0.1081,True
+combined,Q4_2,Referral from a colleague outside of the company,C-LEVEL-DIRECTOR,Director,151,17,0.1126,True
+combined,Q4_2,Referral from a colleague outside of the company,C-LEVEL-VICE-PRESIDENT,Vice president,42,5,0.119,True
+combined,Q4_2,Referral from a colleague outside of the company,C-LEVEL-C-LEVEL,C-level,52,14,0.2692,True
+combined,Q4_3,Referral from a subordinate,C-LEVEL-MANAGER,Manager,74,11,0.1486,True
+combined,Q4_3,Referral from a subordinate,C-LEVEL-DIRECTOR,Director,151,27,0.1788,True
+combined,Q4_3,Referral from a subordinate,C-LEVEL-VICE-PRESIDENT,Vice president,42,9,0.2143,True
+combined,Q4_3,Referral from a subordinate,C-LEVEL-C-LEVEL,C-level,52,16,0.3077,True
+combined,Q4_4,Referral from a superior,C-LEVEL-MANAGER,Manager,74,29,0.3919,True
+combined,Q4_4,Referral from a superior,C-LEVEL-DIRECTOR,Director,151,77,0.5099,True
+combined,Q4_4,Referral from a superior,C-LEVEL-VICE-PRESIDENT,Vice president,42,22,0.5238,True
+combined,Q4_4,Referral from a superior,C-LEVEL-C-LEVEL,C-level,52,21,0.4038,True
+IT,Q4_1,Referral from a colleague in the company,C-LEVEL-IT-MANAGER,Manager,44,8,0.1818,True
+IT,Q4_1,Referral from a colleague in the company,C-LEVEL-IT-DIRECTOR,Director,70,18,0.2571,True
+IT,Q4_1,Referral from a colleague in the company,C-LEVEL-IT-VICE-PRESIDENT,Vice president,12,1,0.0833,False
+IT,Q4_1,Referral from a colleague in the company,C-LEVEL-IT-C-LEVEL,C-level,34,12,0.3529,True
+IT,Q4_2,Referral from a colleague outside of the company,C-LEVEL-IT-MANAGER,Manager,44,4,0.0909,True
+IT,Q4_2,Referral from a colleague outside of the company,C-LEVEL-IT-DIRECTOR,Director,70,6,0.0857,True
+IT,Q4_2,Referral from a colleague outside of the company,C-LEVEL-IT-VICE-PRESIDENT,Vice president,12,2,0.1667,False
+IT,Q4_2,Referral from a colleague outside of the company,C-LEVEL-IT-C-LEVEL,C-level,34,6,0.1765,True
+IT,Q4_3,Referral from a subordinate,C-LEVEL-IT-MANAGER,Manager,44,3,0.0682,True
+IT,Q4_3,Referral from a subordinate,C-LEVEL-IT-DIRECTOR,Director,70,14,0.2,True
+IT,Q4_3,Referral from a subordinate,C-LEVEL-IT-VICE-PRESIDENT,Vice president,12,1,0.0833,False
+IT,Q4_3,Referral from a subordinate,C-LEVEL-IT-C-LEVEL,C-level,34,11,0.3235,True
+IT,Q4_4,Referral from a superior,C-LEVEL-IT-MANAGER,Manager,44,16,0.3636,True
+IT,Q4_4,Referral from a superior,C-LEVEL-IT-DIRECTOR,Director,70,33,0.4714,True
+IT,Q4_4,Referral from a superior,C-LEVEL-IT-VICE-PRESIDENT,Vice president,12,4,0.3333,False
+IT,Q4_4,Referral from a superior,C-LEVEL-IT-C-LEVEL,C-level,34,15,0.4412,True
+business,Q4_1,Referral from a colleague in the company,C-LEVEL-BUS-MANAGER,Manager,30,10,0.3333,True
+business,Q4_1,Referral from a colleague in the company,C-LEVEL-BUS-DIRECTOR,Director,81,21,0.2593,True
+business,Q4_1,Referral from a colleague in the company,C-LEVEL-BUS-VICE-PRESIDENT,Vice president,30,13,0.4333,True
+business,Q4_1,Referral from a colleague in the company,C-LEVEL-BUS-C-LEVEL,C-level,18,7,0.3889,False
+business,Q4_2,Referral from a colleague outside of the company,C-LEVEL-BUS-MANAGER,Manager,30,4,0.1333,True
+business,Q4_2,Referral from a colleague outside of the company,C-LEVEL-BUS-DIRECTOR,Director,81,11,0.1358,True
+business,Q4_2,Referral from a colleague outside of the company,C-LEVEL-BUS-VICE-PRESIDENT,Vice president,30,3,0.1,True
+business,Q4_2,Referral from a colleague outside of the company,C-LEVEL-BUS-C-LEVEL,C-level,18,8,0.4444,False
+business,Q4_3,Referral from a subordinate,C-LEVEL-BUS-MANAGER,Manager,30,8,0.2667,True
+business,Q4_3,Referral from a subordinate,C-LEVEL-BUS-DIRECTOR,Director,81,13,0.1605,True
+business,Q4_3,Referral from a subordinate,C-LEVEL-BUS-VICE-PRESIDENT,Vice president,30,8,0.2667,True
+business,Q4_3,Referral from a subordinate,C-LEVEL-BUS-C-LEVEL,C-level,18,5,0.2778,False
+business,Q4_4,Referral from a superior,C-LEVEL-BUS-MANAGER,Manager,30,13,0.4333,True
+business,Q4_4,Referral from a superior,C-LEVEL-BUS-DIRECTOR,Director,81,44,0.5432,True
+business,Q4_4,Referral from a superior,C-LEVEL-BUS-VICE-PRESIDENT,Vice president,30,18,0.6,True
+business,Q4_4,Referral from a superior,C-LEVEL-BUS-C-LEVEL,C-level,18,6,0.3333,False

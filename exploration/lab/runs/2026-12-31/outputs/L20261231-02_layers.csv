@@ -1,0 +1,6 @@
+layer,label,codes,respondents,d_said_credited,d_said_found,delta,null_mean,null_q975,p_perm,overlap_credited,overlap_found,credited_only,found_only,p_mcnemar,combo_id,p_bh,p_mcnemar_bh
+behaviour,Behaviour (what the salesperson does),30,119,1.4622,1.4874,0.0252,0.0016,0.3277,0.4651,57,39,34,16,0.015347,QL02:CODE:behaviour,0.973,0.076735
+servqual,SERVQUAL (service dimension),5,119,0.479,0.3109,-0.1681,-0.0004,0.1513,0.9891,69,69,18,18,1.0,QL02:CODE:servqual; MK03:CODE:servqual,0.9891,1.0
+lexicon,Lexicon (the vendor's concept),20,119,2.0336,2.0252,-0.0084,-0.0002,0.1597,0.5751,11,8,9,6,0.607239,QL02:CODE:lexicon,0.973,1.0
+attribution,Attribution (who is credited),4,119,0.479,0.437,-0.042,0.0011,0.1092,0.8293,93,85,13,5,0.096252,QL02:CODE:attribution,0.9891,0.24063
+meansend,Means-end (how far it climbs),3,119,0.1513,0.1513,0.0,-0.0001,0.0504,0.5838,119,119,0,0,1.0,QL02:CODE:meansend,0.973,1.0
