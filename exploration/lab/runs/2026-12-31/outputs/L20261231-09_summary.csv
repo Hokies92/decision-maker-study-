@@ -1,0 +1,8 @@
+output_id,metric,value,note
+L20261231-09,groups,insiders 108; others 211,insiders = companies selling mostly or exclusively to businesses
+L20261231-09,classes,equivalent 4; different 0; inconclusive 13,"17 readings at a ±0.10 margin (TOST, 90% CI); different = z test beyond BH"
+L20261231-09,p1_insiders_alike,not held,P1 (fixed today): equivalent on at least half of 17 — 4 of 17
+L20261231-09,equivalent,"Q3_4 Frequently -0.020 [-0.064, +0.024]; Q3_5 Frequently -0.029 [-0.055, -0.002]; Q3_6 Frequently -0.001 [-0.083, +0.081]; Q4_1 Frequently -0.007 [-0.094, +0.081]",readings shown alike within ten points
+L20261231-09,largest_gaps,"Q3_6 Letter/mail Frequently…: 0.53 vs 0.64 (p 0.0531, BH 0.3007); Q3_5 Twitter Frequently…: 0.07 vs 0.18 (p 0.0107, BH 0.1827); Q4_2 Referral from a colleague o… Frequently: 0.08 vs 0.17 (p 0.0431, BH 0.3007)","three largest differences, insiders minus others"
+L20261231-09,median_abs_difference,0.023,median absolute difference across the 17 readings
+L20261231-09,ci_halfwidth,median 0.082,half-width of the 90% interval — how far the design can show sameness

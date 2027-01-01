@@ -1,0 +1,9 @@
+output_id,metric,value,note
+L20261231-08,kendall_W,Q1 (Baseline) 0.85; Q7 (Access) 0.94; Q11 (Agree) 0.88; Q15 (Case) 0.96,concordance of the three contact groups' orders (1 = identical)
+L20261231-08,settled_pairs,67 pair checks × 3 groups,Q1 31; Q7 17; Q11 11; Q15 8
+L20261231-08,reversals,3 of 201; settled 0,group × settled pair checks in which the group reverses the order of all 319; settled = beyond that group's worst-case bound
+L20261231-08,p1_order_holds,held,P1 (fixed today): no settled pair reversed beyond the bound — 0 settled reversals
+L20261231-08,breadth,"Q1: 2.78 → 2.86 → 2.89 (weekly − quarterly +0.11, bound ±1.31); Q7: 2.69 → 2.89 → 3.38 (weekly − quarterly +0.69, bound ±1.00); Q11: 2.52 → 2.54 → 2.66 (weekly − quarterly +0.14, bound ±0.85); Q15: 1.45 → 1.64 → 1.50 (weekly − quarterly +0.05, bound ±0.66)","mean options chosen (sum of shares within one question), quarterly–monthly → monthly–weekly → weekly+"
+L20261231-08,p2_weekly_broader,direction only,P2 (fixed today): weekly chooses more in 4 of 4; beyond the worst-case bound in 0
+L20261231-08,leaders,Q1: Q1_3 / Q1_3 / Q1_3; Q7: Q7_1 / Q7_1 / Q7_1; Q11: Q11_3 / Q11_4 / Q11_3; Q15: Q15_1 / Q15_1 / Q15_1,"item chosen most, by contact group"
+L20261231-08,reversed_examples,Q1 weekly+: Q1_1 0.30 over Q1_6 0.29; Q7 weekly+: Q7_7 0.29 over Q7_5 0.25; Q11 monthly–weekly: Q11_4 0.56 over Q11_3 0.51,first reversals (not settled unless marked in the data file)

@@ -1,0 +1,23 @@
+item,label,cut,pooled_mean,Q,df,p_heterogeneity,tau,raw_range,public_raw,public_pooled,combo_id,p_bh,public_side
+Q3_1,responds to phone,Frequently,0.3836,2.915,5,0.71312,0.0,0.1442,0.3846,0.3836,BY03:Q3_1__topbox+Q3_2__topbox+Q3_3__topbox+Q3_4__topbox+Q3_5__topbox+Q3_6__topbox,0.92286,at the mean (tau 0)
+Q3_1,responds to phone,Frequently or occasionally,0.7475,4.709,5,0.45247,0.0,0.1375,0.6923,0.7475,BY03:Q3_1__top2+Q3_2__top2+Q3_3__top2+Q3_4__top2+Q3_5__top2+Q3_6__top2,0.90051,at the mean (tau 0)
+Q3_2,responds to voicemail,Frequently,0.1705,6.965,5,0.22327,0.0339,0.2334,0.0769,0.1542,BY03:Q3_1__topbox+Q3_2__topbox+Q3_3__topbox+Q3_4__topbox+Q3_5__topbox+Q3_6__topbox,0.68656,harder to reach
+Q3_2,responds to voicemail,Frequently or occasionally,0.5607,1.591,5,0.90229,0.0,0.1385,0.4615,0.5607,BY03:Q3_1__top2+Q3_2__top2+Q3_3__top2+Q3_4__top2+Q3_5__top2+Q3_6__top2,0.95224,at the mean (tau 0)
+Q3_3,responds to email,Frequently,0.5311,6.63,5,0.24966,0.041,0.2364,0.6154,0.5437,BY03:Q3_1__topbox+Q3_2__topbox+Q3_3__topbox+Q3_4__topbox+Q3_5__topbox+Q3_6__topbox,0.68656,easier to reach
+Q3_3,responds to email,Frequently or occasionally,0.8721,2.958,5,0.70641,0.0,0.0932,0.8462,0.8721,BY03:Q3_1__top2+Q3_2__top2+Q3_3__top2+Q3_4__top2+Q3_5__top2+Q3_6__top2,0.92286,at the mean (tau 0)
+Q3_4,responds to LinkedIn,Frequently,0.059,16.63,5,0.00526,0.0517,0.1667,0.0385,0.0476,BY03:Q3_1__topbox+Q3_2__topbox+Q3_3__topbox+Q3_4__topbox+Q3_5__topbox+Q3_6__topbox,0.09977,harder to reach
+Q3_4,responds to LinkedIn,Frequently or occasionally,0.3049,15.322,5,0.00907,0.0951,0.3454,0.3077,0.3064,BY03:Q3_1__top2+Q3_2__top2+Q3_3__top2+Q3_4__top2+Q3_5__top2+Q3_6__top2,0.09977,easier to reach
+Q3_5,responds to Twitter,Frequently,0.0295,10.451,5,0.06343,0.0254,0.0833,0.0,0.0186,BY03:Q3_1__topbox+Q3_2__topbox+Q3_3__topbox+Q3_4__topbox+Q3_5__topbox+Q3_6__topbox,0.27909,harder to reach
+Q3_5,responds to Twitter,Frequently or occasionally,0.1311,12.575,5,0.02771,0.0597,0.1977,0.0769,0.1068,BY03:Q3_1__top2+Q3_2__top2+Q3_3__top2+Q3_4__top2+Q3_5__top2+Q3_6__top2,0.20321,harder to reach
+Q3_6,responds to letter/mail,Frequently,0.2295,2.517,5,0.77396,0.0,0.1573,0.1154,0.2295,BY03:Q3_1__topbox+Q3_2__topbox+Q3_3__topbox+Q3_4__topbox+Q3_5__topbox+Q3_6__topbox,0.93028,at the mean (tau 0)
+Q3_6,responds to letter/mail,Frequently or occasionally,0.6,1.354,5,0.92928,0.0,0.0983,0.5769,0.6,BY03:Q3_1__top2+Q3_2__top2+Q3_3__top2+Q3_4__top2+Q3_5__top2+Q3_6__top2,0.95224,at the mean (tau 0)
+Q4_1,meets after referral: colleague inside,Frequently,0.2852,4.121,5,0.53212,0.0,0.1777,0.3846,0.2852,BY03:Q4_1__topbox+Q4_2__topbox+Q4_3__topbox+Q4_4__topbox,0.90051,at the mean (tau 0)
+Q4_1,meets after referral: colleague inside,Frequently or occasionally,0.8721,5.293,5,0.38116,0.0116,0.1449,0.9615,0.8749,BY03:Q4_1__top2+Q4_2__top2+Q4_3__top2+Q4_4__top2,0.90051,easier to reach
+Q4_2,meets after referral: colleague outside,Frequently,0.1377,4.858,5,0.43346,0.0,0.1591,0.1538,0.1377,BY03:Q4_1__topbox+Q4_2__topbox+Q4_3__topbox+Q4_4__topbox,0.90051,at the mean (tau 0)
+Q4_2,meets after referral: colleague outside,Frequently or occasionally,0.7148,11.204,5,0.04748,0.0723,0.2599,0.8462,0.7673,BY03:Q4_1__top2+Q4_2__top2+Q4_3__top2+Q4_4__top2,0.26114,easier to reach
+Q4_3,meets after referral: subordinate,Frequently,0.1902,3.314,5,0.65164,0.0,0.1141,0.2308,0.1902,BY03:Q4_1__topbox+Q4_2__topbox+Q4_3__topbox+Q4_4__topbox,0.92286,at the mean (tau 0)
+Q4_3,meets after referral: subordinate,Frequently or occasionally,0.7803,1.121,5,0.95224,0.0,0.0875,0.8462,0.7803,BY03:Q4_1__top2+Q4_2__top2+Q4_3__top2+Q4_4__top2,0.95224,at the mean (tau 0)
+Q4_4,meets after referral: superior,Frequently,0.4721,3.262,5,0.65967,0.0,0.15,0.4615,0.4721,BY03:Q4_1__topbox+Q4_2__topbox+Q4_3__topbox+Q4_4__topbox,0.92286,at the mean (tau 0)
+Q4_4,meets after referral: superior,Frequently or occasionally,0.9279,4.188,5,0.52266,0.0,0.1034,0.9615,0.9279,BY03:Q4_1__top2+Q4_2__top2+Q4_3__top2+Q4_4__top2,0.90051,at the mean (tau 0)
+Q5,staff screen out few requests,0%–20% screened out,0.3016,2.319,5,0.80342,0.0,0.1167,0.2692,0.3016,BY03:Q5,0.93028,at the mean (tau 0)
+Q5,staff screen out few requests,40% or fewer screened out,0.5344,9.413,5,0.09369,0.0674,0.3241,0.5,0.5234,BY03:Q5,0.34353,harder to reach

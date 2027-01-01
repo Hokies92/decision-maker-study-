@@ -1,0 +1,13 @@
+line,item,label,levels_compared,z,p_trend,p_departure,min_expected,expected_ok,shares,combo_id,family,p_bh
+combined,Q4_1,Referral from a colleague in the company,Manager → Director → Vice president → C-level,1.7336,0.082991,0.863026,11.85,True,0.24 → 0.26 → 0.33 → 0.37,IS03:Q4_1,primary,0.110655
+combined,Q4_2,Referral from a colleague outside of the company,Manager → Director → Vice president → C-level,2.4911,0.012737,0.243009,5.79,True,0.11 → 0.11 → 0.12 → 0.27,IS03:Q4_2,primary,0.047696
+combined,Q4_3,Referral from a subordinate,Manager → Director → Vice president → C-level,2.2596,0.023848,0.818703,8.29,True,0.15 → 0.18 → 0.21 → 0.31,IS03:Q4_3,primary,0.047696
+combined,Q4_4,Referral from a superior,Manager → Director → Vice president → C-level,0.1565,0.875624,0.125649,19.62,True,0.39 → 0.51 → 0.52 → 0.40,IS03:Q4_4,primary,0.875624
+IT,Q4_1,Referral from a colleague in the company,Manager → Director → C-level,1.697,0.089695,0.801287,8.73,True,0.18 → 0.26 → 0.35,IS03:Q4_1,rotation,0.35878
+IT,Q4_2,Referral from a colleague outside of the company,Manager → Director → C-level,1.3118,0.189602,0.51381,3.68,False,0.09 → 0.09 → 0.18,IS03:Q4_2,rotation,0.391584
+IT,Q4_3,Referral from a subordinate,Manager → Director → C-level,2.782,0.005403,0.473347,6.43,True,0.07 → 0.20 → 0.32,IS03:Q4_3,rotation,0.043224
+IT,Q4_4,Referral from a superior,Manager → Director → C-level,0.5509,0.581726,0.319904,14.7,True,0.36 → 0.47 → 0.44,IS03:Q4_4,rotation,0.775635
+business,Q4_1,Referral from a colleague in the company,Manager → Director → Vice president,0.8359,0.403213,0.115914,9.36,True,0.33 → 0.26 → 0.43,IS03:Q4_1,rotation,0.645141
+business,Q4_2,Referral from a colleague outside of the company,Manager → Director → Vice president,-0.3869,0.698859,0.736377,3.83,False,0.13 → 0.14 → 0.10,IS03:Q4_2,rotation,0.798696
+business,Q4_3,Referral from a subordinate,Manager → Director → Vice president,0.0,1.0,0.123032,6.17,True,0.27 → 0.16 → 0.27,IS03:Q4_3,rotation,1.0
+business,Q4_4,Referral from a superior,Manager → Director → Vice president,1.2936,0.195792,0.754809,14.04,True,0.43 → 0.54 → 0.60,IS03:Q4_4,rotation,0.391584

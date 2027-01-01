@@ -1,0 +1,8 @@
+output_id,metric,value,note
+L20261231-04,groups,Between once a quarter or once a month 148; Between once a month and once a week 115; Once a week or more often 56,"contact-frequency groups (S10), all n >= 25"
+L20261231-04,grids,"Q8 top box: weekly highest 5/7, z > 0 6/7, beyond BH 1 (median weekly − quarterly +0.061); Q8 top two: weekly highest 1/7, z > 0 2/7, beyond BH 0 (median weekly − quarterly -0.030); Q12 top box: weekly highest 8/9, z > 0 7/9, beyond BH 2 (median weekly − quarterly +0.047); Q12 top two: weekly highest 2/9, z > 0 4/9, beyond BH 0 (median weekly − quarterly -0.055); Q12 bottom box: weekly highest 9/9, z > 0 8/9, beyond BH 0 (median weekly − quarterly +0.031)",per grid and cut
+L20261231-04,p1_q8,held,"P1 (fixed 2026-12-30): Q8 — weekly highest: top box 5 of 7, top two 1"
+L20261231-04,p2_q12,held,"P2 (fixed 2026-12-30): Q12 — weekly highest: top box 8 of 9, top two 2"
+L20261231-04,beyond_bh,3 of 32,"Q8_7 top box 0.16→0.21→0.36 (z +2.86, BH 0.0450); Q12_5 top box 0.03→0.07→0.16 (z +3.06, BH 0.0450); Q12_6 top box 0.03→0.09→0.16 (z +3.38, BH 0.0288)"
+L20261231-04,q12_bottom_box,weekly highest 9 of 9; beyond BH 0,companion: 'Strongly disagree' along contact (PT81 reads both ends)
+L20261231-04,expected_ok,26 of 41,tests with every expected count >= 5 (R15); the others use the exact conditional trend test

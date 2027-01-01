@@ -1,0 +1,77 @@
+source_output,gate,item,cut,tau,tau_positive,public_k,public_n,public_share,others_k,others_n,others_share,difference,public_lower,p_public_lower,public_side_in_source,combo_id
+L20261228-05,room (Agree → Case),Q8_1,Frequently,0.0292,True,15,26,0.5769,179,279,0.6416,-0.0647,True,0.324789,below the mean,BY03:Q8_1__topbox+Q8_2__topbox+Q8_3__topbox+Q8_4__topbox+Q8_5__topbox+Q8_6__topbox+Q8_7__topbox
+L20261228-05,room (Agree → Case),Q8_1,Frequently or occasionally,0.0,False,25,26,0.9615,263,279,0.9427,0.0189,False,0.78942,at the mean (tau 0),BY03:Q8_1__top2+Q8_2__top2+Q8_3__top2+Q8_4__top2+Q8_5__top2+Q8_6__top2+Q8_7__top2
+L20261228-05,room (Agree → Case),Q8_2,Frequently,0.0604,True,6,26,0.2308,124,279,0.4444,-0.2137,True,0.026266,below the mean,BY03:Q8_1__topbox+Q8_2__topbox+Q8_3__topbox+Q8_4__topbox+Q8_5__topbox+Q8_6__topbox+Q8_7__topbox
+L20261228-05,room (Agree → Case),Q8_2,Frequently or occasionally,0.0268,True,22,26,0.8462,249,279,0.8925,-0.0463,True,0.325936,below the mean,BY03:Q8_1__top2+Q8_2__top2+Q8_3__top2+Q8_4__top2+Q8_5__top2+Q8_6__top2+Q8_7__top2
+L20261228-05,room (Agree → Case),Q8_3,Frequently,0.0724,True,2,26,0.0769,73,279,0.2616,-0.1847,True,0.023866,below the mean,BY03:Q8_1__topbox+Q8_2__topbox+Q8_3__topbox+Q8_4__topbox+Q8_5__topbox+Q8_6__topbox+Q8_7__topbox
+L20261228-05,room (Agree → Case),Q8_3,Frequently or occasionally,0.0311,True,20,26,0.7692,222,279,0.7957,-0.0265,True,0.457282,below the mean,BY03:Q8_1__top2+Q8_2__top2+Q8_3__top2+Q8_4__top2+Q8_5__top2+Q8_6__top2+Q8_7__top2
+L20261228-05,room (Agree → Case),Q8_4,Frequently,0.0363,True,2,26,0.0769,68,279,0.2437,-0.1668,True,0.036535,below the mean,BY03:Q8_1__topbox+Q8_2__topbox+Q8_3__topbox+Q8_4__topbox+Q8_5__topbox+Q8_6__topbox+Q8_7__topbox
+L20261228-05,room (Agree → Case),Q8_4,Frequently or occasionally,0.031,True,17,26,0.6538,220,279,0.7885,-0.1347,True,0.095,below the mean,BY03:Q8_1__top2+Q8_2__top2+Q8_3__top2+Q8_4__top2+Q8_5__top2+Q8_6__top2+Q8_7__top2
+L20261228-05,room (Agree → Case),Q8_5,Frequently,0.0,False,3,26,0.1154,64,279,0.2294,-0.114,True,0.134292,at the mean (tau 0),BY03:Q8_1__topbox+Q8_2__topbox+Q8_3__topbox+Q8_4__topbox+Q8_5__topbox+Q8_6__topbox+Q8_7__topbox
+L20261228-05,room (Agree → Case),Q8_5,Frequently or occasionally,0.0,False,21,26,0.8077,238,279,0.853,-0.0454,True,0.351735,at the mean (tau 0),BY03:Q8_1__top2+Q8_2__top2+Q8_3__top2+Q8_4__top2+Q8_5__top2+Q8_6__top2+Q8_7__top2
+L20261228-05,room (Agree → Case),Q8_6,Frequently,0.0,False,6,26,0.2308,85,279,0.3047,-0.0739,True,0.293057,at the mean (tau 0),BY03:Q8_1__topbox+Q8_2__topbox+Q8_3__topbox+Q8_4__topbox+Q8_5__topbox+Q8_6__topbox+Q8_7__topbox
+L20261228-05,room (Agree → Case),Q8_6,Frequently or occasionally,0.0,False,23,26,0.8846,238,279,0.853,0.0316,False,0.757812,at the mean (tau 0),BY03:Q8_1__top2+Q8_2__top2+Q8_3__top2+Q8_4__top2+Q8_5__top2+Q8_6__top2+Q8_7__top2
+L20261228-05,room (Agree → Case),Q8_7,Frequently,0.0147,True,5,26,0.1923,59,279,0.2115,-0.0192,True,0.525374,below the mean,BY03:Q8_1__topbox+Q8_2__topbox+Q8_3__topbox+Q8_4__topbox+Q8_5__topbox+Q8_6__topbox+Q8_7__topbox
+L20261228-05,room (Agree → Case),Q8_7,Frequently or occasionally,0.0,False,19,26,0.7308,218,279,0.7814,-0.0506,True,0.352263,at the mean (tau 0),BY03:Q8_1__top2+Q8_2__top2+Q8_3__top2+Q8_4__top2+Q8_5__top2+Q8_6__top2+Q8_7__top2
+L20261228-05,room (Agree → Case),Q9,Frequently,0.0,False,4,26,0.1538,47,279,0.1685,-0.0146,True,0.553706,at the mean (tau 0),BY03:Q9
+L20261228-05,room (Agree → Case),Q9,Frequently or occasionally,0.0,False,17,26,0.6538,216,279,0.7742,-0.1203,True,0.128436,at the mean (tau 0),BY03:Q9
+L20261228-05,room (Agree → Case),Q10,Frequently,0.0,False,1,26,0.0385,36,279,0.129,-0.0906,True,0.146932,at the mean (tau 0),BY03:Q10
+L20261228-05,room (Agree → Case),Q10,Frequently or occasionally,0.0,False,17,26,0.6538,216,279,0.7742,-0.1203,True,0.128436,at the mean (tau 0),BY03:Q10
+L20261228-05,room (Agree → Case),Q12_3,Agree or strongly agree,0.0,False,19,26,0.7308,177,279,0.6344,0.0964,False,0.885693,at the mean (tau 0),BY03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9
+L20261228-05,room (Agree → Case),Q12_3,Strongly agree,0.0,False,3,26,0.1154,29,279,0.1039,0.0114,False,0.715728,at the mean (tau 0),BY03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9
+L20261228-05,room (Agree → Case),Q12_5,Agree or strongly agree,0.0292,True,11,26,0.4231,153,279,0.5484,-0.1253,True,0.153878,below the mean,BY03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9
+L20261228-05,room (Agree → Case),Q12_5,Strongly agree,0.0,False,3,26,0.1154,18,279,0.0645,0.0509,False,0.908997,at the mean (tau 0),BY03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9
+L20261228-05,room (Agree → Case),Q12_6,Agree or strongly agree,0.0288,True,10,26,0.3846,141,279,0.5054,-0.1208,True,0.165394,below the mean,BY03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9
+L20261228-05,room (Agree → Case),Q12_6,Strongly agree,0.0,False,3,26,0.1154,17,279,0.0609,0.0545,False,0.921781,at the mean (tau 0),BY03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9
+L20261228-05,room (Agree → Case),Q12_7,Agree or strongly agree,0.0,False,12,26,0.4615,142,279,0.509,-0.0474,True,0.398456,at the mean (tau 0),BY03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9
+L20261228-05,room (Agree → Case),Q12_7,Strongly agree,0.0,False,2,26,0.0769,17,279,0.0609,0.016,False,0.787126,at the mean (tau 0),BY03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9
+L20261228-05,room (Agree → Case),Q12_1,Disagree or strongly disagree (item against the material),0.0,False,8,26,0.3077,110,279,0.3943,-0.0866,True,0.258672,at the mean (tau 0),BY03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9
+L20261228-05,room (Agree → Case),Q12_1,Strongly disagree (item against the material),0.0349,True,1,26,0.0385,15,279,0.0538,-0.0153,True,0.596023,below the mean,BY03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9
+L20261228-05,room (Agree → Case),Q12_2,Disagree or strongly disagree (item against the material),0.0,False,5,26,0.1923,73,279,0.2616,-0.0693,True,0.303193,at the mean (tau 0),BY03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9
+L20261228-05,room (Agree → Case),Q12_2,Strongly disagree (item against the material),0.0,False,0,26,0.0,9,279,0.0323,-0.0323,True,0.443473,at the mean (tau 0),BY03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9
+L20261228-05,room (Agree → Case),Q12_4,Disagree or strongly disagree (item against the material),0.07,True,2,26,0.0769,77,279,0.276,-0.1991,True,0.016745,below the mean,BY03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9
+L20261228-05,room (Agree → Case),Q12_4,Strongly disagree (item against the material),0.0,False,0,26,0.0,6,279,0.0215,-0.0215,True,0.58319,at the mean (tau 0),BY03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9
+L20261228-05,room (Agree → Case),Q12_8,Disagree or strongly disagree (item against the material),0.0941,True,6,26,0.2308,120,279,0.4301,-0.1993,True,0.035897,below the mean,BY03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9
+L20261228-05,room (Agree → Case),Q12_8,Strongly disagree (item against the material),0.0,False,1,26,0.0385,22,279,0.0789,-0.0404,True,0.395027,at the mean (tau 0),BY03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9
+L20261228-05,room (Agree → Case),Q12_9,Disagree or strongly disagree (item against the material),0.0,False,10,26,0.3846,121,279,0.4337,-0.0491,True,0.394343,at the mean (tau 0),BY03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9
+L20261228-05,room (Agree → Case),Q12_9,Strongly disagree (item against the material),0.0,False,0,26,0.0,15,279,0.0538,-0.0538,True,0.254186,at the mean (tau 0),BY03:Q12_1+Q12_2+Q12_3+Q12_4+Q12_5+Q12_6+Q12_7+Q12_8+Q12_9
+L20261228-05,room (Agree → Case),Q14,options 3–5,0.0423,True,7,26,0.2692,116,279,0.4158,-0.1465,True,0.104496,below the mean,BY03:Q14
+L20261228-05,room (Agree → Case),Q14,options 4–5,0.0,False,1,26,0.0385,43,279,0.1541,-0.1157,True,0.084091,at the mean (tau 0),BY03:Q14
+L20261228-05,room (Agree → Case),Q16,Frequently,0.0,False,6,26,0.2308,73,279,0.2616,-0.0309,True,0.469035,at the mean (tau 0),BY03:Q16
+L20261228-05,room (Agree → Case),Q16,Frequently or occasionally,0.011,True,20,26,0.7692,235,279,0.8423,-0.0731,True,0.237945,below the mean,BY03:Q16
+L20261228-05,room (Agree → Case),Q18,options 1–3,0.031,True,13,26,0.5,199,279,0.7133,-0.2133,True,0.023626,below the mean,BY03:Q18
+L20261228-05,room (Agree → Case),Q18,options 1–2,0.0,False,8,26,0.3077,115,279,0.4122,-0.1045,True,0.204587,at the mean (tau 0),BY03:Q18
+L20261229-01,door (Access),Q3_1,Frequently,0.0,False,10,26,0.3846,107,279,0.3835,0.0011,False,0.592667,at the mean (tau 0),BY03:Q3_1__topbox+Q3_2__topbox+Q3_3__topbox+Q3_4__topbox+Q3_5__topbox+Q3_6__topbox
+L20261229-01,door (Access),Q3_1,Frequently or occasionally,0.0,False,18,26,0.6923,210,279,0.7527,-0.0604,True,0.320191,at the mean (tau 0),BY03:Q3_1__top2+Q3_2__top2+Q3_3__top2+Q3_4__top2+Q3_5__top2+Q3_6__top2
+L20261229-01,door (Access),Q3_2,Frequently,0.0339,True,2,26,0.0769,50,279,0.1792,-0.1023,True,0.14383,harder to reach,BY03:Q3_1__topbox+Q3_2__topbox+Q3_3__topbox+Q3_4__topbox+Q3_5__topbox+Q3_6__topbox
+L20261229-01,door (Access),Q3_2,Frequently or occasionally,0.0,False,12,26,0.4615,159,279,0.5699,-0.1084,True,0.195072,at the mean (tau 0),BY03:Q3_1__top2+Q3_2__top2+Q3_3__top2+Q3_4__top2+Q3_5__top2+Q3_6__top2
+L20261229-01,door (Access),Q3_3,Frequently,0.041,True,16,26,0.6154,146,279,0.5233,0.0921,False,0.865783,easier to reach,BY03:Q3_1__topbox+Q3_2__topbox+Q3_3__topbox+Q3_4__topbox+Q3_5__topbox+Q3_6__topbox
+L20261229-01,door (Access),Q3_3,Frequently or occasionally,0.0,False,22,26,0.8462,244,279,0.8746,-0.0284,True,0.431849,at the mean (tau 0),BY03:Q3_1__top2+Q3_2__top2+Q3_3__top2+Q3_4__top2+Q3_5__top2+Q3_6__top2
+L20261229-01,door (Access),Q3_4,Frequently,0.0517,True,1,26,0.0385,17,279,0.0609,-0.0225,True,0.533761,harder to reach,BY03:Q3_1__topbox+Q3_2__topbox+Q3_3__topbox+Q3_4__topbox+Q3_5__topbox+Q3_6__topbox
+L20261229-01,door (Access),Q3_4,Frequently or occasionally,0.0951,True,8,26,0.3077,85,279,0.3047,0.003,False,0.609086,easier to reach,BY03:Q3_1__top2+Q3_2__top2+Q3_3__top2+Q3_4__top2+Q3_5__top2+Q3_6__top2
+L20261229-01,door (Access),Q3_5,Frequently,0.0254,True,0,26,0.0,9,279,0.0323,-0.0323,True,0.443473,harder to reach,BY03:Q3_1__topbox+Q3_2__topbox+Q3_3__topbox+Q3_4__topbox+Q3_5__topbox+Q3_6__topbox
+L20261229-01,door (Access),Q3_5,Frequently or occasionally,0.0597,True,2,26,0.0769,38,279,0.1362,-0.0593,True,0.307211,harder to reach,BY03:Q3_1__top2+Q3_2__top2+Q3_3__top2+Q3_4__top2+Q3_5__top2+Q3_6__top2
+L20261229-01,door (Access),Q3_6,Frequently,0.0,False,3,26,0.1154,67,279,0.2401,-0.1248,True,0.110189,at the mean (tau 0),BY03:Q3_1__topbox+Q3_2__topbox+Q3_3__topbox+Q3_4__topbox+Q3_5__topbox+Q3_6__topbox
+L20261229-01,door (Access),Q3_6,Frequently or occasionally,0.0,False,15,26,0.5769,168,279,0.6022,-0.0252,True,0.478668,at the mean (tau 0),BY03:Q3_1__top2+Q3_2__top2+Q3_3__top2+Q3_4__top2+Q3_5__top2+Q3_6__top2
+L20261229-01,door (Access),Q4_1,Frequently,0.0,False,10,26,0.3846,77,279,0.276,0.1086,False,0.916363,at the mean (tau 0),BY03:Q4_1__topbox+Q4_2__topbox+Q4_3__topbox+Q4_4__topbox
+L20261229-01,door (Access),Q4_1,Frequently or occasionally,0.0116,True,25,26,0.9615,241,279,0.8638,0.0977,False,0.97585,easier to reach,BY03:Q4_1__top2+Q4_2__top2+Q4_3__top2+Q4_4__top2
+L20261229-01,door (Access),Q4_2,Frequently,0.0,False,4,26,0.1538,38,279,0.1362,0.0176,False,0.721983,at the mean (tau 0),BY03:Q4_1__topbox+Q4_2__topbox+Q4_3__topbox+Q4_4__topbox
+L20261229-01,door (Access),Q4_2,Frequently or occasionally,0.0723,True,22,26,0.8462,196,279,0.7025,0.1436,False,0.968876,easier to reach,BY03:Q4_1__top2+Q4_2__top2+Q4_3__top2+Q4_4__top2
+L20261229-01,door (Access),Q4_3,Frequently,0.0,False,6,26,0.2308,52,279,0.1864,0.0444,False,0.796405,at the mean (tau 0),BY03:Q4_1__topbox+Q4_2__topbox+Q4_3__topbox+Q4_4__topbox
+L20261229-01,door (Access),Q4_3,Frequently or occasionally,0.0,False,22,26,0.8462,216,279,0.7742,0.072,False,0.865708,at the mean (tau 0),BY03:Q4_1__top2+Q4_2__top2+Q4_3__top2+Q4_4__top2
+L20261229-01,door (Access),Q4_4,Frequently,0.0,False,12,26,0.4615,132,279,0.4731,-0.0116,True,0.537915,at the mean (tau 0),BY03:Q4_1__topbox+Q4_2__topbox+Q4_3__topbox+Q4_4__topbox
+L20261229-01,door (Access),Q4_4,Frequently or occasionally,0.0,False,25,26,0.9615,258,279,0.9247,0.0368,False,0.869248,at the mean (tau 0),BY03:Q4_1__top2+Q4_2__top2+Q4_3__top2+Q4_4__top2
+L20261229-01,door (Access),Q5,0%–20% screened out,0.0,False,7,26,0.2692,85,279,0.3047,-0.0354,True,0.449057,at the mean (tau 0),BY03:Q5
+L20261229-01,door (Access),Q5,40% or fewer screened out,0.0674,True,13,26,0.5,150,279,0.5376,-0.0376,True,0.434143,harder to reach,BY03:Q5
+L20261230-01,Baseline,Q1_1,chosen,0.0446,True,5,26,0.1923,71,279,0.2545,-0.0622,True,0.331522,below the mean,BY03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11
+L20261230-01,Baseline,Q1_2,chosen,0.0,False,15,26,0.5769,120,279,0.4301,0.1468,False,0.94993,at the mean (tau 0),BY03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11
+L20261230-01,Baseline,Q1_3,chosen,0.0,False,13,26,0.5,141,279,0.5054,-0.0054,True,0.560264,at the mean (tau 0),BY03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11
+L20261230-01,Baseline,Q1_4,chosen,0.0,False,9,26,0.3462,78,279,0.2796,0.0666,False,0.828875,at the mean (tau 0),BY03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11
+L20261230-01,Baseline,Q1_5,chosen,0.0,False,6,26,0.2308,69,279,0.2473,-0.0165,True,0.533745,at the mean (tau 0),BY03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11
+L20261230-01,Baseline,Q1_6,chosen,0.0,False,8,26,0.3077,106,279,0.3799,-0.0722,True,0.307175,at the mean (tau 0),BY03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11
+L20261230-01,Baseline,Q1_7,chosen,0.0,False,8,26,0.3077,77,279,0.276,0.0317,False,0.722942,at the mean (tau 0),BY03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11
+L20261230-01,Baseline,Q1_8,chosen,0.0507,True,4,26,0.1538,76,279,0.2724,-0.1186,True,0.138184,below the mean,BY03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11
+L20261230-01,Baseline,Q1_9,chosen,0.0,False,2,26,0.0769,12,279,0.043,0.0339,False,0.893554,at the mean (tau 0),BY03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11
+L20261230-01,Baseline,Q1_10,chosen,0.0098,True,5,26,0.1923,39,279,0.1398,0.0525,False,0.846997,above the mean,BY03:Q1_1+Q1_2+Q1_3+Q1_4+Q1_5+Q1_6+Q1_7+Q1_8+Q1_9+Q1_10+Q1_11
+L20261230-01,Baseline,Q2,"Yes, significantly more",0.0,False,4,26,0.1538,78,279,0.2796,-0.1257,True,0.122091,at the mean (tau 0),BY03:Q2
+L20261230-01,Baseline,Q2,"Yes, more (any)",0.0881,True,13,26,0.5,228,279,0.8172,-0.3172,True,0.000542,below the mean,BY03:Q2

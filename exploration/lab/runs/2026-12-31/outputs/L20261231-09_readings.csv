@@ -1,0 +1,18 @@
+item,label,cut,insiders_k,insiders_n,insiders_share,others_k,others_n,others_share,difference,ci90_lo,ci90_hi,p_tost,p_diff,combo_id,p_diff_bh,class
+Q3_1,Phone,Frequently,43,108,0.3981,82,211,0.3886,0.0095,-0.0856,0.1047,0.058859,0.869045,IS03:Q3_1,0.973175,inconclusive
+Q3_2,Voicemail,Frequently,22,108,0.2037,35,211,0.1659,0.0378,-0.0386,0.1142,0.090371,0.403961,IS03:Q3_2,0.895109,inconclusive
+Q3_3,Email,Frequently,56,108,0.5185,114,211,0.5403,-0.0218,-0.1189,0.0754,0.092665,0.71233,IS03:Q3_3,0.973175,inconclusive
+Q3_4,LinkedIn,Frequently,5,108,0.0463,14,211,0.0664,-0.0201,-0.0637,0.0235,0.001279,0.473881,IS03:Q3_4,0.895109,equivalent
+Q3_5,Twitter,Frequently,1,108,0.0093,8,211,0.0379,-0.0287,-0.0551,-0.0022,4e-06,0.143551,IS03:Q3_5,0.406728,equivalent
+Q3_6,Letter/mail,Frequently,25,108,0.2315,49,211,0.2322,-0.0007,-0.0829,0.0814,0.023396,0.988082,IS03:Q3_6,0.988082,equivalent
+Q3_1,Phone,Frequently or occasionally,84,108,0.7778,156,211,0.7393,0.0384,-0.044,0.1209,0.109759,0.451625,IS03:Q3_1,0.895109,inconclusive
+Q3_2,Voicemail,Frequently or occasionally,63,108,0.5833,120,211,0.5687,0.0146,-0.0815,0.1107,0.071927,0.802787,IS03:Q3_2,0.973175,inconclusive
+Q3_3,Email,Frequently or occasionally,89,108,0.8241,188,211,0.891,-0.0669,-0.1368,0.0029,0.217961,0.094364,IS03:Q3_3,0.401047,inconclusive
+Q3_4,LinkedIn,Frequently or occasionally,28,108,0.2593,72,211,0.3412,-0.082,-0.1697,0.0057,0.367659,0.135314,IS03:Q3_4,0.406728,inconclusive
+Q3_5,Twitter,Frequently or occasionally,8,108,0.0741,38,211,0.1801,-0.106,-0.1661,-0.0459,0.565445,0.010747,IS03:Q3_5,0.182699,inconclusive
+Q3_6,Letter/mail,Frequently or occasionally,57,108,0.5278,135,211,0.6398,-0.112,-0.2079,-0.0161,0.581746,0.053067,IS03:Q3_6,0.300713,inconclusive
+Q4_1,Referral from a colleague in the company,Frequently,30,108,0.2778,60,211,0.2844,-0.0066,-0.094,0.0808,0.039329,0.901615,IS03:Q4_1,0.973175,equivalent
+Q4_2,Referral from a colleague outside of the company,Frequently,9,108,0.0833,35,211,0.1659,-0.0825,-0.1433,-0.0218,0.318168,0.043053,IS03:Q4_2,0.300713,inconclusive
+Q4_3,Referral from a subordinate,Frequently,23,108,0.213,40,211,0.1896,0.0234,-0.0552,0.1019,0.054312,0.619493,IS03:Q4_3,0.973175,inconclusive
+Q4_4,Referral from a superior,Frequently,50,108,0.463,99,211,0.4692,-0.0062,-0.1033,0.0908,0.056034,0.915929,IS03:Q4_4,0.973175,inconclusive
+Q5,"In your best estimate, what percentage of the requests to meet with you are screened out by a staff member or administrative staff member?",40% or fewer screened out,58,108,0.537,111,211,0.5261,0.011,-0.0861,0.1081,0.065729,0.852619,IS03:Q5,0.973175,inconclusive
