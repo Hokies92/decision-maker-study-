@@ -1,0 +1,7 @@
+output_id,metric,value,note
+L20270101-05,tests,202 reported of 215,43 items × 5 lines; not tested: 13 (R15 on the five-group line)
+L20270101-05,by_line,"level: z > 0 29/43, beyond BH + 0 / − 0 (median z +0.23); employees: z > 0 16/43, beyond BH + 0 / − 0 (median z -0.59); revenue: z > 0 26/43, beyond BH + 0 / − 0 (median z +0.15); contact: z > 0 35/43, beyond BH + 0 / − 0 (median z +0.98); sells to: z > 0 21/43, beyond BH + 0 / − 0 (median z -0.00)","conditional trend of top box among top two, per line"
+L20270101-05,p1_contact_most,not held,P1 (fixed today): positive beyond BH — contact 0; level 0; employees 0; revenue 0; sells to 0
+L20270101-05,beyond_bh,0 of 202,none
+L20270101-05,by_question_contact,Q3: z > 0 6/6; Q4: z > 0 3/4; Q8: z > 0 6/7; Q9: z > 0 1/1; Q10: z > 0 1/1; Q12: z > 0 8/9; Q13: z > 0 5/9; Q16: z > 0 1/1; Q19: z > 0 4/5,"contact line, per question"
+L20270101-05,exact,30,tests where the exact conditional trend test replaced the asymptotic one (R15)
