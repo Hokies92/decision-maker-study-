@@ -1,0 +1,10 @@
+output_id,metric,value,note
+L20261228-05,readings,42,"42 receiving readings × 6 industries n >= 25 (media 14 shown raw, not compared)"
+L20261228-05,tau_positive,16,Q8_1 Frequently τ 0.029; Q8_2 Frequently τ 0.060; Q8_2 Frequently or occa τ 0.027; Q8_3 Frequently τ 0.072; Q8_3 Frequently or occa τ 0.031; Q8_4 Frequently τ 0.036; Q8_4 Frequently or occa τ 0.031; Q8_7 Frequently τ 0.015; Q12_5 Agree or strongly  τ 0.029; Q12_6 Agree or strongly  τ 0.029; Q12_1 Strongly disagree  τ 0.035; Q12_4 Disagree or strong τ 0.070; Q12_8 Disagree or strong τ 0.094; Q14 options 3–5 τ 0.042; Q16 Frequently or occa τ 0.011; Q18 options 1–3 τ 0.031
+L20261228-05,tau_zero,26,readings where the industries' spread is no larger than sampling gives
+L20261228-05,prediction,not held,vendor's vertical key: tau > 0 in most of 42 — 16 of 42
+L20261228-05,heterogeneity,p < 0.05: 3; beyond BH: 0,"Q8_3 Frequently Q 11.8 (p 0.0370, BH 0.5536); Q12_4 Disagree or strong Q 11.2 (p 0.0478, BH 0.5536); Q12_8 Disagree or strong Q 13.8 (p 0.0166, BH 0.5536)"
+L20261228-05,ranges,raw median 0.145; pooled median 0.000,"median over 42 of the spread between the highest and lowest industry, before and after pooling"
+L20261228-05,industries,Finance and Insurance: pooled above 11 / below 5; raw on the better side 27/42 (median +0.011); Services: pooled above 10 / below 6; raw on the better side 29/42 (median +0.019); Utilities and Telecommunications: pooled above 10 / below 6; raw on the better side 22/42 (median +0.011); Retail and Wholesale Trade: pooled above 9 / below 7; raw on the better side 27/42 (median +0.013); Manufacturing and HighTech: pooled above 4 / below 12; raw on the better side 13/42 (median -0.010); Public Sector: pooled above 0 / below 16; raw on the better side 7/42 (median -0.054),"pooled share above / below the pooled mean (where tau = 0 every industry equals the mean); raw share above the mean, of 42"
+L20261228-05,by_gate_tau_positive,Agree 8/18; Vision 7/22; Case 1/2,"readings with tau > 0, by gate"
+L20261228-05,small_group,"Media, Entertainment, and Leisure",shown raw only (R05)

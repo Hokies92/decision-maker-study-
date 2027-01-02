@@ -1,0 +1,8 @@
+output_id,metric,value,note
+L20261231-03,combined,"Q4_1 Referral from a colleague in the…: 0.24 → 0.26 → 0.33 → 0.37 (z +1.73, p 0.0830, BH 0.1107); Q4_2 Referral from a colleague outside…: 0.11 → 0.11 → 0.12 → 0.27 (z +2.49, p 0.0127, BH 0.0477); Q4_3 Referral from a subordinate: 0.15 → 0.18 → 0.21 → 0.31 (z +2.26, p 0.0238, BH 0.0477); Q4_4 Referral from a superior: 0.39 → 0.51 → 0.52 → 0.40 (z +0.16, p 0.8756, BH 0.8756)","'Frequently' share, manager → director → vice president → C-level; Cochran–Armitage, BH across 4"
+L20261231-03,p1_superior_lower_levels,not held,"P1 (fixed 2026-12-30): Q4_4 falls toward C-level — z +0.16, p 0.8756, BH 0.8756; shares 0.39 → 0.51 → 0.52 → 0.40"
+L20261231-03,beyond_bh,2 of 4,referral sources with a trend along level beyond BH (combined levels)
+L20261231-03,rotation,"IT Q4_1: 0.18 → 0.26 → 0.35 (z +1.70, BH 0.359); IT Q4_2: 0.09 → 0.09 → 0.18 (z +1.31, BH 0.392); IT Q4_3: 0.07 → 0.20 → 0.32 (z +2.78, BH 0.043); IT Q4_4: 0.36 → 0.47 → 0.44 (z +0.55, BH 0.776); business Q4_1: 0.33 → 0.26 → 0.43 (z +0.84, BH 0.645); business Q4_2: 0.13 → 0.14 → 0.10 (z -0.39, BH 0.799); business Q4_3: 0.27 → 0.16 → 0.27 (z +0.00, BH 1.000); business Q4_4: 0.43 → 0.54 → 0.60 (z +1.29, BH 0.392)","inside each function, levels n >= 25 only; BH across 8"
+L20261231-03,rotation_q4_4_direction,IT: z +0.55; business: z +1.29,Q4_4 inside each function
+L20261231-03,expected_ok,10 of 12,tests with every expected count >= 5 (R15)
+L20261231-03,not_compared,IT vice president (12); business C-level (18),"shown in the cells file, never in a test (R05)"

@@ -1,0 +1,11 @@
+output_id,metric,value,note
+L20261229-01,readings,22,"22 Access readings (Q3 × 2 cuts, Q4 × 2 cuts, Q5 × 2 cuts) × 6 industries n >= 25 (media 14 shown raw, not compared)"
+L20261229-01,tau_positive,9,Q3_2 Frequently τ 0.034; Q3_3 Frequently τ 0.041; Q3_4 Frequently τ 0.052; Q3_4 Frequently or occasion τ 0.095; Q3_5 Frequently τ 0.025; Q3_5 Frequently or occasion τ 0.060; Q4_1 Frequently or occasion τ 0.012; Q4_2 Frequently or occasion τ 0.072; Q5 40% or fewer screened  τ 0.067
+L20261229-01,p1_door_vs_room,held,P1: share of readings with tau > 0 at Access 0.409 against 0.381 at Agree → Case (L20261228-05)
+L20261229-01,p2_public_sector,held,P2: public sector pooled below the mean in 5 of 9 readings with tau > 0
+L20261229-01,public_sector_raw,easier side 10 of 22; median raw minus mean -0.016,"public sector (n 26), raw shares against the pooled mean, all 22 readings"
+L20261229-01,heterogeneity,p < 0.05: 4; beyond BH: 0,"Q3_4 Frequently Q 16.6 (p 0.0053, BH 0.0998); Q3_4 Frequently or occasion Q 15.3 (p 0.0091, BH 0.0998); Q3_5 Frequently or occasion Q 12.6 (p 0.0277, BH 0.2032); Q4_2 Frequently or occasion Q 11.2 (p 0.0475, BH 0.2611)"
+L20261229-01,ranges,raw median 0.147,median over 22 of the spread between the highest and lowest industry (raw)
+L20261229-01,industries,Retail and Wholesale Trade: raw easier 17/22 (median +0.034); pooled above 7 / below 2; Services: raw easier 13/22 (median +0.009); pooled above 6 / below 3; Manufacturing and HighTech: raw easier 11/22 (median -0.001); pooled above 4 / below 5; Finance and Insurance: raw easier 5/22 (median -0.013); pooled above 2 / below 7; Public Sector: raw easier 10/22 (median -0.016); pooled above 4 / below 5; Utilities and Telecommunications: raw easier 8/22 (median -0.018); pooled above 2 / below 7,raw share above the pooled mean (of 22) and median raw minus mean; pooled above / below where tau > 0
+L20261229-01,by_question_tau_positive,Q3 6/12; Q4 2/8; Q5 1/2,"readings with tau > 0, by question"
+L20261229-01,small_group,"Media, Entertainment, and Leisure",shown raw only (R05)
