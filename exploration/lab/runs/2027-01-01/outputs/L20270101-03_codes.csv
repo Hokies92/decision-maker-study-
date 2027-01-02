@@ -1,0 +1,9 @@
+frame,code,label,answers_all,multi_code_answers,centre_observed,centre_expected,ratio,centre_share_when_named,p_two_sided,combo_id,p_bh
+best,S-ASSURANCE,Assurance,81,34,20,16.167,1.237,0.5882,0.226201,QL02:CODE:servqual,0.812499
+best,S-RESPONSIVENESS,Responsiveness,54,20,9,9.333,0.964,0.45,1.0,QL02:CODE:servqual,1.0
+best,S-EMPATHY,Empathy,116,36,16,17.167,0.932,0.4444,0.739151,QL02:CODE:servqual,0.985535
+best,S-RELIABILITY,Reliability,15,9,3,4.333,0.692,0.3333,0.507812,QL02:CODE:servqual,0.812499
+worst,S-RESPONSIVENESS,Responsiveness,32,9,6,4.5,1.333,0.6667,0.507812,QL02:CODE:servqual,0.812499
+worst,S-EMPATHY,Empathy,113,20,12,10.0,1.2,0.6,0.503445,QL02:CODE:servqual,0.812499
+worst,S-RELIABILITY,Reliability,14,10,5,5.0,1.0,0.5,1.0,QL02:CODE:servqual,1.0
+worst,S-ASSURANCE,Assurance,43,14,4,7.0,0.571,0.2857,0.179565,QL02:CODE:servqual,0.812499

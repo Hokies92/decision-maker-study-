@@ -1,0 +1,9 @@
+output_id,metric,value,note
+L20261230-06,pairs,24,"Q4 referral source × Q3 channel, 'Frequently' shares, across 39 groups n >= 25"
+L20261230-06,rho_range,-0.46 to +0.64,median +0.14; positive 17 of 24; restricted-null mean median -0.01
+L20261230-06,beyond_bh,6,colleague outside × email ρ +0.64 (BH 0.0096); colleague outside × phone ρ +0.56 (BH 0.0346); subordinate × LinkedIn ρ +0.47 (BH 0.0346); subordinate × Twitter ρ +0.48 (BH 0.0346); superior × email ρ -0.46 (BH 0.0346); subordinate × phone ρ +0.50 (BH 0.0384)
+L20261230-06,uncorrected,9,subordinate × email ρ +0.45 (p 0.0148); subordinate × letter/mail ρ +0.44 (p 0.0184); superior × phone ρ -0.35 (p 0.0406)
+L20261230-06,p1_others_doors_unrelated,held,P1 (PT112 rotated): 5 of 24 pairs positive beyond BH (held if at most 5)
+L20261230-06,by_referral,colleague inside median ρ +0.05; colleague outside median ρ +0.35; subordinate median ρ +0.46; superior median ρ -0.29,"median rho with the six channels, per referral source"
+L20261230-06,by_channel,phone median ρ +0.28; voicemail median ρ +0.14; email median ρ +0.26; LinkedIn median ρ +0.12; Twitter median ρ +0.19; letter/mail median ρ -0.00,"median rho with the four referral sources, per channel"
+L20261230-06,superior_vs_colleague,superior -0.29 vs colleague inside +0.05,"reported, not predicted"

@@ -1,0 +1,9 @@
+output_id,metric,value,note
+L20261230-09,questions,6,"Q3, Q4, Q8, Q12, Q13, Q19 — every multi-item grid with an ordered scale and DS03 combinations"
+L20261230-09,tau_b,Q3 +1.00; Q4 +1.00; Q8 +0.71; Q12 +0.72; Q13 +0.70; Q19 +0.40,"Kendall tau-b between the top-box and top-two orders, all 319; median +0.72"
+L20261230-09,flips,Q3 0/15 (settled 0); Q4 0/6 (settled 0); Q8 3/21 (settled 0); Q12 5/36 (settled 0); Q13 5/36 (settled 0); Q19 3/10 (settled 0),item pairs whose order reverses between the cuts; settled = both orders beyond the worst-case bound
+L20261230-09,p1_same_first,not held,P1: first item by top box vs top two — Q3 Q3_3/Q3_3; Q4 Q4_4/Q4_4; Q8 Q8_1/Q8_1; Q12 Q12_4/Q12_4; Q13 Q13_2/Q13_2; Q19 Q19_6/Q19_1
+L20261230-09,p2_median_tau,held,P2: median tau-b +0.72 (held if >= 0.6)
+L20261230-09,settled_reversals,0,none
+L20261230-09,largest_rank_shift,Q13_6 'Provides insights outside the scope of…' rank 5.5 → 3; Q12_1 'Much of the material is useless.' rank 6 → 4; Q13_5 'Teaches me a new way of approaching my…' rank 4 → 6; Q12_8 'I usually scan the information then thr…' rank 3 → 5,rank by top box → rank by top two (all 319)
+L20261230-09,groups,Q3 median +1.00 (min +0.73; same first 36/39); Q4 median +1.00 (min +0.18; same first 32/39); Q8 median +0.51 (min -0.15; same first 33/39); Q12 median +0.64 (min -0.26; same first 18/39); Q13 median +0.54 (min +0.21; same first 35/39); Q19 median +0.20 (min -1.00; same first 10/39),"tau-b in each of the 39 groups, descriptive"

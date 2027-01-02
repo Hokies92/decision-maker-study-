@@ -1,0 +1,7 @@
+output_id,metric,value,note
+L20270101-04,groups,"public sector 26; other five industries n >= 25 279; media, entertainment and leisure 14 shown only","industries (S12, seven groups)"
+L20270101-04,p1_public_more_limits,direction only,P1 (fixed 2026-12-31): has a limit — public sector 0.54 (14 of 26) vs others 0.52; one-sided Fisher p 0.5065; OR 1.08 (0.48–2.43)
+L20270101-04,has_limit,public 0.54 (95% 0.35–0.71); others 0.52,"chi-square 0.04, p 0.8481 (min expected 12.5); Fisher two-sided 1.0000"
+L20270101-04,keeps_back,public 0.93 (13 of 14); others 0.85,Fisher two-sided 0.6938; chi-square not reported (R15: min expected 2.0)
+L20270101-04,dont_know,public 0 of 26; others 13 of 279,"option 4, left out of both readings"
+L20270101-04,industries_has_limit,"Media, Entertainment, and Leisure 0.64; Utilities and Telecommunications 0.63; Finance and Insurance 0.57; Manufacturing and HighTech 0.57; Public Sector 0.54; Services 0.41; Retail and Wholesale Trade 0.40","share with a limit among yes/no answers, every industry (media shown only)"

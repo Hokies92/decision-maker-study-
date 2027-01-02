@@ -1,0 +1,10 @@
+output_id,metric,value,note
+L20261231-07,patterns,116,structured 88; written only 28 (withdrawn PT06 left out)
+L20261231-07,contrasted,53 of 116,structured 46 of 88; written only 7 of 28
+L20261231-07,median_looks,all 4; structured 3; written only 6,Kaplan–Meier median number of looks before the first contrast (nan = not reached)
+L20261231-07,logrank_looks,structured O 46 vs E 39.3; chi2 5.41; p 0.0200,"Mantel–Cox, structured vs written only, clock = looks (approximate: patterns share cells)"
+L20261231-07,logrank_days,structured O 46 vs E 38.3; chi2 6.57; p 0.0104,"second clock, days from first cell (stated before results)"
+L20261231-07,p1_structured_sooner,held,P1 (fixed today): structured patterns meet a contrast after fewer looks — log-rank p 0.0200
+L20261231-07,never_contrasted_many_looks,PT01 (28 looks); PT29 (11 looks); PT73 (9 looks); PT05 (8 looks); PT16 (7 looks); PT09 (7 looks),the most-looked-at patterns still without a contrast
+L20261231-07,emerging_contrasted,19 of 26,emerging patterns (status on 2026-12-30) that have met at least one contrast
+L20261231-07,survival_at_5_looks,all: 0.41; structured: 0.33; written only: 0.68,share still uncontrasted after five looks (Kaplan–Meier)

@@ -1,0 +1,31 @@
+grid,item,label,cut,quarterly,monthly,weekly,weekly_highest,z,p_trend,expected_ok,p_method,combo_id,p_bh
+Q3,Q3_1,Phone,top box,0.3311,0.4435,0.4464,True,1.853,0.063887,True,asymptotic,DS03:Q3_1,0.212957
+Q3,Q3_1,Phone,top two,0.7365,0.7913,0.7143,False,0.0376,0.969994,True,asymptotic,DS03:Q3_1,0.969994
+Q3,Q3_1,Phone,bottom box,0.0676,0.0087,0.1429,True,1.1036,0.343041,False,exact (R15),DS03:Q3_1,0.571735
+Q3,Q3_2,Voicemail,top box,0.1757,0.1565,0.2321,True,0.6738,0.50041,True,asymptotic,DS03:Q3_2,0.745063
+Q3,Q3_2,Voicemail,top two,0.5473,0.5652,0.6607,True,1.3323,0.18276,True,asymptotic,DS03:Q3_2,0.425931
+Q3,Q3_2,Voicemail,bottom box,0.1554,0.087,0.125,False,-1.0119,0.311607,True,asymptotic,DS03:Q3_2,0.571735
+Q3,Q3_3,Email,top box,0.5203,0.5217,0.5893,True,0.7565,0.44933,True,asymptotic,DS03:Q3_3,0.745063
+Q3,Q3_3,Email,top two,0.8581,0.8696,0.8929,True,0.641,0.521544,True,asymptotic,DS03:Q3_3,0.745063
+Q3,Q3_3,Email,bottom box,0.0473,0.0,0.0179,False,-1.7728,0.093856,False,exact (R15),DS03:Q3_3,0.46928
+Q3,Q3_4,LinkedIn,top box,0.0338,0.0609,0.125,True,2.3723,0.025035,False,exact (R15),DS03:Q3_4,0.1669
+Q3,Q3_4,LinkedIn,top two,0.2095,0.3565,0.5,True,4.1812,2.9e-05,True,asymptotic,DS03:Q3_4,0.00058
+Q3,Q3_4,LinkedIn,bottom box,0.3919,0.3739,0.25,False,-1.6938,0.090312,True,asymptotic,DS03:Q3_4,0.46928
+Q3,Q3_5,Twitter,top box,0.0135,0.0261,0.0714,True,2.0834,0.04262,False,exact (R15),DS03:Q3_5,0.212957
+Q3,Q3_5,Twitter,top two,0.0878,0.1739,0.2321,True,2.8348,0.004585,True,asymptotic,DS03:Q3_5,0.04585
+Q3,Q3_5,Twitter,bottom box,0.6216,0.5826,0.5536,False,-0.9489,0.342677,True,asymptotic,DS03:Q3_5,0.571735
+Q3,Q3_6,Letter/mail,top box,0.223,0.1913,0.3393,True,1.3057,0.191669,True,asymptotic,DS03:Q3_6,0.425931
+Q3,Q3_6,Letter/mail,top two,0.6149,0.5652,0.6429,True,0.0572,0.954382,True,asymptotic,DS03:Q3_6,0.969994
+Q3,Q3_6,Letter/mail,bottom box,0.1149,0.0957,0.125,True,0.0226,0.981979,True,asymptotic,DS03:Q3_6,1.0
+Q4,Q4_1,Referral from a colleague in the company,top box,0.2635,0.287,0.3214,True,0.8267,0.408422,True,asymptotic,DS03:Q4_1,0.742585
+Q4,Q4_1,Referral from a colleague in the company,top two,0.8986,0.8696,0.8393,False,-1.2025,0.22917,True,asymptotic,DS03:Q4_1,0.45834
+Q4,Q4_1,Referral from a colleague in the company,bottom box,0.0068,0.0174,0.0179,True,0.7782,0.509809,False,exact (R15),DS03:Q4_1,0.728299
+Q4,Q4_2,Referral from a colleague outside of the company,top box,0.1284,0.1478,0.1429,False,0.3678,0.713006,True,asymptotic,DS03:Q4_2,0.891258
+Q4,Q4_2,Referral from a colleague outside of the company,top two,0.7095,0.7652,0.6786,False,-0.0637,0.949204,True,asymptotic,DS03:Q4_2,0.969994
+Q4,Q4_2,Referral from a colleague outside of the company,bottom box,0.0135,0.0261,0.0357,True,1.0344,0.315196,False,exact (R15),DS03:Q4_2,0.571735
+Q4,Q4_3,Referral from a subordinate,top box,0.1689,0.1826,0.3036,True,1.9175,0.055177,True,asymptotic,DS03:Q4_3,0.212957
+Q4,Q4_3,Referral from a subordinate,top two,0.75,0.8,0.8571,True,1.7209,0.085275,True,asymptotic,DS03:Q4_3,0.243643
+Q4,Q4_3,Referral from a subordinate,bottom box,0.0338,0.0261,0.0179,False,-0.6367,0.655863,False,exact (R15),DS03:Q4_3,0.819829
+Q4,Q4_4,Referral from a superior,top box,0.4865,0.4087,0.5357,True,0.1462,0.883753,True,asymptotic,DS03:Q4_4,0.969994
+Q4,Q4_4,Referral from a superior,top two,0.9189,0.9304,0.9464,True,0.6869,0.564559,False,exact (R15),DS03:Q4_4,0.752745
+Q4,Q4_4,Referral from a superior,bottom box,0.0068,0.0087,0.0,False,-0.4025,1.0,False,exact (R15),DS03:Q4_4,1.0

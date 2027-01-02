@@ -1,0 +1,46 @@
+run,output_id,metric,verdict,included,exclude_reason,timing,kind,sameness_test,held,note
+2026-12-28,L20261228-05,prediction,not held,True,,same day,difference,,0.0,vendor's vertical key: tau > 0 in most of 42 — 16 of 42
+2026-12-29,L20261229-01,p1_door_vs_room,held,True,,same day,difference,,1.0,P1: share of readings with tau > 0 at Access 0.409 against 0.381 at Agree → Case (L20261228-05)
+2026-12-29,L20261229-01,p2_public_sector,held,True,,same day,difference,,1.0,P2: public sector pooled below the mean in 5 of 9 readings with tau > 0
+2026-12-29,L20261229-03,p1_alike,not held,True,,same day,sameness,threshold or equivalence,0.0,P1: every partition but contact frequency moves fewer than one reading in ten by 2 points or more
+2026-12-29,L20261229-03,p2_contact_largest,not held,True,,same day,difference,,0.0,P2: largest median shift under contact frequency (largest: region)
+2026-12-29,L20261229-04,prediction_pt04,not held,True,,same day,sameness,non-rejection,0.0,PT04: no inside-the-company reason clear on either key — 1 of 6 clear
+2026-12-29,L20261229-05,p1_alike,held,True,,same day,sameness,non-rejection,1.0,P1 (PT62): no group departs beyond BH
+2026-12-29,L20261229-05,p2_c_level,held,True,,same day,difference,,1.0,P2 (PT43): C-level can-build-it +1.76 against all 319 +1.21 (null 95% +0.27 to +2.06; p 0.1936)
+2026-12-29,L20261229-06,p1_assurance_credited_only,not held,True,,same day,difference,,0.0,"P1 (PT106): assurance 010 observed 24 vs expected 29.1 (p 0.8837, BH 0.9471)"
+2026-12-29,L20261229-06,p2_said_only,not held,True,,same day,difference,,0.0,P2 (PT08): 'said only' (100) a type in 0 of 5 dimensions — Reliability 6 vs 6.4; Responsiveness 7 vs 6.5; Assurance 6 vs 13.5; Empathy 8 vs 8.7; Tangibles 2 vs 1.9
+2026-12-29,L20261229-08,prediction,held,True,,same day,sameness,non-rejection,1.0,PT01 / PT62: no structure beyond the subsample null
+2026-12-29,L20261229-09,p_countries,not held,True,,same day,difference,,0.0,PT07 as fixed (axis 1): range countries 0.635 against levels 0.711; axis 2 (after results): countries 0.410 against levels 0.528
+2026-12-29,L20261229-09,p_levels,not held,True,,same day,difference,,0.0,"PT13 / PT10 as fixed (axis 1): top two levels Director, Manager"
+2026-12-29,L20261229-09,p_levels_axis2,held,False,reading labelled 'after results' in its own note,,,,,"the same reading on axis 2 (after results): top two levels Vice president, C-level"
+2026-12-30,L20261230-01,p1_public_sector,held,True,,day before,difference,,1.0,P1 (fixed 2026-12-29): public sector pooled below the mean in 3 of 4 readings with tau > 0
+2026-12-30,L20261230-02,p1_knows_business_all_three,direction only,True,,same day,difference,,0.0,"P1 (PT111 rotated): knows my business 111 observed 6 vs expected 3.6 (p 0.1539, BH 0.7859)"
+2026-12-30,L20261230-02,p2_no_coherent_type,held,True,,same day,sameness,non-rejection,1.0,"P2 (PT111): 'said and credited, not found' (110) a type in 0 of 5 — Knows my business 15 vs 12.3; Solves my problem 8 vs 4.5; Price and value for money 5 vs 1.5; Responsive 1 vs 2.1; Puts my needs before their sale 1 vs 0.5"
+2026-12-30,L20261230-03,p1_exclusively_businesses,direction only (within sampling),True,,day before,difference,,0.0,P1 (fixed 2026-12-29): exclusively businesses carries +0.53 against all 319 +0.70 (null 95% -0.16 to +1.75; p 0.7012; n 43)
+2026-12-30,L20261230-03,p2_alike,held,True,,same day,sameness,non-rejection,1.0,P2 (PT62): no group departs beyond BH
+2026-12-30,L20261230-04,p1_no_two_camps,held,True,,same day,sameness,threshold or equivalence,1.0,P1: items with A < 0 for all 319: 0
+2026-12-30,L20261230-04,p2_access_lowest,not held,True,,same day,difference,,0.0,P2 (PT02): gate with the lowest median A: Baseline
+2026-12-30,L20261230-04,p3_alike,held,True,,same day,sameness,non-rejection,1.0,P3 (PT62): 0 of 1872 group × item cells depart beyond BH (0.000); before correction 72 (chance about 94)
+2026-12-30,L20261230-05,p1_diagonal_lift,held,True,,same day,difference,,1.0,P1 (PT111 rotated): median lift diagonal 1.91 vs off-diagonal 1.09
+2026-12-30,L20261230-05,p2_diagonal_bh,not held,True,,same day,difference,,0.0,P2: diagonal rules beyond BH: none
+2026-12-30,L20261230-06,p1_others_doors_unrelated,held,True,,same day,sameness,non-rejection,1.0,P1 (PT112 rotated): 5 of 24 pairs positive beyond BH (held if at most 5)
+2026-12-30,L20261230-07,p1_no_trend,held,True,,same day,sameness,non-rejection,1.0,P1 (PT76): no Q19 item trends along contact frequency beyond BH
+2026-12-30,L20261230-07,p2_measurement_first,not held,True,,same day,difference,,0.0,P2 (PT21): first by 'Very important' share — Between once a quarter Q19_2; Between once a month a Q19_6; Once a week or more of Q19_6
+2026-12-30,L20261230-08,p1_no_structure,held,True,,same day,sameness,non-rejection,1.0,P1 (PT62): eigenvalue 1 not beyond the sampling null's 95th percentile
+2026-12-30,L20261230-08,p2_vendor_vs_inside,not held,True,,same day,difference,,0.0,P2 (PT04): PC1 loadings — went with a different vendor +0.79; could not envision the value +0.25; too risky -0.44; others got involved; momentum lost -0.16; could not get others on board -0.27; no one to delegate execution to -0.17
+2026-12-30,L20261230-09,p1_same_first,not held,True,,same day,sameness,threshold or equivalence,0.0,P1: first item by top box vs top two — Q3 Q3_3/Q3_3; Q4 Q4_4/Q4_4; Q8 Q8_1/Q8_1; Q12 Q12_4/Q12_4; Q13 Q13_2/Q13_2; Q19 Q19_6/Q19_1
+2026-12-30,L20261230-09,p2_median_tau,held,True,,same day,sameness,threshold or equivalence,1.0,P2: median tau-b +0.72 (held if >= 0.6)
+2026-12-31,L20261231-01,p1_pooled,not held,True,,day before,difference,,0.0,P1 (fixed 2026-12-30): pooled p < 0.05 -> PT107 gains its first corrected cell; pooled p 0.6723 (e×GM 0.4429; Bonferroni 0.0157)
+2026-12-31,L20261231-02,p1_servqual,not held,True,,day before,difference,,0.0,"P1 (fixed 2026-12-30): SERVQUAL delta -0.168, p 0.9891, BH 0.9891"
+2026-12-31,L20261231-02,p2_lexicon,not held,True,,day before,difference,,0.0,"P2 (fixed 2026-12-30): lexicon delta -0.008, p 0.5751, BH 0.9730"
+2026-12-31,L20261231-03,p1_superior_lower_levels,not held,True,,day before,difference,,0.0,"P1 (fixed 2026-12-30): Q4_4 falls toward C-level — z +0.16, p 0.8756, BH 0.8756; shares 0.39 → 0.51 → 0.52 → 0.40"
+2026-12-31,L20261231-04,p1_q8,held,True,,day before,difference,,1.0,"P1 (fixed 2026-12-30): Q8 — weekly highest: top box 5 of 7, top two 1"
+2026-12-31,L20261231-04,p2_q12,held,True,,day before,difference,,1.0,"P2 (fixed 2026-12-30): Q12 — weekly highest: top box 8 of 9, top two 2"
+2026-12-31,L20261231-05,p1_q5_inside,not held,True,,same day,sameness,threshold or equivalence,0.0,P1 (fixed today): Q5 between share below 0.05 in every dimension — max 0.0659 (Level — IT decision-makers)
+2026-12-31,L20261231-05,p2_mostly_inside,held,True,,same day,sameness,threshold or equivalence,1.0,P2 (fixed today): between share < 0.05 in >= 90% of cells — 0.924
+2026-12-31,L20261231-06,p1_worst_sale_first,direction only,True,,same day,difference,,0.0,"P1 (fixed today): Puts my needs before their sale: centre in 15 of 32 multi-code answers vs 13.8 expected (p 0.7179, BH 0.8926)"
+2026-12-31,L20261231-06,p2_best_knows_business,direction only,True,,same day,difference,,0.0,"P2 (fixed today): Knows my business: centre in 29 of 55 multi-code answers vs 22.1 expected (p 0.0657, BH 0.5900)"
+2026-12-31,L20261231-07,p1_structured_sooner,held,True,,same day,difference,,1.0,P1 (fixed today): structured patterns meet a contrast after fewer looks — log-rank p 0.0200
+2026-12-31,L20261231-08,p1_order_holds,held,True,,same day,sameness,non-rejection,1.0,P1 (fixed today): no settled pair reversed beyond the bound — 0 settled reversals
+2026-12-31,L20261231-08,p2_weekly_broader,direction only,True,,same day,difference,,0.0,P2 (fixed today): weekly chooses more in 4 of 4; beyond the worst-case bound in 0
+2026-12-31,L20261231-09,p1_insiders_alike,not held,True,,same day,sameness,threshold or equivalence,0.0,P1 (fixed today): equivalent on at least half of 17 — 4 of 17

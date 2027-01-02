@@ -1,0 +1,8 @@
+output_id,metric,value,note
+L20261231-02,respondents,119,"respondents with a codable Q21, a codable best (Q22 or Q24) and a codable worst (Q23 or Q25)"
+L20261231-02,distances,"behaviour: said–credited 1.46, said–found 1.49 (delta +0.03, p 0.4651, BH 0.9730); servqual: said–credited 0.48, said–found 0.31 (delta -0.17, p 0.9891, BH 0.9891); lexicon: said–credited 2.03, said–found 2.03 (delta -0.01, p 0.5751, BH 0.9730); attribution: said–credited 0.48, said–found 0.44 (delta -0.04, p 0.8293, BH 0.9891); meansend: said–credited 0.15, said–found 0.15 (delta +0.00, p 0.5838, BH 0.9730)",L1 distance between frame margins; delta > 0 = the abstract answer nearer the best
+L20261231-02,nearer_best,1 of 5,layers in which the abstract answer is nearer the best
+L20261231-02,beyond_bh,0 of 5,layers with delta > 0 beyond BH (label-swap null)
+L20261231-02,p1_servqual,not held,"P1 (fixed 2026-12-30): SERVQUAL delta -0.168, p 0.9891, BH 0.9891"
+L20261231-02,p2_lexicon,not held,"P2 (fixed 2026-12-30): lexicon delta -0.008, p 0.5751, BH 0.9730"
+L20261231-02,overlap,"behaviour: shares a code with the best 57, with the worst 39 (best only 34, worst only 16; McNemar BH 0.0767); servqual: shares a code with the best 69, with the worst 69 (best only 18, worst only 18; McNemar BH 1.0000); lexicon: shares a code with the best 11, with the worst 8 (best only 9, worst only 6; McNemar BH 1.0000); attribution: shares a code with the best 93, with the worst 85 (best only 13, worst only 5; McNemar BH 0.2406); meansend: shares a code with the best 119, with the worst 119 (best only 0, worst only 0; McNemar BH 1.0000)","per person, does the abstract answer share a code with the best / the worst"

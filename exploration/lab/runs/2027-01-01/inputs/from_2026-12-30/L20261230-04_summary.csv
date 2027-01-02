@@ -1,0 +1,11 @@
+output_id,metric,value,note
+L20261230-04,items,48,ordered one-answer and grid items Baseline → Case with a DS01 combination; substantive options only
+L20261230-04,A_range,+0.284 to +0.820,all 319; median +0.671; items below 0.5: 9; below 0.25: 0; below 0: 0
+L20261230-04,by_gate,Baseline +0.542 (n 1); Access +0.620 (n 11); Agree +0.749 (n 9); Vision +0.634 (n 21); Case +0.641 (n 6),"median A per gate, all 319"
+L20261230-04,lowest,"Q5 +0.284 [+0.25, +0.49] modal '0%-20%' 0.29; Q3_4 +0.409 [+0.31, +0.52] modal 'Never' 0.36; Q3_6 +0.432 [+0.29, +0.55] modal 'Occasionally' 0.37; Q18 +0.436 [+0.38, +0.57] modal 'I can quantify specific impacts, but no…' 0.31; Q13_4 +0.444 [+0.41, +0.56] modal 'Important, but not a differentiator' 0.47; Q13_5 +0.464 [+0.41, +0.57] modal 'Important, and a differentiator' 0.48",least agreement: no typical customer
+L20261230-04,highest,"Q10 +0.820 modal 'Occasionally' 0.65; Q13_2 +0.809 modal 'Important, and a differentiator' 0.72; Q8_5 +0.804 modal 'Occasionally' 0.63; Q8_1 +0.799 modal 'Frequently' 0.62",most agreement
+L20261230-04,p1_no_two_camps,held,P1: items with A < 0 for all 319: 0
+L20261230-04,p2_access_lowest,not held,P2 (PT02): gate with the lowest median A: Baseline
+L20261230-04,p3_alike,held,P3 (PT62): 0 of 1872 group × item cells depart beyond BH (0.000); before correction 72 (chance about 94)
+L20261230-04,departing_cells,none,group × item cells beyond BH
+L20261230-04,departing_by_dimension,none,cells beyond BH by dimension

@@ -1,0 +1,8 @@
+output_id,metric,value,note
+L20270101-06,verdicts,44 included of 45,"26 summary files, 2026-12-28 to 2026-12-31; excluded: L20261229-09 p_levels_axis2"
+L20270101-06,held_all,20 of 44 (0.45; Jeffreys 0.31–0.60),direction only 5; not held 19
+L20270101-06,p1_sameness_holds_more,held,"P1 (fixed today, after seeing the rows): sameness 12/17 (0.71) vs difference 8/27 (0.30); Fisher p 0.0128, OR 5.70"
+L20270101-06,sameness_by_test,non-rejection 9/10 (0.90); threshold or equivalence 3/7 (0.43),sameness predictions by how they could hold
+L20270101-06,timing,day before 3/8 (0.38); same day 17/36 (0.47),Fisher p 0.7095
+L20270101-06,difference_by_timing,day before 3/8; same day 5/19,difference predictions only; Fisher p 0.6578
+L20270101-06,by_run,2026-12-28: 0/1; 2026-12-29: 5/12; 2026-12-30: 10/17; 2026-12-31: 5/14,held per run

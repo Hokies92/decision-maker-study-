@@ -1,0 +1,8 @@
+output_id,metric,value,note
+L20261231-06,answers,best 154; worst 103,codable answers with two or more behaviour codes
+L20261231-06,tests,29,code × frame with at least 10 multi-code answers
+L20261231-06,p1_worst_sale_first,direction only,"P1 (fixed today): Puts my needs before their sale: centre in 15 of 32 multi-code answers vs 13.8 expected (p 0.7179, BH 0.8926)"
+L20261231-06,p2_best_knows_business,direction only,"P2 (fixed today): Knows my business: centre in 29 of 55 multi-code answers vs 22.1 expected (p 0.0657, BH 0.5900)"
+L20261231-06,beyond_bh,1 of 29,best: Solves my problem 4 vs 12.8
+L20261231-06,most_central,"best: Prepared 1.71, Competent people 1.60, Personal attention 1.47; worst: Responsive 1.20, Committed to us 1.12, Knows my business 1.11",highest observed/expected ratio per frame
+L20261231-06,least_central,"best: Product quality 0.49, Price and value for money 0.37, Solves my problem 0.31; worst: Flexible 0.74, Honest and trustworthy 0.73, Fits our environment 0.72","lowest observed/expected ratio per frame (named, seldom the centre)"
